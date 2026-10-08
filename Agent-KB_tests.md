@@ -1,0 +1,216 @@
+# Subsystem: tests (page 1 of 6)
+Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_tests_p3.md](Agent-KB_tests_p3), [KB_tests_p4.md](Agent-KB_tests_p4), [KB_tests_p5.md](Agent-KB_tests_p5), [KB_tests_p6.md](Agent-KB_tests_p6)
+
+## tests/itest_secure_fetch.c
+- Layer: testing
+- Language: c
+- Symbols:
+  - `main` (function, line 26) `int main(void)`
+  - `CHECK` (macro, line 16) `#define CHECK(cond, msg)`
+- Depends on: [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/50e8303faef3b97f6883f0e34bde735fd2d7002c/include/secure_fetch.h)
+
+## tests/test_anti_fp.c
+- Doc: test_origin_key_unlinks_readback: The property that actually matters: the same canvas buffer...
+- Layer: testing
+- Language: c
+- Symbols:
+  - `test_coarsen_time` (function, line 18) `static void test_coarsen_time(void **state)`
+  - `test_identity_is_fixed` (function, line 34) `static void test_identity_is_fixed(void **state)`
+  - `test_legacy_identity_fixed` (function, line 61) `static void test_legacy_identity_fixed(void **state)`
+  - `test_boolean_props` (function, line 74) `static void test_boolean_props(void **state)`
+  - `test_bucket_screen` (function, line 83) `static void test_bucket_screen(void **state)`
+  - `test_perturb_deterministic` (function, line 101) `static void test_perturb_deterministic(void **state)`
+  - `test_perturb_bounded_lsb` (function, line 111) `static void test_perturb_bounded_lsb(void **state)`
+  - `test_perturb_key_sensitive` (function, line 126) `static void test_perturb_key_sensitive(void **state)`
+  - `test_perturb_safe_edges` (function, line 136) `static void test_perturb_safe_edges(void **state)`
+  - `test_origin_key_deterministic` (function, line 146) `static void test_origin_key_deterministic(void **state)`
+  - `test_origin_key_per_site` (function, line 153) `static void test_origin_key_per_site(void **state)`
+  - `test_origin_key_per_session` (function, line 165) `static void test_origin_key_per_session(void **state)`
+  - `test_origin_key_empty_namespace` (function, line 171) `static void test_origin_key_empty_namespace(void **state)`
+  - `test_origin_key_unlinks_readback` (function, line 183) `static void test_origin_key_unlinks_readback(void **state)`
+  - `main` (function, line 197) `int main(void)`
+- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/50e8303faef3b97f6883f0e34bde735fd2d7002c/include/anti_fp.h)
+
+## tests/test_block_flow.c
+- Doc: test_two_positive_collapse_to_max: Two positive margins collapse to the LARGER, never to their...
+- Layer: testing
+- Language: c
+- Symbols:
+  - `dbl_eq` (function, line 21) `static int dbl_eq(double a, double b)`
+  - `test_two_positive_collapse_to_max` (function, line 29) `static void test_two_positive_collapse_to_max(void **state)`
+  - `test_two_negative_take_the_most_negative` (function, line 50) `static void test_two_negative_take_the_most_negative(void **state)`
+  - `test_non_finite_is_absent` (function, line 59) `static void test_non_finite_is_absent(void **state)`
+  - `test_collapse_n_matches_binary` (function, line 70) `static void test_collapse_n_matches_binary(void **state)`
+  - `test_collapse_n_edges` (function, line 84) `static void test_collapse_n_edges(void **state)`
+  - `test_margins_adjoin` (function, line 95) `static void test_margins_adjoin(void **state)`
+  - `main` (function, line 105) `int main(void)`
+- Depends on: [`include/block_flow.h`](https://github.com/grisuno/FreeDom/blob/50e8303faef3b97f6883f0e34bde735fd2d7002c/include/block_flow.h)
+
+## tests/test_box_style.c
+- Doc: dbl_eq: the display-name helper.  #include <setjmp.h> #include <stdarg.h> #include <stddef.h>...
+- Layer: testing
+- Language: c
+- Symbols:
+  - `dbl_eq` (function, line 22) `static int dbl_eq(double a, double b)`
+  - `assert_edges` (function, line 27) `static void assert_edges(bx_edges e, double t, double r, double b, double l)`
+  - `test_body_has_no_margin` (function, line 34) `static void test_body_has_no_margin(void **state)`
+  - `test_paragraph` (function, line 42) `static void test_paragraph(void **state)`
+  - `test_heading_ladder` (function, line 49) `static void test_heading_ladder(void **state)`
+  - `test_lists` (function, line 65) `static void test_lists(void **state)`
+  - `test_blockquote` (function, line 76) `static void test_blockquote(void **state)`
+  - `test_hr` (function, line 83) `static void test_hr(void **state)`
+  - `test_inline_and_inline_block` (function, line 90) `static void test_inline_and_inline_block(void **state)`
+  - `test_display_none_for_non_rendered` (function, line 101) `static void test_display_none_for_non_rendered(void **state)`
+  - `test_case_insensitive` (function, line 110) `static void test_case_insensitive(void **state)`
+  - `test_unknown_and_null_are_neutral_inline` (function, line 118) `static void test_unknown_and_null_are_neutral_inline(void **state)`
+  - `test_div_is_block` (function, line 133) `static void test_div_is_block(void **state)`
+  - `test_ua_structural_wrappers_have_no_margin` (function, line 144) `static void test_ua_structural_wrappers_have_no_margin(void **state)`
+  - `test_ua_spaced_tags_round_trip` (function, line 161) `static void test_ua_spaced_tags_round_trip(void **state)`
+  - `test_ua_list_item_is_distinct_but_unspaced` (function, line 181) `static void test_ua_list_item_is_distinct_but_unspaced(void **state)`
+  - `test_block_ua_box_is_content_independent` (function, line 194) `static void test_block_ua_box_is_content_independent(void **state)`
+  - `test_block_ua_box_heading_level_wins` (function, line 205) `static void test_block_ua_box_heading_level_wins(void **state)`
+  - `test_block_ua_box_list_item_wins_over_ancestor` (function, line 218) `static void test_block_ua_box_list_item_wins_over_ancestor(void **state)`
+  - `test_block_ua_box_is_total` (function, line 227) `static void test_block_ua_box_is_total(void **state)`
+  - `test_table_role_from_tag` (function, line 242) `static void test_table_role_from_tag(void **state)`
+  - `test_table_role_is_total` (function, line 272) `static void test_table_role_is_total(void **state)`
+  - `test_ua_case_insensitive_and_trimmed` (function, line 282) `static void test_ua_case_insensitive_and_trimmed(void **state)`
+  - `test_ua_fails_closed` (function, line 290) `static void test_ua_fails_closed(void **state)`
+  - `test_ua_code_space_is_total` (function, line 308) `static void test_ua_code_space_is_total(void **state)`
+  - `test_parse_display_keywords` (function, line 319) `static void test_parse_display_keywords(void **state)`
+  - `test_parse_display_inline_aliases` (function, line 338) `static void test_parse_display_inline_aliases(void **state)`
+  - `test_parse_display_case_and_trim` (function, line 347) `static void test_parse_display_case_and_trim(void **state)`
+  - `test_parse_display_errors` (function, line 356) `static void test_parse_display_errors(void **state)`
+  - `test_display_name` (function, line 374) `static void test_display_name(void **state)`
+  - `test_place_no_box_is_identity` (function, line 389) `static void test_place_no_box_is_identity(void **state)`
+  - `test_place_max_width_caps` (function, line 396) `static void test_place_max_width_caps(void **state)`
+  - `test_place_centering` (function, line 407) `static void test_place_centering(void **state)`
+  - `test_place_insets` (function, line 419) `static void test_place_insets(void **state)`
+  - `test_place_failclosed_bounds` (function, line 431) `static void test_place_failclosed_bounds(void **state)`
+  - `test_border_box_height` (function, line 474) `static void test_border_box_height(void **state)`
+  - `test_content_clipped` (function, line 492) `static void test_content_clipped(void **state)`
+  - `test_width_cap_pct` (function, line 508) `static void test_width_cap_pct(void **state)`
+  - `test_width_cap2_is_min_of_two_values` (function, line 523) `static void test_width_cap2_is_min_of_two_values(void **state)`
+  - `percentage` (function, line 542) `* percentage (a plain `width:50%` leaves the px half UNSET, a plain `width:300px`
+ * leaves the p...`
+  - `main` (function, line 608) `int main(void)`
+  - `width` (function, line 552) `* a negative width (CSS Values 4 section 10.1: out-of-range calc() results are * clamped at used-value time). */...`
+- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/50e8303faef3b97f6883f0e34bde735fd2d7002c/include/box_style.h)
+
+## tests/test_box_tree.c
+- Doc: test_flex_auto_margin_pushes_item: Flexbox 8.1: an item's auto margin takes the free space...
+- Layer: testing
+- Language: c
+- Symbols:
+  - `assert_rect` (function, line 28) `static void assert_rect(const bt_node *n, double x, double y, double w, double h)`
+  - `test_null_root` (function, line 35) `static void test_null_root(void **state)`
+  - `test_leaf` (function, line 40) `static void test_leaf(void **state)`
+  - `test_leaf_with_padding` (function, line 47) `static void test_leaf_with_padding(void **state)`
+  - `test_block_stacking_with_collapse` (function, line 62) `static void test_block_stacking_with_collapse(void **state)`
+  - `test_flex_row_grow` (function, line 75) `static void test_flex_row_grow(void **state)`
+  - `test_flex_auto_margin_pushes_item` (function, line 95) `static void test_flex_auto_margin_pushes_item(void **state)`
+  - `test_flex_gap_and_justify_center` (function, line 113) `static void test_flex_gap_and_justify_center(void **state)`
+  - `test_flex_wrap_two_lines` (function, line 129) `static void test_flex_wrap_two_lines(void **state)`
+  - `test_flex_nowrap_default_single_line_unchanged` (function, line 151) `static void test_flex_nowrap_default_single_line_unchanged(void **state)`
+  - `test_flex_wrap_reverse_two_lines` (function, line 171) `static void test_flex_wrap_reverse_two_lines(void **state)`
+  - `test_flex_wrap_row_gap_distinct_from_gap` (function, line 193) `static void test_flex_wrap_row_gap_distinct_from_gap(void **state)`
+  - `test_flex_cross_axis_align` (function, line 213) `static void test_flex_cross_axis_align(void **state)`
+  - `test_grid_row_gap_distinct_from_gap` (function, line 231) `static void test_grid_row_gap_distinct_from_gap(void **state)`
+  - `test_grid_without_row_gap_falls_back_to_gap` (function, line 254) `static void test_grid_without_row_gap_falls_back_to_gap(void **state)`
+  - `test_grid` (function, line 270) `static void test_grid(void **state)`
+  - `test_grid_weighted_tracks` (function, line 291) `static void test_grid_weighted_tracks(void **state)`
+  - `test_grid_column_span` (function, line 309) `static void test_grid_column_span(void **state)`
+  - `test_nested_flex_in_block` (function, line 329) `static void test_nested_flex_in_block(void **state)`
+  - `test_display_none_skipped` (function, line 353) `static void test_display_none_skipped(void **state)`
+  - `test_grid_bad_columns` (function, line 368) `static void test_grid_bad_columns(void **state)`
+  - `test_flex_negative_gap` (function, line 378) `static void test_flex_negative_gap(void **state)`
+  - `test_children_cap` (function, line 388) `static void test_children_cap(void **state)`
+  - `test_depth_cap` (function, line 398) `static void test_depth_cap(void **state)`
+  - `test_positioning_null_args` (function, line 415) `static void test_positioning_null_args(void **state)`
+  - `test_positioning_static_unchanged` (function, line 429) `static void test_positioning_static_unchanged(void **state)`
+  - `test_positioning_relative_offset` (function, line 441) `static void test_positioning_relative_offset(void **state)`
+  - `test_positioning_absolute_against_ancestor` (function, line 462) `static void test_positioning_absolute_against_ancestor(void **state)`
+  - `test_positioning_absolute_against_viewport` (function, line 485) `static void test_positioning_absolute_against_viewport(void **state)`
+  - `test_positioning_fixed_against_viewport` (function, line 502) `static void test_positioning_fixed_against_viewport(void **state)`
+  - `test_positioning_sticky_treated_as_relative` (function, line 521) `static void test_positioning_sticky_treated_as_relative(void **state)`
+  - `test_positioning_stacking_order` (function, line 539) `static void test_positioning_stacking_order(void **state)`
+  - `test_positioning_doc_order_tiebreak` (function, line 559) `static void test_positioning_doc_order_tiebreak(void **state)`
+  - `test_positioning_no_insets` (function, line 577) `static void test_positioning_no_insets(void **state)`
+  - `test_positioning_null_geometry` (function, line 594) `static void test_positioning_null_geometry(void **state)`
+  - `test_positioning_nbox_cap` (function, line 611) `static void test_positioning_nbox_cap(void **state)`
+  - `test_static_position_absolute_auto_insets` (function, line 633) `static void test_static_position_absolute_auto_insets(void **state)`
+  - `test_static_position_fixed_auto_insets` (function, line 649) `static void test_static_position_fixed_auto_insets(void **state)`
+  - `test_static_position_explicit_insets_win` (function, line 665) `static void test_static_position_explicit_insets_win(void **state)`
+  - `test_static_position_mixed_axis` (function, line 686) `static void test_static_position_mixed_axis(void **state)`
+  - `test_static_position_right_inset_keeps_anchor` (function, line 706) `static void test_static_position_right_inset_keeps_anchor(void **state)`
+  - `test_static_position_null_arrays_legacy` (function, line 726) `static void test_static_position_null_arrays_legacy(void **state)`
+  - `test_abspos_resolves_against_placed_ancestor` (function, line 744) `static void test_abspos_resolves_against_placed_ancestor(void **state)`
+  - `test_abspos_unplaced_without_anchor_falls_to_viewport` (function, line 774) `static void test_abspos_unplaced_without_anchor_falls_to_viewport(void **state)`
+  - `test_box_hidden_self` (function, line 794) `static void test_box_hidden_self(void **state)`
+  - `test_box_hidden_ancestor` (function, line 806) `static void test_box_hidden_ancestor(void **state)`
+  - `test_box_hidden_fail_closed` (function, line 819) `static void test_box_hidden_fail_closed(void **state)`
+  - `test_oof_anchor_none_on_static_chain` (function, line 832) `static void test_oof_anchor_none_on_static_chain(void **state)`
+  - `test_oof_anchor_self` (function, line 842) `static void test_oof_anchor_self(void **state)`
+  - `test_oof_anchor_via_ancestor` (function, line 849) `static void test_oof_anchor_via_ancestor(void **state)`
+  - `test_oof_nested_absolute_anchor_vs_root` (function, line 862) `static void test_oof_nested_absolute_anchor_vs_root(void **state)`
+  - `test_oof_relative_does_not_anchor` (function, line 877) `static void test_oof_relative_does_not_anchor(void **state)`
+  - `test_oof_fail_open` (function, line 891) `static void test_oof_fail_open(void **state)`
+  - `test_oof_avail_stretch_and_shrink` (function, line 913) `static void test_oof_avail_stretch_and_shrink(void **state)`
+  - `main` (function, line 931) `int main(void)`
+  - `card` (function, line 769) `* containing block climbs the unplaced card(1) → placed ancestor(0, x=100). */ assert_true(dbl_eq(out[2].x, 100));`
+  - `UNSET4` (macro, line 630) `#define UNSET4`
+- Depends on: [`include/box_tree.h`](https://github.com/grisuno/FreeDom/blob/50e8303faef3b97f6883f0e34bde735fd2d7002c/include/box_tree.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/50e8303faef3b97f6883f0e34bde735fd2d7002c/include/css.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/50e8303faef3b97f6883f0e34bde735fd2d7002c/include/page_view.h)
+
+## tests/test_browser.c
+- Doc: test_url_bar_selection: Omnibar selection model: extend builds a selection, ops replace/delete...
+- Layer: testing
+- Language: c
+- Symbols:
+  - `test_init` (function, line 20) `static void test_init(void **state)`
+  - `test_navigate_history` (function, line 31) `static void test_navigate_history(void **state)`
+  - `test_navigate_from_middle_discards_future` (function, line 61) `static void test_navigate_from_middle_discards_future(void **state)`
+  - `test_back_forward_bounds` (function, line 79) `static void test_back_forward_bounds(void **state)`
+  - `test_rejects_invalid_url` (function, line 95) `static void test_rejects_invalid_url(void **state)`
+  - `test_accepts_https_and_file` (function, line 108) `static void test_accepts_https_and_file(void **state)`
+  - `test_url_bar_editing` (function, line 122) `static void test_url_bar_editing(void **state)`
+  - `test_url_bar_selection` (function, line 152) `static void test_url_bar_selection(void **state)`
+  - `test_set_page` (function, line 196) `static void test_set_page(void **state)`
+  - `test_set_page_sanitizes_invalid_utf8` (function, line 218) `static void test_set_page_sanitizes_invalid_utf8(void **state)`
+  - `test_exceptions` (function, line 252) `static void test_exceptions(void **state)`
+  - `test_status_toast` (function, line 277) `static void test_status_toast(void **state)`
+  - `test_status_truncates` (function, line 309) `static void test_status_truncates(void **state)`
+  - `test_push_state_same_document` (function, line 328) `static void test_push_state_same_document(void **state)`
+  - `test_push_state_rejects_and_guards` (function, line 361) `static void test_push_state_rejects_and_guards(void **state)`
+  - `main` (function, line 378) `int main(void)`
+  - `_POSIX_C_SOURCE` (macro, line 8) `#define _POSIX_C_SOURCE`
+- Depends on: [`include/browser.h`](https://github.com/grisuno/FreeDom/blob/50e8303faef3b97f6883f0e34bde735fd2d7002c/include/browser.h)
+
+## tests/test_compositor.c
+- Doc: test_sort_matches_zindex_only_ordering: The positioned subset the painter already orders by...
+- Layer: testing
+- Language: c
+- Symbols:
+  - `test_sc_opacity` (function, line 26) `static void test_sc_opacity(void **state)`
+  - `test_sc_mix_blend` (function, line 35) `static void test_sc_mix_blend(void **state)`
+  - `test_sc_isolation` (function, line 43) `static void test_sc_isolation(void **state)`
+  - `test_sc_transform` (function, line 51) `static void test_sc_transform(void **state)`
+  - `test_sc_positioned_z` (function, line 58) `static void test_sc_positioned_z(void **state)`
+  - `test_sc_fixed_sticky_always` (function, line 70) `static void test_sc_fixed_sticky_always(void **state)`
+  - `test_sc_static_none` (function, line 77) `static void test_sc_static_none(void **state)`
+  - `test_layer_negative_z` (function, line 86) `static void test_layer_negative_z(void **state)`
+  - `test_layer_positive_z` (function, line 93) `static void test_layer_positive_z(void **state)`
+  - `test_layer_zero_z_context` (function, line 100) `static void test_layer_zero_z_context(void **state)`
+  - `test_layer_zero_z_positioned_auto` (function, line 109) `static void test_layer_zero_z_positioned_auto(void **state)`
+  - `test_layer_float` (function, line 116) `static void test_layer_float(void **state)`
+  - `test_layer_inline_and_block` (function, line 123) `static void test_layer_inline_and_block(void **state)`
+  - `mk` (function, line 133) `static cx_item mk(cx_layer layer, int z, int z_auto, size_t doc, size_t ref)`
+  - `test_compare_layer_then_z_then_doc` (function, line 139) `static void test_compare_layer_then_z_then_doc(void **state)`
+  - `test_sort_full_paint_order` (function, line 160) `static void test_sort_full_paint_order(void **state)`
+  - `test_sort_z_within_layer` (function, line 177) `static void test_sort_z_within_layer(void **state)`
+  - `test_sort_stability` (function, line 193) `static void test_sort_stability(void **state)`
+  - `test_sort_noop_guards` (function, line 207) `static void test_sort_noop_guards(void **state)`
+  - `test_sort_matches_zindex_only_ordering` (function, line 218) `static void test_sort_matches_zindex_only_ordering(void **state)`
+  - `main` (function, line 231) `int main(void)`
+- Depends on: [`include/compositor.h`](https://github.com/grisuno/FreeDom/blob/50e8303faef3b97f6883f0e34bde735fd2d7002c/include/compositor.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/50e8303faef3b97f6883f0e34bde735fd2d7002c/include/css.h)
+
+
+Next: [KB_tests_p2.md](Agent-KB_tests_p2)
