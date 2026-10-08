@@ -35,7 +35,7 @@ Open work clusters around documentation (10% file coverage), 0 security findings
 
 ```
 grep -rn '<keyword>' index.md community_*.md
-readmenator query "<question>" --target readmenator_FreeDom_wx9txdod
+readmenator query "<question>" --target push_FreeDom_20261007_212737
 ```
 
 ## Concept Wiki
