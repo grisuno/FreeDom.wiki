@@ -1,6 +1,99 @@
 # Subsystem: src (page 4 of 8)
 Previous: [KB_src_p3.md](Agent-KB_src_p3)
 
+## src/js_dom.c
+- Doc: jd_handle: Coerces a JS argument to a node handle.
+- Layer: utility
+- Language: c
+- Symbols:
+  - `jd_method` (struct, line 428)
+  - `jd_opaque_get` (function, line 27) `jd_opaque *jd_opaque_get(JSContext *ctx)`
+  - `jd_idx` (function, line 31) `dom_index *jd_idx(JSContext *ctx)`
+  - `jd_handle` (function, line 40) `int jd_handle(JSContext *ctx, JSValueConst v, dom_node_id *out)`
+  - `jd_handle_or_null` (function, line 47) `JSValue jd_handle_or_null(JSContext *ctx, dom_node_id h)`
+  - `m_node_count` (function, line 53) `static JSValue m_node_count(JSContext *ctx, JSValueConst this_val,
+                            in...`
+  - `m_get_element_by_id` (function, line 59) `static JSValue m_get_element_by_id(JSContext *ctx, JSValueConst this_val,
+                       ...`
+  - `jd_query_list` (function, line 70) `static JSValue jd_query_list(JSContext *ctx, JSValueConst arg, int by_class)`
+  - `m_get_by_tag` (function, line 100) `static JSValue m_get_by_tag(JSContext *ctx, JSValueConst this_val,
+                            in...`
+  - `m_get_by_class` (function, line 106) `static JSValue m_get_by_class(JSContext *ctx, JSValueConst this_val,
+                            ...`
+  - `m_tag_name` (function, line 112) `static JSValue m_tag_name(JSContext *ctx, JSValueConst this_val,
+                          int ar...`
+  - `m_get_attribute` (function, line 122) `static JSValue m_get_attribute(JSContext *ctx, JSValueConst this_val,
+                           ...`
+  - `m_parent` (function, line 135) `static JSValue m_parent(JSContext *ctx, JSValueConst this_val,
+                        int argc, ...`
+  - `m_first_child` (function, line 143) `static JSValue m_first_child(JSContext *ctx, JSValueConst this_val,
+                             ...`
+  - `m_node_kind` (function, line 152) `static JSValue m_node_kind(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)`
+  - `m_child_node` (function, line 159) `static JSValue m_child_node(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)`
+  - `m_sibling_node` (function, line 166) `static JSValue m_sibling_node(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)`
+  - `m_create_char` (function, line 174) `static JSValue m_create_char(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)`
+  - `m_next_sibling` (function, line 188) `static JSValue m_next_sibling(JSContext *ctx, JSValueConst this_val,
+                            ...`
+  - `m_precedes` (function, line 196) `static JSValue m_precedes(JSContext *ctx, JSValueConst this_val,
+                          int ar...`
+  - `m_text_content` (function, line 207) `static JSValue m_text_content(JSContext *ctx, JSValueConst this_val,
+                            ...`
+  - `m_set_text` (function, line 217) `static JSValue m_set_text(JSContext *ctx, JSValueConst this_val,
+                          int ar...`
+  - `m_get_title` (function, line 231) `static JSValue m_get_title(JSContext *ctx, JSValueConst this_val,
+                           int ...`
+  - `m_set_title` (function, line 239) `static JSValue m_set_title(JSContext *ctx, JSValueConst this_val,
+                           int ...`
+  - `m_create_element` (function, line 252) `static JSValue m_create_element(JSContext *ctx, JSValueConst this_val,
+                          ...`
+  - `m_append_child` (function, line 264) `static JSValue m_append_child(JSContext *ctx, JSValueConst this_val,
+                            ...`
+  - `m_move_children` (function, line 275) `static JSValue m_move_children(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)`
+  - `m_clone_node` (function, line 289) `static JSValue m_clone_node(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)`
+  - `m_insert_before` (function, line 299) `static JSValue m_insert_before(JSContext *ctx, JSValueConst this_val,
+                           ...`
+  - `m_remove_child` (function, line 311) `static JSValue m_remove_child(JSContext *ctx, JSValueConst this_val,
+                            ...`
+  - `m_set_attribute` (function, line 320) `static JSValue m_set_attribute(JSContext *ctx, JSValueConst this_val,
+                           ...`
+  - `m_remove_attribute` (function, line 336) `static JSValue m_remove_attribute(JSContext *ctx, JSValueConst this_val,
+                        ...`
+  - `m_set_inner_html` (function, line 348) `static JSValue m_set_inner_html(JSContext *ctx, JSValueConst this_val,
+                          ...`
+  - `m_get_inner_html` (function, line 364) `static JSValue m_get_inner_html(JSContext *ctx, JSValueConst this_val,
+                          ...`
+  - `m_rect` (function, line 396) `static JSValue m_rect(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)`
+  - `m_query_selector` (function, line 437) `static JSValue m_query_selector(JSContext *ctx, JSValueConst this_val,
+                          ...`
+  - `m_query_selector_all` (function, line 450) `static JSValue m_query_selector_all(JSContext *ctx, JSValueConst this_val,
+                      ...`
+  - `m_matches` (function, line 479) `static JSValue m_matches(JSContext *ctx, JSValueConst this_val,
+                         int argc...`
+  - `m_closest` (function, line 491) `static JSValue m_closest(JSContext *ctx, JSValueConst this_val,
+                         int argc...`
+  - `m_attr_names` (function, line 503) `static JSValue m_attr_names(JSContext *ctx, JSValueConst this_val,
+                            in...`
+  - `attrNames` (function, line 610) `* native attrNames(). jQuery's feature detection reads attrs[name].expando, so
+     * a missing '...`
+  - `js_env` (function, line 1223) `* are owned by js_env (anti_fp) and are NOT redefined here. Runs after the
+ * document shim (uses...`
+  - `jd_install` (function, line 1775) `jd_status jd_install(js_context *ctx, dom_index *idx, jd_opaque *opaque)`
+  - `fails` (function, line 1852) `* cap is reached or an allocation fails (caller stops), else 0. */
+static int cb_append(char **bu...`
+  - `jd_install_console` (function, line 1966) `jd_status jd_install_console(js_context *ctx, fb_buffer *log)`
+  - `jd_set_cookies` (function, line 2003) `jd_status jd_set_cookies(js_context *ctx, const char *cookies)`
+  - `jd_get_cookies` (function, line 2023) `int jd_get_cookies(js_context *ctx, char *buf, size_t bufsz)`
+  - `jd_set_geometry` (function, line 2046) `jd_status jd_set_geometry(js_context *ctx, const jg_table *geom)`
+  - `table` (function, line 571) `* a table (dom.viewport() non-null);`
+  - `scripts` (function, line 768) `* player scripts (canPlayType feature-detection, play/pause, muted/loop * reflection, buffered ranges) run without...`
+  - `enough` (function, line 931) `* enough (cloneNode/lastChild/removeChild/insertBefore) that library feature * detection does not throw: jQuery...`
+  - `ms` (function, line 1067) `* due is the remaining virtual ms (the trusted parent advances the clock via * OP_TICK -> __tickTimers(elapsed);`
+  - `empty` (function, line 1215) `* inert: DOM interface constructors are empty (instanceof yields false, harmless);`
+  - `geometry` (function, line 1217) `* constant geometry (zero real leak);`
+  - `size` (function, line 1220) `* the viewport reads a fixed normalized size (matches the 1920 width * anti_fp uses for @media, not the real window);`
+  - `_GNU_SOURCE` (macro, line 10) `#define _GNU_SOURCE`
+- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/dom.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/freebug.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/html_parse.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/js_dom.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/js_sandbox.h), [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/web_storage.h), [`src/js_dom_ext.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/js_dom_ext.h), [`src/js_dom_internal.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/js_dom_internal.h), [`src/js_location_internal.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/js_location_internal.h)
+
 ## src/js_dom_ext.c
 - Layer: utility
 - Language: c
@@ -8,7 +101,7 @@ Previous: [KB_src_p3.md](Agent-KB_src_p3)
   - `run` (function, line 366) `static int run(JSContext *ctx, const char *src, size_t len, const char *name)`
   - `jdx_install` (function, line 374) `int jdx_install(JSContext *ctx)`
   - `identity` (function, line 96) `* identity (host/shadowRoot/mode preserved) but every mutation ALSO mirrors * into the host's light DOM via dom.*...`
-- Depends on: [`src/js_dom_ext.h`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/src/js_dom_ext.h)
+- Depends on: [`src/js_dom_ext.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/js_dom_ext.h)
 
 ## src/js_dom_ext.h
 - Doc: Private to js_dom.c / js_dom_ext.c: installs the DOM Standard extras (tree
@@ -17,7 +110,7 @@ Previous: [KB_src_p3.md](Agent-KB_src_p3)
 - Symbols:
   - `jdx_install` (function, line 10) `int jdx_install(JSContext *ctx);`
   - `FREEDOM_JS_DOM_EXT_H` (macro, line 2) `#define FREEDOM_JS_DOM_EXT_H`
-- Imported by: [`src/js_dom.c`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/src/js_dom.c), [`src/js_dom_ext.c`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/src/js_dom_ext.c)
+- Imported by: [`src/js_dom.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/js_dom.c), [`src/js_dom_ext.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/js_dom_ext.c)
 
 ## src/js_dom_internal.h
 - Doc: Private to the js_dom family (js_dom.c, js_fetch.c, js_events.c, js_embed.c): the context...
@@ -28,8 +121,8 @@ Previous: [KB_src_p3.md](Agent-KB_src_p3)
   - `jd_idx` (function, line 12) `dom_index *jd_idx(JSContext *ctx);`
   - `jd_handle` (function, line 14) `int jd_handle(JSContext *ctx, JSValueConst v, dom_node_id *out);`
   - `FREEDOM_JS_DOM_INTERNAL_H` (macro, line 2) `#define FREEDOM_JS_DOM_INTERNAL_H`
-- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/include/dom.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/include/js_dom.h)
-- Imported by: [`src/js_dom.c`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/src/js_dom.c), [`src/js_embed.c`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/src/js_embed.c), [`src/js_events.c`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/src/js_events.c), [`src/js_fetch.c`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/src/js_fetch.c)
+- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/dom.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/js_dom.h)
+- Imported by: [`src/js_dom.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/js_dom.c), [`src/js_embed.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/js_embed.c), [`src/js_events.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/js_events.c), [`src/js_fetch.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/js_fetch.c)
 
 ## src/js_embed.c
 - Doc: try_create_iframe_from_script: Scans an inline script body for `video[N]` or `video_data`...
@@ -46,7 +139,7 @@ Previous: [KB_src_p3.md](Agent-KB_src_p3)
   - `jd_process_iframes` (function, line 294) `void jd_process_iframes(js_context *ctx, dom_index *idx,
                         jd_fetch_fn fn, ...`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/include/dom.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/include/freebug.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/include/html_parse.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/include/js_dom.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/include/js_sandbox.h), [`src/js_dom_internal.h`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/src/js_dom_internal.h)
+- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/dom.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/freebug.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/html_parse.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/js_dom.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/js_sandbox.h), [`src/js_dom_internal.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/js_dom_internal.h)
 
 ## src/js_env.c
 - Doc: m_perf_now: performance.now: coarsened elapsed since the origin bound at install time, so * it...
@@ -90,7 +183,7 @@ Previous: [KB_src_p3.md](Agent-KB_src_p3)
   - `_POSIX_C_SOURCE` (macro, line 17) `#define _POSIX_C_SOURCE`
   - `FP_MIME_COUNT` (macro, line 260) `#define FP_MIME_COUNT`
   - `PERF_ORIGIN_EPOCH` (macro, line 344) `#define PERF_ORIGIN_EPOCH`
-- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/include/anti_fp.h), [`include/js_env.h`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/include/js_env.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/include/js_sandbox.h)
+- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/anti_fp.h), [`include/js_env.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/js_env.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/js_sandbox.h)
 
 ## src/js_events.c
 - Doc: jd_eval_default_action: Runs one engine event-dispatch expression and maps its result to the C...
@@ -109,7 +202,7 @@ Previous: [KB_src_p3.md](Agent-KB_src_p3)
   - `jd_fire_mouse_event` (function, line 163) `int jd_fire_mouse_event(js_context *ctx, dom_node_id node_id,
                         const char ...`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/include/dom.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/include/freebug.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/include/html_parse.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/include/js_dom.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/include/js_sandbox.h), [`src/js_dom_internal.h`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/src/js_dom_internal.h)
+- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/dom.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/freebug.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/html_parse.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/js_dom.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/js_sandbox.h), [`src/js_dom_internal.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/js_dom_internal.h)
 
 ## src/js_fetch.c
 - Doc: jd_pack_ptr: Carry the host fetch fn + its ctx as a function's closure data, each split into...
@@ -124,7 +217,7 @@ Previous: [KB_src_p3.md](Agent-KB_src_p3)
   - `send` (function, line 92) `* callbacks fire right after send();`
   - `task` (function, line 179) `* current task (the page never waits on it);`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/include/dom.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/include/freebug.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/include/html_parse.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/include/js_dom.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/include/js_sandbox.h), [`src/js_dom_internal.h`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/src/js_dom_internal.h)
+- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/dom.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/freebug.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/html_parse.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/js_dom.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/js_sandbox.h), [`src/js_dom_internal.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/js_dom_internal.h)
 
 ## src/js_geom.c
 - Doc: unite: Bounding box of a and b into a; returns 1 if a changed.
@@ -153,7 +246,7 @@ Previous: [KB_src_p3.md](Agent-KB_src_p3)
   - `jg_hash` (function, line 221) `uint64_t jg_hash(const jg_table *t)`
   - `JG_INDEX_SLOTS` (macro, line 14) `#define JG_INDEX_SLOTS`
   - `JG_SLOT_EMPTY` (macro, line 15) `#define JG_SLOT_EMPTY`
-- Depends on: [`include/js_geom.h`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/include/js_geom.h)
+- Depends on: [`include/js_geom.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/js_geom.h)
 
 ## src/js_location.c
 - Doc: jd_lp_set: Defines a string property on the __locParts data object from a (ptr,len) span. * The...
@@ -167,7 +260,7 @@ Previous: [KB_src_p3.md](Agent-KB_src_p3)
   - `jd_take_nav_request` (function, line 173) `int jd_take_nav_request(js_context *ctx, char *buf, size_t bufsz, int *replace)`
   - `jd_take_history` (function, line 219) `char *jd_take_history(js_context *ctx, int *go)`
   - `jd_pop_state` (function, line 250) `int jd_pop_state(js_context *ctx, int index)`
-- Depends on: [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/include/js_dom.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/include/url.h), [`src/js_location_internal.h`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/src/js_location_internal.h)
+- Depends on: [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/js_dom.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/url.h), [`src/js_location_internal.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/js_location_internal.h)
 
 ## src/js_location_internal.h
 - Doc: Private to js_dom.c / js_location.c: the dom.histTarget native lives with the
@@ -176,7 +269,7 @@ Previous: [KB_src_p3.md](Agent-KB_src_p3)
 - Symbols:
   - `header` (function, line 6) `* stay out of every public header (include/ never sees quickjs.h). */ #include "quickjs.h" JSValue...`
   - `FREEDOM_JS_LOCATION_INTERNAL_H` (macro, line 2) `#define FREEDOM_JS_LOCATION_INTERNAL_H`
-- Imported by: [`src/js_dom.c`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/src/js_dom.c), [`src/js_location.c`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/src/js_location.c)
+- Imported by: [`src/js_dom.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/js_dom.c), [`src/js_location.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/js_location.c)
 
 ## src/js_policy.c
 - Doc: eq_ci: js_policy — implementation: pure per-host JavaScript policy decision.
@@ -189,7 +282,7 @@ Previous: [KB_src_p3.md](Agent-KB_src_p3)
   - `jsp_present_trusted` (function, line 35) `bool jsp_present_trusted(int host_allowlisted)`
   - `jsp_mode_from_str` (function, line 39) `jsp_mode jsp_mode_from_str(const char *s)`
   - `jsp_mode_str` (function, line 51) `const char *jsp_mode_str(jsp_mode mode)`
-- Depends on: [`include/js_policy.h`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/include/js_policy.h)
+- Depends on: [`include/js_policy.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/js_policy.h)
 
 ## src/js_sandbox.c
 - Doc: js_mem_state: We enforce the heap cap ourselves (not via JS_SetMemoryLimit, whose check runs...
@@ -245,7 +338,7 @@ Previous: [KB_src_p3.md](Agent-KB_src_p3)
   - `undefined` (function, line 221) `* yields undefined (or a getter throws), in which case we leave it unknown. */ JSValue st = JS_GetPropertyStr(ctx...`
   - `_POSIX_C_SOURCE` (macro, line 12) `#define _POSIX_C_SOURCE`
   - `JS_MODULE_URL_MAX` (macro, line 527) `#define JS_MODULE_URL_MAX`
-- Depends on: [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/include/js_sandbox.h)
+- Depends on: [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/js_sandbox.h)
 
 ## src/js_trusted.c
 - Doc: ws_payload: } void jt_ws_ops_free(jt_ws_op *ops, size_t n) { if (ops == NULL) return; for...
@@ -267,7 +360,7 @@ Previous: [KB_src_p3.md](Agent-KB_src_p3)
   - `explicitly` (function, line 344) `* explicitly (no window, no document). Delivery is always a timer task. */
 static const char JT_W...`
   - `jt_enable_worker` (function, line 425) `jd_status jt_enable_worker(js_context *ctx)`
-- Depends on: [`include/js_trusted.h`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/include/js_trusted.h), [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/include/web_storage.h)
+- Depends on: [`include/js_trusted.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/js_trusted.h), [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/web_storage.h)
 
 ## src/link_nav.c
 - Doc: clean_href: Removes tab/newline/CR anywhere and trims leading/trailing spaces, in place * into out.
@@ -285,7 +378,7 @@ static const char JT_W...`
   - `resolve_file` (function, line 149) `static int resolve_file(const char *base, const char *ref, char *out, size_t outsz)`
   - `ln_resolve` (function, line 172) `ln_status ln_resolve(const char *base, const char *href, ln_result *out)`
   - `ln_block_reason_text` (function, line 241) `const char *ln_block_reason_text(ln_block_reason reason)`
-- Depends on: [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/include/link_nav.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/606250e9e7942c36d1092c538a74a8093aa8d2ee/include/url.h)
+- Depends on: [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/link_nav.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/url.h)
 
 
 Next: [KB_src_p5.md](Agent-KB_src_p5)
