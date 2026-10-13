@@ -4,65 +4,65 @@
 
 ## Definition
 
-This community groups 20 file(s) rooted at `include` with dominant language c (cohesion 0.55). Central symbols: `DU_MAX_ENCODED_LEN`, `FREEDOM_DATA_URL_H`, `FREEDOM_PSL_DATA_H`, `FREEDOM_REQUEST_POLICY_H`, `FREEDOM_TEXT_SHAPE_H`, `FREEDOM_WEBFONT_H`, `FREEDOM_WEBFONT_LOAD_H`, `FZ_CAP`. Core file: [`src/text_shape.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/text_shape.c) (26 symbols). Documented purpose: libFuzzer harness for the webfont lookahead scanner (spec/webfont.md). The.
+This community groups 20 file(s) rooted at `include` with dominant language c (cohesion 0.55). Central symbols: `DU_MAX_ENCODED_LEN`, `FREEDOM_DATA_URL_H`, `FREEDOM_PSL_DATA_H`, `FREEDOM_REQUEST_POLICY_H`, `FREEDOM_TEXT_SHAPE_H`, `FREEDOM_WEBFONT_H`, `FREEDOM_WEBFONT_LOAD_H`, `FZ_CAP`. Core file: [`src/text_shape.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/text_shape.c) (26 symbols). Documented purpose: libFuzzer harness for the webfont lookahead scanner (spec/webfont.md). The.
 
 ## Files
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`fuzz/fuzz_data_url.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz/fuzz_data_url.c) | c | data_access | 1 | no |
-| [`fuzz/fuzz_text_shape.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz/fuzz_text_shape.c) | c | utility | 2 | no |
-| [`fuzz/fuzz_webfont.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz/fuzz_webfont.c) | c | utility | 1 | yes |
-| [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/data_url.h) | h | data_access | 6 | no |
-| [`include/psl_data.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/psl_data.h) | h | data_access | 7 | no |
-| [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/request_policy.h) | h | business_logic | 5 | no |
-| [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/text_shape.h) | h | utility | 13 | no |
-| [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/webfont.h) | h | utility | 17 | no |
-| [`include/webfont_load.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/webfont_load.h) | h | utility | 7 | no |
-| [`src/data_url.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/data_url.c) | c | data_access | 10 | no |
-| [`src/render_policy.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/render_policy.c) | c | presentation | 5 | no |
-| [`src/request_policy.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/request_policy.c) | c | business_logic | 11 | no |
-| [`src/text_shape.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/text_shape.c) | c | utility | 26 | no |
-| [`src/webfont.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/webfont.c) | c | utility | 15 | no |
-| [`src/webfont_load.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/webfont_load.c) | c | utility | 11 | no |
-| [`tests/test_data_url.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_data_url.c) | c | testing | 26 | no |
-| [`tests/test_request_policy.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_request_policy.c) | c | testing | 12 | no |
-| [`tests/test_text_shape.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_text_shape.c) | c | testing | 12 | no |
-| [`tests/test_webfont.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_webfont.c) | c | testing | 13 | no |
-| [`tests/test_webfont_load.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_webfont_load.c) | c | testing | 16 | no |
+| [`fuzz/fuzz_data_url.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz/fuzz_data_url.c) | c | data_access | 1 | no |
+| [`fuzz/fuzz_text_shape.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz/fuzz_text_shape.c) | c | utility | 2 | no |
+| [`fuzz/fuzz_webfont.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz/fuzz_webfont.c) | c | utility | 1 | yes |
+| [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/data_url.h) | h | data_access | 6 | no |
+| [`include/psl_data.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/psl_data.h) | h | data_access | 7 | no |
+| [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/request_policy.h) | h | business_logic | 5 | no |
+| [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/text_shape.h) | h | utility | 13 | no |
+| [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/webfont.h) | h | utility | 17 | no |
+| [`include/webfont_load.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/webfont_load.h) | h | utility | 7 | no |
+| [`src/data_url.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/data_url.c) | c | data_access | 10 | no |
+| [`src/render_policy.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/render_policy.c) | c | presentation | 5 | no |
+| [`src/request_policy.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/request_policy.c) | c | business_logic | 11 | no |
+| [`src/text_shape.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/text_shape.c) | c | utility | 26 | no |
+| [`src/webfont.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/webfont.c) | c | utility | 15 | no |
+| [`src/webfont_load.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/webfont_load.c) | c | utility | 11 | no |
+| [`tests/test_data_url.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_data_url.c) | c | testing | 26 | no |
+| [`tests/test_request_policy.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_request_policy.c) | c | testing | 12 | no |
+| [`tests/test_text_shape.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_text_shape.c) | c | testing | 12 | no |
+| [`tests/test_webfont.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_webfont.c) | c | testing | 13 | no |
+| [`tests/test_webfont_load.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_webfont_load.c) | c | testing | 16 | no |
 
 ## Key Symbols
 
-- `worker` (function, [`fuzz/fuzz_data_url.c:6`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz/fuzz_data_url.c#L6)) `* confined tab worker (OP_DECODE_IMAGE_B64) on bytes the parent only sliced, nev`
-- `FZ_CAP` (macro, [`fuzz/fuzz_text_shape.c:23`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz/fuzz_text_shape.c#L23)) `#define FZ_CAP`
-- `LLVMFuzzerTestOneInput` (function, [`fuzz/fuzz_text_shape.c:25`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz/fuzz_text_shape.c#L25)) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
-- `LLVMFuzzerTestOneInput` (function, [`fuzz/fuzz_webfont.c:11`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz/fuzz_webfont.c#L11)) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
-- `FREEDOM_DATA_URL_H` (macro, [`include/data_url.h:2`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/data_url.h#L2)) `#define FREEDOM_DATA_URL_H`
-- `allocation` (function, [`include/data_url.h:21`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/data_url.h#L21)) `* * du_base64_payload does no allocation (it only slices the caller's url string`
-- `du_status` (enum, [`include/data_url.h:27`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/data_url.h#L27))
-- `DU_MAX_ENCODED_LEN` (macro, [`include/data_url.h:43`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/data_url.h#L43)) `#define DU_MAX_ENCODED_LEN`
-- `du_is_data_url` (function, [`include/data_url.h:46`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/data_url.h#L46)) `int du_is_data_url(const char *url);` - 16 MiB of encoded text (~12 MiB decoded) -- generous for any real inline icon/ logo/image, bounding
-- `closed` (function, [`include/data_url.h:59`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/data_url.h#L59)) `* 4 fails closed (DU_ERR_BAD_BASE64) -- never decodes a partial prefix. * b64/ou`
-- `FREEDOM_PSL_DATA_H` (macro, [`include/psl_data.h:2`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/psl_data.h#L2)) `#define FREEDOM_PSL_DATA_H`
-- `psl_rules` (variable, [`include/psl_data.h:21`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/psl_data.h#L21)) `extern const char *const psl_rules[];`
-- `psl_rules_n` (variable, [`include/psl_data.h:22`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/psl_data.h#L22)) `extern const size_t psl_rules_n;`
-- `psl_wildcards` (variable, [`include/psl_data.h:23`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/psl_data.h#L23)) `extern const char *const psl_wildcards[];`
-- `psl_wildcards_n` (variable, [`include/psl_data.h:24`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/psl_data.h#L24)) `extern const size_t psl_wildcards_n;`
-- `psl_exceptions` (variable, [`include/psl_data.h:25`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/psl_data.h#L25)) `extern const char *const psl_exceptions[];`
-- `psl_exceptions_n` (variable, [`include/psl_data.h:26`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/psl_data.h#L26)) `extern const size_t psl_exceptions_n;`
-- `FREEDOM_REQUEST_POLICY_H` (macro, [`include/request_policy.h:2`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/request_policy.h#L2)) `#define FREEDOM_REQUEST_POLICY_H`
-- `rp_decision` (enum, [`include/request_policy.h:21`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/request_policy.h#L21))
-- `rp_host_of` (function, [`include/request_policy.h:30`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/request_policy.h#L30)) `int rp_host_of(const char *url, char *out, size_t out_size);` - Lowercased host of an absolute URL into out. Returns 0 on success, -1 if no * host can be parsed or
-- `rp_site_of` (function, [`include/request_policy.h:34`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/request_policy.h#L34)) `int rp_site_of(const char *host, char *out, size_t out_size);` - Registrable domain ("site") of a host into out (simplified public-suffix * rule). Returns 0 on succe
-- `rp_same_site` (function, [`include/request_policy.h:37`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/request_policy.h#L37)) `int rp_same_site(const char *top_level_url, const char *request_url);` - Registrable domain ("site") of a host into out (simplified public-suffix * rule). Returns 0 on succe
-- `content` (function, [`include/text_shape.h:11`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/text_shape.h#L11)) `* TEXT is hostile remote content (sanitised UTF-8) and is fuzzed (make fuzz-tsh)`
-- `FREEDOM_TEXT_SHAPE_H` (macro, [`include/text_shape.h:19`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/text_shape.h#L19)) `#define FREEDOM_TEXT_SHAPE_H`
-- `tsh_font` (struct, [`include/text_shape.h:33`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/text_shape.h#L33)) - Font selector: a css_font_family bucket (CSS_FF_*) plus weight/slant flags. The engine matches the g
-- `family` (type_alias, [`include/text_shape.h:33`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/text_shape.h#L33)) `typedef struct tsh_font { int family;` - Font selector: a css_font_family bucket (CSS_FF_*) plus weight/slant flags. The engine matches the g
-- `TSH_MAX_GLYPHS` (macro, [`include/text_shape.h:40`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/text_shape.h#L40)) `#define TSH_MAX_GLYPHS`
-- `TSH_MAX_TEXT` (macro, [`include/text_shape.h:41`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/text_shape.h#L41)) `#define TSH_MAX_TEXT`
-- `tsh_status` (enum, [`include/text_shape.h:43`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/text_shape.h#L43))
-- `tsh_ready` (function, [`include/text_shape.h:52`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/text_shape.h#L52)) `int tsh_ready(void);` - 1 once a fallback (sans) font resolves; lazily initialises on first call. * 0 means no font backend:
+- `worker` (function, [`fuzz/fuzz_data_url.c:6`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz/fuzz_data_url.c#L6)) `* confined tab worker (OP_DECODE_IMAGE_B64) on bytes the parent only sliced, nev`
+- `FZ_CAP` (macro, [`fuzz/fuzz_text_shape.c:23`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz/fuzz_text_shape.c#L23)) `#define FZ_CAP`
+- `LLVMFuzzerTestOneInput` (function, [`fuzz/fuzz_text_shape.c:25`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz/fuzz_text_shape.c#L25)) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
+- `LLVMFuzzerTestOneInput` (function, [`fuzz/fuzz_webfont.c:11`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz/fuzz_webfont.c#L11)) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
+- `FREEDOM_DATA_URL_H` (macro, [`include/data_url.h:2`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/data_url.h#L2)) `#define FREEDOM_DATA_URL_H`
+- `allocation` (function, [`include/data_url.h:21`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/data_url.h#L21)) `* * du_base64_payload does no allocation (it only slices the caller's url string`
+- `du_status` (enum, [`include/data_url.h:27`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/data_url.h#L27))
+- `DU_MAX_ENCODED_LEN` (macro, [`include/data_url.h:43`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/data_url.h#L43)) `#define DU_MAX_ENCODED_LEN`
+- `du_is_data_url` (function, [`include/data_url.h:46`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/data_url.h#L46)) `int du_is_data_url(const char *url);` - 16 MiB of encoded text (~12 MiB decoded) -- generous for any real inline icon/ logo/image, bounding
+- `closed` (function, [`include/data_url.h:59`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/data_url.h#L59)) `* 4 fails closed (DU_ERR_BAD_BASE64) -- never decodes a partial prefix. * b64/ou`
+- `FREEDOM_PSL_DATA_H` (macro, [`include/psl_data.h:2`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/psl_data.h#L2)) `#define FREEDOM_PSL_DATA_H`
+- `psl_rules` (variable, [`include/psl_data.h:21`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/psl_data.h#L21)) `extern const char *const psl_rules[];`
+- `psl_rules_n` (variable, [`include/psl_data.h:22`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/psl_data.h#L22)) `extern const size_t psl_rules_n;`
+- `psl_wildcards` (variable, [`include/psl_data.h:23`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/psl_data.h#L23)) `extern const char *const psl_wildcards[];`
+- `psl_wildcards_n` (variable, [`include/psl_data.h:24`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/psl_data.h#L24)) `extern const size_t psl_wildcards_n;`
+- `psl_exceptions` (variable, [`include/psl_data.h:25`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/psl_data.h#L25)) `extern const char *const psl_exceptions[];`
+- `psl_exceptions_n` (variable, [`include/psl_data.h:26`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/psl_data.h#L26)) `extern const size_t psl_exceptions_n;`
+- `FREEDOM_REQUEST_POLICY_H` (macro, [`include/request_policy.h:2`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/request_policy.h#L2)) `#define FREEDOM_REQUEST_POLICY_H`
+- `rp_decision` (enum, [`include/request_policy.h:21`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/request_policy.h#L21))
+- `rp_host_of` (function, [`include/request_policy.h:30`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/request_policy.h#L30)) `int rp_host_of(const char *url, char *out, size_t out_size);` - Lowercased host of an absolute URL into out. Returns 0 on success, -1 if no * host can be parsed or
+- `rp_site_of` (function, [`include/request_policy.h:34`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/request_policy.h#L34)) `int rp_site_of(const char *host, char *out, size_t out_size);` - Registrable domain ("site") of a host into out (simplified public-suffix * rule). Returns 0 on succe
+- `rp_same_site` (function, [`include/request_policy.h:37`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/request_policy.h#L37)) `int rp_same_site(const char *top_level_url, const char *request_url);` - Registrable domain ("site") of a host into out (simplified public-suffix * rule). Returns 0 on succe
+- `content` (function, [`include/text_shape.h:11`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/text_shape.h#L11)) `* TEXT is hostile remote content (sanitised UTF-8) and is fuzzed (make fuzz-tsh)`
+- `FREEDOM_TEXT_SHAPE_H` (macro, [`include/text_shape.h:19`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/text_shape.h#L19)) `#define FREEDOM_TEXT_SHAPE_H`
+- `tsh_font` (struct, [`include/text_shape.h:33`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/text_shape.h#L33)) - Font selector: a css_font_family bucket (CSS_FF_*) plus weight/slant flags. The engine matches the g
+- `family` (type_alias, [`include/text_shape.h:33`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/text_shape.h#L33)) `typedef struct tsh_font { int family;` - Font selector: a css_font_family bucket (CSS_FF_*) plus weight/slant flags. The engine matches the g
+- `TSH_MAX_GLYPHS` (macro, [`include/text_shape.h:40`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/text_shape.h#L40)) `#define TSH_MAX_GLYPHS`
+- `TSH_MAX_TEXT` (macro, [`include/text_shape.h:41`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/text_shape.h#L41)) `#define TSH_MAX_TEXT`
+- `tsh_status` (enum, [`include/text_shape.h:43`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/text_shape.h#L43))
+- `tsh_ready` (function, [`include/text_shape.h:52`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/text_shape.h#L52)) `int tsh_ready(void);` - 1 once a fallback (sans) font resolves; lazily initialises on first call. * 0 means no font backend:
 
 ## Internal vs External Edges
 
@@ -78,35 +78,35 @@ This community groups 20 file(s) rooted at `include` with dominant language c (c
 
 ## Risks
 
-- [layer strict] [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/gui/browser_ui.c) (presentation) -> [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/data_url.h) (data_access)
-- [layer strict] [`src/render_doc.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/render_doc.c) (presentation) -> [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/data_url.h) (data_access)
-- [layer strict] [`src/render_policy.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/render_policy.c) (presentation) -> [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/data_url.h) (data_access)
+- [layer strict] [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/gui/browser_ui.c) (presentation) -> [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/data_url.h) (data_access)
+- [layer strict] [`src/render_doc.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/render_doc.c) (presentation) -> [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/data_url.h) (data_access)
+- [layer strict] [`src/render_policy.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/render_policy.c) (presentation) -> [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/data_url.h) (data_access)
 
 ## Open Questions
 
-- Why do 19 file(s) lack file-level docs (e.g. [`fuzz/fuzz_data_url.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz/fuzz_data_url.c))? What purpose do they serve?
+- Why do 19 file(s) lack file-level docs (e.g. [`fuzz/fuzz_data_url.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz/fuzz_data_url.c))? What purpose do they serve?
 - What would break if the most connected file in include: text_shape changed?
 - Should include: text_shape be split, given cohesion 0.55?
 
 ## Sources
 
-- [`fuzz/fuzz_data_url.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz/fuzz_data_url.c)
-- [`fuzz/fuzz_text_shape.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz/fuzz_text_shape.c)
-- [`fuzz/fuzz_webfont.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz/fuzz_webfont.c)
-- [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/data_url.h)
-- [`include/psl_data.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/psl_data.h)
-- [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/request_policy.h)
-- [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/text_shape.h)
-- [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/webfont.h)
-- [`include/webfont_load.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/webfont_load.h)
-- [`src/data_url.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/data_url.c)
-- [`src/render_policy.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/render_policy.c)
-- [`src/request_policy.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/request_policy.c)
-- [`src/text_shape.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/text_shape.c)
-- [`src/webfont.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/webfont.c)
-- [`src/webfont_load.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/webfont_load.c)
-- [`tests/test_data_url.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_data_url.c)
-- [`tests/test_request_policy.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_request_policy.c)
-- [`tests/test_text_shape.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_text_shape.c)
-- [`tests/test_webfont.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_webfont.c)
-- [`tests/test_webfont_load.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_webfont_load.c)
+- [`fuzz/fuzz_data_url.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz/fuzz_data_url.c)
+- [`fuzz/fuzz_text_shape.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz/fuzz_text_shape.c)
+- [`fuzz/fuzz_webfont.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz/fuzz_webfont.c)
+- [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/data_url.h)
+- [`include/psl_data.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/psl_data.h)
+- [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/request_policy.h)
+- [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/text_shape.h)
+- [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/webfont.h)
+- [`include/webfont_load.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/webfont_load.h)
+- [`src/data_url.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/data_url.c)
+- [`src/render_policy.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/render_policy.c)
+- [`src/request_policy.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/request_policy.c)
+- [`src/text_shape.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/text_shape.c)
+- [`src/webfont.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/webfont.c)
+- [`src/webfont_load.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/webfont_load.c)
+- [`tests/test_data_url.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_data_url.c)
+- [`tests/test_request_policy.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_request_policy.c)
+- [`tests/test_text_shape.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_text_shape.c)
+- [`tests/test_webfont.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_webfont.c)
+- [`tests/test_webfont_load.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_webfont_load.c)

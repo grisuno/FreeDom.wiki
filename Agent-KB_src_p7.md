@@ -77,7 +77,7 @@ Previous: [KB_src_p6.md](Agent-KB_src_p6)
   - `group` (function, line 499) `* group (for both TLS 1.2 ECDHE and TLS 1.3). */ nid = SSL_get_shared_group(ssl, 0);`
   - `this` (function, line 531) `* We must NOT hardcode this (e.g., to "X25519"), as it breaks the checks. * PQ for groups that are not X25519 and...`
   - `_POSIX_C_SOURCE` (macro, line 12) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/anti_fp.h), [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/secure_fetch.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/url.h)
+- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/anti_fp.h), [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/secure_fetch.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/url.h)
 
 ## src/svg_render.c
 - Doc: svg_render — inline <svg> markup -> a bounded list of geometric shapes.
@@ -123,7 +123,7 @@ Previous: [KB_src_p6.md](Agent-KB_src_p6)
   - `sv_parse_ex` (function, line 767) `sv_status sv_parse_ex(const char *markup, size_t len, sv_image *out, int root_fill)`
   - `point` (function, line 556) `* current point (SVG 8.3.6). */ int had = (prev == 'C' || prev == 'c' || prev == 'S' || prev == 's');`
   - `SV_MAX_ATTRS` (macro, line 96) `#define SV_MAX_ATTRS`
-- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/css_color.h), [`include/svg_render.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/svg_render.h)
+- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/css_color.h), [`include/svg_render.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/svg_render.h)
 
 ## src/tab.c
 - Doc: write_field: Writes one length-prefixed string field (the write mirror of read_field): a size_t...
@@ -269,7 +269,7 @@ static void child_fetch_stylesheets(child_state *cs)`
   - `TAB_MAX_SUBRESOURCE` (macro, line 112) `#define TAB_MAX_SUBRESOURCE`
   - `TAB_MAX_JS_JOBS` (macro, line 113) `#define TAB_MAX_JS_JOBS`
   - `TAB_MAX_EXTERN_CSS` (macro, line 775) `#define TAB_MAX_EXTERN_CSS`
-- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/anti_fp.h), [`include/box_tree.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/box_tree.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/css.h), [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/data_url.h), [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/dom.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/freebug.h), [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/freedom_config.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/html_parse.h), [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/image_decode.h), [`include/import_map.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/import_map.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/js_dom.h), [`include/js_env.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/js_env.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/js_sandbox.h), [`include/js_trusted.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/js_trusted.h), [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/link_nav.h), [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/os_sandbox.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/page_view.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/request_policy.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/tab.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/url.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/util.h), [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/web_storage.h)
+- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/anti_fp.h), [`include/box_tree.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/box_tree.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/css.h), [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/data_url.h), [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/dom.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/freebug.h), [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/freedom_config.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/html_parse.h), [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/image_decode.h), [`include/import_map.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/import_map.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/js_dom.h), [`include/js_env.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/js_env.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/js_sandbox.h), [`include/js_trusted.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/js_trusted.h), [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/link_nav.h), [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/os_sandbox.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/page_view.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/request_policy.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/tab.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/url.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/util.h), [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/web_storage.h)
 
 ## src/text_shape.c
 - Doc: web_magic_ok: True for font programs FreeType parses without new decoders: wOFF/TrueType/...
@@ -305,7 +305,7 @@ static void child_fetch_stylesheets(child_state *cs)`
   - `TSH_MAX_FONT_BYTES` (macro, line 29) `#define TSH_MAX_FONT_BYTES`
   - `TSH_CACHE_SLOTS` (macro, line 33) `#define TSH_CACHE_SLOTS`
   - `TSH_WEB_SLOTS` (macro, line 169) `#define TSH_WEB_SLOTS`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/css.h), [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/text_shape.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/webfont.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/css.h), [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/text_shape.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/webfont.h)
 
 ## src/textfield.c
 - Layer: utility
@@ -326,7 +326,7 @@ static void child_fetch_stylesheets(child_state *cs)`
   - `tf_text` (function, line 83) `const char *tf_text(const tf_field *f)`
   - `tf_len` (function, line 87) `size_t tf_len(const tf_field *f)`
   - `tf_cursor` (function, line 91) `size_t tf_cursor(const tf_field *f)`
-- Depends on: [`include/textfield.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/textfield.h)
+- Depends on: [`include/textfield.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/textfield.h)
 
 ## src/tls_impersonate.c
 - Doc: get_bytes: | ((uint32_t)r->p[r->off + 3] << 24); r->off += 4; return v; } static uint64_t...
@@ -354,7 +354,7 @@ static void child_fetch_stylesheets(child_state *cs)`
   - `ti_encode_resp` (function, line 177) `size_t ti_encode_resp(const ti_resp *r, uint8_t *out, size_t out_cap)`
   - `ti_decode_resp` (function, line 196) `int ti_decode_resp(const uint8_t *in, size_t len, ti_resp *out)`
   - `ti_resp_free` (function, line 230) `void ti_resp_free(ti_resp *r)`
-- Depends on: [`include/tls_impersonate.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/tls_impersonate.h)
+- Depends on: [`include/tls_impersonate.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/tls_impersonate.h)
 
 ## src/ui_layout.c
 - Layer: presentation
@@ -364,7 +364,7 @@ static void child_fetch_stylesheets(child_state *cs)`
   - `ui_wrap_text` (function, line 27) `ui_status ui_wrap_text(const char *text, size_t len, size_t max_cols, ui_layout *out)`
   - `ui_layout_free` (function, line 91) `void ui_layout_free(ui_layout *lay)`
   - `ui_clamp_scroll` (function, line 99) `size_t ui_clamp_scroll(size_t desired, size_t total_lines, size_t viewport_lines)`
-- Depends on: [`include/ui.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/ui.h)
+- Depends on: [`include/ui.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/ui.h)
 
 ## src/url.c
 - Doc: ci_prefix: produced; every assembly is bounded and reports overflow rather than truncate....
@@ -404,7 +404,7 @@ static int looks_like_host(const c...`
              ...`
   - `url_history_target` (function, line 654) `url_status url_history_target(const char *base, const char *ref, char *out, size_t outsz)`
   - `_POSIX_C_SOURCE` (macro, line 9) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/url.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/url.h)
+- Depends on: [`include/url.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/url.h)
 
 ## src/web_storage.c
 - Doc: utf8_ok: Well-formed UTF-8, allowing encoded surrogates (WTF-8): a JS string may hold a lone...
@@ -430,7 +430,7 @@ static int looks_like_host(const c...`
   - `put_u32` (function, line 201) `static void put_u32(char *b, uint32_t v)`
   - `wst_pack` (function, line 206) `int wst_pack(const char *const *keys, const size_t *klens,
              const char *const *vals, ...`
-- Depends on: [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/web_storage.h)
+- Depends on: [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/web_storage.h)
 
 ## src/webcaps.c
 - Layer: utility
@@ -440,7 +440,7 @@ static int looks_like_host(const c...`
   - `wc_derive` (function, line 15) `wc_caps wc_derive(wc_input in)`
   - `wc_from_flags` (function, line 35) `wc_caps wc_from_flags(bool js, bool css, bool images)`
   - `wc_render_caps` (function, line 46) `rdp_caps wc_render_caps(wc_caps c)`
-- Depends on: [`include/webcaps.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/webcaps.h)
+- Depends on: [`include/webcaps.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/webcaps.h)
 
 ## src/webfont.c
 - Doc: ci_eq_span: #include <stdint.h> #include <stdlib.h> #include <string.h> static int is_ws(char c)...
@@ -466,7 +466,7 @@ static int looks_like_host(const c...`
                 && lower_ch(s[k + 1]) == 'r' && lower_ch...`
   - `wf_scan` (function, line 422) `int wf_scan(const char *css, size_t len, wf_list *out)`
   - `candidates` (function, line 7) `* understanding just far enough to find candidates (family + first url() per * src entry + weight/style descriptors);`
-- Depends on: [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/data_url.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/webfont.h)
+- Depends on: [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/data_url.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/webfont.h)
 
 ## src/webfont_load.c
 - Doc: wf_key: size_t k = 0; while (PREF[i][k] != '\0') ++k; size_t j = 0; for (; j < k; ++j) { char a...
@@ -486,7 +486,7 @@ static int looks_like_host(const c...`
   - `here` (function, line 22) `* filtered here (a "" hint may still name one);`
   - `ref` (function, line 167) `* their ref (the register call copies what it keeps). */ if (!is_data) free(fbytes);`
   - `WF_DATA_URL_MAX` (macro, line 91) `#define WF_DATA_URL_MAX`
-- Depends on: [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/data_url.h), [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/text_shape.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/url.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/webfont.h), [`include/webfont_load.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/webfont_load.h)
+- Depends on: [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/data_url.h), [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/text_shape.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/url.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/webfont.h), [`include/webfont_load.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/webfont_load.h)
 
 
 Next: [KB_src_p8.md](Agent-KB_src_p8)

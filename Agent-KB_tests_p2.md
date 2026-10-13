@@ -353,7 +353,7 @@ static void test_vendor_prefixes(v...`
   - `downstream` (function, line 653) `* and deciding whether to fetch happens downstream (render_doc.c) */ assert_string_equal(css_parse_inline(...`
   - `invalid` (function, line 755) `* invalid (fail closed), not silently coerced into some default. */ css_style s = css_parse_inline("color...`
   - `terminator` (function, line 1946) `* terminator (consumed, not painted);`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/css.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/css_select.h), [`include/css_vars.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/css_vars.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/webfont.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/css.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/css_select.h), [`include/css_vars.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/css_vars.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/webfont.h)
 
 ## tests/test_css_atrule.c
 - Doc: test_css_atrule -- @supports evaluation and @layer ranks (spec/css_atrule.md).
@@ -370,7 +370,7 @@ static void test_vendor_prefixes(v...`
   - `test_layer_ranks_first_appearance` (function, line 73) `static void test_layer_ranks_first_appearance(void **state)`
   - `test_effective_spec_orders` (function, line 87) `static void test_effective_spec_orders(void **state)`
   - `main` (function, line 102) `int main(void)`
-- Depends on: [`include/css_atrule.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/css_atrule.h)
+- Depends on: [`include/css_atrule.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/css_atrule.h)
 
 ## tests/test_css_box.c
 - Layer: testing
@@ -385,7 +385,7 @@ static void test_vendor_prefixes(v...`
   - `test_grid_repeat_autofill_dropped` (function, line 63) `static void test_grid_repeat_autofill_dropped(void **state)`
   - `test_fit_content_trim` (function, line 70) `static void test_fit_content_trim(void **state)`
   - `main` (function, line 84) `int main(void)`
-- Depends on: [`include/css_box.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/css_box.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/css_decl.h)
+- Depends on: [`include/css_box.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/css_box.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/css_decl.h)
 
 ## tests/test_css_color.c
 - Doc: test_hsl_fractional_hue: A fractional hue is a <number> too (and hsl() takes an <angle>, whose...
@@ -431,7 +431,7 @@ static void test...`
   - `main` (function, line 358) `int main(void)`
   - `oklch` (function, line 176) `* Tailwind v4 writes its whole palette in oklch();`
   - `rgba` (function, line 340) `* rgba(0,0,0,0)). Minifiers and frameworks write it as #0000, rgba(0,0,0,0) or * hsla(...,0);`
-- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/css_color.h)
+- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/css_color.h)
 
 ## tests/test_css_drops.c
 - Doc: Suite for the parser drop log (spec/css_drops.md).
@@ -464,7 +464,7 @@ static void test_leading_b...`
   - `test_vendor_prefixed_value_keyword` (function, line 372) `static void test_vendor_prefixed_value_keyword(void **state)`
   - `test_font_shorthand_with_line_height` (function, line 382) `static void test_font_shorthand_with_line_height(void **state)`
   - `main` (function, line 392) `int main(void)`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/css.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/css.h)
 
 ## tests/test_css_gradient.c
 - Layer: testing
@@ -477,7 +477,7 @@ static void test_leading_b...`
   - `test_shorthand_broken_drops` (function, line 54) `static void test_shorthand_broken_drops(void **state)`
   - `test_degree_prelude_edges` (function, line 64) `static void test_degree_prelude_edges(void **state)`
   - `main` (function, line 84) `int main(void)`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/css.h), [`include/css_gradient.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/css_gradient.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/css.h), [`include/css_gradient.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/css_gradient.h)
 
 
 Next: [KB_tests_p3.md](Agent-KB_tests_p3)

@@ -3,43 +3,45 @@
 > Generated offline by **readmenator**. 262 files, 6260 symbols, 1486 imports. Supports C, C++, Python, Go, Rust, JS/TS, Java, C#, Shell, PHP, Dart, GDScript, Nim, ASM, Ruby, Swift, Kotlin, Scala, Lua, Elixir.
 > No LLMs. No tokens. Pure static analysis. See more [here](https://github.com/grisuno/ReadMenator)
 
-**Start here:** Statistics Dashboard for scope, God Nodes for blast radius, Architecture Reference for per-file API. Agents: prefer [`readmenator-agent/INDEX.md`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/readmenator-agent/INDEX.md) + `SYMBOLS.md`.
+**Start here:** Statistics Dashboard for scope, God Nodes for blast radius, Architecture Reference for per-file API. Agents: prefer [`readmenator-agent/INDEX.md`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/readmenator-agent/INDEX.md) + `SYMBOLS.md`.
 
-**Wiki:** prefer [`readmenator-wiki/index.md`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/readmenator-wiki/index.md) for progressive disclosure: one synthesis page per community, `connections.json` with EXTRACTED vs INFERRED confidence, `queries.md` log, `REPORT.md` audit.
+**Wiki:** prefer [`readmenator-wiki/index.md`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/readmenator-wiki/index.md) for progressive disclosure: one synthesis page per community, `connections.json` with EXTRACTED vs INFERRED confidence, `queries.md` log, `REPORT.md` audit.
 
-**Confidence:** EXTRACTED = parsed from source, INFERRED = heuristic bridge, AMBIGUOUS = reported, never hidden. See [`readmenator-wiki/REPORT.md`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/readmenator-wiki/REPORT.md).
+**Confidence:** EXTRACTED = parsed from source, INFERRED = heuristic bridge, AMBIGUOUS = reported, never hidden. See [`readmenator-wiki/REPORT.md`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/readmenator-wiki/REPORT.md).
 
 **Total Files Parsed:** 262 | **Total Symbols Extracted:** 6260 | **Total Imports:** 1486
  | **Resolved Imports:** 507
 
-<!-- ranking_model: v1.0 | weights: {ppr:0.45,auth:0.2,test:0.15,doc:0.1,fresh:0.1} | alpha:0.85 | commit:82e48da | date:2026-07-18 -->
+<!-- ranking_model: v1.0 | weights: {ppr:0.45,auth:0.2,test:0.15,doc:0.1,fresh:0.1} | alpha:0.85 | commit:4f3af6c | date:2026-07-18 -->
 
 
 ## Table of Contents
 
 1. [Statistics Dashboard](#statistics-dashboard)
 2. [Architectural Layers](#architectural-layers)
-3. [Ranked Context](#ranked-context)
-4. [God Nodes](#god-nodes)
-5. [Community Analysis](#community-analysis)
-6. [Surprising Connections](#surprising-connections)
-7. [Suggested Questions](#suggested-questions)
-8. [Force-Graph Explorer](#force-graph-explorer)
-9. [Corpus Analytics](#corpus-analytics)
-10. [Taint Propagation Map](#taint-propagation-map)
-11. [Hotspot Analysis](#hotspot-analysis)
-12. [Dependency Cycles](#dependency-cycles)
-13. [Change Impact Analysis](#change-impact-analysis)
-14. [Architecture Violations](#architecture-violations)
-15. [Suggested Linting Rules](#suggested-linting-rules)
-16. [Dataflow Analysis](#dataflow-analysis)
-17. [Concept Graph](#concept-graph)
-18. [Orphans](#orphans)
-19. [Query Recipes](#query-recipes)
-20. [Structural Knowledge Map](#structural-knowledge-map)
-21. [UML Class Diagram](#uml-class-diagram)
-22. [Code Property Graph](#code-property-graph)
-23. [Architecture Reference](#architecture-reference)
+3. [Architecture Overview](#architecture-overview)
+4. [Execution Flows](#execution-flows)
+5. [Ranked Context](#ranked-context)
+6. [God Nodes](#god-nodes)
+7. [Community Analysis](#community-analysis)
+8. [Surprising Connections](#surprising-connections)
+9. [Suggested Questions](#suggested-questions)
+10. [Force-Graph Explorer](#force-graph-explorer)
+11. [Corpus Analytics](#corpus-analytics)
+12. [Taint Propagation Map](#taint-propagation-map)
+13. [Hotspot Analysis](#hotspot-analysis)
+14. [Dependency Cycles](#dependency-cycles)
+15. [Change Impact Analysis](#change-impact-analysis)
+16. [Architecture Violations](#architecture-violations)
+17. [Suggested Linting Rules](#suggested-linting-rules)
+18. [Dataflow Analysis](#dataflow-analysis)
+19. [Concept Graph](#concept-graph)
+20. [Orphans](#orphans)
+21. [Query Recipes](#query-recipes)
+22. [Structural Knowledge Map](#structural-knowledge-map)
+23. [UML Class Diagram](#uml-class-diagram)
+24. [Code Property Graph](#code-property-graph)
+25. [Architecture Reference](#architecture-reference)
     - [C (173 files)](#c-173-files)
     - [H (79 files)](#h-79-files)
     - [PY (5 files)](#py-5-files)
@@ -93,10 +95,10 @@ Auto-detected from path patterns, naming conventions, and imported frameworks.
 
 ### utility
 
-- [`app.py`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/app.py) (py, 3 symbols)
-- [`docker-entrypoint.sh`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/docker-entrypoint.sh) (sh, 0 symbols)
-- [`docker_run.sh`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/docker_run.sh) (sh, 0 symbols)
-- [`fuzz.sh`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz.sh) (sh, 0 symbols)
+- [`app.py`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/app.py) (py, 3 symbols)
+- [`docker-entrypoint.sh`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/docker-entrypoint.sh) (sh, 0 symbols)
+- [`docker_run.sh`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/docker_run.sh) (sh, 0 symbols)
+- [`fuzz.sh`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz.sh) (sh, 0 symbols)
 - `fuzz_css.c` (c, 2 symbols)
 - `fuzz_dom.c` (c, 2 symbols)
 - `fuzz_dom_debug.c` (c, 1 symbols)
@@ -178,19 +180,426 @@ Auto-detected from path patterns, naming conventions, and imported frameworks.
 
 ---
 
+## Architecture Overview
+
+12 components stacked in 7 dependency tiers (weighted Eades-Lin-Smyth ordering: arrows point from dependent to dependency, top to bottom). Labels are import counts, thick arrows the top quartile; 12 transitively implied edges are omitted. Dashed red arrows are upward dependencies: the smallest set of imports that closes every cycle and breaks the layering. Cyan components hold entry points. Interactive version: `readmenator-apidocs/index.html#/flows`.
+
+Upward dependencies to fix first: `include: browser_ui` -> `include: page_view` (6 imports); `src` -> `include: page_view` (3 imports); `gui` -> `src` (2 imports); `src` -> `include: browser_ui` (1 imports); `include: css` -> `include: page_view` (1 imports); `include: text_shape` -> `src` (1 imports); `include: text_shape` -> `include: css` (1 imports); `include: text_shape` -> `include: page_view` (1 imports); `gui` -> `include: page_view` (1 imports); `include: secure_fetch` -> `src` (1 imports)
+
+```mermaid
+flowchart TB
+    classDef cycle fill:#1f1530,stroke:#f472b6,color:#fce7f3,stroke-width:2px;
+    classDef default fill:#111827,stroke:#38bdf8,color:#e5e7eb;
+    classDef entry fill:#0e7490,stroke:#22d3ee,color:#ecfeff,stroke-width:2px;
+    subgraph lane_0["Tier 1 - entry / orchestration"]
+        direction LR
+        n_c3["include: page_view<br/>21 files, 654 symbols<br/>Core / utility"]:::cycle
+        n_d_tools["tools<br/>6 files, 50 symbols<br/>Core / utility"]:::default
+        n_d__root_["(root)<br/>6 files, 3 symbols<br/>Core / utility"]:::entry
+    end
+    subgraph lane_1["Tier 2"]
+        direction LR
+        n_c1["include: browser_ui<br/>32 files, 933 symbols<br/>Core / utility"]:::cycle
+    end
+    subgraph lane_2["Tier 3"]
+        direction LR
+        n_c5["include: local_store<br/>11 files, 371 symbols<br/>Core / utility"]:::cycle
+        n_c8["include: download<br/>6 files, 37 symbols<br/>Core / utility"]:::default
+    end
+    subgraph lane_3["Tier 4"]
+        direction LR
+        n_c0["src<br/>46 files, 799 symbols<br/>Core / utility"]:::cycle
+    end
+    subgraph lane_4["Tier 5"]
+        direction LR
+        n_c6["gui<br/>13 files, 141 symbols<br/>Presentation / entry"]:::cycle
+        n_c7["include: secure_fetch<br/>6 files, 199 symbols<br/>Core / utility"]:::cycle
+        n_c9["include: import_map<br/>3 files, 34 symbols<br/>Core / utility"]:::default
+    end
+    subgraph lane_5["Tier 6"]
+        direction LR
+        n_c2["include: css<br/>28 files, 783 symbols<br/>Core / utility"]:::cycle
+    end
+    subgraph lane_6["Tier 7 - foundation"]
+        direction LR
+        n_c4["include: text_shape<br/>15 files, 137 symbols<br/>Core / utility"]:::cycle
+    end
+    n_c0 -->|"1"| n_c6
+    n_c0 -->|"2"| n_c7
+    n_c0 -->|"1"| n_c9
+    n_c1 ==>|"3"| n_c5
+    n_c1 -->|"2"| n_c8
+    n_c2 -->|"1"| n_c4
+    n_c3 ==>|"6"| n_c1
+    n_c5 -->|"1"| n_c0
+    n_c6 ==>|"3"| n_c2
+    n_c1 <-.-|"1 upward"| n_c0
+    n_c3 <-.-|"3 upward"| n_c0
+    n_c3 <-.-|"6 upward"| n_c1
+    n_c3 <-.-|"1 upward"| n_c2
+    n_c0 <-.-|"1 upward"| n_c4
+    n_c2 <-.-|"1 upward"| n_c4
+    n_c3 <-.-|"1 upward"| n_c4
+    n_c0 <-.-|"2 upward"| n_c6
+    n_c3 <-.-|"1 upward"| n_c6
+    n_c0 <-.-|"1 upward"| n_c7
+    linkStyle 9,10,11,12,13,14,15,16,17,18 stroke:#f87171,stroke-width:2px;
+    n_c3 ~~~ n_c1
+    n_c1 ~~~ n_c5
+    n_c5 ~~~ n_c0
+    n_c0 ~~~ n_c6
+    n_c6 ~~~ n_c2
+    n_c2 ~~~ n_c4
+```
+
+---
+
+## Execution Flows
+
+Entry points are scored from `__main__` guards, `main` functions, entry-style names and files, and call-graph sources. Each flow walks resolved calls in call-site order (depth <= 4, <= 40 steps); numbers give the call order, dashed arrows revisit an already expanded callee, red arrows are recursion. Interactive version with zoom and per-node docs: `readmenator-apidocs/index.html#/flows`.
+
+### `freedom_view.main`
+
+[`gui/freedom_view.c:37`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/gui/freedom_view.c#L37), score 11: `main` in a compiled-language file; entry-style name `main`.
+
+Call tree:
+
+```mermaid
+flowchart LR
+    classDef entry fill:#0e7490,stroke:#22d3ee,color:#ecfeff,stroke-width:2px;
+    classDef external fill:#1a1530,stroke:#a78bfa,color:#ede9fe;
+    n_gui_freedom_view_c__main["freedom_view.main<br/>freedom_view.c:37"]:::entry
+    n_src_html_parse_c__hp_parse["html_parse.hp_parse<br/>html_parse.c:375"]:::external
+    n_src_html_parse_c__hp_config_default["html_parse.hp_config_default<br/>html_parse.c:357"]:::external
+    n_src_html_parse_c__hp_validate_input["html_parse.hp_validate_input<br/>html_parse.c:365"]:::external
+    n_src_html_parse_c__strip_scripts["html_parse.strip_scripts<br/>html_parse.c:60"]:::external
+    n_src_html_parse_c__node_next["html_parse.node_next<br/>}#59; /* --- helpers --- static char *dup_bytes(...<br/>html_parse.c:37"]:::external
+    n_src_html_parse_c__node_is_script["html_parse.node_is_script<br/>html_parse.c:54"]:::external
+    n_src_html_parse_c__strip_event_handlers["html_parse.strip_event_handlers<br/>html_parse.c:334"]:::external
+    n_src_html_parse_c__attr_is_event_handler["html_parse.attr_is_event_handler<br/>html_parse.c:47"]:::external
+    n_include_html_parse_h__hp_get_title["html_parse.hp_get_title<br/>html_parse.h:70"]:::external
+    n_include_html_parse_h__hp_extract_text["html_parse.hp_extract_text<br/>Owned, NUL-terminated buffers#59; release with h...<br/>html_parse.h:69"]:::external
+    n_include_html_parse_h__hp_document_free["html_parse.hp_document_free<br/>(ASCII case-insensitive) and NOT the token #quot;a...<br/>html_parse.h:136"]:::external
+    n_gui_ui_render_c__ui_run_text_view["ui_render.ui_run_text_view<br/>ui_render.c:410"]:::external
+    n_gui_ui_render_c__destroy_buffer["ui_render.destroy_buffer<br/>ui_render.c:122"]:::external
+    n_include_html_parse_h__hp_free["html_parse.hp_free<br/>number found.<br/>html_parse.h:133"]:::external
+    n_gui_freedom_view_c__main -.->|"recursion"| n_gui_freedom_view_c__main
+    n_gui_freedom_view_c__main -->|"1"| n_src_html_parse_c__hp_parse
+    n_src_html_parse_c__hp_parse -.->|"recursion"| n_src_html_parse_c__hp_parse
+    n_src_html_parse_c__hp_parse -->|"1"| n_src_html_parse_c__hp_config_default
+    n_src_html_parse_c__hp_config_default -.->|"recursion"| n_src_html_parse_c__hp_config_default
+    n_src_html_parse_c__hp_parse -->|"2"| n_src_html_parse_c__hp_validate_input
+    n_src_html_parse_c__hp_validate_input -.->|"recursion"| n_src_html_parse_c__hp_validate_input
+    n_src_html_parse_c__hp_parse -->|"3"| n_src_html_parse_c__strip_scripts
+    n_src_html_parse_c__strip_scripts -->|"1"| n_src_html_parse_c__node_next
+    n_src_html_parse_c__strip_scripts -->|"2"| n_src_html_parse_c__node_is_script
+    n_src_html_parse_c__hp_parse -->|"4"| n_src_html_parse_c__strip_event_handlers
+    n_src_html_parse_c__strip_event_handlers -.-> n_src_html_parse_c__node_next
+    n_src_html_parse_c__strip_event_handlers -->|"1"| n_src_html_parse_c__attr_is_event_handler
+    n_gui_freedom_view_c__main -->|"2"| n_include_html_parse_h__hp_get_title
+    n_include_html_parse_h__hp_get_title -.->|"recursion"| n_include_html_parse_h__hp_get_title
+    n_gui_freedom_view_c__main -->|"3"| n_include_html_parse_h__hp_extract_text
+    n_include_html_parse_h__hp_extract_text -.->|"recursion"| n_include_html_parse_h__hp_extract_text
+    n_gui_freedom_view_c__main -->|"4"| n_include_html_parse_h__hp_document_free
+    n_include_html_parse_h__hp_document_free -.->|"recursion"| n_include_html_parse_h__hp_document_free
+    n_gui_freedom_view_c__main -->|"5"| n_gui_ui_render_c__ui_run_text_view
+    n_gui_ui_render_c__ui_run_text_view -.->|"recursion"| n_gui_ui_render_c__ui_run_text_view
+    n_gui_ui_render_c__ui_run_text_view -->|"1"| n_gui_ui_render_c__destroy_buffer
+    n_gui_freedom_view_c__main -->|"6"| n_include_html_parse_h__hp_free
+    n_include_html_parse_h__hp_free -.->|"recursion"| n_include_html_parse_h__hp_free
+    linkStyle 0,2,4,6,14,16,18,20,23 stroke:#f87171,stroke-width:2px;
+```
+
+Cross-file sequence:
+
+```mermaid
+sequenceDiagram
+    autonumber
+    participant p_gui_freedom_view_c as freedom_view.c
+    participant p_src_html_parse_c as html_parse.c
+    participant p_include_html_parse_h as html_parse.h
+    participant p_gui_ui_render_c as ui_render.c
+    p_gui_freedom_view_c->>p_src_html_parse_c: hp_parse()
+    p_gui_freedom_view_c->>p_include_html_parse_h: hp_get_title()
+    p_gui_freedom_view_c->>p_include_html_parse_h: hp_extract_text()
+    p_gui_freedom_view_c->>p_include_html_parse_h: hp_document_free()
+    p_gui_freedom_view_c->>p_gui_ui_render_c: ui_run_text_view()
+    p_gui_freedom_view_c->>p_include_html_parse_h: hp_free()
+```
+
+### `freedom.main`
+
+[`src/freedom.c:1167`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/freedom.c#L1167), score 11: `main` in a compiled-language file; entry-style name `main`.
+
+Call tree:
+
+```mermaid
+flowchart LR
+    classDef entry fill:#0e7490,stroke:#22d3ee,color:#ecfeff,stroke-width:2px;
+    classDef external fill:#1a1530,stroke:#a78bfa,color:#ede9fe;
+    n_src_freedom_c__main["freedom.main<br/>freedom.c:1167"]:::entry
+    n_gui_browser_ui_c__strcmp["browser_ui.strcmp<br/>browser_ui.c:2581"]:::external
+    n_include_prefs_h__free["prefs.free<br/>prefs.h:71"]:::external
+    n_src_prefs_c__prefs_format["prefs.prefs_format<br/>prefs.c:183"]:::external
+    n_src_prefs_c__prefs_parse["prefs.prefs_parse<br/>prefs.c:241"]:::external
+    n_src_prefs_c__prefs_free["prefs.prefs_free<br/>prefs.c:74"]:::external
+    n_src_prefs_c__prefs_init["prefs.prefs_init<br/>prefs.c:66"]:::external
+    n_src_prefs_c__url_valid["prefs.url_valid<br/>A representable URL: 1..PREFS_MAX_URL-1 bytes...<br/>prefs.c:26"]:::external
+    n_src_prefs_c__bookmark_push["prefs.bookmark_push<br/>Appends a cleaned bookmark.<br/>prefs.c:91"]:::external
+    n_src_prefs_c__history_push_back["prefs.history_push_back<br/>Appends a history entry at the BACK preservin...<br/>prefs.c:109"]:::external
+    n_src_prefs_c__apply_kv["prefs.apply_kv<br/>} for (size_t i = 0#59; i #lt; p-#gt;history_len#59; ++i)...<br/>prefs.c:225"]:::external
+    n_gui_browser_ui_c__prepare_fetch["browser_ui.prepare_fetch<br/>Builds cfg for url and applies the pre-fetch...<br/>browser_ui.c:1673"]:::external
+    n_include_textfield_h__tf_text["textfield.tf_text<br/>/* Deletes the byte before the cursor (no-op...<br/>textfield.h:66"]:::external
+    n_gui_browser_ui_c__host_from_url["browser_ui.host_from_url<br/>A plain-http URL whose realm self-authenticat...<br/>browser_ui.c:1035"]:::external
+    n_gui_browser_ui_c__is_https_url["browser_ui.is_https_url<br/>browser_ui.c:1020"]:::external
+    n_src_hostblock_c__hb_check["hostblock.hb_check<br/>hostblock.c:193"]:::external
+    n_src_hostblock_c__lower["hostblock.lower<br/>hostblock.c:107"]:::external
+    n_src_hostblock_c__table_contains["hostblock.table_contains<br/>hostblock.c:92"]:::external
+    n_include_anti_fp_h__domain["anti_fp.domain<br/>anti_fp.h:91"]:::external
+    n_include_browser_h__browser_is_exception["browser.browser_is_exception<br/>Index of the current entry within its documen...<br/>browser.h:99"]:::external
+    n_src_browser_c__browser_add_exception["browser.browser_add_exception<br/>browser.c:472"]:::external
+    n_src_browser_c__browser_set_url_bar["browser.browser_set_url_bar<br/>browser.c:178"]:::external
+    n_src_browser_c__browser_commit_url_bar["browser.browser_commit_url_bar<br/>browser.c:190"]:::external
+    n_src_browser_c__browser_url_bar_insert["browser.browser_url_bar_insert<br/>browser.c:326"]:::external
+    n_src_browser_c__browser_url_bar_backspace["browser.browser_url_bar_backspace<br/>browser.c:341"]:::external
+    n_src_browser_c__browser_url_bar_delete["browser.browser_url_bar_delete<br/>browser.c:355"]:::external
+    n_src_browser_c__browser_url_bar_move_cursor["browser.browser_url_bar_move_cursor<br/>browser.c:366"]:::external
+    n_src_browser_c__browser_url_bar_clear["browser.browser_url_bar_clear<br/>browser.c:400"]:::external
+    n_src_browser_c__browser_url_bar_extend_cursor["browser.browser_url_bar_extend_cursor<br/>browser.c:376"]:::external
+    n_src_browser_c__browser_url_bar_set_cursor["browser.browser_url_bar_set_cursor<br/>browser.c:385"]:::external
+    n_src_browser_c__browser_url_bar_select_all["browser.browser_url_bar_select_all<br/>browser.c:393"]:::external
+    n_gui_browser_ui_c__hb_is_allowlisted["browser_ui.hb_is_allowlisted<br/>browser_ui.c:1627"]:::external
+    n_include_request_policy_h__rp_host_of["request_policy.rp_host_of<br/>Lowercased host of an absolute URL into out.<br/>request_policy.h:30"]:::external
+    n_src_freedom_c__main -.->|"recursion"| n_src_freedom_c__main
+    n_src_freedom_c__main -->|"1"| n_gui_browser_ui_c__strcmp
+    n_gui_browser_ui_c__strcmp -.->|"recursion"| n_gui_browser_ui_c__strcmp
+    n_gui_browser_ui_c__strcmp -->|"1"| n_include_prefs_h__free
+    n_include_prefs_h__free -->|"1"| n_src_prefs_c__prefs_format
+    n_src_prefs_c__prefs_format -.->|"recursion"| n_src_prefs_c__prefs_format
+    n_include_prefs_h__free -->|"2"| n_src_prefs_c__prefs_parse
+    n_src_prefs_c__prefs_parse -.->|"recursion"| n_src_prefs_c__prefs_parse
+    n_src_prefs_c__prefs_parse -->|"1"| n_src_prefs_c__prefs_free
+    n_src_prefs_c__prefs_parse -->|"2"| n_src_prefs_c__prefs_init
+    n_src_prefs_c__prefs_parse -->|"3"| n_src_prefs_c__url_valid
+    n_src_prefs_c__prefs_parse -->|"4"| n_src_prefs_c__bookmark_push
+    n_src_prefs_c__prefs_parse -->|"5"| n_src_prefs_c__history_push_back
+    n_src_prefs_c__prefs_parse -->|"6"| n_src_prefs_c__apply_kv
+    n_gui_browser_ui_c__strcmp -->|"2"| n_gui_browser_ui_c__prepare_fetch
+    n_gui_browser_ui_c__prepare_fetch -->|"1"| n_include_textfield_h__tf_text
+    n_include_textfield_h__tf_text -.->|"recursion"| n_include_textfield_h__tf_text
+    n_gui_browser_ui_c__prepare_fetch -->|"2"| n_gui_browser_ui_c__host_from_url
+    n_gui_browser_ui_c__host_from_url -->|"1"| n_gui_browser_ui_c__is_https_url
+    n_gui_browser_ui_c__prepare_fetch -->|"3"| n_src_hostblock_c__hb_check
+    n_src_hostblock_c__hb_check -.->|"recursion"| n_src_hostblock_c__hb_check
+    n_src_hostblock_c__hb_check -->|"1"| n_src_hostblock_c__lower
+    n_src_hostblock_c__hb_check -->|"2"| n_src_hostblock_c__table_contains
+    n_gui_browser_ui_c__prepare_fetch -->|"4"| n_include_anti_fp_h__domain
+    n_gui_browser_ui_c__prepare_fetch -->|"5"| n_include_browser_h__browser_is_exception
+    n_include_browser_h__browser_is_exception -.->|"recursion"| n_include_browser_h__browser_is_exception
+    n_include_browser_h__browser_is_exception -->|"1"| n_src_browser_c__browser_add_exception
+    n_include_browser_h__browser_is_exception -->|"2"| n_src_browser_c__browser_set_url_bar
+    n_include_browser_h__browser_is_exception -->|"3"| n_src_browser_c__browser_commit_url_bar
+    n_include_browser_h__browser_is_exception -->|"4"| n_src_browser_c__browser_url_bar_insert
+    n_include_browser_h__browser_is_exception -->|"5"| n_src_browser_c__browser_url_bar_backspace
+    n_include_browser_h__browser_is_exception -->|"6"| n_src_browser_c__browser_url_bar_delete
+    n_include_browser_h__browser_is_exception -->|"7"| n_src_browser_c__browser_url_bar_move_cursor
+    n_include_browser_h__browser_is_exception -->|"8"| n_src_browser_c__browser_url_bar_clear
+    n_include_browser_h__browser_is_exception -->|"9"| n_src_browser_c__browser_url_bar_extend_cursor
+    n_include_browser_h__browser_is_exception -->|"10"| n_src_browser_c__browser_url_bar_set_cursor
+    n_include_browser_h__browser_is_exception -->|"11"| n_src_browser_c__browser_url_bar_select_all
+    n_gui_browser_ui_c__prepare_fetch -->|"6"| n_gui_browser_ui_c__hb_is_allowlisted
+    n_gui_browser_ui_c__hb_is_allowlisted -.->|"recursion"| n_gui_browser_ui_c__hb_is_allowlisted
+    n_gui_browser_ui_c__hb_is_allowlisted -->|"1"| n_include_request_policy_h__rp_host_of
+    linkStyle 0,2,5,7,16,20,25,38 stroke:#f87171,stroke-width:2px;
+```
+
+Cross-file sequence:
+
+```mermaid
+sequenceDiagram
+    autonumber
+    participant p_src_freedom_c as freedom.c
+    participant p_gui_browser_ui_c as browser_ui.c
+    participant p_include_prefs_h as prefs.h
+    participant p_src_prefs_c as prefs.c
+    participant p_include_textfield_h as textfield.h
+    participant p_src_hostblock_c as hostblock.c
+    participant p_include_anti_fp_h as anti_fp.h
+    participant p_include_browser_h as browser.h
+    participant p_src_browser_c as browser.c
+    participant p_include_request_policy_h as request_policy.h
+    p_src_freedom_c->>p_gui_browser_ui_c: strcmp()
+    p_gui_browser_ui_c->>p_include_prefs_h: free()
+    p_include_prefs_h->>p_src_prefs_c: prefs_format()
+    p_include_prefs_h->>p_src_prefs_c: prefs_parse()
+    p_gui_browser_ui_c->>p_include_textfield_h: tf_text()
+    p_gui_browser_ui_c->>p_src_hostblock_c: hb_check()
+    p_gui_browser_ui_c->>p_include_anti_fp_h: domain()
+    p_gui_browser_ui_c->>p_include_browser_h: browser_is_exception()
+    p_include_browser_h->>p_src_browser_c: browser_add_exception()
+    p_include_browser_h->>p_src_browser_c: browser_set_url_bar()
+    p_include_browser_h->>p_src_browser_c: browser_commit_url_bar()
+    p_include_browser_h->>p_src_browser_c: browser_url_bar_insert()
+    p_include_browser_h->>p_src_browser_c: browser_url_bar_backspace()
+    p_include_browser_h->>p_src_browser_c: browser_url_bar_delete()
+    p_include_browser_h->>p_src_browser_c: browser_url_bar_move_cursor()
+    p_include_browser_h->>p_src_browser_c: browser_url_bar_clear()
+    p_include_browser_h->>p_src_browser_c: browser_url_bar_extend_cursor()
+    p_include_browser_h->>p_src_browser_c: browser_url_bar_set_cursor()
+    p_include_browser_h->>p_src_browser_c: browser_url_bar_select_all()
+    p_gui_browser_ui_c->>p_include_request_policy_h: rp_host_of()
+```
+
+### `gen_psl.main`
+
+[`tools/gen_psl.c:67`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tools/gen_psl.c#L67), score 11: `main` in a compiled-language file; entry-style name `main`.
+
+Call tree:
+
+```mermaid
+flowchart LR
+    classDef default fill:#111827,stroke:#38bdf8,color:#e5e7eb;
+    classDef entry fill:#0e7490,stroke:#22d3ee,color:#ecfeff,stroke-width:2px;
+    classDef external fill:#1a1530,stroke:#a78bfa,color:#ede9fe;
+    n_tools_gen_psl_c__main["gen_psl.main<br/>gen_psl.c:67"]:::entry
+    n_tools_gen_psl_c__ascii_lower["gen_psl.ascii_lower<br/>/* Sorts then drops adjacent duplicates in pl...<br/>gen_psl.c:55"]:::default
+    n_tools_gen_psl_c__vec_push["gen_psl.vec_push<br/>gen_psl.c:27"]:::default
+    n_tools_gen_psl_c__sort_unique["gen_psl.sort_unique<br/>v-#gt;cap = v-#gt;cap ?<br/>gen_psl.c:43"]:::default
+    n_gui_browser_ui_c__strcmp["browser_ui.strcmp<br/>browser_ui.c:2581"]:::external
+    n_include_prefs_h__free["prefs.free<br/>prefs.h:71"]:::external
+    n_src_prefs_c__prefs_format["prefs.prefs_format<br/>prefs.c:183"]:::external
+    n_src_prefs_c__prefs_parse["prefs.prefs_parse<br/>prefs.c:241"]:::external
+    n_gui_browser_ui_c__prepare_fetch["browser_ui.prepare_fetch<br/>Builds cfg for url and applies the pre-fetch...<br/>browser_ui.c:1673"]:::external
+    n_include_textfield_h__tf_text["textfield.tf_text<br/>/* Deletes the byte before the cursor (no-op...<br/>textfield.h:66"]:::external
+    n_gui_browser_ui_c__host_from_url["browser_ui.host_from_url<br/>A plain-http URL whose realm self-authenticat...<br/>browser_ui.c:1035"]:::external
+    n_src_hostblock_c__hb_check["hostblock.hb_check<br/>hostblock.c:193"]:::external
+    n_include_anti_fp_h__domain["anti_fp.domain<br/>anti_fp.h:91"]:::external
+    n_include_browser_h__browser_is_exception["browser.browser_is_exception<br/>Index of the current entry within its documen...<br/>browser.h:99"]:::external
+    n_gui_browser_ui_c__hb_is_allowlisted["browser_ui.hb_is_allowlisted<br/>browser_ui.c:1627"]:::external
+    n_include_tls_impersonate_h__ti_should_impersonate["tls_impersonate.ti_should_impersonate<br/>The double opt-in + user-flag gate (pure).<br/>tls_impersonate.h:56"]:::external
+    n_src_net_realm_c__nr_classify_url["net_realm.nr_classify_url<br/>net_realm.c:68"]:::external
+    n_include_net_realm_h__nr_realm_name["net_realm.nr_realm_name<br/>1 iff plain http:// is acceptable for this re...<br/>net_realm.h:69"]:::external
+    n_gui_browser_ui_c__clear_doc["browser_ui.clear_doc<br/>Releases the structured render of the previou...<br/>browser_ui.c:1246"]:::external
+    n_gui_browser_ui_c__free_inputs["browser_ui.free_inputs<br/>are not text-editable -- they are tracked via...<br/>browser_ui.c:1094"]:::external
+    n_gui_browser_ui_c__free_images["browser_ui.free_images<br/>static int input_is_editable(int input_type)...<br/>browser_ui.c:1102"]:::external
+    n_include_render_doc_h__rd_free["render_doc.rd_free<br/>Builds the paint-ready document from an inert...<br/>render_doc.h:292"]:::external
+    n_gui_browser_ui_c__set_cache["browser_ui.set_cache<br/>Releases the structured render of the previou...<br/>browser_ui.c:1256"]:::external
+    n_include_browser_h__browser_set_page["browser.browser_set_page<br/>browser.h:71"]:::external
+    n_src_browser_c__browser_navigate["browser.browser_navigate<br/>browser.c:224"]:::external
+    n_src_browser_c__browser_back["browser.browser_back<br/>browser.c:268"]:::external
+    n_src_browser_c__browser_forward["browser.browser_forward<br/>browser.c:280"]:::external
+    n_src_browser_c__browser_push_state["browser.browser_push_state<br/>browser.c:236"]:::external
+    n_src_browser_c__browser_replace_state["browser.browser_replace_state<br/>browser.c:243"]:::external
+    n_gui_browser_ui_c__fetch_launch["browser_ui.fetch_launch<br/>Spawns a detached worker to fetch url under c...<br/>browser_ui.c:1869"]:::external
+    n_gui_browser_ui_c__fetch_job_free["browser_ui.fetch_job_free<br/>browser_ui.c:1777"]:::external
+    n_gui_browser_ui_c__remember_visit["browser_ui.remember_visit<br/>Records a committed navigation in the persist...<br/>browser_ui.c:964"]:::external
+    n_src_css_color_c__strncmp["css_color.strncmp<br/>css_color.c:598"]:::external
+    n_src_prefs_c__prefs_history_add["prefs.prefs_history_add<br/>prefs.c:152"]:::external
+    n_src_profile_c__profile_save["profile.profile_save<br/>profile.c:133"]:::external
+    n_gui_browser_ui_c__show_busy["browser_ui.show_busy<br/>Marks a request in flight and paints a frame...<br/>browser_ui.c:2453"]:::external
+    n_gui_browser_ui_c__redraw["browser_ui.redraw<br/>browser_ui.c:13938"]:::external
+    n_tools_gen_psl_c__emit["gen_psl.emit<br/>gen_psl.c:61"]:::default
+    n_tools_gen_psl_c__main -.->|"recursion"| n_tools_gen_psl_c__main
+    n_tools_gen_psl_c__main -->|"1"| n_tools_gen_psl_c__ascii_lower
+    n_tools_gen_psl_c__main -->|"2"| n_tools_gen_psl_c__vec_push
+    n_tools_gen_psl_c__main -->|"3"| n_tools_gen_psl_c__sort_unique
+    n_tools_gen_psl_c__sort_unique -->|"1"| n_gui_browser_ui_c__strcmp
+    n_gui_browser_ui_c__strcmp -.->|"recursion"| n_gui_browser_ui_c__strcmp
+    n_gui_browser_ui_c__strcmp -->|"1"| n_include_prefs_h__free
+    n_include_prefs_h__free -->|"1"| n_src_prefs_c__prefs_format
+    n_include_prefs_h__free -->|"2"| n_src_prefs_c__prefs_parse
+    n_gui_browser_ui_c__strcmp -->|"2"| n_gui_browser_ui_c__prepare_fetch
+    n_gui_browser_ui_c__prepare_fetch -->|"1"| n_include_textfield_h__tf_text
+    n_gui_browser_ui_c__prepare_fetch -->|"2"| n_gui_browser_ui_c__host_from_url
+    n_gui_browser_ui_c__prepare_fetch -->|"3"| n_src_hostblock_c__hb_check
+    n_gui_browser_ui_c__prepare_fetch -->|"4"| n_include_anti_fp_h__domain
+    n_gui_browser_ui_c__prepare_fetch -->|"5"| n_include_browser_h__browser_is_exception
+    n_gui_browser_ui_c__prepare_fetch -->|"6"| n_gui_browser_ui_c__hb_is_allowlisted
+    n_gui_browser_ui_c__prepare_fetch -->|"7"| n_include_tls_impersonate_h__ti_should_impersonate
+    n_gui_browser_ui_c__prepare_fetch -->|"8"| n_src_net_realm_c__nr_classify_url
+    n_gui_browser_ui_c__prepare_fetch -->|"9"| n_include_net_realm_h__nr_realm_name
+    n_gui_browser_ui_c__strcmp -->|"3"| n_gui_browser_ui_c__clear_doc
+    n_gui_browser_ui_c__clear_doc -->|"1"| n_gui_browser_ui_c__free_inputs
+    n_gui_browser_ui_c__clear_doc -->|"2"| n_gui_browser_ui_c__free_images
+    n_gui_browser_ui_c__clear_doc -->|"3"| n_include_render_doc_h__rd_free
+    n_gui_browser_ui_c__strcmp -->|"4"| n_gui_browser_ui_c__set_cache
+    n_gui_browser_ui_c__set_cache -.-> n_include_prefs_h__free
+    n_gui_browser_ui_c__strcmp -->|"5"| n_include_browser_h__browser_set_page
+    n_include_browser_h__browser_set_page -->|"1"| n_src_browser_c__browser_navigate
+    n_include_browser_h__browser_set_page -->|"2"| n_src_browser_c__browser_back
+    n_include_browser_h__browser_set_page -->|"3"| n_src_browser_c__browser_forward
+    n_include_browser_h__browser_set_page -->|"4"| n_src_browser_c__browser_push_state
+    n_include_browser_h__browser_set_page -->|"5"| n_src_browser_c__browser_replace_state
+    n_gui_browser_ui_c__strcmp -->|"6"| n_gui_browser_ui_c__fetch_launch
+    n_gui_browser_ui_c__fetch_launch -->|"1"| n_gui_browser_ui_c__fetch_job_free
+    n_gui_browser_ui_c__strcmp -->|"7"| n_gui_browser_ui_c__remember_visit
+    n_gui_browser_ui_c__remember_visit -->|"1"| n_src_css_color_c__strncmp
+    n_gui_browser_ui_c__remember_visit -->|"2"| n_src_prefs_c__prefs_history_add
+    n_gui_browser_ui_c__remember_visit -->|"3"| n_src_profile_c__profile_save
+    n_gui_browser_ui_c__strcmp -->|"8"| n_gui_browser_ui_c__show_busy
+    n_gui_browser_ui_c__show_busy -->|"1"| n_gui_browser_ui_c__redraw
+    n_tools_gen_psl_c__main -->|"4"| n_tools_gen_psl_c__emit
+    linkStyle 0,5 stroke:#f87171,stroke-width:2px;
+```
+
+Cross-file sequence:
+
+```mermaid
+sequenceDiagram
+    autonumber
+    participant p_tools_gen_psl_c as gen_psl.c
+    participant p_gui_browser_ui_c as browser_ui.c
+    participant p_include_prefs_h as prefs.h
+    participant p_src_prefs_c as prefs.c
+    participant p_include_textfield_h as textfield.h
+    participant p_src_hostblock_c as hostblock.c
+    participant p_include_anti_fp_h as anti_fp.h
+    participant p_include_browser_h as browser.h
+    participant p_include_tls_impersonate_h as tls_impersonate.h
+    participant p_src_net_realm_c as net_realm.c
+    participant p_include_net_realm_h as net_realm.h
+    participant p_include_render_doc_h as render_doc.h
+    participant p_src_browser_c as browser.c
+    participant p_src_css_color_c as css_color.c
+    participant p_src_profile_c as profile.c
+    p_tools_gen_psl_c->>p_gui_browser_ui_c: strcmp()
+    p_gui_browser_ui_c->>p_include_prefs_h: free()
+    p_include_prefs_h->>p_src_prefs_c: prefs_format()
+    p_include_prefs_h->>p_src_prefs_c: prefs_parse()
+    p_gui_browser_ui_c->>p_include_textfield_h: tf_text()
+    p_gui_browser_ui_c->>p_src_hostblock_c: hb_check()
+    p_gui_browser_ui_c->>p_include_anti_fp_h: domain()
+    p_gui_browser_ui_c->>p_include_browser_h: browser_is_exception()
+    p_gui_browser_ui_c->>p_include_tls_impersonate_h: ti_should_impersonate()
+    p_gui_browser_ui_c->>p_src_net_realm_c: nr_classify_url()
+    p_gui_browser_ui_c->>p_include_net_realm_h: nr_realm_name()
+    p_gui_browser_ui_c->>p_include_render_doc_h: rd_free()
+    p_gui_browser_ui_c->>p_include_browser_h: browser_set_page()
+    p_include_browser_h->>p_src_browser_c: browser_navigate()
+    p_include_browser_h->>p_src_browser_c: browser_back()
+    p_include_browser_h->>p_src_browser_c: browser_forward()
+    p_include_browser_h->>p_src_browser_c: browser_push_state()
+    p_include_browser_h->>p_src_browser_c: browser_replace_state()
+    p_gui_browser_ui_c->>p_src_css_color_c: strncmp()
+    p_gui_browser_ui_c->>p_src_prefs_c: prefs_history_add()
+    p_gui_browser_ui_c->>p_src_profile_c: profile_save()
+```
+
+---
+
 ## Ranked Context
 
 Files ranked by composite score for the current query context. The ranking combines Personalized PageRank (query relevance), global authority, test coverage, documentation coverage, and code freshness. Model: v1.0.
 
 | Rank | File | Composite | PPR | Authority | Test | Doc |
 |------|------|-----------|-----|-----------|------|-----|
-| 1 | [`app.py`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/app.py) | 0.1333 | 0.0000 | 0.0000 | 0.00 | 1.33 |
+| 1 | [`app.py`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/app.py) | 0.1333 | 0.0000 | 0.0000 | 0.00 | 1.33 |
 | 2 | `fuzz_prefetch.c` | 0.1013 | 0.0021 | 0.0021 | 0.00 | 1.00 |
 | 3 | `fuzz_webfont.c` | 0.1013 | 0.0021 | 0.0021 | 0.00 | 1.00 |
-| 4 | [`docker_run.sh`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/docker_run.sh) | 0.1000 | 0.0000 | 0.0000 | 0.00 | 1.00 |
-| 5 | [`fuzz.sh`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz.sh) | 0.1000 | 0.0000 | 0.0000 | 0.00 | 1.00 |
-| 6 | [`install.sh`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/install.sh) | 0.1000 | 0.0000 | 0.0000 | 0.00 | 1.00 |
-| 7 | [`run_freedom.sh`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/run_freedom.sh) | 0.1000 | 0.0000 | 0.0000 | 0.00 | 1.00 |
+| 4 | [`docker_run.sh`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/docker_run.sh) | 0.1000 | 0.0000 | 0.0000 | 0.00 | 1.00 |
+| 5 | [`fuzz.sh`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz.sh) | 0.1000 | 0.0000 | 0.0000 | 0.00 | 1.00 |
+| 6 | [`install.sh`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/install.sh) | 0.1000 | 0.0000 | 0.0000 | 0.00 | 1.00 |
+| 7 | [`run_freedom.sh`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/run_freedom.sh) | 0.1000 | 0.0000 | 0.0000 | 0.00 | 1.00 |
 | 8 | `test_css_drops.c` | 0.0973 | 0.0021 | 0.0021 | 0.00 | 0.96 |
 | 9 | `compositor.h` | 0.0917 | 0.0043 | 0.0043 | 0.00 | 0.89 |
 | 10 | `bui_theme.c` | 0.0847 | 0.0021 | 0.0021 | 0.00 | 0.83 |
@@ -455,7 +864,7 @@ Auto-generated exploration prompts based on graph structure:
 
 ## Force-Graph Explorer
 
-Heterogeneous explorer payload (files, communities, layers, externals) rendered with force-graph physics, stable family colors, log2 node sizing, and convex-hull community overlays. Open [`readmenator-maps/graph-force.html`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/readmenator-maps/graph-force.html) (linked from the maps gallery) or run `explorer`.
+Heterogeneous explorer payload (files, communities, layers, externals) rendered with force-graph physics, stable family colors, log2 node sizing, and convex-hull community overlays. Open [`readmenator-maps/graph-force.html`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/readmenator-maps/graph-force.html) (linked from the maps gallery) or run `explorer`.
 
 - Nodes: 363 (community: 10, external: 85, file: 262, layer: 6)
 - Edges: 1998
@@ -488,7 +897,7 @@ Taint analysis traces how dangerous imports propagate through the codebase via t
 
 **Taint Sources:** 4 | **Taint Sinks:** 4 | **Propagation Paths:** 4
 
-- [`app.py`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/app.py) imports `subprocess` (0 hop to [`app.py`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/app.py)) [high]
+- [`app.py`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/app.py) imports `subprocess` (0 hop to [`app.py`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/app.py)) [high]
   Path: app.py
 - `ffgeom.py` imports `subprocess` (0 hop to `ffgeom.py`) [high]
   Path: ffgeom.py
@@ -505,13 +914,13 @@ Files ranked by combined complexity (symbol count) and centrality (connection co
 
 | File | Complexity | Centrality | Combined | Symbols | Connections |
 |------|-----------|------------|----------|---------|-------------|
-| [`app.py`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/app.py) | 0.006 | 0.043 | 0.028 | 3 | 5 |
+| [`app.py`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/app.py) | 0.006 | 0.043 | 0.028 | 3 | 5 |
 | `fuzz_prefetch.c` | 0.002 | 0.035 | 0.022 | 1 | 4 |
 | `fuzz_webfont.c` | 0.002 | 0.035 | 0.022 | 1 | 4 |
-| [`docker_run.sh`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/docker_run.sh) | 0.000 | 0.000 | 0.000 | 0 | 0 |
-| [`fuzz.sh`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz.sh) | 0.000 | 0.000 | 0.000 | 0 | 0 |
-| [`install.sh`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/install.sh) | 0.000 | 0.000 | 0.000 | 0 | 0 |
-| [`run_freedom.sh`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/run_freedom.sh) | 0.000 | 0.000 | 0.000 | 0 | 0 |
+| [`docker_run.sh`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/docker_run.sh) | 0.000 | 0.000 | 0.000 | 0 | 0 |
+| [`fuzz.sh`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz.sh) | 0.000 | 0.000 | 0.000 | 0 | 0 |
+| [`install.sh`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/install.sh) | 0.000 | 0.000 | 0.000 | 0 | 0 |
+| [`run_freedom.sh`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/run_freedom.sh) | 0.000 | 0.000 | 0.000 | 0 | 0 |
 | `test_css_drops.c` | 0.047 | 0.078 | 0.066 | 25 | 9 |
 | `compositor.h` | 0.017 | 0.043 | 0.033 | 9 | 5 |
 | `bui_theme.c` | 0.011 | 0.035 | 0.025 | 6 | 4 |
@@ -531,56 +940,56 @@ Procedural intra-function dataflow findings (zero tokens, regex-based heuristics
 
 | File | Function | Line | Kind | Variable | Description |
 |------|----------|------|------|----------|-------------|
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/gui/browser_ui.c) | `gui_subresource_fetch` | 1459 | `UNCHECKED_ALLOC` | `out_ctype` | Result of allocator stored in `out_ctype` is never checked against NULL. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/gui/browser_ui.c) | `first` | 1624 | `DEAD_STORE` | `dg` | `dg` assigned at line 1624 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/gui/browser_ui.c) | `flow_text` | 4073 | `DEAD_STORE` | `space_w` | `space_w` assigned at line 4073 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/gui/browser_ui.c) | `flow_text` | 4075 | `DEAD_STORE` | `i` | `i` assigned at line 4075 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/gui/browser_ui.c) | `layout_float_band` | 7278 | `DEAD_STORE` | `base_top` | `base_top` assigned at line 7278 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/gui/browser_ui.c) | `button_box_width` | 8776 | `DEAD_STORE` | `cx` | `cx` assigned at line 8776 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/gui/browser_ui.c) | `paint_box_decoration` | 9829 | `DEAD_STORE` | `bt` | `bt` assigned at line 9829 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/gui/browser_ui.c) | `paint_box_decoration` | 9830 | `DEAD_STORE` | `bb` | `bb` assigned at line 9830 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/gui/browser_ui.c) | `layer` | 9989 | `DEAD_STORE` | `on` | `on` assigned at line 9989 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/gui/browser_ui.c) | `cairo_set_dash` | 10032 | `DEAD_STORE` | `on` | `on` assigned at line 10032 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/gui/browser_ui.c) | `convention` | 10067 | `DEAD_STORE` | `nr` | `nr` assigned at line 10067 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/gui/browser_ui.c) | `convention` | 10068 | `DEAD_STORE` | `ng` | `ng` assigned at line 10068 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/gui/browser_ui.c) | `convention` | 10069 | `DEAD_STORE` | `nb` | `nb` assigned at line 10069 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/gui/browser_ui.c) | `set_rgb` | 10093 | `DEAD_STORE` | `on` | `on` assigned at line 10093 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/gui/browser_ui.c) | `paint_deco_line` | 10188 | `DEAD_STORE` | `on` | `on` assigned at line 10188 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/gui/browser_ui.c) | `bg` | 10388 | `DEAD_STORE` | `jdx` | `jdx` assigned at line 10388 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/gui/browser_ui.c) | `drain_fetch_results` | 13193 | `DEAD_STORE` | `value` | `value` assigned at line 13193 but never read afterwards. |
-| [`src/box_tree.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/box_tree.c) | `layout_grid` | 231 | `UNINIT_USE` | `col_x` | `col_x` may be read before initialization (declared line 228). |
-| [`src/box_tree.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/box_tree.c) | `layout_grid` | 231 | `UNINIT_USE` | `col_w` | `col_w` may be read before initialization (declared line 229). |
-| [`src/box_tree.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/box_tree.c) | `bt_containing_block` | 469 | `DEAD_STORE` | `ancestor` | `ancestor` assigned at line 469 but never read afterwards. |
-| [`src/box_tree.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/box_tree.c) | `bt_resolve_positioning_ex` | 623 | `DEAD_STORE` | `z_auto` | `z_auto` assigned at line 623 but never read afterwards. |
-| [`src/css_color.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/css_color.c) | `parse_hex` | 155 | `DEAD_STORE` | `r` | `r` assigned at line 155 but never read afterwards. |
-| [`src/css_color.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/css_color.c) | `parse_hex` | 156 | `DEAD_STORE` | `g` | `g` assigned at line 156 but never read afterwards. |
-| [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/freedom.c) | `headless_fetch` | 469 | `UNCHECKED_ALLOC` | `oct` | Result of allocator stored in `oct` is never checked against NULL. |
-| [`src/hostblock.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/hostblock.c) | `hb_new` | 145 | `UNCHECKED_ALLOC` | `s` | Result of allocator stored in `s` is never checked against NULL. |
-| [`src/image_decode.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/image_decode.c) | `img_decode_jpeg` | 224 | `DEAD_STORE` | `dst` | `dst` assigned at line 224 but never read afterwards. |
-| [`src/js_events.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/js_events.c) | `jd_click_state_new` | 30 | `UNCHECKED_ALLOC` | `s` | Result of allocator stored in `s` is never checked against NULL. |
-| [`src/js_geom.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/js_geom.c) | `unite` | 71 | `DEAD_STORE` | `w` | `w` assigned at line 71 but never read afterwards. |
-| [`src/link_nav.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/link_nav.c) | `ci_prefix` | 58 | `DEAD_STORE` | `hash` | `hash` assigned at line 58 but never read afterwards. |
-| [`src/os_sandbox.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/os_sandbox.c) | `os_harden` | 154 | `DEAD_STORE` | `n` | `n` assigned at line 154 but never read afterwards. |
-| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/page_view.c) | `css_hbox_resolve` | 1331 | `DEAD_STORE` | `l` | `l` assigned at line 1331 but never read afterwards. |
-| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/page_view.c) | `css_hbox_resolve` | 1332 | `DEAD_STORE` | `r` | `r` assigned at line 1332 but never read afterwards. |
-| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/page_view.c) | `pv_ptrmap_put` | 1992 | `UNCHECKED_ALLOC` | `g` | Result of allocator stored in `g` is never checked against NULL. |
-| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/page_view.c) | `resolve_context` | 2707 | `DEAD_STORE` | `color_inherits` | `color_inherits` assigned at line 2707 but never read afterwards. |
-| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/page_view.c) | `resolve_context` | 2708 | `DEAD_STORE` | `got_align` | `got_align` assigned at line 2708 but never read afterwards. |
-| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/page_view.c) | `resolve_context` | 2715 | `DEAD_STORE` | `fs_rel` | `fs_rel` assigned at line 2715 but never read afterwards. |
-| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/page_view.c) | `resolve_context` | 2716 | `DEAD_STORE` | `fs_rel_any` | `fs_rel_any` assigned at line 2716 but never read afterwards. |
-| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/page_view.c) | `resolve_context` | 2720 | `DEAD_STORE` | `heading_fs_own` | `heading_fs_own` assigned at line 2720 but never read afterwards. |
-| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/page_view.c) | `resolve_context` | 2739 | `DEAD_STORE` | `prev_box_id` | `prev_box_id` assigned at line 2739 but never read afterwards. |
-| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/page_view.c) | `resolve_context` | 2746 | `DEAD_STORE` | `prev_grow` | `prev_grow` assigned at line 2746 but never read afterwards. |
-| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/page_view.c) | `resolve_context` | 2747 | `DEAD_STORE` | `prev_basis` | `prev_basis` assigned at line 2747 but never read afterwards. |
-| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/page_view.c) | `resolve_context` | 2748 | `DEAD_STORE` | `prev_align_self` | `prev_align_self` assigned at line 2748 but never read afterwards. |
-| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/page_view.c) | `resolve_context` | 2749 | `DEAD_STORE` | `prev_mauto` | `prev_mauto` assigned at line 2749 but never read afterwards. |
-| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/page_view.c) | `resolve_context` | 2750 | `DEAD_STORE` | `prev_col_span` | `prev_col_span` assigned at line 2750 but never read afterwards. |
-| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/page_view.c) | `resolve_context` | 2751 | `DEAD_STORE` | `prev_row_span` | `prev_row_span` assigned at line 2751 but never read afterwards. |
-| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/page_view.c) | `resolve_context` | 2753 | `DEAD_STORE` | `have_prev_el` | `have_prev_el` assigned at line 2753 but never read afterwards. |
-| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/page_view.c) | `resolve_context` | 2754 | `DEAD_STORE` | `prev_el` | `prev_el` assigned at line 2754 but never read afterwards. |
-| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/page_view.c) | `resolve_context` | 2857 | `DEAD_STORE` | `oof_below` | `oof_below` assigned at line 2857 but never read afterwards. |
-| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/page_view.c) | `margins` | 3064 | `DEAD_STORE` | `is_real` | `is_real` assigned at line 3064 but never read afterwards. |
-| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/page_view.c) | `margins` | 3065 | `DEAD_STORE` | `is_anon` | `is_anon` assigned at line 3065 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/gui/browser_ui.c) | `gui_subresource_fetch` | 1459 | `UNCHECKED_ALLOC` | `out_ctype` | Result of allocator stored in `out_ctype` is never checked against NULL. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/gui/browser_ui.c) | `first` | 1624 | `DEAD_STORE` | `dg` | `dg` assigned at line 1624 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/gui/browser_ui.c) | `flow_text` | 4073 | `DEAD_STORE` | `space_w` | `space_w` assigned at line 4073 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/gui/browser_ui.c) | `flow_text` | 4075 | `DEAD_STORE` | `i` | `i` assigned at line 4075 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/gui/browser_ui.c) | `layout_float_band` | 7278 | `DEAD_STORE` | `base_top` | `base_top` assigned at line 7278 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/gui/browser_ui.c) | `button_box_width` | 8776 | `DEAD_STORE` | `cx` | `cx` assigned at line 8776 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/gui/browser_ui.c) | `paint_box_decoration` | 9829 | `DEAD_STORE` | `bt` | `bt` assigned at line 9829 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/gui/browser_ui.c) | `paint_box_decoration` | 9830 | `DEAD_STORE` | `bb` | `bb` assigned at line 9830 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/gui/browser_ui.c) | `layer` | 9989 | `DEAD_STORE` | `on` | `on` assigned at line 9989 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/gui/browser_ui.c) | `cairo_set_dash` | 10032 | `DEAD_STORE` | `on` | `on` assigned at line 10032 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/gui/browser_ui.c) | `convention` | 10067 | `DEAD_STORE` | `nr` | `nr` assigned at line 10067 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/gui/browser_ui.c) | `convention` | 10068 | `DEAD_STORE` | `ng` | `ng` assigned at line 10068 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/gui/browser_ui.c) | `convention` | 10069 | `DEAD_STORE` | `nb` | `nb` assigned at line 10069 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/gui/browser_ui.c) | `set_rgb` | 10093 | `DEAD_STORE` | `on` | `on` assigned at line 10093 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/gui/browser_ui.c) | `paint_deco_line` | 10188 | `DEAD_STORE` | `on` | `on` assigned at line 10188 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/gui/browser_ui.c) | `bg` | 10388 | `DEAD_STORE` | `jdx` | `jdx` assigned at line 10388 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/gui/browser_ui.c) | `drain_fetch_results` | 13193 | `DEAD_STORE` | `value` | `value` assigned at line 13193 but never read afterwards. |
+| [`src/box_tree.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/box_tree.c) | `layout_grid` | 231 | `UNINIT_USE` | `col_x` | `col_x` may be read before initialization (declared line 228). |
+| [`src/box_tree.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/box_tree.c) | `layout_grid` | 231 | `UNINIT_USE` | `col_w` | `col_w` may be read before initialization (declared line 229). |
+| [`src/box_tree.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/box_tree.c) | `bt_containing_block` | 469 | `DEAD_STORE` | `ancestor` | `ancestor` assigned at line 469 but never read afterwards. |
+| [`src/box_tree.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/box_tree.c) | `bt_resolve_positioning_ex` | 623 | `DEAD_STORE` | `z_auto` | `z_auto` assigned at line 623 but never read afterwards. |
+| [`src/css_color.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/css_color.c) | `parse_hex` | 155 | `DEAD_STORE` | `r` | `r` assigned at line 155 but never read afterwards. |
+| [`src/css_color.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/css_color.c) | `parse_hex` | 156 | `DEAD_STORE` | `g` | `g` assigned at line 156 but never read afterwards. |
+| [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/freedom.c) | `headless_fetch` | 469 | `UNCHECKED_ALLOC` | `oct` | Result of allocator stored in `oct` is never checked against NULL. |
+| [`src/hostblock.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/hostblock.c) | `hb_new` | 145 | `UNCHECKED_ALLOC` | `s` | Result of allocator stored in `s` is never checked against NULL. |
+| [`src/image_decode.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/image_decode.c) | `img_decode_jpeg` | 224 | `DEAD_STORE` | `dst` | `dst` assigned at line 224 but never read afterwards. |
+| [`src/js_events.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/js_events.c) | `jd_click_state_new` | 30 | `UNCHECKED_ALLOC` | `s` | Result of allocator stored in `s` is never checked against NULL. |
+| [`src/js_geom.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/js_geom.c) | `unite` | 71 | `DEAD_STORE` | `w` | `w` assigned at line 71 but never read afterwards. |
+| [`src/link_nav.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/link_nav.c) | `ci_prefix` | 58 | `DEAD_STORE` | `hash` | `hash` assigned at line 58 but never read afterwards. |
+| [`src/os_sandbox.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/os_sandbox.c) | `os_harden` | 154 | `DEAD_STORE` | `n` | `n` assigned at line 154 but never read afterwards. |
+| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/page_view.c) | `css_hbox_resolve` | 1331 | `DEAD_STORE` | `l` | `l` assigned at line 1331 but never read afterwards. |
+| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/page_view.c) | `css_hbox_resolve` | 1332 | `DEAD_STORE` | `r` | `r` assigned at line 1332 but never read afterwards. |
+| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/page_view.c) | `pv_ptrmap_put` | 1992 | `UNCHECKED_ALLOC` | `g` | Result of allocator stored in `g` is never checked against NULL. |
+| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/page_view.c) | `resolve_context` | 2707 | `DEAD_STORE` | `color_inherits` | `color_inherits` assigned at line 2707 but never read afterwards. |
+| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/page_view.c) | `resolve_context` | 2708 | `DEAD_STORE` | `got_align` | `got_align` assigned at line 2708 but never read afterwards. |
+| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/page_view.c) | `resolve_context` | 2715 | `DEAD_STORE` | `fs_rel` | `fs_rel` assigned at line 2715 but never read afterwards. |
+| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/page_view.c) | `resolve_context` | 2716 | `DEAD_STORE` | `fs_rel_any` | `fs_rel_any` assigned at line 2716 but never read afterwards. |
+| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/page_view.c) | `resolve_context` | 2720 | `DEAD_STORE` | `heading_fs_own` | `heading_fs_own` assigned at line 2720 but never read afterwards. |
+| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/page_view.c) | `resolve_context` | 2739 | `DEAD_STORE` | `prev_box_id` | `prev_box_id` assigned at line 2739 but never read afterwards. |
+| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/page_view.c) | `resolve_context` | 2746 | `DEAD_STORE` | `prev_grow` | `prev_grow` assigned at line 2746 but never read afterwards. |
+| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/page_view.c) | `resolve_context` | 2747 | `DEAD_STORE` | `prev_basis` | `prev_basis` assigned at line 2747 but never read afterwards. |
+| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/page_view.c) | `resolve_context` | 2748 | `DEAD_STORE` | `prev_align_self` | `prev_align_self` assigned at line 2748 but never read afterwards. |
+| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/page_view.c) | `resolve_context` | 2749 | `DEAD_STORE` | `prev_mauto` | `prev_mauto` assigned at line 2749 but never read afterwards. |
+| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/page_view.c) | `resolve_context` | 2750 | `DEAD_STORE` | `prev_col_span` | `prev_col_span` assigned at line 2750 but never read afterwards. |
+| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/page_view.c) | `resolve_context` | 2751 | `DEAD_STORE` | `prev_row_span` | `prev_row_span` assigned at line 2751 but never read afterwards. |
+| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/page_view.c) | `resolve_context` | 2753 | `DEAD_STORE` | `have_prev_el` | `have_prev_el` assigned at line 2753 but never read afterwards. |
+| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/page_view.c) | `resolve_context` | 2754 | `DEAD_STORE` | `prev_el` | `prev_el` assigned at line 2754 but never read afterwards. |
+| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/page_view.c) | `resolve_context` | 2857 | `DEAD_STORE` | `oof_below` | `oof_below` assigned at line 2857 but never read afterwards. |
+| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/page_view.c) | `margins` | 3064 | `DEAD_STORE` | `is_real` | `is_real` assigned at line 3064 but never read afterwards. |
+| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/page_view.c) | `margins` | 3065 | `DEAD_STORE` | `is_anon` | `is_anon` assigned at line 3065 but never read afterwards. |
 
 ---
 
@@ -689,8 +1098,8 @@ Files sorted by how many other files would be affected if they changed. High-imp
 
 | File | Direct Dependents | Transitive Dependents | Total Impact |
 |------|------------------|----------------------|--------------|
-| `css_color.h` | 13 | 39 | 52 |
 | `css.h` | 33 | 18 | 51 |
+| `css_color.h` | 13 | 37 | 50 |
 | `html_parse.h` | 23 | 22 | 45 |
 | `dom.h` | 18 | 22 | 40 |
 | `url.h` | 17 | 10 | 27 |
@@ -753,7 +1162,7 @@ Automatically suggested linting and security rules based on patterns detected in
 
 Files with no documentation or low connectivity. These are candidates for documentation investment or cleanup.
 
-- [`docker-entrypoint.sh`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/docker-entrypoint.sh) (0 symbols, no doc)
+- [`docker-entrypoint.sh`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/docker-entrypoint.sh) (0 symbols, no doc)
 - `fuzz_data_url.c` (1 symbols, no doc)
 - `fuzz_dom.c` (2 symbols, no doc)
 - `fuzz_dom_debug.c` (1 symbols, no doc)
@@ -809,8 +1218,10 @@ Results include score decomposition and justification paths for each ranked item
 
 ## Structural Knowledge Map
 
+> **Note:** The visual graph below has been intelligently pruned to the top 300 most relevant nodes to prevent rendering crashes. Full details of all files are documented in the Architecture Reference.
+
 ```mermaid
-graph TD
+graph LR
     classDef mod fill:#1e1e1e,stroke:#ff6666,stroke-width:2px,color:#fff;
     classDef cls fill:#2d2d2d,stroke:#4ec9b0,stroke-width:2px,color:#fff;
     classDef fn fill:#333,stroke:#dcdcaa,stroke-width:1px,color:#dcdcaa;
@@ -1374,6 +1785,204 @@ graph TD
     run_freedom_sh["run_freedom.sh (sh)"]
     class run_freedom_sh mod;
     end
+    gui_browser_ui_c ~~~ tests_test_image_decode_c
+    src_media_decoder_c ~~~ tests_test_interp_c
+    tests_test_freedom_c ~~~ src_image_decode_c
+    tests_test_prefetch_c ~~~ tests_test_hostblock_c
+    tests_test_browser_c ~~~ tests_test_form_c
+    tests_test_tls_impersonate_c ~~~ tests_test_net_realm_c
+    tests_test_image_decode_c ~~~ tests_test_hostedit_c
+    tests_test_interp_c ~~~ tests_test_block_flow_c
+    src_image_decode_c ~~~ tests_test_textfield_c
+    tests_test_hostblock_c ~~~ src_hostblock_c
+    tests_test_form_c ~~~ tests_test_hls_c
+    tests_test_net_realm_c ~~~ tests_test_media_decoder_c
+    tests_test_hostedit_c ~~~ tests_test_frame_clock_c
+    tests_test_block_flow_c ~~~ src_browser_c
+    tests_test_textfield_c ~~~ fuzz_fuzz_tls_impersonate_c
+    src_hostblock_c ~~~ src_tls_impersonate_c
+    tests_test_hls_c ~~~ src_interp_c
+    tests_test_media_decoder_c ~~~ src_prefetch_c
+    tests_test_frame_clock_c ~~~ src_hls_c
+    src_browser_c ~~~ src_net_realm_c
+    fuzz_fuzz_tls_impersonate_c ~~~ fuzz_fuzz_image_decode_c
+    src_tls_impersonate_c ~~~ fuzz_fuzz_prefetch_c
+    src_interp_c ~~~ src_hostedit_c
+    src_prefetch_c ~~~ include_form_h
+    src_hls_c ~~~ include_media_decoder_h
+    src_net_realm_c ~~~ src_textfield_c
+    fuzz_fuzz_image_decode_c ~~~ src_form_c
+    fuzz_fuzz_prefetch_c ~~~ src_block_flow_c
+    src_hostedit_c ~~~ include_tls_impersonate_h
+    include_form_h ~~~ include_prefetch_h
+    include_media_decoder_h ~~~ include_browser_h
+    src_textfield_c ~~~ include_image_decode_h
+    src_form_c ~~~ src_frame_clock_c
+    src_block_flow_c ~~~ include_interp_h
+    include_tls_impersonate_h ~~~ include_textfield_h
+    include_prefetch_h ~~~ include_hostblock_h
+    include_browser_h ~~~ include_hls_h
+    include_image_decode_h ~~~ include_hostedit_h
+    src_frame_clock_c ~~~ include_block_flow_h
+    include_interp_h ~~~ include_net_realm_h
+    include_textfield_h ~~~ include_frame_clock_h
+    src_tab_c ~~~ tests_test_js_env_c
+    tests_test_js_dom_c ~~~ src_os_sandbox_c
+    tests_test_os_sandbox_c ~~~ src_js_events_c
+    tests_test_tab_c ~~~ src_js_fetch_c
+    src_js_dom_c ~~~ src_js_embed_c
+    fuzz_fuzz_js_dom_c ~~~ src_dom_c
+    tests_test_js_env_c ~~~ src_renderer_c
+    src_os_sandbox_c ~~~ src_js_env_c
+    src_js_events_c ~~~ include_js_dom_h
+    src_js_fetch_c ~~~ tests_test_dom_c
+    src_js_embed_c ~~~ src_js_location_c
+    src_dom_c ~~~ tests_test_js_sandbox_c
+    src_renderer_c ~~~ src_html_parse_c
+    src_js_env_c ~~~ tests_test_html_parse_c
+    include_js_dom_h ~~~ tests_test_js_geom_c
+    tests_test_dom_c ~~~ tests_test_web_storage_c
+    src_js_location_c ~~~ tests_test_url_c
+    tests_test_js_sandbox_c ~~~ include_tab_h
+    src_html_parse_c ~~~ tests_test_freebug_c
+    tests_test_html_parse_c ~~~ tests_test_renderer_c
+    tests_test_js_geom_c ~~~ tests_test_link_nav_c
+    tests_test_web_storage_c ~~~ src_js_trusted_c
+    tests_test_url_c ~~~ fuzz_fuzz_dom_c
+    include_tab_h ~~~ fuzz_fuzz_url_c
+    tests_test_freebug_c ~~~ src_js_sandbox_c
+    tests_test_renderer_c ~~~ include_js_location_h
+    tests_test_link_nav_c ~~~ fuzz_fuzz_js_sandbox_c
+    src_js_trusted_c ~~~ src_url_c
+    fuzz_fuzz_dom_c ~~~ src_js_geom_c
+    fuzz_fuzz_url_c ~~~ src_web_storage_c
+    src_js_sandbox_c ~~~ include_js_trusted_h
+    include_js_location_h ~~~ src_link_nav_c
+    fuzz_fuzz_js_sandbox_c ~~~ include_util_h
+    src_url_c ~~~ src_js_dom_internal_h
+    src_js_geom_c ~~~ fuzz_fuzz_js_geom_c
+    src_web_storage_c ~~~ fuzz_fuzz_freebug_c
+    include_js_trusted_h ~~~ fuzz_fuzz_web_storage_c
+    src_link_nav_c ~~~ include_dom_h
+    include_util_h ~~~ include_js_geom_h
+    src_js_dom_internal_h ~~~ src_freebug_c
+    fuzz_fuzz_js_geom_c ~~~ fuzz_fuzz_html_parse_c
+    fuzz_fuzz_freebug_c ~~~ include_html_parse_h
+    fuzz_fuzz_web_storage_c ~~~ include_js_sandbox_h
+    include_dom_h ~~~ include_js_env_h
+    include_js_geom_h ~~~ src_js_dom_ext_c
+    src_freebug_c ~~~ include_freebug_h
+    fuzz_fuzz_html_parse_c ~~~ include_url_h
+    include_html_parse_h ~~~ include_web_storage_h
+    include_js_sandbox_h ~~~ include_os_sandbox_h
+    include_js_env_h ~~~ include_link_nav_h
+    src_js_dom_ext_c ~~~ include_renderer_h
+    include_freebug_h ~~~ src_js_dom_ext_h
+    include_url_h ~~~ src_js_location_internal_h
+    src_freedom_c ~~~ src_dom_debug_c
+    src_page_view_c ~~~ fuzz_fuzz_dom_debug_c
+    tests_test_page_view_c ~~~ tests_test_box_tree_c
+    tests_test_dom_debug_c ~~~ tests_test_flex_layout_c
+    tests_test_render_doc_c ~~~ src_box_tree_c
+    src_render_doc_c ~~~ include_page_view_h
+    src_dom_debug_c ~~~ tests_test_box_style_c
+    fuzz_fuzz_dom_debug_c ~~~ tests_test_render_policy_c
+    tests_test_box_tree_c ~~~ tests_test_perf_trace_c
+    tests_test_flex_layout_c ~~~ tests_test_webcaps_c
+    src_box_tree_c ~~~ tests_test_js_policy_c
+    include_page_view_h ~~~ include_box_tree_h
+    tests_test_box_style_c ~~~ src_box_style_c
+    tests_test_render_policy_c ~~~ include_render_doc_h
+    tests_test_perf_trace_c ~~~ src_perf_trace_c
+    tests_test_webcaps_c ~~~ include_webcaps_h
+    tests_test_js_policy_c ~~~ src_flex_layout_c
+    include_box_tree_h ~~~ src_js_policy_c
+    src_box_style_c ~~~ include_dom_debug_h
+    include_render_doc_h ~~~ include_box_style_h
+    src_perf_trace_c ~~~ include_perf_trace_h
+    include_webcaps_h ~~~ src_webcaps_c
+    src_flex_layout_c ~~~ include_flex_layout_h
+    src_js_policy_c ~~~ include_render_policy_h
+    include_dom_debug_h ~~~ include_js_policy_h
+    src_css_c ~~~ tests_test_css_length_c
+    src_css_text_c ~~~ tests_test_css_vars_c
+    src_css_box_c ~~~ tests_test_css_atrule_c
+    tests_test_css_c ~~~ tests_test_css_text_c
+    src_css_gradient_c ~~~ tests_test_css_drops_c
+    src_css_values_c ~~~ tests_test_compositor_c
+    tests_test_css_length_c ~~~ tests_test_css_color_c
+    tests_test_css_vars_c ~~~ tests_test_css_box_c
+    tests_test_css_atrule_c ~~~ tests_test_css_gradient_c
+    tests_test_css_text_c ~~~ tests_test_css_mq_c
+    tests_test_css_drops_c ~~~ tests_test_css_values_c
+    tests_test_compositor_c ~~~ src_css_vars_c
+    tests_test_css_color_c ~~~ fuzz_fuzz_css_c
+    tests_test_css_box_c ~~~ src_css_length_c
+    tests_test_css_gradient_c ~~~ src_css_mq_c
+    tests_test_css_mq_c ~~~ src_css_color_c
+    tests_test_css_values_c ~~~ src_css_chain_c
+    src_css_vars_c ~~~ src_css_atrule_c
+    fuzz_fuzz_css_c ~~~ include_css_chain_h
+    src_css_length_c ~~~ include_css_select_h
+    src_css_mq_c ~~~ src_css_select_c
+    src_css_color_c ~~~ include_css_decl_h
+    src_css_chain_c ~~~ src_compositor_c
+    src_css_atrule_c ~~~ include_css_h
+    include_css_chain_h ~~~ include_css_gradient_h
+    include_css_select_h ~~~ include_css_box_h
+    src_css_select_c ~~~ include_css_text_h
+    include_css_decl_h ~~~ include_css_length_h
+    src_compositor_c ~~~ include_css_vars_h
+    include_css_h ~~~ include_css_atrule_h
+    include_css_gradient_h ~~~ include_compositor_h
+    include_css_box_h ~~~ include_css_mq_h
+    include_css_text_h ~~~ include_css_color_h
+    include_css_length_h ~~~ include_css_values_h
+    src_secure_fetch_c ~~~ include_ws_hub_h
+    src_ws_hub_c ~~~ tests_itest_secure_fetch_c
+    tests_test_ws_hub_c ~~~ include_anti_fp_h
+    tests_test_secure_fetch_c ~~~ src_anti_fp_c
+    tests_test_profile_c ~~~ tests_test_local_store_c
+    tests_test_disk_store_c ~~~ src_prefs_c
+    src_disk_store_c ~~~ tests_test_zoom_c
+    src_profile_c ~~~ fuzz_fuzz_prefs_c
+    tests_test_prefs_c ~~~ include_profile_h
+    src_local_store_c ~~~ include_disk_store_h
+    tests_test_local_store_c ~~~ include_local_store_h
+    src_prefs_c ~~~ src_zoom_c
+    tests_test_zoom_c ~~~ include_prefs_h
+    fuzz_fuzz_prefs_c ~~~ include_zoom_h
+    tests_test_webfont_load_c ~~~ tests_test_request_policy_c
+    tests_test_text_shape_c ~~~ src_webfont_c
+    src_text_shape_c ~~~ src_request_policy_c
+    src_webfont_load_c ~~~ src_render_policy_c
+    tests_test_webfont_c ~~~ fuzz_fuzz_text_shape_c
+    tests_test_data_url_c ~~~ fuzz_fuzz_data_url_c
+    tests_test_request_policy_c ~~~ src_data_url_c
+    src_webfont_c ~~~ fuzz_fuzz_webfont_c
+    src_request_policy_c ~~~ include_text_shape_h
+    src_render_policy_c ~~~ include_data_url_h
+    fuzz_fuzz_text_shape_c ~~~ include_webfont_h
+    fuzz_fuzz_data_url_c ~~~ include_psl_data_h
+    src_data_url_c ~~~ include_webfont_load_h
+    fuzz_fuzz_webfont_c ~~~ include_request_policy_h
+    gui_ui_render_c ~~~ gui_freedom_view_c
+    tests_test_svg_render_c ~~~ fuzz_fuzz_svg_render_c
+    tests_test_ui_c ~~~ gui_bui_theme_c
+    gui_svg_paint_c ~~~ gui_browser_ui_internal_h
+    fuzz_fuzz_page_view_c ~~~ src_ui_layout_c
+    src_svg_render_c ~~~ include_svg_paint_h
+    gui_freedom_view_c ~~~ include_svg_render_h
+    fuzz_fuzz_svg_render_c ~~~ include_ui_h
+    gui_bui_theme_c ~~~ include_freedom_config_h
+    tests_test_pdf_export_c ~~~ include_pdf_export_h
+    tests_test_download_c ~~~ include_download_h
+    tools_pngdiff_c ~~~ tools_pngprof_py
+    tools_ffgeom_py ~~~ docker_entrypoint_sh
+    tools_mutate_py ~~~ docker_run_sh
+    app_py ~~~ fuzz_sh
+    tools_snapshot_py ~~~ install_sh
+    tools_gen_psl_c ~~~ run_freedom_sh
     fuzz_fuzz_css_c -- resolved_imports --> include_css_h
     fuzz_fuzz_css_c -- resolved_imports --> include_css_select_h
     fuzz_fuzz_data_url_c -- resolved_imports --> include_data_url_h
@@ -1572,1734 +2181,19 @@ graph TD
     ext_js_dom_h["js_dom.h"]
     class ext_js_dom_h ext;
     fuzz_fuzz_js_dom_c -.->|imports| ext_js_dom_h
-    ext_js_trusted_h["js_trusted.h"]
-    class ext_js_trusted_h ext;
-    fuzz_fuzz_js_dom_c -.->|imports| ext_js_trusted_h
-    ext_js_geom_h["js_geom.h"]
-    class ext_js_geom_h ext;
-    fuzz_fuzz_js_dom_c -.->|imports| ext_js_geom_h
-    ext_web_storage_h["web_storage.h"]
-    class ext_web_storage_h ext;
-    fuzz_fuzz_js_dom_c -.->|imports| ext_web_storage_h
-    ext_js_sandbox_h["js_sandbox.h"]
-    class ext_js_sandbox_h ext;
-    fuzz_fuzz_js_dom_c -.->|imports| ext_js_sandbox_h
-    ext_url_h["url.h"]
-    class ext_url_h ext;
-    fuzz_fuzz_js_dom_c -.->|imports| ext_url_h
-    fuzz_fuzz_js_dom_c -.->|imports| ext_stddef_h
-    fuzz_fuzz_js_dom_c -.->|imports| ext_stdlib_h
-    fuzz_fuzz_js_dom_c -.->|imports| ext_stdint_h
-    fuzz_fuzz_js_dom_c -.->|imports| ext_string_h
-    fuzz_fuzz_js_geom_c -.->|imports| ext_js_geom_h
-    fuzz_fuzz_js_geom_c -.->|imports| ext_stdint_h
-    fuzz_fuzz_js_geom_c -.->|imports| ext_stdlib_h
-    fuzz_fuzz_js_geom_c -.->|imports| ext_string_h
-    fuzz_fuzz_js_sandbox_c -.->|imports| ext_js_sandbox_h
-    fuzz_fuzz_js_sandbox_c -.->|imports| ext_stddef_h
-    fuzz_fuzz_js_sandbox_c -.->|imports| ext_stdint_h
-    fuzz_fuzz_js_sandbox_c -.->|imports| ext_stdlib_h
-    fuzz_fuzz_js_sandbox_c -.->|imports| ext_string_h
-    fuzz_fuzz_page_view_c -.->|imports| ext_html_parse_h
-    fuzz_fuzz_page_view_c -.->|imports| ext_page_view_h
-    ext_freedom_config_h["freedom_config.h"]
-    class ext_freedom_config_h ext;
-    fuzz_fuzz_page_view_c -.->|imports| ext_freedom_config_h
-    fuzz_fuzz_page_view_c -.->|imports| ext_stddef_h
-    fuzz_fuzz_page_view_c -.->|imports| ext_stdint_h
-    ext_pdf_export_h["pdf_export.h"]
-    class ext_pdf_export_h ext;
-    fuzz_fuzz_pdf_export_c -.->|imports| ext_pdf_export_h
-    fuzz_fuzz_pdf_export_c -.->|imports| ext_stdint_h
-    fuzz_fuzz_pdf_export_c -.->|imports| ext_stdlib_h
-    fuzz_fuzz_pdf_export_c -.->|imports| ext_string_h
-    fuzz_fuzz_prefetch_c -.->|imports| ext_stddef_h
-    fuzz_fuzz_prefetch_c -.->|imports| ext_stdint_h
-    ext_prefetch_h["prefetch.h"]
-    class ext_prefetch_h ext;
-    fuzz_fuzz_prefetch_c -.->|imports| ext_prefetch_h
-    fuzz_fuzz_prefs_c -.->|imports| ext_stddef_h
-    fuzz_fuzz_prefs_c -.->|imports| ext_stdint_h
-    fuzz_fuzz_prefs_c -.->|imports| ext_stdio_h
-    fuzz_fuzz_prefs_c -.->|imports| ext_stdlib_h
-    fuzz_fuzz_prefs_c -.->|imports| ext_string_h
-    ext_prefs_h["prefs.h"]
-    class ext_prefs_h ext;
-    fuzz_fuzz_prefs_c -.->|imports| ext_prefs_h
-    ext_svg_render_h["svg_render.h"]
-    class ext_svg_render_h ext;
-    fuzz_fuzz_svg_render_c -.->|imports| ext_svg_render_h
-    ext_math_h["math.h"]
-    class ext_math_h ext;
-    fuzz_fuzz_svg_render_c -.->|imports| ext_math_h
-    fuzz_fuzz_svg_render_c -.->|imports| ext_stdint_h
-    fuzz_fuzz_svg_render_c -.->|imports| ext_stdlib_h
-    fuzz_fuzz_svg_render_c -.->|imports| ext_string_h
-    ext_text_shape_h["text_shape.h"]
-    class ext_text_shape_h ext;
-    fuzz_fuzz_text_shape_c -.->|imports| ext_text_shape_h
-    fuzz_fuzz_text_shape_c -.->|imports| ext_stdint_h
-    fuzz_fuzz_text_shape_c -.->|imports| ext_stddef_h
-    fuzz_fuzz_text_shape_c -.->|imports| ext_stdlib_h
-    fuzz_fuzz_tls_impersonate_c -.->|imports| ext_stdint_h
-    fuzz_fuzz_tls_impersonate_c -.->|imports| ext_stdlib_h
-    fuzz_fuzz_tls_impersonate_c -.->|imports| ext_string_h
-    ext_tls_impersonate_h["tls_impersonate.h"]
-    class ext_tls_impersonate_h ext;
-    fuzz_fuzz_tls_impersonate_c -.->|imports| ext_tls_impersonate_h
-    ext_link_nav_h["link_nav.h"]
-    class ext_link_nav_h ext;
-    fuzz_fuzz_url_c -.->|imports| ext_link_nav_h
-    fuzz_fuzz_url_c -.->|imports| ext_url_h
-    fuzz_fuzz_url_c -.->|imports| ext_stdint_h
-    fuzz_fuzz_url_c -.->|imports| ext_stdlib_h
-    fuzz_fuzz_url_c -.->|imports| ext_string_h
-    ext_strings_h["strings.h"]
-    class ext_strings_h ext;
-    fuzz_fuzz_url_c -.->|imports| ext_strings_h
-    fuzz_fuzz_web_storage_c -.->|imports| ext_web_storage_h
-    fuzz_fuzz_web_storage_c -.->|imports| ext_stdint_h
-    fuzz_fuzz_web_storage_c -.->|imports| ext_stdlib_h
-    fuzz_fuzz_web_storage_c -.->|imports| ext_string_h
-    fuzz_fuzz_webfont_c -.->|imports| ext_stddef_h
-    fuzz_fuzz_webfont_c -.->|imports| ext_stdint_h
-    ext_webfont_h["webfont.h"]
-    class ext_webfont_h ext;
-    fuzz_fuzz_webfont_c -.->|imports| ext_webfont_h
-    ext_browser_h["browser.h"]
-    class ext_browser_h ext;
-    gui_browser_ui_c -.->|imports| ext_browser_h
-    ext_block_flow_h["block_flow.h"]
-    class ext_block_flow_h ext;
-    gui_browser_ui_c -.->|imports| ext_block_flow_h
-    ext_box_style_h["box_style.h"]
-    class ext_box_style_h ext;
-    gui_browser_ui_c -.->|imports| ext_box_style_h
-    ext_box_tree_h["box_tree.h"]
-    class ext_box_tree_h ext;
-    gui_browser_ui_c -.->|imports| ext_box_tree_h
-    ext_compositor_h["compositor.h"]
-    class ext_compositor_h ext;
-    gui_browser_ui_c -.->|imports| ext_compositor_h
-    gui_browser_ui_c -.->|imports| ext_css_h
-    ext_svg_paint_h["svg_paint.h"]
-    class ext_svg_paint_h ext;
-    gui_browser_ui_c -.->|imports| ext_svg_paint_h
-    gui_browser_ui_c -.->|imports| ext_svg_render_h
-    ext_css_color_h["css_color.h"]
-    class ext_css_color_h ext;
-    gui_browser_ui_c -.->|imports| ext_css_color_h
-    gui_browser_ui_c -.->|imports| ext_data_url_h
-    gui_browser_ui_c -.->|imports| ext_download_h
-    ext_frame_clock_h["frame_clock.h"]
-    class ext_frame_clock_h ext;
-    gui_browser_ui_c -.->|imports| ext_frame_clock_h
-    gui_browser_ui_c -.->|imports| ext_freebug_h
-    ext_hostblock_h["hostblock.h"]
-    class ext_hostblock_h ext;
-    gui_browser_ui_c -.->|imports| ext_hostblock_h
-    ext_hostedit_h["hostedit.h"]
-    class ext_hostedit_h ext;
-    gui_browser_ui_c -.->|imports| ext_hostedit_h
-    gui_browser_ui_c -.->|imports| ext_image_decode_h
-    ext_interp_h["interp.h"]
-    class ext_interp_h ext;
-    gui_browser_ui_c -.->|imports| ext_interp_h
-    ext_js_policy_h["js_policy.h"]
-    class ext_js_policy_h ext;
-    gui_browser_ui_c -.->|imports| ext_js_policy_h
-    gui_browser_ui_c -.->|imports| ext_link_nav_h
-    ext_media_decoder_h["media_decoder.h"]
-    class ext_media_decoder_h ext;
-    gui_browser_ui_c -.->|imports| ext_media_decoder_h
-    ext_net_realm_h["net_realm.h"]
-    class ext_net_realm_h ext;
-    gui_browser_ui_c -.->|imports| ext_net_realm_h
-    gui_browser_ui_c -.->|imports| ext_pdf_export_h
-    gui_browser_ui_c -.->|imports| ext_prefetch_h
-    gui_browser_ui_c -.->|imports| ext_prefs_h
-    ext_profile_h["profile.h"]
-    class ext_profile_h ext;
-    gui_browser_ui_c -.->|imports| ext_profile_h
-    gui_browser_ui_c -.->|imports| ext_render_doc_h
-    gui_browser_ui_c -.->|imports| ext_render_policy_h
-    ext_request_policy_h["request_policy.h"]
-    class ext_request_policy_h ext;
-    gui_browser_ui_c -.->|imports| ext_request_policy_h
-    gui_browser_ui_c -.->|imports| ext_text_shape_h
-    gui_browser_ui_c -.->|imports| ext_webfont_h
-    ext_webfont_load_h["webfont_load.h"]
-    class ext_webfont_load_h ext;
-    gui_browser_ui_c -.->|imports| ext_webfont_load_h
-    ext_textfield_h["textfield.h"]
-    class ext_textfield_h ext;
-    gui_browser_ui_c -.->|imports| ext_textfield_h
-    ext_webcaps_h["webcaps.h"]
-    class ext_webcaps_h ext;
-    gui_browser_ui_c -.->|imports| ext_webcaps_h
-    ext_ui_h["ui.h"]
-    class ext_ui_h ext;
-    gui_browser_ui_c -.->|imports| ext_ui_h
-    gui_browser_ui_c -.->|imports| ext_url_h
-    ext_zoom_h["zoom.h"]
-    class ext_zoom_h ext;
-    gui_browser_ui_c -.->|imports| ext_zoom_h
-    gui_browser_ui_c -.->|imports| ext_math_h
-    gui_browser_ui_c -.->|imports| ext_stddef_h
-    gui_browser_ui_c -.->|imports| ext_stdint_h
-    gui_browser_ui_c -.->|imports| ext_stdio_h
-    gui_browser_ui_c -.->|imports| ext_stdlib_h
-    gui_browser_ui_c -.->|imports| ext_string_h
-    ext_time_h["time.h"]
-    class ext_time_h ext;
-    gui_browser_ui_c -.->|imports| ext_time_h
-    ext_unistd_h["unistd.h"]
-    class ext_unistd_h ext;
-    gui_browser_ui_c -.->|imports| ext_unistd_h
-    ext_poll_h["poll.h"]
-    class ext_poll_h ext;
-    gui_browser_ui_c -.->|imports| ext_poll_h
-    ext_sys_mman_h["mman.h"]
-    class ext_sys_mman_h ext;
-    gui_browser_ui_c -.->|imports| ext_sys_mman_h
-    ext_sys_wait_h["wait.h"]
-    class ext_sys_wait_h ext;
-    gui_browser_ui_c -.->|imports| ext_sys_wait_h
-    ext_sys_stat_h["stat.h"]
-    class ext_sys_stat_h ext;
-    gui_browser_ui_c -.->|imports| ext_sys_stat_h
-    ext_sys_eventfd_h["eventfd.h"]
-    class ext_sys_eventfd_h ext;
-    gui_browser_ui_c -.->|imports| ext_sys_eventfd_h
-    ext_sys_timerfd_h["timerfd.h"]
-    class ext_sys_timerfd_h ext;
-    gui_browser_ui_c -.->|imports| ext_sys_timerfd_h
-    ext_errno_h["errno.h"]
-    class ext_errno_h ext;
-    gui_browser_ui_c -.->|imports| ext_errno_h
-    ext_signal_h["signal.h"]
-    class ext_signal_h ext;
-    gui_browser_ui_c -.->|imports| ext_signal_h
-    ext_fcntl_h["fcntl.h"]
-    class ext_fcntl_h ext;
-    gui_browser_ui_c -.->|imports| ext_fcntl_h
-    ext_limits_h["limits.h"]
-    class ext_limits_h ext;
-    gui_browser_ui_c -.->|imports| ext_limits_h
-    ext_pthread_h["pthread.h"]
-    class ext_pthread_h ext;
-    gui_browser_ui_c -.->|imports| ext_pthread_h
-    ext_wayland_client_h["wayland-client.h"]
-    class ext_wayland_client_h ext;
-    gui_browser_ui_c -.->|imports| ext_wayland_client_h
-    ext_wayland_cursor_h["wayland-cursor.h"]
-    class ext_wayland_cursor_h ext;
-    gui_browser_ui_c -.->|imports| ext_wayland_cursor_h
-    ext_cairo_cairo_h["cairo.h"]
-    class ext_cairo_cairo_h ext;
-    gui_browser_ui_c -.->|imports| ext_cairo_cairo_h
-    ext_cairo_cairo_pdf_h["cairo-pdf.h"]
-    class ext_cairo_cairo_pdf_h ext;
-    gui_browser_ui_c -.->|imports| ext_cairo_cairo_pdf_h
-    ext_fontconfig_fontconfig_h["fontconfig.h"]
-    class ext_fontconfig_fontconfig_h ext;
-    gui_browser_ui_c -.->|imports| ext_fontconfig_fontconfig_h
-    ext_xkbcommon_xkbcommon_h["xkbcommon.h"]
-    class ext_xkbcommon_xkbcommon_h ext;
-    gui_browser_ui_c -.->|imports| ext_xkbcommon_xkbcommon_h
-    ext_xdg_shell_client_protocol_h["xdg-shell-client-protocol.h"]
-    class ext_xdg_shell_client_protocol_h ext;
-    gui_browser_ui_c -.->|imports| ext_xdg_shell_client_protocol_h
-    ext_xdg_decoration_client_protocol_h["xdg-decoration-client-protocol.h"]
-    class ext_xdg_decoration_client_protocol_h ext;
-    gui_browser_ui_c -.->|imports| ext_xdg_decoration_client_protocol_h
-    ext_browser_ui_internal_h["browser_ui_internal.h"]
-    class ext_browser_ui_internal_h ext;
-    gui_browser_ui_c -.->|imports| ext_browser_ui_internal_h
-    ext_hls_h["hls.h"]
-    class ext_hls_h ext;
-    gui_browser_ui_c -.->|imports| ext_hls_h
-    ext_form_h["form.h"]
-    class ext_form_h ext;
-    gui_browser_ui_c -.->|imports| ext_form_h
-    ext_secure_fetch_h["secure_fetch.h"]
-    class ext_secure_fetch_h ext;
-    gui_browser_ui_c -.->|imports| ext_secure_fetch_h
-    ext_tab_h["tab.h"]
-    class ext_tab_h ext;
-    gui_browser_ui_c -.->|imports| ext_tab_h
-    ext_ws_hub_h["ws_hub.h"]
-    class ext_ws_hub_h ext;
-    gui_browser_ui_c -.->|imports| ext_ws_hub_h
-    gui_browser_ui_c -.->|imports| ext_web_storage_h
-    gui_browser_ui_c -.->|imports| ext_tls_impersonate_h
-    gui_browser_ui_internal_h -.->|imports| ext_cairo_cairo_h
-    gui_browser_ui_internal_h -.->|imports| ext_freedom_config_h
-    gui_bui_theme_c -.->|imports| ext_browser_ui_internal_h
-    gui_bui_theme_c -.->|imports| ext_css_color_h
-    gui_freedom_view_c -.->|imports| ext_html_parse_h
-    gui_freedom_view_c -.->|imports| ext_ui_h
-    gui_freedom_view_c -.->|imports| ext_stdio_h
-    gui_freedom_view_c -.->|imports| ext_stdlib_h
-    gui_freedom_view_c -.->|imports| ext_string_h
-    gui_svg_paint_c -.->|imports| ext_svg_paint_h
-    gui_svg_paint_c -.->|imports| ext_math_h
-    gui_svg_paint_c -.->|imports| ext_string_h
-    gui_svg_paint_c -.->|imports| ext_css_color_h
-    gui_svg_paint_c -.->|imports| ext_freedom_config_h
-    gui_ui_render_c -.->|imports| ext_ui_h
-    gui_ui_render_c -.->|imports| ext_stdio_h
-    gui_ui_render_c -.->|imports| ext_stdlib_h
-    gui_ui_render_c -.->|imports| ext_string_h
-    gui_ui_render_c -.->|imports| ext_unistd_h
-    gui_ui_render_c -.->|imports| ext_sys_mman_h
-    gui_ui_render_c -.->|imports| ext_wayland_client_h
-    gui_ui_render_c -.->|imports| ext_cairo_cairo_h
-    gui_ui_render_c -.->|imports| ext_xdg_shell_client_protocol_h
-    gui_ui_render_c -.->|imports| ext_xdg_decoration_client_protocol_h
-    gui_ui_render_c -.->|imports| ext_freedom_config_h
-    include_anti_fp_h -.->|imports| ext_stddef_h
-    include_anti_fp_h -.->|imports| ext_stdint_h
-    include_block_flow_h -.->|imports| ext_stddef_h
-    include_box_style_h -.->|imports| ext_css_h
-    include_box_tree_h -.->|imports| ext_stddef_h
-    include_box_tree_h -.->|imports| ext_box_style_h
-    ext_flex_layout_h["flex_layout.h"]
-    class ext_flex_layout_h ext;
-    include_box_tree_h -.->|imports| ext_flex_layout_h
-    include_box_tree_h -.->|imports| ext_page_view_h
-    include_browser_h -.->|imports| ext_stddef_h
-    include_browser_h -.->|imports| ext_stdint_h
-    include_compositor_h -.->|imports| ext_stddef_h
-    include_css_h -.->|imports| ext_stddef_h
-    include_css_h -.->|imports| ext_css_color_h
-    include_css_atrule_h -.->|imports| ext_stddef_h
-    ext_css_decl_h["css_decl.h"]
-    class ext_css_decl_h ext;
-    include_css_box_h -.->|imports| ext_css_decl_h
-    ext_lexbor_html_html_h["html.h"]
-    class ext_lexbor_html_html_h ext;
-    include_css_chain_h -.->|imports| ext_lexbor_html_html_h
-    include_css_chain_h -.->|imports| ext_css_h
-    include_css_chain_h -.->|imports| ext_css_select_h
-    include_css_decl_h -.->|imports| ext_css_h
-    include_css_decl_h -.->|imports| ext_css_select_h
-    include_css_gradient_h -.->|imports| ext_stddef_h
-    include_css_gradient_h -.->|imports| ext_css_decl_h
-    include_css_length_h -.->|imports| ext_stddef_h
-    include_css_mq_h -.->|imports| ext_stddef_h
-    include_css_select_h -.->|imports| ext_stddef_h
-    include_css_select_h -.->|imports| ext_string_h
-    include_css_select_h -.->|imports| ext_css_h
-    include_css_text_h -.->|imports| ext_css_decl_h
-    include_css_vars_h -.->|imports| ext_stddef_h
-    include_data_url_h -.->|imports| ext_stddef_h
-    include_data_url_h -.->|imports| ext_stdint_h
-    include_disk_store_h -.->|imports| ext_stddef_h
-    include_disk_store_h -.->|imports| ext_stdint_h
-    ext_local_store_h["local_store.h"]
-    class ext_local_store_h ext;
-    include_disk_store_h -.->|imports| ext_local_store_h
-    include_dom_h -.->|imports| ext_stddef_h
-    include_dom_h -.->|imports| ext_stdint_h
-    include_dom_h -.->|imports| ext_html_parse_h
-    include_dom_debug_h -.->|imports| ext_stddef_h
-    include_dom_debug_h -.->|imports| ext_render_doc_h
-    include_download_h -.->|imports| ext_stddef_h
-    include_flex_layout_h -.->|imports| ext_stddef_h
-    include_form_h -.->|imports| ext_stddef_h
-    include_form_h -.->|imports| ext_url_h
-    include_freebug_h -.->|imports| ext_stddef_h
-    include_hls_h -.->|imports| ext_stddef_h
-    include_hostblock_h -.->|imports| ext_stddef_h
-    include_hostedit_h -.->|imports| ext_stddef_h
-    include_html_parse_h -.->|imports| ext_stddef_h
-    include_html_parse_h -.->|imports| ext_stdint_h
-    include_image_decode_h -.->|imports| ext_stddef_h
-    include_image_decode_h -.->|imports| ext_stdint_h
-    include_import_map_h -.->|imports| ext_stddef_h
-    include_interp_h -.->|imports| ext_stdint_h
-    include_js_dom_h -.->|imports| ext_dom_h
-    include_js_dom_h -.->|imports| ext_freebug_h
-    include_js_dom_h -.->|imports| ext_js_geom_h
-    include_js_dom_h -.->|imports| ext_js_sandbox_h
-    include_js_dom_h -.->|imports| ext_url_h
-    ext_js_location_h["js_location.h"]
-    class ext_js_location_h ext;
-    include_js_dom_h -.->|imports| ext_js_location_h
-    include_js_env_h -.->|imports| ext_js_sandbox_h
-    include_js_geom_h -.->|imports| ext_stddef_h
-    include_js_geom_h -.->|imports| ext_stdint_h
-    include_js_geom_h -.->|imports| ext_dom_h
-    include_js_location_h -.->|imports| ext_stddef_h
-    include_js_location_h -.->|imports| ext_js_dom_h
-    include_js_location_h -.->|imports| ext_js_sandbox_h
-    include_js_location_h -.->|imports| ext_url_h
-    ext_stdbool_h["stdbool.h"]
-    class ext_stdbool_h ext;
-    include_js_policy_h -.->|imports| ext_stdbool_h
-    include_js_sandbox_h -.->|imports| ext_stddef_h
-    include_js_sandbox_h -.->|imports| ext_stdint_h
-    include_js_trusted_h -.->|imports| ext_stddef_h
-    include_js_trusted_h -.->|imports| ext_js_dom_h
-    include_js_trusted_h -.->|imports| ext_js_sandbox_h
-    include_link_nav_h -.->|imports| ext_stddef_h
-    include_local_store_h -.->|imports| ext_stddef_h
-    include_local_store_h -.->|imports| ext_stdint_h
-    include_media_decoder_h -.->|imports| ext_stddef_h
-    include_media_decoder_h -.->|imports| ext_stdint_h
-    ext_sys_types_h["types.h"]
-    class ext_sys_types_h ext;
-    include_media_decoder_h -.->|imports| ext_sys_types_h
-    include_os_sandbox_h -.->|imports| ext_stddef_h
-    include_page_view_h -.->|imports| ext_stddef_h
-    include_page_view_h -.->|imports| ext_stdint_h
-    include_page_view_h -.->|imports| ext_dom_h
-    include_page_view_h -.->|imports| ext_html_parse_h
-    include_page_view_h -.->|imports| ext_css_h
-    include_pdf_export_h -.->|imports| ext_stddef_h
-    include_perf_trace_h -.->|imports| ext_stddef_h
-    include_perf_trace_h -.->|imports| ext_stdint_h
-    include_prefetch_h -.->|imports| ext_stddef_h
-    include_prefetch_h -.->|imports| ext_pthread_h
-    include_prefs_h -.->|imports| ext_stddef_h
-    include_profile_h -.->|imports| ext_stddef_h
-    include_profile_h -.->|imports| ext_stdint_h
-    include_profile_h -.->|imports| ext_local_store_h
-    include_profile_h -.->|imports| ext_prefs_h
-    include_psl_data_h -.->|imports| ext_stddef_h
-    include_render_doc_h -.->|imports| ext_stddef_h
-    include_render_doc_h -.->|imports| ext_page_view_h
-    include_render_doc_h -.->|imports| ext_render_policy_h
-    include_render_policy_h -.->|imports| ext_stdbool_h
-    include_renderer_h -.->|imports| ext_stddef_h
-    include_request_policy_h -.->|imports| ext_stddef_h
-    include_secure_fetch_h -.->|imports| ext_stddef_h
-    include_secure_fetch_h -.->|imports| ext_stdint_h
-    ext_anti_fp_h["anti_fp.h"]
-    class ext_anti_fp_h ext;
-    include_secure_fetch_h -.->|imports| ext_anti_fp_h
-    ext_cairo_h["cairo.h"]
-    class ext_cairo_h ext;
-    include_svg_paint_h -.->|imports| ext_cairo_h
-    include_svg_paint_h -.->|imports| ext_svg_render_h
-    include_svg_render_h -.->|imports| ext_stddef_h
-    include_tab_h -.->|imports| ext_stddef_h
-    include_tab_h -.->|imports| ext_stdint_h
-    include_tab_h -.->|imports| ext_sys_types_h
-    include_tab_h -.->|imports| ext_freebug_h
-    include_tab_h -.->|imports| ext_js_geom_h
-    include_tab_h -.->|imports| ext_page_view_h
-    include_text_shape_h -.->|imports| ext_cairo_cairo_h
-    include_text_shape_h -.->|imports| ext_stddef_h
-    include_textfield_h -.->|imports| ext_stddef_h
-    include_tls_impersonate_h -.->|imports| ext_stddef_h
-    include_tls_impersonate_h -.->|imports| ext_stdint_h
-    include_ui_h -.->|imports| ext_stddef_h
-    include_url_h -.->|imports| ext_stddef_h
-    include_util_h -.->|imports| ext_stddef_h
-    include_util_h -.->|imports| ext_stdint_h
-    include_util_h -.->|imports| ext_string_h
-    include_util_h -.->|imports| ext_unistd_h
-    include_util_h -.->|imports| ext_errno_h
-    include_web_storage_h -.->|imports| ext_stddef_h
-    include_webcaps_h -.->|imports| ext_stdbool_h
-    include_webcaps_h -.->|imports| ext_js_policy_h
-    include_webcaps_h -.->|imports| ext_render_policy_h
-    include_webfont_h -.->|imports| ext_stddef_h
-    include_webfont_load_h -.->|imports| ext_stddef_h
-    include_ws_hub_h -.->|imports| ext_poll_h
-    include_ws_hub_h -.->|imports| ext_stddef_h
-    include_ws_hub_h -.->|imports| ext_secure_fetch_h
-    src_anti_fp_c -.->|imports| ext_anti_fp_h
-    src_block_flow_c -.->|imports| ext_block_flow_h
-    src_block_flow_c -.->|imports| ext_math_h
-    src_box_style_c -.->|imports| ext_box_style_h
-    src_box_style_c -.->|imports| ext_stddef_h
-    src_box_style_c -.->|imports| ext_stdlib_h
-    src_box_style_c -.->|imports| ext_string_h
-    src_box_tree_c -.->|imports| ext_box_tree_h
-    src_box_tree_c -.->|imports| ext_compositor_h
-    src_box_tree_c -.->|imports| ext_css_h
-    src_box_tree_c -.->|imports| ext_box_style_h
-    src_box_tree_c -.->|imports| ext_stddef_h
-    src_browser_c -.->|imports| ext_browser_h
-    ext_util_h["util.h"]
-    class ext_util_h ext;
-    src_browser_c -.->|imports| ext_util_h
-    src_browser_c -.->|imports| ext_stdlib_h
-    src_browser_c -.->|imports| ext_string_h
-    src_compositor_c -.->|imports| ext_compositor_h
-    src_compositor_c -.->|imports| ext_css_h
-    src_css_c -.->|imports| ext_css_h
-    src_css_c -.->|imports| ext_css_color_h
-    ext_css_length_h["css_length.h"]
-    class ext_css_length_h ext;
-    src_css_c -.->|imports| ext_css_length_h
-    ext_css_values_h["css_values.h"]
-    class ext_css_values_h ext;
-    src_css_c -.->|imports| ext_css_values_h
-    ext_css_gradient_h["css_gradient.h"]
-    class ext_css_gradient_h ext;
-    src_css_c -.->|imports| ext_css_gradient_h
-    ext_css_box_h["css_box.h"]
-    class ext_css_box_h ext;
-    src_css_c -.->|imports| ext_css_box_h
-    ext_css_text_h["css_text.h"]
-    class ext_css_text_h ext;
-    src_css_c -.->|imports| ext_css_text_h
-    src_css_c -.->|imports| ext_webfont_h
-    src_css_c -.->|imports| ext_flex_layout_h
-    src_css_c -.->|imports| ext_css_select_h
-    src_css_c -.->|imports| ext_limits_h
-    src_css_c -.->|imports| ext_math_h
-    src_css_c -.->|imports| ext_stdint_h
-    src_css_c -.->|imports| ext_stdio_h
-    src_css_c -.->|imports| ext_stdlib_h
-    src_css_c -.->|imports| ext_string_h
-    ext_css_vars_h["css_vars.h"]
-    class ext_css_vars_h ext;
-    src_css_c -.->|imports| ext_css_vars_h
-    ext_css_atrule_h["css_atrule.h"]
-    class ext_css_atrule_h ext;
-    src_css_c -.->|imports| ext_css_atrule_h
-    ext_css_mq_h["css_mq.h"]
-    class ext_css_mq_h ext;
-    src_css_c -.->|imports| ext_css_mq_h
-    src_css_c -.->|imports| ext_css_decl_h
-    src_css_atrule_c -.->|imports| ext_css_atrule_h
-    src_css_atrule_c -.->|imports| ext_css_select_h
-    src_css_atrule_c -.->|imports| ext_string_h
-    src_css_box_c -.->|imports| ext_css_box_h
-    src_css_box_c -.->|imports| ext_css_decl_h
-    src_css_box_c -.->|imports| ext_css_h
-    src_css_box_c -.->|imports| ext_css_color_h
-    src_css_box_c -.->|imports| ext_css_length_h
-    src_css_box_c -.->|imports| ext_css_select_h
-    src_css_box_c -.->|imports| ext_css_values_h
-    src_css_box_c -.->|imports| ext_string_h
-    src_css_box_c -.->|imports| ext_stdlib_h
-    src_css_box_c -.->|imports| ext_math_h
-    ext_css_chain_h["css_chain.h"]
-    class ext_css_chain_h ext;
-    src_css_chain_c -.->|imports| ext_css_chain_h
-    src_css_chain_c -.->|imports| ext_css_select_h
-    src_css_chain_c -.->|imports| ext_string_h
-    src_css_color_c -.->|imports| ext_css_color_h
-    src_css_color_c -.->|imports| ext_math_h
-    src_css_color_c -.->|imports| ext_stdlib_h
-    src_css_color_c -.->|imports| ext_string_h
-    src_css_gradient_c -.->|imports| ext_css_gradient_h
-    src_css_gradient_c -.->|imports| ext_css_decl_h
-    src_css_gradient_c -.->|imports| ext_css_color_h
-    src_css_gradient_c -.->|imports| ext_css_length_h
-    src_css_gradient_c -.->|imports| ext_css_select_h
-    src_css_gradient_c -.->|imports| ext_css_values_h
-    ext_ctype_h["ctype.h"]
-    class ext_ctype_h ext;
-    src_css_gradient_c -.->|imports| ext_ctype_h
-    src_css_gradient_c -.->|imports| ext_string_h
-    src_css_gradient_c -.->|imports| ext_stdlib_h
-    src_css_length_c -.->|imports| ext_css_length_h
-    src_css_length_c -.->|imports| ext_math_h
-    src_css_length_c -.->|imports| ext_string_h
-    src_css_length_c -.->|imports| ext_css_h
-    src_css_mq_c -.->|imports| ext_css_mq_h
-    src_css_mq_c -.->|imports| ext_css_length_h
-    src_css_mq_c -.->|imports| ext_string_h
-    src_css_select_c -.->|imports| ext_css_select_h
-    src_css_select_c -.->|imports| ext_lexbor_html_html_h
-    src_css_select_c -.->|imports| ext_string_h
-    src_css_text_c -.->|imports| ext_css_text_h
-    src_css_text_c -.->|imports| ext_css_decl_h
-    src_css_text_c -.->|imports| ext_css_h
-    src_css_text_c -.->|imports| ext_css_box_h
-    src_css_text_c -.->|imports| ext_css_color_h
-    src_css_text_c -.->|imports| ext_css_length_h
-    src_css_text_c -.->|imports| ext_css_select_h
-    src_css_text_c -.->|imports| ext_css_values_h
-    src_css_text_c -.->|imports| ext_string_h
-    src_css_text_c -.->|imports| ext_stdlib_h
-    src_css_values_c -.->|imports| ext_css_values_h
-    src_css_values_c -.->|imports| ext_css_h
-    src_css_values_c -.->|imports| ext_css_decl_h
-    src_css_values_c -.->|imports| ext_css_color_h
-    src_css_values_c -.->|imports| ext_css_length_h
-    src_css_values_c -.->|imports| ext_css_select_h
-    src_css_values_c -.->|imports| ext_ctype_h
-    src_css_values_c -.->|imports| ext_string_h
-    src_css_vars_c -.->|imports| ext_css_vars_h
-    src_css_vars_c -.->|imports| ext_css_select_h
-    src_css_vars_c -.->|imports| ext_stdint_h
-    src_css_vars_c -.->|imports| ext_stdlib_h
-    src_css_vars_c -.->|imports| ext_string_h
-    src_data_url_c -.->|imports| ext_data_url_h
-    src_data_url_c -.->|imports| ext_stdlib_h
-    src_data_url_c -.->|imports| ext_string_h
-    ext_disk_store_h["disk_store.h"]
-    class ext_disk_store_h ext;
-    src_disk_store_c -.->|imports| ext_disk_store_h
-    src_disk_store_c -.->|imports| ext_local_store_h
-    src_disk_store_c -.->|imports| ext_errno_h
-    src_disk_store_c -.->|imports| ext_fcntl_h
-    src_disk_store_c -.->|imports| ext_stdint_h
-    src_disk_store_c -.->|imports| ext_stdio_h
-    src_disk_store_c -.->|imports| ext_stdlib_h
-    src_disk_store_c -.->|imports| ext_string_h
-    src_disk_store_c -.->|imports| ext_unistd_h
-    src_disk_store_c -.->|imports| ext_sys_stat_h
-    src_disk_store_c -.->|imports| ext_util_h
-    src_dom_c -.->|imports| ext_dom_h
-    src_dom_c -.->|imports| ext_html_parse_h
-    src_dom_c -.->|imports| ext_css_chain_h
-    src_dom_c -.->|imports| ext_css_select_h
-    src_dom_c -.->|imports| ext_util_h
-    src_dom_c -.->|imports| ext_stdint_h
-    src_dom_c -.->|imports| ext_stdlib_h
-    src_dom_c -.->|imports| ext_string_h
-    ext_lexbor_dom_dom_h["dom.h"]
-    class ext_lexbor_dom_dom_h ext;
-    src_dom_c -.->|imports| ext_lexbor_dom_dom_h
-    src_dom_c -.->|imports| ext_lexbor_html_html_h
-    src_dom_debug_c -.->|imports| ext_dom_debug_h
-    ext_stdarg_h["stdarg.h"]
-    class ext_stdarg_h ext;
-    src_dom_debug_c -.->|imports| ext_stdarg_h
-    src_dom_debug_c -.->|imports| ext_stddef_h
-    src_dom_debug_c -.->|imports| ext_stdio_h
-    src_dom_debug_c -.->|imports| ext_box_style_h
-    src_dom_debug_c -.->|imports| ext_css_h
-    src_dom_debug_c -.->|imports| ext_flex_layout_h
-    src_dom_debug_c -.->|imports| ext_page_view_h
-    src_download_c -.->|imports| ext_download_h
-    src_download_c -.->|imports| ext_pdf_export_h
-    src_download_c -.->|imports| ext_ctype_h
-    src_download_c -.->|imports| ext_string_h
-    src_flex_layout_c -.->|imports| ext_flex_layout_h
-    src_flex_layout_c -.->|imports| ext_stddef_h
-    src_form_c -.->|imports| ext_form_h
-    src_form_c -.->|imports| ext_string_h
-    src_frame_clock_c -.->|imports| ext_frame_clock_h
-    src_freebug_c -.->|imports| ext_freebug_h
-    src_freebug_c -.->|imports| ext_stdlib_h
-    src_freebug_c -.->|imports| ext_string_h
-    src_freedom_c -.->|imports| ext_stdlib_h
-    src_freedom_c -.->|imports| ext_unistd_h
-    src_freedom_c -.->|imports| ext_dom_debug_h
-    src_freedom_c -.->|imports| ext_html_parse_h
-    src_freedom_c -.->|imports| ext_freebug_h
-    src_freedom_c -.->|imports| ext_hostblock_h
-    src_freedom_c -.->|imports| ext_js_policy_h
-    src_freedom_c -.->|imports| ext_link_nav_h
-    src_freedom_c -.->|imports| ext_net_realm_h
-    ext_perf_trace_h["perf_trace.h"]
-    class ext_perf_trace_h ext;
-    src_freedom_c -.->|imports| ext_perf_trace_h
-    src_freedom_c -.->|imports| ext_prefetch_h
-    src_freedom_c -.->|imports| ext_render_doc_h
-    src_freedom_c -.->|imports| ext_render_policy_h
-    src_freedom_c -.->|imports| ext_request_policy_h
-    src_freedom_c -.->|imports| ext_secure_fetch_h
-    src_freedom_c -.->|imports| ext_tab_h
-    src_freedom_c -.->|imports| ext_webcaps_h
-    src_freedom_c -.->|imports| ext_page_view_h
-    src_freedom_c -.->|imports| ext_media_decoder_h
-    src_freedom_c -.->|imports| ext_tls_impersonate_h
-    src_freedom_c -.->|imports| ext_hls_h
-    src_freedom_c -.->|imports| ext_ui_h
-    src_freedom_c -.->|imports| ext_url_h
-    src_freedom_c -.->|imports| ext_webfont_h
-    src_freedom_c -.->|imports| ext_webfont_load_h
-    src_freedom_c -.->|imports| ext_text_shape_h
-    src_freedom_c -.->|imports| ext_stdio_h
-    src_freedom_c -.->|imports| ext_string_h
-    src_freedom_c -.->|imports| ext_limits_h
-    src_freedom_c -.->|imports| ext_time_h
-    src_hls_c -.->|imports| ext_hls_h
-    src_hls_c -.->|imports| ext_stdlib_h
-    src_hls_c -.->|imports| ext_string_h
-    src_hostblock_c -.->|imports| ext_hostblock_h
-    src_hostblock_c -.->|imports| ext_util_h
-    src_hostblock_c -.->|imports| ext_stdint_h
-    src_hostblock_c -.->|imports| ext_stdlib_h
-    src_hostblock_c -.->|imports| ext_string_h
-    src_hostedit_c -.->|imports| ext_hostedit_h
-    src_hostedit_c -.->|imports| ext_string_h
-    src_html_parse_c -.->|imports| ext_html_parse_h
-    src_html_parse_c -.->|imports| ext_util_h
-    src_html_parse_c -.->|imports| ext_stdlib_h
-    src_html_parse_c -.->|imports| ext_string_h
-    src_html_parse_c -.->|imports| ext_lexbor_html_html_h
-    src_html_parse_c -.->|imports| ext_lexbor_dom_dom_h
-    ext_lexbor_tag_const_h["const.h"]
-    class ext_lexbor_tag_const_h ext;
-    src_html_parse_c -.->|imports| ext_lexbor_tag_const_h
-    src_image_decode_c -.->|imports| ext_image_decode_h
-    ext_setjmp_h["setjmp.h"]
-    class ext_setjmp_h ext;
-    src_image_decode_c -.->|imports| ext_setjmp_h
-    src_image_decode_c -.->|imports| ext_stdlib_h
-    src_image_decode_c -.->|imports| ext_string_h
-    ext_png_h["png.h"]
-    class ext_png_h ext;
-    src_image_decode_c -.->|imports| ext_png_h
-    ext_jpeglib_h["jpeglib.h"]
-    class ext_jpeglib_h ext;
-    src_image_decode_c -.->|imports| ext_jpeglib_h
-    ext_webp_decode_h["decode.h"]
-    class ext_webp_decode_h ext;
-    src_image_decode_c -.->|imports| ext_webp_decode_h
-    src_import_map_c -.->|imports| ext_import_map_h
-    src_import_map_c -.->|imports| ext_stdint_h
-    src_import_map_c -.->|imports| ext_stdlib_h
-    src_import_map_c -.->|imports| ext_string_h
-    src_interp_c -.->|imports| ext_interp_h
-    src_interp_c -.->|imports| ext_math_h
-    ext_float_h["float.h"]
-    class ext_float_h ext;
-    src_interp_c -.->|imports| ext_float_h
-    src_js_dom_c -.->|imports| ext_js_dom_h
-    src_js_dom_c -.->|imports| ext_dom_h
-    src_js_dom_c -.->|imports| ext_freebug_h
-    src_js_dom_c -.->|imports| ext_html_parse_h
-    src_js_dom_c -.->|imports| ext_js_sandbox_h
-    src_js_dom_c -.->|imports| ext_stdint_h
-    src_js_dom_c -.->|imports| ext_stdlib_h
-    src_js_dom_c -.->|imports| ext_string_h
-    ext_quickjs_h["quickjs.h"]
-    class ext_quickjs_h ext;
-    src_js_dom_c -.->|imports| ext_quickjs_h
-    src_js_dom_c -.->|imports| ext_web_storage_h
-    ext_js_dom_internal_h["js_dom_internal.h"]
-    class ext_js_dom_internal_h ext;
-    src_js_dom_c -.->|imports| ext_js_dom_internal_h
-    ext_js_location_internal_h["js_location_internal.h"]
-    class ext_js_location_internal_h ext;
-    src_js_dom_c -.->|imports| ext_js_location_internal_h
-    ext_js_dom_ext_h["js_dom_ext.h"]
-    class ext_js_dom_ext_h ext;
-    src_js_dom_c -.->|imports| ext_js_dom_ext_h
-    src_js_dom_ext_c -.->|imports| ext_js_dom_ext_h
-    src_js_dom_ext_h -.->|imports| ext_quickjs_h
-    src_js_dom_internal_h -.->|imports| ext_dom_h
-    src_js_dom_internal_h -.->|imports| ext_js_dom_h
-    src_js_dom_internal_h -.->|imports| ext_quickjs_h
-    src_js_embed_c -.->|imports| ext_js_dom_h
-    src_js_embed_c -.->|imports| ext_dom_h
-    src_js_embed_c -.->|imports| ext_freebug_h
-    src_js_embed_c -.->|imports| ext_html_parse_h
-    src_js_embed_c -.->|imports| ext_js_sandbox_h
-    src_js_embed_c -.->|imports| ext_stdint_h
-    src_js_embed_c -.->|imports| ext_stdio_h
-    src_js_embed_c -.->|imports| ext_stdlib_h
-    src_js_embed_c -.->|imports| ext_string_h
-    src_js_embed_c -.->|imports| ext_quickjs_h
-    src_js_embed_c -.->|imports| ext_js_dom_internal_h
-    ext_js_env_h["js_env.h"]
-    class ext_js_env_h ext;
-    src_js_env_c -.->|imports| ext_js_env_h
-    src_js_env_c -.->|imports| ext_anti_fp_h
-    src_js_env_c -.->|imports| ext_js_sandbox_h
-    src_js_env_c -.->|imports| ext_stdint_h
-    src_js_env_c -.->|imports| ext_stdio_h
-    src_js_env_c -.->|imports| ext_stdlib_h
-    src_js_env_c -.->|imports| ext_string_h
-    ext_sys_random_h["random.h"]
-    class ext_sys_random_h ext;
-    src_js_env_c -.->|imports| ext_sys_random_h
-    src_js_env_c -.->|imports| ext_time_h
-    src_js_env_c -.->|imports| ext_quickjs_h
-    src_js_events_c -.->|imports| ext_js_dom_h
-    src_js_events_c -.->|imports| ext_dom_h
-    src_js_events_c -.->|imports| ext_freebug_h
-    src_js_events_c -.->|imports| ext_html_parse_h
-    src_js_events_c -.->|imports| ext_js_sandbox_h
-    src_js_events_c -.->|imports| ext_stdint_h
-    src_js_events_c -.->|imports| ext_stdio_h
-    src_js_events_c -.->|imports| ext_stdlib_h
-    src_js_events_c -.->|imports| ext_string_h
-    src_js_events_c -.->|imports| ext_quickjs_h
-    src_js_events_c -.->|imports| ext_js_dom_internal_h
-    src_js_fetch_c -.->|imports| ext_js_dom_h
-    src_js_fetch_c -.->|imports| ext_dom_h
-    src_js_fetch_c -.->|imports| ext_freebug_h
-    src_js_fetch_c -.->|imports| ext_html_parse_h
-    src_js_fetch_c -.->|imports| ext_js_sandbox_h
-    src_js_fetch_c -.->|imports| ext_stdint_h
-    src_js_fetch_c -.->|imports| ext_stdio_h
-    src_js_fetch_c -.->|imports| ext_stdlib_h
-    src_js_fetch_c -.->|imports| ext_string_h
-    src_js_fetch_c -.->|imports| ext_quickjs_h
-    src_js_fetch_c -.->|imports| ext_js_dom_internal_h
-    src_js_geom_c -.->|imports| ext_js_geom_h
-    src_js_geom_c -.->|imports| ext_math_h
-    src_js_geom_c -.->|imports| ext_stdlib_h
-    src_js_geom_c -.->|imports| ext_string_h
-    src_js_location_c -.->|imports| ext_js_dom_h
-    src_js_location_c -.->|imports| ext_js_location_internal_h
-    src_js_location_c -.->|imports| ext_stdint_h
-    src_js_location_c -.->|imports| ext_stdio_h
-    src_js_location_c -.->|imports| ext_stdlib_h
-    src_js_location_c -.->|imports| ext_string_h
-    src_js_location_c -.->|imports| ext_quickjs_h
-    src_js_location_c -.->|imports| ext_url_h
-    src_js_location_internal_h -.->|imports| ext_quickjs_h
-    src_js_policy_c -.->|imports| ext_js_policy_h
-    src_js_policy_c -.->|imports| ext_string_h
-    src_js_sandbox_c -.->|imports| ext_js_sandbox_h
-    ext_malloc_h["malloc.h"]
-    class ext_malloc_h ext;
-    src_js_sandbox_c -.->|imports| ext_malloc_h
-    src_js_sandbox_c -.->|imports| ext_stdlib_h
-    src_js_sandbox_c -.->|imports| ext_string_h
-    src_js_sandbox_c -.->|imports| ext_time_h
-    src_js_sandbox_c -.->|imports| ext_quickjs_h
-    src_js_trusted_c -.->|imports| ext_js_trusted_h
-    src_js_trusted_c -.->|imports| ext_stdint_h
-    src_js_trusted_c -.->|imports| ext_stdlib_h
-    src_js_trusted_c -.->|imports| ext_string_h
-    src_js_trusted_c -.->|imports| ext_quickjs_h
-    src_js_trusted_c -.->|imports| ext_web_storage_h
-    src_link_nav_c -.->|imports| ext_link_nav_h
-    src_link_nav_c -.->|imports| ext_url_h
-    src_link_nav_c -.->|imports| ext_string_h
-    ext_openssl_kdf_h["kdf.h"]
-    class ext_openssl_kdf_h ext;
-    src_local_store_c -.->|imports| ext_openssl_kdf_h
-    src_local_store_c -.->|imports| ext_local_store_h
-    src_local_store_c -.->|imports| ext_stdlib_h
-    src_local_store_c -.->|imports| ext_string_h
-    ext_openssl_core_names_h["core_names.h"]
-    class ext_openssl_core_names_h ext;
-    src_local_store_c -.->|imports| ext_openssl_core_names_h
-    ext_openssl_crypto_h["crypto.h"]
-    class ext_openssl_crypto_h ext;
-    src_local_store_c -.->|imports| ext_openssl_crypto_h
-    ext_openssl_evp_h["evp.h"]
-    class ext_openssl_evp_h ext;
-    src_local_store_c -.->|imports| ext_openssl_evp_h
-    ext_openssl_params_h["params.h"]
-    class ext_openssl_params_h ext;
-    src_local_store_c -.->|imports| ext_openssl_params_h
-    ext_openssl_rand_h["rand.h"]
-    class ext_openssl_rand_h ext;
-    src_local_store_c -.->|imports| ext_openssl_rand_h
-    src_media_decoder_c -.->|imports| ext_media_decoder_h
-    src_media_decoder_c -.->|imports| ext_util_h
-    src_media_decoder_c -.->|imports| ext_errno_h
-    src_media_decoder_c -.->|imports| ext_signal_h
-    src_media_decoder_c -.->|imports| ext_stdint_h
-    src_media_decoder_c -.->|imports| ext_stdio_h
-    src_media_decoder_c -.->|imports| ext_stdlib_h
-    src_media_decoder_c -.->|imports| ext_string_h
-    src_media_decoder_c -.->|imports| ext_unistd_h
-    ext_libavcodec_avcodec_h["avcodec.h"]
-    class ext_libavcodec_avcodec_h ext;
-    src_media_decoder_c -.->|imports| ext_libavcodec_avcodec_h
-    ext_libavformat_avformat_h["avformat.h"]
-    class ext_libavformat_avformat_h ext;
-    src_media_decoder_c -.->|imports| ext_libavformat_avformat_h
-    ext_libavutil_avutil_h["avutil.h"]
-    class ext_libavutil_avutil_h ext;
-    src_media_decoder_c -.->|imports| ext_libavutil_avutil_h
-    ext_libavutil_imgutils_h["imgutils.h"]
-    class ext_libavutil_imgutils_h ext;
-    src_media_decoder_c -.->|imports| ext_libavutil_imgutils_h
-    ext_libswscale_swscale_h["swscale.h"]
-    class ext_libswscale_swscale_h ext;
-    src_media_decoder_c -.->|imports| ext_libswscale_swscale_h
-    src_net_realm_c -.->|imports| ext_net_realm_h
-    src_net_realm_c -.->|imports| ext_stddef_h
-    src_net_realm_c -.->|imports| ext_string_h
-    ext_os_sandbox_h["os_sandbox.h"]
-    class ext_os_sandbox_h ext;
-    src_os_sandbox_c -.->|imports| ext_os_sandbox_h
-    src_os_sandbox_c -.->|imports| ext_errno_h
-    ext_sched_h["sched.h"]
-    class ext_sched_h ext;
-    src_os_sandbox_c -.->|imports| ext_sched_h
-    src_os_sandbox_c -.->|imports| ext_sys_mman_h
-    ext_sys_prctl_h["prctl.h"]
-    class ext_sys_prctl_h ext;
-    src_os_sandbox_c -.->|imports| ext_sys_prctl_h
-    ext_sys_resource_h["resource.h"]
-    class ext_sys_resource_h ext;
-    src_os_sandbox_c -.->|imports| ext_sys_resource_h
-    ext_sys_syscall_h["syscall.h"]
-    class ext_sys_syscall_h ext;
-    src_os_sandbox_c -.->|imports| ext_sys_syscall_h
-    src_os_sandbox_c -.->|imports| ext_stddef_h
-    ext_linux_audit_h["audit.h"]
-    class ext_linux_audit_h ext;
-    src_os_sandbox_c -.->|imports| ext_linux_audit_h
-    ext_linux_filter_h["filter.h"]
-    class ext_linux_filter_h ext;
-    src_os_sandbox_c -.->|imports| ext_linux_filter_h
-    ext_linux_seccomp_h["seccomp.h"]
-    class ext_linux_seccomp_h ext;
-    src_os_sandbox_c -.->|imports| ext_linux_seccomp_h
-    src_os_sandbox_c -.->|imports| ext_fcntl_h
-    src_os_sandbox_c -.->|imports| ext_stdint_h
-    src_os_sandbox_c -.->|imports| ext_string_h
-    src_os_sandbox_c -.->|imports| ext_unistd_h
-    ext_linux_landlock_h["landlock.h"]
-    class ext_linux_landlock_h ext;
-    src_os_sandbox_c -.->|imports| ext_linux_landlock_h
-    src_page_view_c -.->|imports| ext_page_view_h
-    src_page_view_c -.->|imports| ext_freedom_config_h
-    src_page_view_c -.->|imports| ext_box_tree_h
-    src_page_view_c -.->|imports| ext_box_style_h
-    src_page_view_c -.->|imports| ext_css_h
-    src_page_view_c -.->|imports| ext_css_chain_h
-    src_page_view_c -.->|imports| ext_css_vars_h
-    src_page_view_c -.->|imports| ext_css_length_h
-    src_page_view_c -.->|imports| ext_css_color_h
-    src_page_view_c -.->|imports| ext_flex_layout_h
-    src_page_view_c -.->|imports| ext_html_parse_h
-    src_page_view_c -.->|imports| ext_svg_render_h
-    src_page_view_c -.->|imports| ext_util_h
-    src_page_view_c -.->|imports| ext_stdint_h
-    src_page_view_c -.->|imports| ext_stdio_h
-    src_page_view_c -.->|imports| ext_stdlib_h
-    src_page_view_c -.->|imports| ext_string_h
-    src_page_view_c -.->|imports| ext_ctype_h
-    src_page_view_c -.->|imports| ext_lexbor_dom_dom_h
-    src_page_view_c -.->|imports| ext_lexbor_html_html_h
-    src_page_view_c -.->|imports| ext_lexbor_tag_const_h
-    src_pdf_export_c -.->|imports| ext_pdf_export_h
-    src_pdf_export_c -.->|imports| ext_string_h
-    src_perf_trace_c -.->|imports| ext_perf_trace_h
-    src_perf_trace_c -.->|imports| ext_stdio_h
-    src_perf_trace_c -.->|imports| ext_stdlib_h
-    src_perf_trace_c -.->|imports| ext_string_h
-    src_prefetch_c -.->|imports| ext_prefetch_h
-    src_prefetch_c -.->|imports| ext_stdlib_h
-    src_prefetch_c -.->|imports| ext_string_h
-    src_prefs_c -.->|imports| ext_prefs_h
-    src_prefs_c -.->|imports| ext_zoom_h
-    src_prefs_c -.->|imports| ext_stdio_h
-    src_prefs_c -.->|imports| ext_stdlib_h
-    src_prefs_c -.->|imports| ext_string_h
-    src_profile_c -.->|imports| ext_profile_h
-    src_profile_c -.->|imports| ext_disk_store_h
-    src_profile_c -.->|imports| ext_errno_h
-    src_profile_c -.->|imports| ext_fcntl_h
-    src_profile_c -.->|imports| ext_stdio_h
-    src_profile_c -.->|imports| ext_stdlib_h
-    src_profile_c -.->|imports| ext_string_h
-    src_profile_c -.->|imports| ext_sys_stat_h
-    src_profile_c -.->|imports| ext_unistd_h
-    src_profile_c -.->|imports| ext_openssl_crypto_h
-    src_profile_c -.->|imports| ext_openssl_rand_h
-    src_render_doc_c -.->|imports| ext_render_doc_h
-    src_render_doc_c -.->|imports| ext_box_style_h
-    src_render_doc_c -.->|imports| ext_css_h
-    src_render_doc_c -.->|imports| ext_data_url_h
-    src_render_doc_c -.->|imports| ext_url_h
-    src_render_doc_c -.->|imports| ext_util_h
-    src_render_doc_c -.->|imports| ext_stdlib_h
-    src_render_doc_c -.->|imports| ext_string_h
-    src_render_policy_c -.->|imports| ext_render_policy_h
-    src_render_policy_c -.->|imports| ext_data_url_h
-    src_render_policy_c -.->|imports| ext_request_policy_h
-    ext_renderer_h["renderer.h"]
-    class ext_renderer_h ext;
-    src_renderer_c -.->|imports| ext_renderer_h
-    src_renderer_c -.->|imports| ext_html_parse_h
-    src_renderer_c -.->|imports| ext_os_sandbox_h
-    src_renderer_c -.->|imports| ext_util_h
-    src_renderer_c -.->|imports| ext_errno_h
-    src_renderer_c -.->|imports| ext_stdint_h
-    src_renderer_c -.->|imports| ext_stdlib_h
-    src_renderer_c -.->|imports| ext_string_h
-    src_renderer_c -.->|imports| ext_unistd_h
-    src_renderer_c -.->|imports| ext_sys_wait_h
-    src_request_policy_c -.->|imports| ext_request_policy_h
-    ext_psl_data_h["psl_data.h"]
-    class ext_psl_data_h ext;
-    src_request_policy_c -.->|imports| ext_psl_data_h
-    src_request_policy_c -.->|imports| ext_stdlib_h
-    src_request_policy_c -.->|imports| ext_string_h
-    src_secure_fetch_c -.->|imports| ext_secure_fetch_h
-    src_secure_fetch_c -.->|imports| ext_anti_fp_h
-    src_secure_fetch_c -.->|imports| ext_url_h
-    src_secure_fetch_c -.->|imports| ext_stdlib_h
-    src_secure_fetch_c -.->|imports| ext_string_h
-    src_secure_fetch_c -.->|imports| ext_strings_h
-    src_secure_fetch_c -.->|imports| ext_pthread_h
-    src_secure_fetch_c -.->|imports| ext_time_h
-    ext_inttypes_h["inttypes.h"]
-    class ext_inttypes_h ext;
-    src_secure_fetch_c -.->|imports| ext_inttypes_h
-    ext_curl_curl_h["curl.h"]
-    class ext_curl_curl_h ext;
-    src_secure_fetch_c -.->|imports| ext_curl_curl_h
-    ext_openssl_ssl_h["ssl.h"]
-    class ext_openssl_ssl_h ext;
-    src_secure_fetch_c -.->|imports| ext_openssl_ssl_h
-    ext_openssl_x509_h["x509.h"]
-    class ext_openssl_x509_h ext;
-    src_secure_fetch_c -.->|imports| ext_openssl_x509_h
-    ext_openssl_objects_h["objects.h"]
-    class ext_openssl_objects_h ext;
-    src_secure_fetch_c -.->|imports| ext_openssl_objects_h
-    src_svg_render_c -.->|imports| ext_svg_render_h
-    src_svg_render_c -.->|imports| ext_math_h
-    src_svg_render_c -.->|imports| ext_stddef_h
-    src_svg_render_c -.->|imports| ext_string_h
-    src_svg_render_c -.->|imports| ext_css_color_h
-    src_tab_c -.->|imports| ext_tab_h
-    src_tab_c -.->|imports| ext_anti_fp_h
-    src_tab_c -.->|imports| ext_box_tree_h
-    src_tab_c -.->|imports| ext_css_h
-    src_tab_c -.->|imports| ext_data_url_h
-    src_tab_c -.->|imports| ext_dom_h
-    src_tab_c -.->|imports| ext_freebug_h
-    src_tab_c -.->|imports| ext_freedom_config_h
-    src_tab_c -.->|imports| ext_html_parse_h
-    src_tab_c -.->|imports| ext_image_decode_h
-    src_tab_c -.->|imports| ext_js_dom_h
-    src_tab_c -.->|imports| ext_js_trusted_h
-    src_tab_c -.->|imports| ext_js_env_h
-    src_tab_c -.->|imports| ext_js_sandbox_h
-    src_tab_c -.->|imports| ext_link_nav_h
-    src_tab_c -.->|imports| ext_os_sandbox_h
-    src_tab_c -.->|imports| ext_page_view_h
-    src_tab_c -.->|imports| ext_request_policy_h
-    src_tab_c -.->|imports| ext_url_h
-    src_tab_c -.->|imports| ext_web_storage_h
-    src_tab_c -.->|imports| ext_import_map_h
-    src_tab_c -.->|imports| ext_util_h
-    src_tab_c -.->|imports| ext_errno_h
-    src_tab_c -.->|imports| ext_fcntl_h
-    src_tab_c -.->|imports| ext_signal_h
-    src_tab_c -.->|imports| ext_stdint_h
-    src_tab_c -.->|imports| ext_stdio_h
-    src_tab_c -.->|imports| ext_stdlib_h
-    src_tab_c -.->|imports| ext_string_h
-    src_tab_c -.->|imports| ext_time_h
-    src_tab_c -.->|imports| ext_unistd_h
-    ext_linux_close_range_h["close_range.h"]
-    class ext_linux_close_range_h ext;
-    src_tab_c -.->|imports| ext_linux_close_range_h
-    src_tab_c -.->|imports| ext_sys_random_h
-    src_tab_c -.->|imports| ext_sys_wait_h
-    src_text_shape_c -.->|imports| ext_text_shape_h
-    src_text_shape_c -.->|imports| ext_css_h
-    src_text_shape_c -.->|imports| ext_webfont_h
-    src_text_shape_c -.->|imports| ext_stdio_h
-    src_text_shape_c -.->|imports| ext_stdlib_h
-    src_text_shape_c -.->|imports| ext_string_h
-    ext_cairo_cairo_ft_h["cairo-ft.h"]
-    class ext_cairo_cairo_ft_h ext;
-    src_text_shape_c -.->|imports| ext_cairo_cairo_ft_h
-    ext_ft2build_h["ft2build.h"]
-    class ext_ft2build_h ext;
-    src_text_shape_c -.->|imports| ext_ft2build_h
-    ext_harfbuzz_hb_h["hb.h"]
-    class ext_harfbuzz_hb_h ext;
-    src_text_shape_c -.->|imports| ext_harfbuzz_hb_h
-    src_text_shape_c -.->|imports| ext_fontconfig_fontconfig_h
-    src_textfield_c -.->|imports| ext_textfield_h
-    src_textfield_c -.->|imports| ext_string_h
-    src_tls_impersonate_c -.->|imports| ext_tls_impersonate_h
-    src_tls_impersonate_c -.->|imports| ext_stdlib_h
-    src_tls_impersonate_c -.->|imports| ext_string_h
-    src_ui_layout_c -.->|imports| ext_ui_h
-    src_ui_layout_c -.->|imports| ext_stdlib_h
-    src_url_c -.->|imports| ext_url_h
-    src_url_c -.->|imports| ext_stdlib_h
-    src_url_c -.->|imports| ext_string_h
-    src_url_c -.->|imports| ext_strings_h
-    src_web_storage_c -.->|imports| ext_web_storage_h
-    src_web_storage_c -.->|imports| ext_stdint_h
-    src_web_storage_c -.->|imports| ext_stdlib_h
-    src_web_storage_c -.->|imports| ext_string_h
-    src_webcaps_c -.->|imports| ext_webcaps_h
-    src_webfont_c -.->|imports| ext_webfont_h
-    src_webfont_c -.->|imports| ext_data_url_h
-    src_webfont_c -.->|imports| ext_stdint_h
-    src_webfont_c -.->|imports| ext_stdlib_h
-    src_webfont_c -.->|imports| ext_string_h
-    src_webfont_load_c -.->|imports| ext_webfont_load_h
-    src_webfont_load_c -.->|imports| ext_webfont_h
-    src_webfont_load_c -.->|imports| ext_text_shape_h
-    src_webfont_load_c -.->|imports| ext_url_h
-    src_webfont_load_c -.->|imports| ext_data_url_h
-    src_webfont_load_c -.->|imports| ext_stdlib_h
-    src_webfont_load_c -.->|imports| ext_string_h
-    src_ws_hub_c -.->|imports| ext_ws_hub_h
-    src_ws_hub_c -.->|imports| ext_curl_curl_h
-    src_ws_hub_c -.->|imports| ext_errno_h
-    src_ws_hub_c -.->|imports| ext_fcntl_h
-    src_ws_hub_c -.->|imports| ext_pthread_h
-    ext_sys_socket_h["socket.h"]
-    class ext_sys_socket_h ext;
-    src_ws_hub_c -.->|imports| ext_sys_socket_h
-    src_ws_hub_c -.->|imports| ext_stdint_h
-    src_ws_hub_c -.->|imports| ext_stdlib_h
-    src_ws_hub_c -.->|imports| ext_string_h
-    src_ws_hub_c -.->|imports| ext_unistd_h
-    src_zoom_c -.->|imports| ext_zoom_h
-    tests_itest_secure_fetch_c -.->|imports| ext_secure_fetch_h
-    tests_itest_secure_fetch_c -.->|imports| ext_stdio_h
-    tests_itest_secure_fetch_c -.->|imports| ext_string_h
-    tests_test_anti_fp_c -.->|imports| ext_stdarg_h
-    tests_test_anti_fp_c -.->|imports| ext_stddef_h
-    tests_test_anti_fp_c -.->|imports| ext_stdint_h
-    tests_test_anti_fp_c -.->|imports| ext_setjmp_h
-    tests_test_anti_fp_c -.->|imports| ext_string_h
-    ext_cmocka_h["cmocka.h"]
-    class ext_cmocka_h ext;
-    tests_test_anti_fp_c -.->|imports| ext_cmocka_h
-    tests_test_anti_fp_c -.->|imports| ext_anti_fp_h
-    tests_test_block_flow_c -.->|imports| ext_math_h
-    tests_test_block_flow_c -.->|imports| ext_setjmp_h
-    tests_test_block_flow_c -.->|imports| ext_stdarg_h
-    tests_test_block_flow_c -.->|imports| ext_stddef_h
-    tests_test_block_flow_c -.->|imports| ext_stdint_h
-    tests_test_block_flow_c -.->|imports| ext_cmocka_h
-    tests_test_block_flow_c -.->|imports| ext_block_flow_h
-    tests_test_box_style_c -.->|imports| ext_setjmp_h
-    tests_test_box_style_c -.->|imports| ext_stdarg_h
-    tests_test_box_style_c -.->|imports| ext_stddef_h
-    tests_test_box_style_c -.->|imports| ext_stdint_h
-    tests_test_box_style_c -.->|imports| ext_string_h
-    tests_test_box_style_c -.->|imports| ext_cmocka_h
-    tests_test_box_style_c -.->|imports| ext_box_style_h
-    tests_test_box_tree_c -.->|imports| ext_setjmp_h
-    tests_test_box_tree_c -.->|imports| ext_stdarg_h
-    tests_test_box_tree_c -.->|imports| ext_stddef_h
-    tests_test_box_tree_c -.->|imports| ext_stdint_h
-    tests_test_box_tree_c -.->|imports| ext_string_h
-    tests_test_box_tree_c -.->|imports| ext_cmocka_h
-    tests_test_box_tree_c -.->|imports| ext_box_tree_h
-    tests_test_box_tree_c -.->|imports| ext_page_view_h
-    tests_test_box_tree_c -.->|imports| ext_css_h
-    tests_test_browser_c -.->|imports| ext_stdarg_h
-    tests_test_browser_c -.->|imports| ext_stddef_h
-    tests_test_browser_c -.->|imports| ext_stdint_h
-    tests_test_browser_c -.->|imports| ext_stdlib_h
-    tests_test_browser_c -.->|imports| ext_setjmp_h
-    tests_test_browser_c -.->|imports| ext_string_h
-    tests_test_browser_c -.->|imports| ext_cmocka_h
-    tests_test_browser_c -.->|imports| ext_browser_h
-    tests_test_compositor_c -.->|imports| ext_stdarg_h
-    tests_test_compositor_c -.->|imports| ext_stddef_h
-    tests_test_compositor_c -.->|imports| ext_setjmp_h
-    tests_test_compositor_c -.->|imports| ext_stdint_h
-    tests_test_compositor_c -.->|imports| ext_cmocka_h
-    tests_test_compositor_c -.->|imports| ext_compositor_h
-    tests_test_compositor_c -.->|imports| ext_css_h
-    tests_test_css_c -.->|imports| ext_setjmp_h
-    tests_test_css_c -.->|imports| ext_stdarg_h
-    tests_test_css_c -.->|imports| ext_stddef_h
-    tests_test_css_c -.->|imports| ext_stdint_h
-    tests_test_css_c -.->|imports| ext_stdio_h
-    tests_test_css_c -.->|imports| ext_stdlib_h
-    tests_test_css_c -.->|imports| ext_string_h
-    tests_test_css_c -.->|imports| ext_cmocka_h
-    tests_test_css_c -.->|imports| ext_css_h
-    tests_test_css_c -.->|imports| ext_css_select_h
-    tests_test_css_c -.->|imports| ext_css_vars_h
-    tests_test_css_c -.->|imports| ext_webfont_h
-    tests_test_css_atrule_c -.->|imports| ext_setjmp_h
-    tests_test_css_atrule_c -.->|imports| ext_stdarg_h
-    tests_test_css_atrule_c -.->|imports| ext_stddef_h
-    tests_test_css_atrule_c -.->|imports| ext_stdint_h
-    tests_test_css_atrule_c -.->|imports| ext_stdio_h
-    tests_test_css_atrule_c -.->|imports| ext_stdlib_h
-    tests_test_css_atrule_c -.->|imports| ext_string_h
-    tests_test_css_atrule_c -.->|imports| ext_cmocka_h
-    tests_test_css_atrule_c -.->|imports| ext_css_atrule_h
-    tests_test_css_box_c -.->|imports| ext_stdarg_h
-    tests_test_css_box_c -.->|imports| ext_stddef_h
-    tests_test_css_box_c -.->|imports| ext_setjmp_h
-    tests_test_css_box_c -.->|imports| ext_cmocka_h
-    tests_test_css_box_c -.->|imports| ext_css_box_h
-    tests_test_css_box_c -.->|imports| ext_css_decl_h
-    tests_test_css_color_c -.->|imports| ext_setjmp_h
-    tests_test_css_color_c -.->|imports| ext_stdarg_h
-    tests_test_css_color_c -.->|imports| ext_stddef_h
-    tests_test_css_color_c -.->|imports| ext_stdint_h
-    tests_test_css_color_c -.->|imports| ext_string_h
-    tests_test_css_color_c -.->|imports| ext_cmocka_h
-    tests_test_css_color_c -.->|imports| ext_css_color_h
-    tests_test_css_drops_c -.->|imports| ext_stdarg_h
-    tests_test_css_drops_c -.->|imports| ext_stddef_h
-    tests_test_css_drops_c -.->|imports| ext_setjmp_h
-    tests_test_css_drops_c -.->|imports| ext_cmocka_h
-    tests_test_css_drops_c -.->|imports| ext_string_h
-    tests_test_css_drops_c -.->|imports| ext_stdlib_h
-    tests_test_css_drops_c -.->|imports| ext_stdio_h
-    tests_test_css_drops_c -.->|imports| ext_css_h
-    tests_test_css_gradient_c -.->|imports| ext_stdarg_h
-    tests_test_css_gradient_c -.->|imports| ext_stddef_h
-    tests_test_css_gradient_c -.->|imports| ext_setjmp_h
-    tests_test_css_gradient_c -.->|imports| ext_cmocka_h
-    tests_test_css_gradient_c -.->|imports| ext_css_gradient_h
-    tests_test_css_gradient_c -.->|imports| ext_css_h
-    tests_test_css_length_c -.->|imports| ext_setjmp_h
-    tests_test_css_length_c -.->|imports| ext_stdarg_h
-    tests_test_css_length_c -.->|imports| ext_stddef_h
-    tests_test_css_length_c -.->|imports| ext_stdint_h
-    tests_test_css_length_c -.->|imports| ext_math_h
-    tests_test_css_length_c -.->|imports| ext_cmocka_h
-    tests_test_css_length_c -.->|imports| ext_css_length_h
-    tests_test_css_length_c -.->|imports| ext_css_h
-    tests_test_css_mq_c -.->|imports| ext_setjmp_h
-    tests_test_css_mq_c -.->|imports| ext_stdarg_h
-    tests_test_css_mq_c -.->|imports| ext_stddef_h
-    tests_test_css_mq_c -.->|imports| ext_stdint_h
-    tests_test_css_mq_c -.->|imports| ext_string_h
-    tests_test_css_mq_c -.->|imports| ext_cmocka_h
-    tests_test_css_mq_c -.->|imports| ext_css_mq_h
-    tests_test_css_text_c -.->|imports| ext_stdarg_h
-    tests_test_css_text_c -.->|imports| ext_stddef_h
-    tests_test_css_text_c -.->|imports| ext_setjmp_h
-    tests_test_css_text_c -.->|imports| ext_cmocka_h
-    tests_test_css_text_c -.->|imports| ext_css_text_h
-    tests_test_css_text_c -.->|imports| ext_css_decl_h
-    tests_test_css_text_c -.->|imports| ext_css_h
-    tests_test_css_values_c -.->|imports| ext_stdarg_h
-    tests_test_css_values_c -.->|imports| ext_stddef_h
-    tests_test_css_values_c -.->|imports| ext_setjmp_h
-    tests_test_css_values_c -.->|imports| ext_cmocka_h
-    tests_test_css_values_c -.->|imports| ext_css_values_h
-    tests_test_css_values_c -.->|imports| ext_css_h
-    tests_test_css_vars_c -.->|imports| ext_setjmp_h
-    tests_test_css_vars_c -.->|imports| ext_stdarg_h
-    tests_test_css_vars_c -.->|imports| ext_stddef_h
-    tests_test_css_vars_c -.->|imports| ext_stdint_h
-    tests_test_css_vars_c -.->|imports| ext_stdio_h
-    tests_test_css_vars_c -.->|imports| ext_stdlib_h
-    tests_test_css_vars_c -.->|imports| ext_string_h
-    tests_test_css_vars_c -.->|imports| ext_cmocka_h
-    tests_test_css_vars_c -.->|imports| ext_css_vars_h
-    tests_test_data_url_c -.->|imports| ext_setjmp_h
-    tests_test_data_url_c -.->|imports| ext_stdarg_h
-    tests_test_data_url_c -.->|imports| ext_stddef_h
-    tests_test_data_url_c -.->|imports| ext_stdint_h
-    tests_test_data_url_c -.->|imports| ext_stdlib_h
-    tests_test_data_url_c -.->|imports| ext_string_h
-    tests_test_data_url_c -.->|imports| ext_cmocka_h
-    tests_test_data_url_c -.->|imports| ext_data_url_h
-    tests_test_disk_store_c -.->|imports| ext_stdarg_h
-    tests_test_disk_store_c -.->|imports| ext_stddef_h
-    tests_test_disk_store_c -.->|imports| ext_stdint_h
-    tests_test_disk_store_c -.->|imports| ext_stdio_h
-    tests_test_disk_store_c -.->|imports| ext_stdlib_h
-    tests_test_disk_store_c -.->|imports| ext_setjmp_h
-    tests_test_disk_store_c -.->|imports| ext_string_h
-    tests_test_disk_store_c -.->|imports| ext_cmocka_h
-    ext_dirent_h["dirent.h"]
-    class ext_dirent_h ext;
-    tests_test_disk_store_c -.->|imports| ext_dirent_h
-    tests_test_disk_store_c -.->|imports| ext_fcntl_h
-    tests_test_disk_store_c -.->|imports| ext_sys_stat_h
-    tests_test_disk_store_c -.->|imports| ext_unistd_h
-    tests_test_disk_store_c -.->|imports| ext_disk_store_h
-    tests_test_disk_store_c -.->|imports| ext_local_store_h
-    tests_test_dom_c -.->|imports| ext_stdarg_h
-    tests_test_dom_c -.->|imports| ext_stddef_h
-    tests_test_dom_c -.->|imports| ext_stdint_h
-    tests_test_dom_c -.->|imports| ext_stdlib_h
-    tests_test_dom_c -.->|imports| ext_setjmp_h
-    tests_test_dom_c -.->|imports| ext_string_h
-    tests_test_dom_c -.->|imports| ext_cmocka_h
-    tests_test_dom_c -.->|imports| ext_dom_h
-    tests_test_dom_c -.->|imports| ext_html_parse_h
-    tests_test_dom_debug_c -.->|imports| ext_stdarg_h
-    tests_test_dom_debug_c -.->|imports| ext_stddef_h
-    tests_test_dom_debug_c -.->|imports| ext_stdint_h
-    tests_test_dom_debug_c -.->|imports| ext_stdlib_h
-    tests_test_dom_debug_c -.->|imports| ext_setjmp_h
-    tests_test_dom_debug_c -.->|imports| ext_string_h
-    tests_test_dom_debug_c -.->|imports| ext_cmocka_h
-    tests_test_dom_debug_c -.->|imports| ext_box_style_h
-    tests_test_dom_debug_c -.->|imports| ext_flex_layout_h
-    tests_test_dom_debug_c -.->|imports| ext_css_h
-    tests_test_dom_debug_c -.->|imports| ext_dom_debug_h
-    tests_test_dom_debug_c -.->|imports| ext_page_view_h
-    tests_test_dom_debug_c -.->|imports| ext_render_doc_h
-    tests_test_dom_debug_c -.->|imports| ext_render_policy_h
-    tests_test_download_c -.->|imports| ext_setjmp_h
-    tests_test_download_c -.->|imports| ext_stdarg_h
-    tests_test_download_c -.->|imports| ext_stddef_h
-    tests_test_download_c -.->|imports| ext_stdint_h
-    tests_test_download_c -.->|imports| ext_string_h
-    tests_test_download_c -.->|imports| ext_cmocka_h
-    tests_test_download_c -.->|imports| ext_download_h
-    tests_test_flex_layout_c -.->|imports| ext_setjmp_h
-    tests_test_flex_layout_c -.->|imports| ext_stdarg_h
-    tests_test_flex_layout_c -.->|imports| ext_stddef_h
-    tests_test_flex_layout_c -.->|imports| ext_stdint_h
-    tests_test_flex_layout_c -.->|imports| ext_stdio_h
-    tests_test_flex_layout_c -.->|imports| ext_string_h
-    tests_test_flex_layout_c -.->|imports| ext_cmocka_h
-    tests_test_flex_layout_c -.->|imports| ext_flex_layout_h
-    tests_test_form_c -.->|imports| ext_setjmp_h
-    tests_test_form_c -.->|imports| ext_stdarg_h
-    tests_test_form_c -.->|imports| ext_stddef_h
-    tests_test_form_c -.->|imports| ext_stdint_h
-    tests_test_form_c -.->|imports| ext_string_h
-    tests_test_form_c -.->|imports| ext_cmocka_h
-    tests_test_form_c -.->|imports| ext_form_h
-    tests_test_frame_clock_c -.->|imports| ext_stdarg_h
-    tests_test_frame_clock_c -.->|imports| ext_stddef_h
-    tests_test_frame_clock_c -.->|imports| ext_setjmp_h
-    tests_test_frame_clock_c -.->|imports| ext_stdint_h
-    tests_test_frame_clock_c -.->|imports| ext_cmocka_h
-    tests_test_frame_clock_c -.->|imports| ext_frame_clock_h
-    tests_test_freebug_c -.->|imports| ext_setjmp_h
-    tests_test_freebug_c -.->|imports| ext_stdarg_h
-    tests_test_freebug_c -.->|imports| ext_stddef_h
-    tests_test_freebug_c -.->|imports| ext_stdint_h
-    tests_test_freebug_c -.->|imports| ext_string_h
-    tests_test_freebug_c -.->|imports| ext_stdlib_h
-    tests_test_freebug_c -.->|imports| ext_cmocka_h
-    tests_test_freebug_c -.->|imports| ext_freebug_h
-    tests_test_freedom_c -.->|imports| ext_stdarg_h
-    tests_test_freedom_c -.->|imports| ext_stddef_h
-    tests_test_freedom_c -.->|imports| ext_stdint_h
-    tests_test_freedom_c -.->|imports| ext_stdlib_h
-    tests_test_freedom_c -.->|imports| ext_setjmp_h
-    tests_test_freedom_c -.->|imports| ext_string_h
-    tests_test_freedom_c -.->|imports| ext_stdio_h
-    tests_test_freedom_c -.->|imports| ext_sys_wait_h
-    tests_test_freedom_c -.->|imports| ext_unistd_h
-    tests_test_freedom_c -.->|imports| ext_cmocka_h
-    tests_test_freedom_c -.->|imports| ext_image_decode_h
-    tests_test_hls_c -.->|imports| ext_stddef_h
-    tests_test_hls_c -.->|imports| ext_stdlib_h
-    tests_test_hls_c -.->|imports| ext_string_h
-    tests_test_hls_c -.->|imports| ext_setjmp_h
-    tests_test_hls_c -.->|imports| ext_cmocka_h
-    tests_test_hls_c -.->|imports| ext_hls_h
-    tests_test_hostblock_c -.->|imports| ext_setjmp_h
-    tests_test_hostblock_c -.->|imports| ext_stdarg_h
-    tests_test_hostblock_c -.->|imports| ext_stddef_h
-    tests_test_hostblock_c -.->|imports| ext_stdint_h
-    tests_test_hostblock_c -.->|imports| ext_string_h
-    tests_test_hostblock_c -.->|imports| ext_cmocka_h
-    tests_test_hostblock_c -.->|imports| ext_hostblock_h
-    tests_test_hostedit_c -.->|imports| ext_setjmp_h
-    tests_test_hostedit_c -.->|imports| ext_stdarg_h
-    tests_test_hostedit_c -.->|imports| ext_stddef_h
-    tests_test_hostedit_c -.->|imports| ext_stdint_h
-    tests_test_hostedit_c -.->|imports| ext_string_h
-    tests_test_hostedit_c -.->|imports| ext_cmocka_h
-    tests_test_hostedit_c -.->|imports| ext_hostedit_h
-    tests_test_html_parse_c -.->|imports| ext_stdarg_h
-    tests_test_html_parse_c -.->|imports| ext_stddef_h
-    tests_test_html_parse_c -.->|imports| ext_stdint_h
-    tests_test_html_parse_c -.->|imports| ext_stdio_h
-    tests_test_html_parse_c -.->|imports| ext_stdlib_h
-    tests_test_html_parse_c -.->|imports| ext_setjmp_h
-    tests_test_html_parse_c -.->|imports| ext_string_h
-    tests_test_html_parse_c -.->|imports| ext_cmocka_h
-    tests_test_html_parse_c -.->|imports| ext_html_parse_h
-    tests_test_image_decode_c -.->|imports| ext_stdarg_h
-    tests_test_image_decode_c -.->|imports| ext_stddef_h
-    tests_test_image_decode_c -.->|imports| ext_stdint_h
-    tests_test_image_decode_c -.->|imports| ext_setjmp_h
-    tests_test_image_decode_c -.->|imports| ext_string_h
-    tests_test_image_decode_c -.->|imports| ext_cmocka_h
-    tests_test_image_decode_c -.->|imports| ext_image_decode_h
-    tests_test_import_map_c -.->|imports| ext_stdarg_h
-    tests_test_import_map_c -.->|imports| ext_stddef_h
-    tests_test_import_map_c -.->|imports| ext_stdint_h
-    tests_test_import_map_c -.->|imports| ext_setjmp_h
-    tests_test_import_map_c -.->|imports| ext_stdio_h
-    tests_test_import_map_c -.->|imports| ext_string_h
-    tests_test_import_map_c -.->|imports| ext_cmocka_h
-    tests_test_import_map_c -.->|imports| ext_import_map_h
-    tests_test_interp_c -.->|imports| ext_stdarg_h
-    tests_test_interp_c -.->|imports| ext_stddef_h
-    tests_test_interp_c -.->|imports| ext_setjmp_h
-    tests_test_interp_c -.->|imports| ext_stdint_h
-    tests_test_interp_c -.->|imports| ext_cmocka_h
-    tests_test_interp_c -.->|imports| ext_math_h
-    tests_test_interp_c -.->|imports| ext_interp_h
-    tests_test_js_dom_c -.->|imports| ext_stdarg_h
-    tests_test_js_dom_c -.->|imports| ext_stddef_h
-    tests_test_js_dom_c -.->|imports| ext_stdint_h
-    tests_test_js_dom_c -.->|imports| ext_stdio_h
-    tests_test_js_dom_c -.->|imports| ext_stdlib_h
-    tests_test_js_dom_c -.->|imports| ext_setjmp_h
-    tests_test_js_dom_c -.->|imports| ext_string_h
-    tests_test_js_dom_c -.->|imports| ext_cmocka_h
-    tests_test_js_dom_c -.->|imports| ext_dom_h
-    tests_test_js_dom_c -.->|imports| ext_html_parse_h
-    tests_test_js_dom_c -.->|imports| ext_js_dom_h
-    tests_test_js_dom_c -.->|imports| ext_js_trusted_h
-    tests_test_js_dom_c -.->|imports| ext_js_geom_h
-    tests_test_js_dom_c -.->|imports| ext_web_storage_h
-    tests_test_js_dom_c -.->|imports| ext_js_sandbox_h
-    tests_test_js_dom_c -.->|imports| ext_url_h
-    tests_test_js_env_c -.->|imports| ext_stdarg_h
-    tests_test_js_env_c -.->|imports| ext_stddef_h
-    tests_test_js_env_c -.->|imports| ext_stdint_h
-    tests_test_js_env_c -.->|imports| ext_stdio_h
-    tests_test_js_env_c -.->|imports| ext_stdlib_h
-    tests_test_js_env_c -.->|imports| ext_setjmp_h
-    tests_test_js_env_c -.->|imports| ext_string_h
-    tests_test_js_env_c -.->|imports| ext_cmocka_h
-    tests_test_js_env_c -.->|imports| ext_dom_h
-    tests_test_js_env_c -.->|imports| ext_html_parse_h
-    tests_test_js_env_c -.->|imports| ext_js_dom_h
-    tests_test_js_env_c -.->|imports| ext_js_env_h
-    tests_test_js_env_c -.->|imports| ext_js_sandbox_h
-    tests_test_js_geom_c -.->|imports| ext_stdarg_h
-    tests_test_js_geom_c -.->|imports| ext_stddef_h
-    tests_test_js_geom_c -.->|imports| ext_stdint_h
-    tests_test_js_geom_c -.->|imports| ext_setjmp_h
-    tests_test_js_geom_c -.->|imports| ext_math_h
-    tests_test_js_geom_c -.->|imports| ext_stdlib_h
-    tests_test_js_geom_c -.->|imports| ext_string_h
-    tests_test_js_geom_c -.->|imports| ext_cmocka_h
-    tests_test_js_geom_c -.->|imports| ext_js_geom_h
-    tests_test_js_policy_c -.->|imports| ext_setjmp_h
-    tests_test_js_policy_c -.->|imports| ext_stdarg_h
-    tests_test_js_policy_c -.->|imports| ext_stddef_h
-    tests_test_js_policy_c -.->|imports| ext_stdint_h
-    tests_test_js_policy_c -.->|imports| ext_string_h
-    tests_test_js_policy_c -.->|imports| ext_cmocka_h
-    tests_test_js_policy_c -.->|imports| ext_js_policy_h
-    tests_test_js_sandbox_c -.->|imports| ext_stdarg_h
-    tests_test_js_sandbox_c -.->|imports| ext_stddef_h
-    tests_test_js_sandbox_c -.->|imports| ext_stdint_h
-    tests_test_js_sandbox_c -.->|imports| ext_setjmp_h
-    tests_test_js_sandbox_c -.->|imports| ext_string_h
-    tests_test_js_sandbox_c -.->|imports| ext_cmocka_h
-    tests_test_js_sandbox_c -.->|imports| ext_stdio_h
-    tests_test_js_sandbox_c -.->|imports| ext_stdlib_h
-    tests_test_js_sandbox_c -.->|imports| ext_js_sandbox_h
-    tests_test_link_nav_c -.->|imports| ext_setjmp_h
-    tests_test_link_nav_c -.->|imports| ext_stdarg_h
-    tests_test_link_nav_c -.->|imports| ext_stddef_h
-    tests_test_link_nav_c -.->|imports| ext_stdint_h
-    tests_test_link_nav_c -.->|imports| ext_string_h
-    tests_test_link_nav_c -.->|imports| ext_cmocka_h
-    tests_test_link_nav_c -.->|imports| ext_link_nav_h
-    tests_test_local_store_c -.->|imports| ext_stdarg_h
-    tests_test_local_store_c -.->|imports| ext_stddef_h
-    tests_test_local_store_c -.->|imports| ext_stdint_h
-    tests_test_local_store_c -.->|imports| ext_stdlib_h
-    tests_test_local_store_c -.->|imports| ext_setjmp_h
-    tests_test_local_store_c -.->|imports| ext_string_h
-    tests_test_local_store_c -.->|imports| ext_cmocka_h
-    tests_test_local_store_c -.->|imports| ext_local_store_h
-    tests_test_media_decoder_c -.->|imports| ext_stdarg_h
-    tests_test_media_decoder_c -.->|imports| ext_stddef_h
-    tests_test_media_decoder_c -.->|imports| ext_setjmp_h
-    tests_test_media_decoder_c -.->|imports| ext_stdint_h
-    tests_test_media_decoder_c -.->|imports| ext_cmocka_h
-    tests_test_media_decoder_c -.->|imports| ext_media_decoder_h
-    tests_test_net_realm_c -.->|imports| ext_setjmp_h
-    tests_test_net_realm_c -.->|imports| ext_stdarg_h
-    tests_test_net_realm_c -.->|imports| ext_stddef_h
-    tests_test_net_realm_c -.->|imports| ext_stdint_h
-    tests_test_net_realm_c -.->|imports| ext_string_h
-    tests_test_net_realm_c -.->|imports| ext_cmocka_h
-    tests_test_net_realm_c -.->|imports| ext_net_realm_h
-    tests_test_os_sandbox_c -.->|imports| ext_stdarg_h
-    tests_test_os_sandbox_c -.->|imports| ext_stddef_h
-    tests_test_os_sandbox_c -.->|imports| ext_stdint_h
-    tests_test_os_sandbox_c -.->|imports| ext_setjmp_h
-    tests_test_os_sandbox_c -.->|imports| ext_string_h
-    tests_test_os_sandbox_c -.->|imports| ext_cmocka_h
-    tests_test_os_sandbox_c -.->|imports| ext_errno_h
-    tests_test_os_sandbox_c -.->|imports| ext_fcntl_h
-    tests_test_os_sandbox_c -.->|imports| ext_sched_h
-    tests_test_os_sandbox_c -.->|imports| ext_signal_h
-    tests_test_os_sandbox_c -.->|imports| ext_stdio_h
-    tests_test_os_sandbox_c -.->|imports| ext_stdlib_h
-    tests_test_os_sandbox_c -.->|imports| ext_linux_audit_h
-    tests_test_os_sandbox_c -.->|imports| ext_sys_mman_h
-    tests_test_os_sandbox_c -.->|imports| ext_sys_prctl_h
-    tests_test_os_sandbox_c -.->|imports| ext_sys_resource_h
-    tests_test_os_sandbox_c -.->|imports| ext_sys_socket_h
-    tests_test_os_sandbox_c -.->|imports| ext_sys_stat_h
-    tests_test_os_sandbox_c -.->|imports| ext_sys_syscall_h
-    tests_test_os_sandbox_c -.->|imports| ext_sys_wait_h
-    tests_test_os_sandbox_c -.->|imports| ext_unistd_h
-    tests_test_os_sandbox_c -.->|imports| ext_os_sandbox_h
-    tests_test_page_view_c -.->|imports| ext_stdarg_h
-    tests_test_page_view_c -.->|imports| ext_stddef_h
-    tests_test_page_view_c -.->|imports| ext_stdint_h
-    tests_test_page_view_c -.->|imports| ext_stdlib_h
-    tests_test_page_view_c -.->|imports| ext_setjmp_h
-    tests_test_page_view_c -.->|imports| ext_string_h
-    tests_test_page_view_c -.->|imports| ext_cmocka_h
-    tests_test_page_view_c -.->|imports| ext_box_style_h
-    tests_test_page_view_c -.->|imports| ext_css_h
-    tests_test_page_view_c -.->|imports| ext_dom_h
-    tests_test_page_view_c -.->|imports| ext_flex_layout_h
-    tests_test_page_view_c -.->|imports| ext_html_parse_h
-    tests_test_page_view_c -.->|imports| ext_page_view_h
-    tests_test_page_view_c -.->|imports| ext_webfont_h
-    tests_test_pdf_export_c -.->|imports| ext_setjmp_h
-    tests_test_pdf_export_c -.->|imports| ext_stdarg_h
-    tests_test_pdf_export_c -.->|imports| ext_stddef_h
-    tests_test_pdf_export_c -.->|imports| ext_stdint_h
-    tests_test_pdf_export_c -.->|imports| ext_string_h
-    tests_test_pdf_export_c -.->|imports| ext_cmocka_h
-    tests_test_pdf_export_c -.->|imports| ext_pdf_export_h
-    tests_test_perf_trace_c -.->|imports| ext_stdarg_h
-    tests_test_perf_trace_c -.->|imports| ext_stddef_h
-    tests_test_perf_trace_c -.->|imports| ext_setjmp_h
-    tests_test_perf_trace_c -.->|imports| ext_stdint_h
-    tests_test_perf_trace_c -.->|imports| ext_string_h
-    tests_test_perf_trace_c -.->|imports| ext_cmocka_h
-    tests_test_perf_trace_c -.->|imports| ext_perf_trace_h
-    tests_test_prefetch_c -.->|imports| ext_stdarg_h
-    tests_test_prefetch_c -.->|imports| ext_stddef_h
-    tests_test_prefetch_c -.->|imports| ext_setjmp_h
-    tests_test_prefetch_c -.->|imports| ext_stdint_h
-    tests_test_prefetch_c -.->|imports| ext_cmocka_h
-    tests_test_prefetch_c -.->|imports| ext_pthread_h
-    tests_test_prefetch_c -.->|imports| ext_stdlib_h
-    tests_test_prefetch_c -.->|imports| ext_string_h
-    tests_test_prefetch_c -.->|imports| ext_stdio_h
-    tests_test_prefetch_c -.->|imports| ext_prefetch_h
-    tests_test_prefs_c -.->|imports| ext_stdarg_h
-    tests_test_prefs_c -.->|imports| ext_stddef_h
-    tests_test_prefs_c -.->|imports| ext_stdint_h
-    tests_test_prefs_c -.->|imports| ext_stdio_h
-    tests_test_prefs_c -.->|imports| ext_stdlib_h
-    tests_test_prefs_c -.->|imports| ext_setjmp_h
-    tests_test_prefs_c -.->|imports| ext_string_h
-    tests_test_prefs_c -.->|imports| ext_cmocka_h
-    tests_test_prefs_c -.->|imports| ext_prefs_h
-    tests_test_prefs_c -.->|imports| ext_zoom_h
-    tests_test_profile_c -.->|imports| ext_stdarg_h
-    tests_test_profile_c -.->|imports| ext_stddef_h
-    tests_test_profile_c -.->|imports| ext_stdint_h
-    tests_test_profile_c -.->|imports| ext_stdio_h
-    tests_test_profile_c -.->|imports| ext_stdlib_h
-    tests_test_profile_c -.->|imports| ext_setjmp_h
-    tests_test_profile_c -.->|imports| ext_string_h
-    tests_test_profile_c -.->|imports| ext_cmocka_h
-    tests_test_profile_c -.->|imports| ext_dirent_h
-    tests_test_profile_c -.->|imports| ext_fcntl_h
-    tests_test_profile_c -.->|imports| ext_sys_stat_h
-    tests_test_profile_c -.->|imports| ext_unistd_h
-    tests_test_profile_c -.->|imports| ext_prefs_h
-    tests_test_profile_c -.->|imports| ext_profile_h
-    tests_test_render_doc_c -.->|imports| ext_stdarg_h
-    tests_test_render_doc_c -.->|imports| ext_stddef_h
-    tests_test_render_doc_c -.->|imports| ext_stdint_h
-    tests_test_render_doc_c -.->|imports| ext_stdlib_h
-    tests_test_render_doc_c -.->|imports| ext_setjmp_h
-    tests_test_render_doc_c -.->|imports| ext_string_h
-    tests_test_render_doc_c -.->|imports| ext_cmocka_h
-    tests_test_render_doc_c -.->|imports| ext_box_style_h
-    tests_test_render_doc_c -.->|imports| ext_css_h
-    tests_test_render_doc_c -.->|imports| ext_flex_layout_h
-    tests_test_render_doc_c -.->|imports| ext_page_view_h
-    tests_test_render_doc_c -.->|imports| ext_render_doc_h
-    tests_test_render_doc_c -.->|imports| ext_render_policy_h
-    tests_test_render_policy_c -.->|imports| ext_stdarg_h
-    tests_test_render_policy_c -.->|imports| ext_stddef_h
-    tests_test_render_policy_c -.->|imports| ext_stdint_h
-    tests_test_render_policy_c -.->|imports| ext_setjmp_h
-    tests_test_render_policy_c -.->|imports| ext_string_h
-    tests_test_render_policy_c -.->|imports| ext_cmocka_h
-    tests_test_render_policy_c -.->|imports| ext_render_policy_h
-    tests_test_renderer_c -.->|imports| ext_stdarg_h
-    tests_test_renderer_c -.->|imports| ext_stddef_h
-    tests_test_renderer_c -.->|imports| ext_stdint_h
-    tests_test_renderer_c -.->|imports| ext_stdlib_h
-    tests_test_renderer_c -.->|imports| ext_setjmp_h
-    tests_test_renderer_c -.->|imports| ext_string_h
-    tests_test_renderer_c -.->|imports| ext_cmocka_h
-    tests_test_renderer_c -.->|imports| ext_renderer_h
-    tests_test_request_policy_c -.->|imports| ext_stdarg_h
-    tests_test_request_policy_c -.->|imports| ext_stddef_h
-    tests_test_request_policy_c -.->|imports| ext_stdint_h
-    tests_test_request_policy_c -.->|imports| ext_setjmp_h
-    tests_test_request_policy_c -.->|imports| ext_string_h
-    tests_test_request_policy_c -.->|imports| ext_cmocka_h
-    tests_test_request_policy_c -.->|imports| ext_request_policy_h
-    tests_test_secure_fetch_c -.->|imports| ext_stdarg_h
-    tests_test_secure_fetch_c -.->|imports| ext_stddef_h
-    tests_test_secure_fetch_c -.->|imports| ext_stdint_h
-    tests_test_secure_fetch_c -.->|imports| ext_setjmp_h
-    tests_test_secure_fetch_c -.->|imports| ext_stdlib_h
-    tests_test_secure_fetch_c -.->|imports| ext_string_h
-    tests_test_secure_fetch_c -.->|imports| ext_cmocka_h
-    tests_test_secure_fetch_c -.->|imports| ext_secure_fetch_h
-    tests_test_svg_render_c -.->|imports| ext_setjmp_h
-    tests_test_svg_render_c -.->|imports| ext_stdarg_h
-    tests_test_svg_render_c -.->|imports| ext_stddef_h
-    tests_test_svg_render_c -.->|imports| ext_stdint_h
-    tests_test_svg_render_c -.->|imports| ext_stdio_h
-    tests_test_svg_render_c -.->|imports| ext_stdlib_h
-    tests_test_svg_render_c -.->|imports| ext_string_h
-    tests_test_svg_render_c -.->|imports| ext_math_h
-    tests_test_svg_render_c -.->|imports| ext_cmocka_h
-    tests_test_svg_render_c -.->|imports| ext_svg_render_h
-    tests_test_tab_c -.->|imports| ext_stdarg_h
-    tests_test_tab_c -.->|imports| ext_stddef_h
-    tests_test_tab_c -.->|imports| ext_stdint_h
-    tests_test_tab_c -.->|imports| ext_stdio_h
-    tests_test_tab_c -.->|imports| ext_stdlib_h
-    tests_test_tab_c -.->|imports| ext_setjmp_h
-    tests_test_tab_c -.->|imports| ext_signal_h
-    tests_test_tab_c -.->|imports| ext_string_h
-    tests_test_tab_c -.->|imports| ext_time_h
-    tests_test_tab_c -.->|imports| ext_unistd_h
-    tests_test_tab_c -.->|imports| ext_sys_types_h
-    tests_test_tab_c -.->|imports| ext_cmocka_h
-    tests_test_tab_c -.->|imports| ext_css_h
-    tests_test_tab_c -.->|imports| ext_tab_h
-    tests_test_tab_c -.->|imports| ext_url_h
-    tests_test_tab_c -.->|imports| ext_js_geom_h
-    tests_test_tab_c -.->|imports| ext_web_storage_h
-    tests_test_text_shape_c -.->|imports| ext_setjmp_h
-    tests_test_text_shape_c -.->|imports| ext_stdarg_h
-    tests_test_text_shape_c -.->|imports| ext_stddef_h
-    tests_test_text_shape_c -.->|imports| ext_stdint_h
-    tests_test_text_shape_c -.->|imports| ext_stdio_h
-    tests_test_text_shape_c -.->|imports| ext_stdlib_h
-    tests_test_text_shape_c -.->|imports| ext_math_h
-    tests_test_text_shape_c -.->|imports| ext_string_h
-    tests_test_text_shape_c -.->|imports| ext_cmocka_h
-    tests_test_text_shape_c -.->|imports| ext_text_shape_h
-    tests_test_text_shape_c -.->|imports| ext_css_h
-    tests_test_text_shape_c -.->|imports| ext_webfont_h
-    tests_test_textfield_c -.->|imports| ext_setjmp_h
-    tests_test_textfield_c -.->|imports| ext_stdarg_h
-    tests_test_textfield_c -.->|imports| ext_stddef_h
-    tests_test_textfield_c -.->|imports| ext_stdint_h
-    tests_test_textfield_c -.->|imports| ext_string_h
-    tests_test_textfield_c -.->|imports| ext_cmocka_h
-    tests_test_textfield_c -.->|imports| ext_textfield_h
-    tests_test_tls_impersonate_c -.->|imports| ext_setjmp_h
-    tests_test_tls_impersonate_c -.->|imports| ext_stdarg_h
-    tests_test_tls_impersonate_c -.->|imports| ext_stddef_h
-    tests_test_tls_impersonate_c -.->|imports| ext_stdint_h
-    tests_test_tls_impersonate_c -.->|imports| ext_string_h
-    tests_test_tls_impersonate_c -.->|imports| ext_stdlib_h
-    tests_test_tls_impersonate_c -.->|imports| ext_cmocka_h
-    tests_test_tls_impersonate_c -.->|imports| ext_tls_impersonate_h
-    tests_test_ui_c -.->|imports| ext_stdarg_h
-    tests_test_ui_c -.->|imports| ext_stddef_h
-    tests_test_ui_c -.->|imports| ext_stdint_h
-    tests_test_ui_c -.->|imports| ext_setjmp_h
-    tests_test_ui_c -.->|imports| ext_string_h
-    tests_test_ui_c -.->|imports| ext_cmocka_h
-    tests_test_ui_c -.->|imports| ext_ui_h
-    tests_test_url_c -.->|imports| ext_setjmp_h
-    tests_test_url_c -.->|imports| ext_stdarg_h
-    tests_test_url_c -.->|imports| ext_stddef_h
-    tests_test_url_c -.->|imports| ext_stdint_h
-    tests_test_url_c -.->|imports| ext_stdlib_h
-    tests_test_url_c -.->|imports| ext_string_h
-    tests_test_url_c -.->|imports| ext_cmocka_h
-    tests_test_url_c -.->|imports| ext_url_h
-    tests_test_web_storage_c -.->|imports| ext_stdarg_h
-    tests_test_web_storage_c -.->|imports| ext_stddef_h
-    tests_test_web_storage_c -.->|imports| ext_stdint_h
-    tests_test_web_storage_c -.->|imports| ext_setjmp_h
-    tests_test_web_storage_c -.->|imports| ext_stdio_h
-    tests_test_web_storage_c -.->|imports| ext_stdlib_h
-    tests_test_web_storage_c -.->|imports| ext_string_h
-    tests_test_web_storage_c -.->|imports| ext_cmocka_h
-    tests_test_web_storage_c -.->|imports| ext_web_storage_h
-    tests_test_webcaps_c -.->|imports| ext_setjmp_h
-    tests_test_webcaps_c -.->|imports| ext_stdarg_h
-    tests_test_webcaps_c -.->|imports| ext_stddef_h
-    tests_test_webcaps_c -.->|imports| ext_stdint_h
-    tests_test_webcaps_c -.->|imports| ext_string_h
-    tests_test_webcaps_c -.->|imports| ext_cmocka_h
-    tests_test_webcaps_c -.->|imports| ext_webcaps_h
-    tests_test_webfont_c -.->|imports| ext_stdarg_h
-    tests_test_webfont_c -.->|imports| ext_stddef_h
-    tests_test_webfont_c -.->|imports| ext_setjmp_h
-    tests_test_webfont_c -.->|imports| ext_stdint_h
-    tests_test_webfont_c -.->|imports| ext_stdlib_h
-    tests_test_webfont_c -.->|imports| ext_string_h
-    tests_test_webfont_c -.->|imports| ext_cmocka_h
-    tests_test_webfont_c -.->|imports| ext_stdio_h
-    tests_test_webfont_c -.->|imports| ext_webfont_h
-    tests_test_webfont_load_c -.->|imports| ext_setjmp_h
-    tests_test_webfont_load_c -.->|imports| ext_stdarg_h
-    tests_test_webfont_load_c -.->|imports| ext_stddef_h
-    tests_test_webfont_load_c -.->|imports| ext_stdint_h
-    tests_test_webfont_load_c -.->|imports| ext_stdio_h
-    tests_test_webfont_load_c -.->|imports| ext_stdlib_h
-    tests_test_webfont_load_c -.->|imports| ext_string_h
-    tests_test_webfont_load_c -.->|imports| ext_cmocka_h
-    tests_test_webfont_load_c -.->|imports| ext_webfont_load_h
-    tests_test_webfont_load_c -.->|imports| ext_webfont_h
-    tests_test_webfont_load_c -.->|imports| ext_text_shape_h
-    tests_test_webfont_load_c -.->|imports| ext_css_h
-    tests_test_ws_hub_c -.->|imports| ext_stdarg_h
-    tests_test_ws_hub_c -.->|imports| ext_stddef_h
-    tests_test_ws_hub_c -.->|imports| ext_stdint_h
-    tests_test_ws_hub_c -.->|imports| ext_setjmp_h
-    tests_test_ws_hub_c -.->|imports| ext_poll_h
-    tests_test_ws_hub_c -.->|imports| ext_time_h
-    tests_test_ws_hub_c -.->|imports| ext_string_h
-    tests_test_ws_hub_c -.->|imports| ext_cmocka_h
-    tests_test_ws_hub_c -.->|imports| ext_ws_hub_h
-    tests_test_zoom_c -.->|imports| ext_setjmp_h
-    tests_test_zoom_c -.->|imports| ext_stdarg_h
-    tests_test_zoom_c -.->|imports| ext_stddef_h
-    tests_test_zoom_c -.->|imports| ext_stdint_h
-    tests_test_zoom_c -.->|imports| ext_cmocka_h
-    tests_test_zoom_c -.->|imports| ext_zoom_h
-    tools_ffgeom_py -.->|imports| ext_subprocess
-    tools_ffgeom_py -.->|imports| ext_sys
-    ext_struct["struct"]
-    class ext_struct ext;
-    tools_ffgeom_py -.->|imports| ext_struct
-    ext_zlib["zlib"]
-    class ext_zlib ext;
-    tools_ffgeom_py -.->|imports| ext_zlib
-    ext_re["re"]
-    class ext_re ext;
-    tools_ffgeom_py -.->|imports| ext_re
-    tools_ffgeom_py -.->|imports| ext_re
-    tools_gen_psl_c -.->|imports| ext_stdio_h
-    tools_gen_psl_c -.->|imports| ext_stdlib_h
-    tools_gen_psl_c -.->|imports| ext_string_h
-    tools_mutate_py -.->|imports| ext_os
-    tools_mutate_py -.->|imports| ext_re
-    ext_shutil["shutil"]
-    class ext_shutil ext;
-    tools_mutate_py -.->|imports| ext_shutil
-    tools_mutate_py -.->|imports| ext_subprocess
-    tools_mutate_py -.->|imports| ext_sys
-    tools_pngdiff_c -.->|imports| ext_math_h
-    tools_pngdiff_c -.->|imports| ext_stdint_h
-    tools_pngdiff_c -.->|imports| ext_stdio_h
-    tools_pngdiff_c -.->|imports| ext_stdlib_h
-    tools_pngdiff_c -.->|imports| ext_string_h
-    tools_pngdiff_c -.->|imports| ext_png_h
-    tools_pngprof_py -.->|imports| ext_sys
-    tools_pngprof_py -.->|imports| ext_zlib
-    tools_pngprof_py -.->|imports| ext_struct
-    tools_snapshot_py -.->|imports| ext_re
-    tools_snapshot_py -.->|imports| ext_sys
-    ext_urllib_parse["urllib.parse"]
-    class ext_urllib_parse ext;
-    tools_snapshot_py -.->|imports| ext_urllib_parse
-    ext_urllib_request["urllib.request"]
-    class ext_urllib_request ext;
-    tools_snapshot_py -.->|imports| ext_urllib_request
 ```
 
 ---
 
 ## UML Class Diagram
 
-Auto-generated Mermaid class diagram from parsed class-level symbols. Shows classes, structs, interfaces, traits, and their methods with inheritance and dependency relationships.
+Auto-generated Mermaid class diagrams from parsed class-level symbols, split into groups of at most 6 classes so each diagram stays readable. Per-module class diagrams with exact members live in `readmenator-apidocs/modules/`.
+
+#### [`fuzz/fuzz_js_geom.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz/fuzz_js_geom.c), [`fuzz/fuzz_js_sandbox.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz/fuzz_js_sandbox.c)
 
 ```mermaid
 classDiagram
+  direction LR
   class fuzz_js_geom_c_fz_parent {
     <<struct>>
     +fz_parent_of(void *ctx, dom_node_id n)
@@ -3312,6 +2206,13 @@ classDiagram
     +LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)
     +js_sandbox(Hito 3). * * Goal: arbitrary bytes treated as untrusted script through the full * eval + result + free pipeline must never crash, leak, or trigger UB on the * host.
   }
+```
+
+#### [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/gui/browser_ui.c)
+
+```mermaid
+classDiagram
+  direction LR
   class browser_ui_c_ui_menu_item {
     <<struct>>
     +now_ms(void)
@@ -3648,6 +2549,13 @@ classDiagram
     +load_host_file(hb_set *s, const char *dir, const char *name, hb_list list)
     +build_host_filter(void)
   }
+```
+
+#### [`gui/browser_ui_internal.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/gui/browser_ui_internal.h), [`gui/ui_render.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/gui/ui_render.c)
+
+```mermaid
+classDiagram
+  direction LR
   class browser_ui_internal_h_ui_rgb {
     <<struct>>
     +set_rgb(cairo_t *cr, ui_rgb c);
@@ -3674,6 +2582,13 @@ classDiagram
     +toplevel_configure(void *data, struct xdg_toplevel *t,
                               ...
   }
+```
+
+#### [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/box_style.h)
+
+```mermaid
+classDiagram
+  direction LR
   class box_style_h_bx_edges {
     <<struct>>
     +box(zero margin), keeping items tight. A heading * escapes this, per 4d. * ua identity of the nearest BLOCK-LEVEL an
@@ -3778,6 +2693,13 @@ classDiagram
     +bx_lp_px(int px_val, int pct_pm, double basis);
     +bx_content_cap(double width_cap, int border_box, double pad_l, double pad_r, double bord_l, double bord_r);
   }
+```
+
+#### [`include/box_tree.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/box_tree.h), [`include/browser.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/browser.h)
+
+```mermaid
+classDiagram
+  direction LR
   class box_tree_h_bt_node {
     <<struct>>
     +closed(BT_ERR_RANGE) instead of overflowing the stack. */ #define BT_MAX_DEPTH 64u #define BT_MAX_CHILDREN 128u /* Stage 2: the out-of-flow solver's arrays are indexed BY BOX ID, so this boun
@@ -3843,6 +2765,13 @@ classDiagram
     +browser_is_exception(const browser_state *bs, const char *host);
     +browser_url_bar_selection(const browser_state *bs, size_t *start, size_t *len);
   }
+```
+
+#### [`include/compositor.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/compositor.h)
+
+```mermaid
+classDiagram
+  direction LR
   class compositor_h_cx_style {
     <<struct>>
     +cx_forms_stacking_context(const cx_style *s);
@@ -3861,6 +2790,13 @@ classDiagram
     +cx_item_compare(const cx_item *a, const cx_item *b);
     +cx_sort(cx_item *items, size_t n);
   }
+```
+
+#### [`include/css.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/css.h)
+
+```mermaid
+classDiagram
+  direction LR
   class css_h_css_style {
     <<struct>>
     +verbatim(flex_layout parses them);
@@ -3913,6 +2849,604 @@ classDiagram
     +css_free(css_sheet *s);
     +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
   }
+  class css_h_css_drop_log {
+    <<struct>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_attr {
+    <<struct>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_element {
+    <<struct>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_cvr_table {
+    <<struct>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_status {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_align {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_display {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_justify {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_font_family {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_text_transform {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_valign {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_white_space {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_list_style {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_position {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_box_sizing {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_border_style {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_flex_direction {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_flex_wrap {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_align_kw {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_grid_flow {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_float {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_clear {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_visibility {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_overflow {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_cursor {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_text_overflow {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_word_break {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_text_decoration_style {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_direction {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_border_collapse {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_empty_cells {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_caption_side {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_table_layout {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_font_variant {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_hyphens {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_user_select {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_appearance {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_pointer_events {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_bg_repeat {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_bg_size {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_bg_clip {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_bg_origin {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_bg_attachment {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_isolation {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_content_visibility {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
+  class css_h_css_image_rendering {
+    <<enum>>
+    +verbatim(flex_layout parses them);
+    +POINTER(shows the hand cursor already used for links) from every other value * (shows the default arrow);
+    +translate()/translateX()/translateY();
+    +scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);
+    +declared(identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not supported (the whole declaration * fails closed to unset -- see expand_transform in css.c
+    +element(e.g. one setting * translate, a more specific one setting rotate) can still combine -- see * expand_transform's comment. A box with any field set (e
+    +slots(singular matrices fail closed);
+    +palette(a dark palette in a light render) can never clobber the active one. * css_parse/css_parse_media delegate here with root_scope == NULL. */ css_status css_parse_scoped(
+    +css_free(css_sheet *s);
+    +order(specificity, then document order), then the element's own * inline_style (which wins). sheet/tag/classes/inline_style may be NULL. Pure, * allocates nothing, reentrant. Inheritance is
+  }
 ```
 
 ---
@@ -3932,28 +3466,28 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 ### C (173 files)
 
 #### `fuzz_css.c`
-**Path:** [`fuzz/fuzz_css.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz/fuzz_css.c)
+**Path:** [`fuzz/fuzz_css.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz/fuzz_css.c)
 
 **Functions:**
 - `fuzz_root_match` (line 66) `static int fuzz_root_match(void *ctx, const css_sel *sel)` - *Root matcher for the attribute-scoped custom-property path: a fixed <html class="theme-dark" data-color-mode="dark"> answered by the real * selector engine, so hostile selectors reach csel_parse/csel_matches here.*
 - `LLVMFuzzerTestOneInput` (line 80) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
 
 #### `fuzz_data_url.c`
-**Path:** [`fuzz/fuzz_data_url.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz/fuzz_data_url.c)
+**Path:** [`fuzz/fuzz_data_url.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz/fuzz_data_url.c)
 
 **Functions:**
 - `worker` (line 6) `* confined tab worker (OP_DECODE_IMAGE_B64) on bytes the parent only sliced, never
  * interpreted...`
 
 #### `fuzz_dom.c`
-**Path:** [`fuzz/fuzz_dom.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz/fuzz_dom.c)
+**Path:** [`fuzz/fuzz_dom.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz/fuzz_dom.c)
 
 **Functions:**
 - `ensure_built` (line 41) `static void ensure_built(void)`
 - `LLVMFuzzerTestOneInput` (line 48) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
 
 #### `fuzz_dom_debug.c`
-**Path:** [`fuzz/fuzz_dom_debug.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz/fuzz_dom_debug.c)
+**Path:** [`fuzz/fuzz_dom_debug.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz/fuzz_dom_debug.c)
 
 **Functions:**
 - `pass` (line 8) `* the measure pass (cap 0) must agree with the would-write return value.
@@ -3961,38 +3495,38 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
  * Build & run: make ...`
 
 #### `fuzz_download.c`
-**Path:** [`fuzz/fuzz_download.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz/fuzz_download.c)
+**Path:** [`fuzz/fuzz_download.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz/fuzz_download.c)
 
 **Functions:**
 - `LLVMFuzzerTestOneInput` (line 31) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
 
 #### `fuzz_freebug.c`
-**Path:** [`fuzz/fuzz_freebug.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz/fuzz_freebug.c)
+**Path:** [`fuzz/fuzz_freebug.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz/fuzz_freebug.c)
 
 **Functions:**
 - `LLVMFuzzerTestOneInput` (line 37) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
 
 #### `fuzz_html_parse.c`
-**Path:** [`fuzz/fuzz_html_parse.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz/fuzz_html_parse.c)
+**Path:** [`fuzz/fuzz_html_parse.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz/fuzz_html_parse.c)
 
 *No symbols extracted*
 
 #### `fuzz_image_decode.c`
-**Path:** [`fuzz/fuzz_image_decode.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz/fuzz_image_decode.c)
+**Path:** [`fuzz/fuzz_image_decode.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz/fuzz_image_decode.c)
 
 **Functions:**
 - `poke_and_free` (line 21) `static void poke_and_free(img_pixels *px)` - *Touch every claimed pixel corner so the sanitizer flags an out-of-bounds extent, * then release. Safe on a zeroed (failed-decode) struct.*
 - `LLVMFuzzerTestOneInput` (line 32) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
 
 #### `fuzz_import_map.c`
-**Path:** [`fuzz/fuzz_import_map.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz/fuzz_import_map.c)
+**Path:** [`fuzz/fuzz_import_map.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz/fuzz_import_map.c)
 
 **Functions:**
 - `fres` (line 17) `static int fres(void *ctx, const char *base, const char *ref, char *out, size_t outsz)`
 - `LLVMFuzzerTestOneInput` (line 24) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
 
 #### `fuzz_js_dom.c`
-**Path:** [`fuzz/fuzz_js_dom.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz/fuzz_js_dom.c)
+**Path:** [`fuzz/fuzz_js_dom.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz/fuzz_js_dom.c)
 
 **Functions:**
 - `fz_dom_parent` (line 33) `static dom_node_id fz_dom_parent(void *ctx, dom_node_id n)`
@@ -4002,7 +3536,7 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 - `FUZZ_JSDOM_MAX_NODES` (line 38) `#define FUZZ_JSDOM_MAX_NODES`
 
 #### `fuzz_js_geom.c`
-**Path:** [`fuzz/fuzz_js_geom.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz/fuzz_js_geom.c)
+**Path:** [`fuzz/fuzz_js_geom.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz/fuzz_js_geom.c)
 
 **Functions:**
 - `fz_parent_of` (line 20) `static dom_node_id fz_parent_of(void *ctx, dom_node_id n)` - *trigger UB, and a decoded table must re-encode to a table that decodes again.  Build & run: make fuzz-geom   (clang + -fsanitize=fuzzer,address,undefined)  #include "js_geom.h" #include <stdint.h> #include <stdlib.h> #include <string.h> typedef struct fz_parent { const uint8_t *data; size_t size; } fz_parent; /* Parent from the fuzz bytes: may point anywhere, including cycles.*
@@ -4012,7 +3546,7 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 - `fz_parent` (line 17)
 
 #### `fuzz_js_sandbox.c`
-**Path:** [`fuzz/fuzz_js_sandbox.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz/fuzz_js_sandbox.c)
+**Path:** [`fuzz/fuzz_js_sandbox.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz/fuzz_js_sandbox.c)
 
 **Functions:**
 - `fz_resolve` (line 23) `static int fz_resolve(void *host, const char *base, const char *spec, char *out, size_t outsz)`
@@ -4024,37 +3558,37 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 - `fz_mod` (line 21) - *Module host for the fuzzer: every "./" specifier resolves, and "./self.js" loads the input itself (so hostile code imports hostile code, cycles included); anything * else loads a small fixed module or fails.*
 
 #### `fuzz_page_view.c`
-**Path:** [`fuzz/fuzz_page_view.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz/fuzz_page_view.c)
+**Path:** [`fuzz/fuzz_page_view.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz/fuzz_page_view.c)
 
 *No symbols extracted*
 
 #### `fuzz_pdf_export.c`
-**Path:** [`fuzz/fuzz_pdf_export.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz/fuzz_pdf_export.c)
+**Path:** [`fuzz/fuzz_pdf_export.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz/fuzz_pdf_export.c)
 
 **Functions:**
 - `LLVMFuzzerTestOneInput` (line 30) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
 
 #### `fuzz_prefetch.c`
-**Path:** [`fuzz/fuzz_prefetch.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz/fuzz_prefetch.c)
+**Path:** [`fuzz/fuzz_prefetch.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz/fuzz_prefetch.c)
 **File Doc:** *libFuzzer harness for the prefetch lookahead scanner (Hito 29). The scanned*
 
 **Functions:**
 - `LLVMFuzzerTestOneInput` (line 10) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
 
 #### `fuzz_prefs.c`
-**Path:** [`fuzz/fuzz_prefs.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz/fuzz_prefs.c)
+**Path:** [`fuzz/fuzz_prefs.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz/fuzz_prefs.c)
 
 **Functions:**
 - `LLVMFuzzerTestOneInput` (line 21) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
 
 #### `fuzz_svg_render.c`
-**Path:** [`fuzz/fuzz_svg_render.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz/fuzz_svg_render.c)
+**Path:** [`fuzz/fuzz_svg_render.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz/fuzz_svg_render.c)
 
 **Functions:**
 - `LLVMFuzzerTestOneInput` (line 24) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
 
 #### `fuzz_text_shape.c`
-**Path:** [`fuzz/fuzz_text_shape.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz/fuzz_text_shape.c)
+**Path:** [`fuzz/fuzz_text_shape.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz/fuzz_text_shape.c)
 
 **Functions:**
 - `LLVMFuzzerTestOneInput` (line 25) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
@@ -4063,31 +3597,31 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 - `FZ_CAP` (line 23) `#define FZ_CAP`
 
 #### `fuzz_tls_impersonate.c`
-**Path:** [`fuzz/fuzz_tls_impersonate.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz/fuzz_tls_impersonate.c)
+**Path:** [`fuzz/fuzz_tls_impersonate.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz/fuzz_tls_impersonate.c)
 
 *No symbols extracted*
 
 #### `fuzz_url.c`
-**Path:** [`fuzz/fuzz_url.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz/fuzz_url.c)
+**Path:** [`fuzz/fuzz_url.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz/fuzz_url.c)
 
 **Functions:**
 - `check_split` (line 31) `static void check_split(const char *url)`
 - `LLVMFuzzerTestOneInput` (line 59) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
 
 #### `fuzz_web_storage.c`
-**Path:** [`fuzz/fuzz_web_storage.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz/fuzz_web_storage.c)
+**Path:** [`fuzz/fuzz_web_storage.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz/fuzz_web_storage.c)
 
 *No symbols extracted*
 
 #### `fuzz_webfont.c`
-**Path:** [`fuzz/fuzz_webfont.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz/fuzz_webfont.c)
+**Path:** [`fuzz/fuzz_webfont.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz/fuzz_webfont.c)
 **File Doc:** *libFuzzer harness for the webfont lookahead scanner (spec/webfont.md). The*
 
 **Functions:**
 - `LLVMFuzzerTestOneInput` (line 11) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
 
 #### `browser_ui.c`
-**Path:** [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/gui/browser_ui.c)
+**Path:** [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/gui/browser_ui.c)
 
 **Enums:**
 - `ui_menu_action` (line 162) - *The options-menu items. A capability item toggles a bool in rdp_caps by field offset (labels and the flag live in one place, no magic indices); a theme item * selects a palette; the force item ignores author colours.*
@@ -4754,7 +4288,7 @@ static void do_submit_post(browser_w...`
 - `col` (line 6833) `typedef struct rc_defer { rc_defer_col col[RC_DEFER_COLS];`
 
 #### `bui_theme.c`
-**Path:** [`gui/bui_theme.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/gui/bui_theme.c)
+**Path:** [`gui/bui_theme.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/gui/bui_theme.c)
 
 **Functions:**
 - `ui_theme_default` (line 14) `ui_theme ui_theme_default(void)` - *bui_theme — presentation palettes for the Wayland/Cairo GUI.  Carved out of browser_ui.c: the light/dark/sepia themes and the small colour helpers, none of which touch window state. The theme is the single source of truth for every font size, spacing and colour the renderer and chrome use.  #include "browser_ui_internal.h" #include "css_color.h" /* The single source of truth for the look of the browser.*
@@ -4765,7 +4299,7 @@ static void do_submit_post(browser_w...`
 - `set_rgb` (line 185) `void set_rgb(cairo_t *cr, ui_rgb c)`
 
 #### `freedom_view.c`
-**Path:** [`gui/freedom_view.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/gui/freedom_view.c)
+**Path:** [`gui/freedom_view.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/gui/freedom_view.c)
 
 **Functions:**
 - `main` (line 37) `int main(int argc, char **argv)`
@@ -4774,7 +4308,7 @@ static void do_submit_post(browser_w...`
 - `_POSIX_C_SOURCE` (line 10) `#define _POSIX_C_SOURCE`
 
 #### `svg_paint.c`
-**Path:** [`gui/svg_paint.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/gui/svg_paint.c)
+**Path:** [`gui/svg_paint.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/gui/svg_paint.c)
 **File Doc:** *svg_paint — Cairo back end for the shapes svg_render extracted.*
 
 **Functions:**
@@ -4786,7 +4320,7 @@ static void do_submit_post(browser_w...`
               double x, double y, double w, doubl...`
 
 #### `ui_render.c`
-**Path:** [`gui/ui_render.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/gui/ui_render.c)
+**Path:** [`gui/ui_render.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/gui/ui_render.c)
 
 **Functions:**
 - `sanitize_utf8_inplace` (line 39) `static void sanitize_utf8_inplace(char *s)` - *Rewrites s in place to well-formed UTF-8, replacing any byte that is not part of a valid sequence with '?'. cairo_show_text rejects invalid UTF-8 and then silently stops drawing, so a single bad byte (e.g. a Latin-1 page) would blank the rest of the frame. Mirrors browser.c's sanitizer for the freedom-view tool, * which does not route text through browser_set_page. Output length <= input.*
@@ -4829,7 +4363,7 @@ static void do_submit_post(browser_w...`
 - `ui_window` (line 67)
 
 #### `anti_fp.c`
-**Path:** [`src/anti_fp.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/anti_fp.c)
+**Path:** [`src/anti_fp.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/anti_fp.c)
 
 **Functions:**
 - `fp_coarsen_time_ms` (line 17) `uint64_t fp_coarsen_time_ms(uint64_t raw_ms)`
@@ -4857,7 +4391,7 @@ static void do_submit_post(browser_w...`
 - `fp_origin_key` (line 139) `uint64_t fp_origin_key(uint64_t session_key, const char *registrable_domain)`
 
 #### `block_flow.c`
-**Path:** [`src/block_flow.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/block_flow.c)
+**Path:** [`src/block_flow.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/block_flow.c)
 **File Doc:** *block_flow (bf_) -- vertical margin collapsing. See spec/block_flow.md.*
 
 **Functions:**
@@ -4867,7 +4401,7 @@ static void do_submit_post(browser_w...`
 - `bf_margins_adjoin` (line 35) `int bf_margins_adjoin(double border_px, double padding_px)`
 
 #### `box_style.c`
-**Path:** [`src/box_style.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/box_style.c)
+**Path:** [`src/box_style.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/box_style.c)
 
 **Functions:**
 - `is_ws` (line 29) `static int is_ws(char c)`
@@ -4922,7 +4456,7 @@ static void do_submit_post(browser_w...`
 - `disp_row` (line 239)
 
 #### `box_tree.c`
-**Path:** [`src/box_tree.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/box_tree.c)
+**Path:** [`src/box_tree.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/box_tree.c)
 
 **Functions:**
 - `layout_block` (line 37) `static bt_status layout_block(bt_node *node, bt_node *const *kids, size_t nk,
@@ -4962,7 +4496,7 @@ static void do_submit_post(browser_w...`
 - `BT_WRAP_EPS` (line 62) `#define BT_WRAP_EPS`
 
 #### `browser.c`
-**Path:** [`src/browser.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/browser.c)
+**Path:** [`src/browser.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/browser.c)
 
 **Functions:**
 - `free_page` (line 15) `static void free_page(browser_state *bs)`
@@ -5011,7 +4545,7 @@ static void do_submit_post(browser_w...`
 - `_POSIX_C_SOURCE` (line 7) `#define _POSIX_C_SOURCE`
 
 #### `compositor.c`
-**Path:** [`src/compositor.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/compositor.c)
+**Path:** [`src/compositor.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/compositor.c)
 
 **Functions:**
 - `cx_forms_stacking_context` (line 16) `int cx_forms_stacking_context(const cx_style *s)`
@@ -5021,7 +4555,7 @@ static void do_submit_post(browser_w...`
 - `cx_sort` (line 70) `void cx_sort(cx_item *items, size_t n)` - *Stable insertion sort: n is bounded by the caller (BT_MAX_POSITIONED), so O(n^2) is fine, and stability keeps equal-key boxes in their original relative order (document order is already the final tie-break, so this only matters on true * key collisions). No allocation.*
 
 #### `css.c`
-**Path:** [`src/css.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/css.c)
+**Path:** [`src/css.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/css.c)
 
 **Functions:**
 - `parse_num` (line 167) `static int parse_num(const char *s, double *out, const char **endp)` - *Parses a leading non-negative number (digits + optional fraction). Returns 1 on * success, setting *out and *endp to the first unconsumed char.*
@@ -5311,7 +4845,7 @@ void css_resolve_anim_keyframes(css_style *...`
 - `idx` (line 5491) `typedef struct css_cand { int imp, espec, ord, idx;` - *return fs; } static double computed_font_size(const css_style *o, const css_element *el) { return css_computed_font_size(o, (el != NULL) ? el->font_size : 0.0); } /* One matched selector, remembered between the passes of the element cascade. typedef struct css_match { const css_sel *sel; int            pseudo; } css_match; /* A competing `--name` declaration: cascade key, then its text.*
 
 #### `css_atrule.c`
-**Path:** [`src/css_atrule.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/css_atrule.c)
+**Path:** [`src/css_atrule.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/css_atrule.c)
 
 **Functions:**
 - `skip_ws` (line 17) `static size_t skip_ws(const char *s, size_t i, size_t b)`
@@ -5331,7 +4865,7 @@ void css_resolve_anim_keyframes(css_style *...`
 - `CAR_TEXT_MAX` (line 13) `#define CAR_TEXT_MAX`
 
 #### `css_box.c`
-**Path:** [`src/css_box.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/css_box.c)
+**Path:** [`src/css_box.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/css_box.c)
 
 **Functions:**
 - `cb_parse_num` (line 13) `static int cb_parse_num(const char *s, double *out, const char **endp)`
@@ -5396,7 +4930,7 @@ void css_resolve_anim_keyframes(css_style *...`
 - `px` (line 600) `typedef struct calc_val { double px;` - *`pct` is the percentage component, carried through the arithmetic exactly like `em` and for exactly the same reason: a calc() result is the affine combination a*1px + b*1em + c*1%, and CSS Values 4 section 10 lets an author mix all three. Collapsing the percentage at parse time is impossible -- its basis is the containing block, which the element-free cascade does not know -- so it travels symbolically to bx_lp_px, the one place a percentage becomes pixels.  Before this, calc() understood no percentage at all, so `width: calc(100% - 2rem)` * -- the single most common responsive idiom on the web -- was dropped whole.*
 
 #### `css_chain.c`
-**Path:** [`src/css_chain.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/css_chain.c)
+**Path:** [`src/css_chain.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/css_chain.c)
 
 **Functions:**
 - `fill_css_node` (line 35) `static void fill_css_node(lxb_dom_element_t *e, cch_node *node)` - *Fills *node with element e's tag/id/class tokens (no style=, no parent link yet). * Over-long tokens are simply absent, which fails closed (does not match).*
@@ -5427,7 +4961,7 @@ static const css_element *build_chain(lxb_dom_ele...`
 - `tag` (line 23) `typedef struct cch_node { char tag[CCH_TAG_MAX];` - *One element's selector inputs (tag/id/classes) plus its css_element view, with * backing storage so the css_element pointers stay valid for the chain's lifetime.*
 
 #### `css_color.c`
-**Path:** [`src/css_color.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/css_color.c)
+**Path:** [`src/css_color.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/css_color.c)
 
 **Functions:**
 - `ascii_lower` (line 118) `static int ascii_lower(int c)`
@@ -5464,7 +4998,7 @@ static const css_element *build_chain(lxb_dom_ele...`
 - `cc_named` (line 33)
 
 #### `css_gradient.c`
-**Path:** [`src/css_gradient.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/css_gradient.c)
+**Path:** [`src/css_gradient.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/css_gradient.c)
 
 **Functions:**
 - `cg_parse_num` (line 12) `static int cg_parse_num(const char *s, double *out, const char **endp)`
@@ -5490,7 +5024,7 @@ int cg_expand_bg_imag...`
 - `declaration` (line 451) `* declaration (fail closed);`
 
 #### `css_length.c`
-**Path:** [`src/css_length.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/css_length.c)
+**Path:** [`src/css_length.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/css_length.c)
 
 **Functions:**
 - `know` (line 7) `* this module cannot know (real font metrics, the viewport) arrives through
@@ -5517,7 +5051,7 @@ int cg_expand_bg_imag...`
 - `CL_PX_PER_IN` (line 21) `#define CL_PX_PER_IN`
 
 #### `css_mq.c`
-**Path:** [`src/css_mq.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/css_mq.c)
+**Path:** [`src/css_mq.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/css_mq.c)
 
 **Functions:**
 - `lower_ch` (line 31) `static char lower_ch(char c)`
@@ -5562,7 +5096,7 @@ int cg_expand_bg_imag...`
 - `kind` (line 95) `typedef struct fval { fv_kind kind;`
 
 #### `css_select.c`
-**Path:** [`src/css_select.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/css_select.c)
+**Path:** [`src/css_select.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/css_select.c)
 
 **Functions:**
 - `csel_hex_val` (line 23) `int csel_hex_val(char c)` - *CSS Syntax 4.3.7 escape consumption (moved from css.c; shared by quoted content values and selector identifiers). Backslash + 1-6 hex digits (then one optional whitespace, eaten as the terminator) is the codepoint, emitted UTF-8; backslash + newline eats both (continuation); backslash + anything else is that char; a trailing backslash is dropped. Null, surrogates and > U+10FFFF become U+FFFD. Decoded output only ever shrinks, except \0-like escapes (2 chars -> 3 bytes), so the write is capped and a * hostile value truncates instead of overflowing.*
@@ -5603,7 +5137,7 @@ int cg_expand_bg_imag...`
 - `HAS_MAX_DEPTH` (line 839) `#define HAS_MAX_DEPTH`
 
 #### `css_text.c`
-**Path:** [`src/css_text.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/css_text.c)
+**Path:** [`src/css_text.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/css_text.c)
 **File Doc:** *--- text-presentation extensions (Hito 23b-6) ---*
 
 **Functions:**
@@ -5626,7 +5160,7 @@ int cg_expand_bg_imag...`
 - `ct_expand_shadow` (line 313) `int ct_expand_shadow(const char *val, css_decl *dst, int cap)` - *text-shadow (single layer): collects up to three lengths (dx, dy, blur — blur is ignored) and an optional color, in any order. "none" emits an explicit no-shadow. Needs at least dx and dy or the whole declaration is dropped (fail closed). When no color is given it defaults to black. url() dropped: never fetch. Writes the three * contiguous P_SHADOW_* slots; offsets clamped to [-CSS_SHADOW_MAX, CSS_SHADOW_MAX].*
 
 #### `css_values.c`
-**Path:** [`src/css_values.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/css_values.c)
+**Path:** [`src/css_values.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/css_values.c)
 
 **Functions:**
 - `cv_parse_num` (line 11) `static int cv_parse_num(const char *s, double *out, const char **endp)`
@@ -5637,7 +5171,7 @@ int cg_expand_bg_imag...`
 - `cv_interp_bg` (line 160) `int cv_interp_bg(const char *v)`
 
 #### `css_vars.c`
-**Path:** [`src/css_vars.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/css_vars.c)
+**Path:** [`src/css_vars.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/css_vars.c)
 
 **Functions:**
 - `name_hash` (line 12) `static size_t name_hash(const char *s, size_t n)`
@@ -5659,7 +5193,7 @@ int cg_expand_bg_imag...`
 - `cvr_lookup` (line 239) `const char *cvr_lookup(const cvr_scope *sc, const char *name, size_t nlen)`
 
 #### `data_url.c`
-**Path:** [`src/data_url.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/data_url.c)
+**Path:** [`src/data_url.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/data_url.c)
 
 **Functions:**
 - `lower` (line 16) `static int lower(char c)`
@@ -5674,7 +5208,7 @@ int cg_expand_bg_imag...`
 - `du_decode` (line 131) `du_status du_decode(const char *url, char *mime, size_t mime_cap, uint8_t **out, size_t *out_len)`
 
 #### `disk_store.c`
-**Path:** [`src/disk_store.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/disk_store.c)
+**Path:** [`src/disk_store.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/disk_store.c)
 
 **Functions:**
 - `fsync_dir` (line 32) `static void fsync_dir(const char *path)` - *Best-effort fsync of the directory holding path, for crash durability of the * rename. Failures are non-fatal (some filesystems do not support it).*
@@ -5689,7 +5223,7 @@ int cg_expand_bg_imag...`
 - `_POSIX_C_SOURCE` (line 11) `#define _POSIX_C_SOURCE`
 
 #### `dom.c`
-**Path:** [`src/dom.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/dom.c)
+**Path:** [`src/dom.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/dom.c)
 
 **Functions:**
 - `to_lower_buf` (line 33) `static int to_lower_buf(const char *s, size_t n, char *out, size_t outcap)` - *#include <stdint.h> #include <stdlib.h> #include <string.h> #include <lexbor/dom/dom.h> #include <lexbor/html/html.h> /* --- small character helpers (no locale dependence) --- static int is_ws(int c) { return c == ' ' || c == '\t' || c == '\n' || c == '\f' || c == '\r'; } /* Lowercase s[0..n) into out (NUL-terminated). Fails if it would not fit.*
@@ -5786,7 +5320,7 @@ static dom_node_id qs_walk(const dom_inde...`
 - `ih_acc` (line 825)
 
 #### `dom_debug.c`
-**Path:** [`src/dom_debug.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/dom_debug.c)
+**Path:** [`src/dom_debug.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/dom_debug.c)
 
 **Functions:**
 - `dd_putc` (line 31) `static void dd_putc(dd_cursor *c, char ch)`
@@ -5817,7 +5351,7 @@ static dom_node_id qs_walk(const dom_inde...`
 - `dd_cursor` (line 24) - *Bounded write cursor: `pos` bytes are committed to `out` (always leaving room for the terminating NUL); `need` counts every byte that WOULD be written so the caller * gets snprintf semantics even when truncated.*
 
 #### `download.c`
-**Path:** [`src/download.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/download.c)
+**Path:** [`src/download.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/download.c)
 
 **Functions:**
 - `lc` (line 13) `static int lc(int c)` - *download — pure helpers for "save this resource to disk". See include/download.h and spec/download.md.  #include "download.h" #include "pdf_export.h"   /* pe_safe_basename: the single audited sanitizer #include <ctype.h> #include <string.h> /* ASCII lowercase, locale-independent (the C locale's tolower for bytes < 0x80).*
@@ -5835,7 +5369,7 @@ static dom_node_id qs_walk(const dom_inde...`
 - `dl_check_size` (line 213) `dl_status dl_check_size(size_t len)`
 
 #### `flex_layout.c`
-**Path:** [`src/flex_layout.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/flex_layout.c)
+**Path:** [`src/flex_layout.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/flex_layout.c)
 
 **Functions:**
 - `nn` (line 18) `static double nn(double v)` - *No I/O, no global state, no dynamic allocation: fixed-size stack scratch buffers bounded by FX_MAX_ITEMS (no VLAs). The flex algorithm follows the CSS single-line model: grow distributes positive free space by grow factor; shrink distributes negative free space by (shrink * basis), freezing any item that hits its minimum and redistributing among the rest; justify-content then places leftover space.  #include "flex_layout.h" #include <stddef.h> #define FX_EPS 1e-9 /* Negative inputs are clamped to zero (CSS treats them as invalid).*
@@ -5881,7 +5415,7 @@ static dom_node_id qs_walk(const dom_inde...`
 - `FX_EPS` (line 15) `#define FX_EPS`
 
 #### `form.c`
-**Path:** [`src/form.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/form.c)
+**Path:** [`src/form.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/form.c)
 
 **Functions:**
 - `put_char` (line 17) `static int put_char(char *out, size_t outsz, size_t *pos, char c)` - *No I/O, no global state. The action/names/values are hostile data: encoded (application/x-www-form-urlencoded) and resolved through the canonical url module, never executed. Fails closed: a non-https resolved target yields FM_BLOCKED rather than a downgraded request.  #include "form.h" #include <string.h> const char FM_CONTENT_TYPE_URLENCODED[] = "application/x-www-form-urlencoded"; /* Appends one byte, keeping room for the trailing NUL. Returns -1 on overflow.*
@@ -5897,7 +5431,7 @@ static dom_node_id qs_walk(const dom_inde...`
                    con...`
 
 #### `frame_clock.c`
-**Path:** [`src/frame_clock.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/frame_clock.c)
+**Path:** [`src/frame_clock.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/frame_clock.c)
 
 **Functions:**
 - `fc_set_active` (line 16) `void fc_set_active(fc_clock *c, int active)`
@@ -5908,7 +5442,7 @@ static dom_node_id qs_walk(const dom_inde...`
 - `FC_DEFAULT_INTERVAL_MS` (line 8) `#define FC_DEFAULT_INTERVAL_MS`
 
 #### `freebug.c`
-**Path:** [`src/freebug.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/freebug.c)
+**Path:** [`src/freebug.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/freebug.c)
 
 **Functions:**
 - `fb_buffer_init` (line 15) `void fb_buffer_init(fb_buffer *b)`
@@ -5923,7 +5457,7 @@ static dom_node_id qs_walk(const dom_inde...`
 - `whole` (line 5) `* FB_MAX_TOTAL_BYTES is dropped whole (overflow flag raised, prior entries kept);`
 
 #### `freedom.c`
-**Path:** [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/freedom.c)
+**Path:** [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/freedom.c)
 
 **Functions:**
 - `print_usage` (line 50) `static void print_usage(FILE *fp, const char *prog)`
@@ -5986,7 +5520,7 @@ static dom_node_id qs_walk(const dom_inde...`
 - `hl_font_stash` (line 541)
 
 #### `hls.c`
-**Path:** [`src/hls.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/hls.c)
+**Path:** [`src/hls.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/hls.c)
 
 **Functions:**
 - `last_char` (line 38) `static const char *last_char(const char *s, size_t n, int c)` - *Finds the last occurrence of character `c` in `s` (length `n`). * Returns NULL if not found. Pure, no _GNU_SOURCE dependency.*
@@ -6006,7 +5540,7 @@ static dom_node_id qs_walk(const dom_inde...`
 - `_POSIX_C_SOURCE` (line 22) `#define _POSIX_C_SOURCE`
 
 #### `hostblock.c`
-**Path:** [`src/hostblock.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/hostblock.c)
+**Path:** [`src/hostblock.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/hostblock.c)
 
 **Functions:**
 - `table_probe` (line 38) `static size_t table_probe(const hb_table *t, const char *key, size_t klen)` - *Finds the slot for key (length klen) in t, which must have a free slot. Returns * the index of either the matching entry or the first empty slot for it.*
@@ -6033,7 +5567,7 @@ static dom_node_id qs_walk(const dom_inde...`
 - `hb_set` (line 30)
 
 #### `hostedit.c`
-**Path:** [`src/hostedit.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/hostedit.c)
+**Path:** [`src/hostedit.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/hostedit.c)
 
 **Functions:**
 - `he_lower` (line 12) `static char he_lower(char c)`
@@ -6054,7 +5588,7 @@ static dom_node_id qs_walk(const dom_inde...`
 - `suggest_ctx` (line 136)
 
 #### `html_parse.c`
-**Path:** [`src/html_parse.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/html_parse.c)
+**Path:** [`src/html_parse.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/html_parse.c)
 
 **Functions:**
 - `dup_bytes` (line 27) `static char *dup_bytes(const lxb_char_t *src, size_t len)`
@@ -6094,7 +5628,7 @@ static dom_node_id qs_walk(const dom_inde...`
 - `hp_document` (line 21)
 
 #### `image_decode.c`
-**Path:** [`src/image_decode.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/image_decode.c)
+**Path:** [`src/image_decode.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/image_decode.c)
 
 **Functions:**
 - `read_be32` (line 52) `static uint32_t read_be32(const uint8_t *p)`
@@ -6133,7 +5667,7 @@ static dom_node_id qs_walk(const dom_inde...`
 - `gif_bits` (line 290) - *return 1; } /* Skips a chain of data sub-blocks up to and including the 0 terminator. static int gr_skip_subblocks(gif_reader *r) { uint8_t n; for (;;) { if (!gr_u8(r, &n)) return 0; if (n == 0u) return 1; if (!gr_skip(r, n)) return 0; } } /* Bit reader over the LZW data sub-block chain, LSB-first.*
 
 #### `import_map.c`
-**Path:** [`src/import_map.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/import_map.c)
+**Path:** [`src/import_map.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/import_map.c)
 
 **Functions:**
 - `ws` (line 39) `static void ws(jr *r)`
@@ -6169,7 +5703,7 @@ static dom_node_id qs_walk(const dom_inde...`
 - `scope` (line 18) `typedef struct im_entry { int scope;` - *The JSON reader accepts exactly what an import map is: a top-level object whose "imports" is an object of strings and whose "scopes" is an object of such objects. Other top-level members are skipped (bounded); anything malformed or over a bound yields an EMPTY map -- fail closed to "no mapping", the behaviour before import maps.  #include "import_map.h" #include <stdint.h> #include <stdlib.h> #include <string.h> #define IM_MAX_DEPTH 3          /* JSON nesting accepted anywhere in the text #define IM_URL_MAX   8192u      /* resolved URL buffer (url.h's URL_MAX_LEN)*
 
 #### `interp.c`
-**Path:** [`src/interp.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/interp.c)
+**Path:** [`src/interp.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/interp.c)
 
 **Functions:**
 - `sample_bezier_x` (line 18) `static double sample_bezier_x(double t, double cx1, double cx2)`
@@ -6199,7 +5733,7 @@ static dom_node_id qs_walk(const dom_inde...`
 - `ip_anim_done` (line 320) `int ip_anim_done(const ip_anim *a)`
 
 #### `js_dom.c`
-**Path:** [`src/js_dom.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/js_dom.c)
+**Path:** [`src/js_dom.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/js_dom.c)
 
 **Functions:**
 - `jd_opaque_get` (line 27) `jd_opaque *jd_opaque_get(JSContext *ctx)`
@@ -6294,7 +5828,7 @@ static int cb_append(char **bu...`
 - `jd_method` (line 428)
 
 #### `js_dom_ext.c`
-**Path:** [`src/js_dom_ext.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/js_dom_ext.c)
+**Path:** [`src/js_dom_ext.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/js_dom_ext.c)
 
 **Functions:**
 - `run` (line 366) `static int run(JSContext *ctx, const char *src, size_t len, const char *name)`
@@ -6302,7 +5836,7 @@ static int cb_append(char **bu...`
 - `identity` (line 96) `* identity (host/shadowRoot/mode preserved) but every mutation ALSO mirrors * into the host's light DOM via dom.*, so the next pv_build_styled paints it. * innerHTML/textContent append (never replace `
 
 #### `js_embed.c`
-**Path:** [`src/js_embed.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/js_embed.c)
+**Path:** [`src/js_embed.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/js_embed.c)
 
 **Functions:**
 - `try_create_iframe_from_script` (line 86) `static int try_create_iframe_from_script(dom_index *idx,
@@ -6319,7 +5853,7 @@ static int cb_append(char **bu...`
 - `_GNU_SOURCE` (line 6) `#define _GNU_SOURCE`
 
 #### `js_env.c`
-**Path:** [`src/js_env.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/js_env.c)
+**Path:** [`src/js_env.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/js_env.c)
 
 **Functions:**
 - `wall_clock_ms` (line 35) `static uint64_t wall_clock_ms(void)`
@@ -6363,7 +5897,7 @@ static int cb_append(char **bu...`
 - `PERF_ORIGIN_EPOCH` (line 344) `#define PERF_ORIGIN_EPOCH`
 
 #### `js_events.c`
-**Path:** [`src/js_events.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/js_events.c)
+**Path:** [`src/js_events.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/js_events.c)
 
 **Functions:**
 - `jd_click_state_new` (line 29) `jd_click_state *jd_click_state_new(void)`
@@ -6384,7 +5918,7 @@ static int cb_append(char **bu...`
 - `jd_click_state` (line 25)
 
 #### `js_fetch.c`
-**Path:** [`src/js_fetch.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/js_fetch.c)
+**Path:** [`src/js_fetch.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/js_fetch.c)
 
 **Functions:**
 - `jd_pack_ptr` (line 28) `static void jd_pack_ptr(JSContext *ctx, JSValue *out2, const void *p)` - *Carry the host fetch fn + its ctx as a function's closure data, each split into 32-bit halves (no assumption about JS number width). The data lives with the * function object and is freed with the context: no global state, no leak.*
@@ -6399,7 +5933,7 @@ static int cb_append(char **bu...`
 - `_GNU_SOURCE` (line 6) `#define _GNU_SOURCE`
 
 #### `js_geom.c`
-**Path:** [`src/js_geom.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/js_geom.c)
+**Path:** [`src/js_geom.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/js_geom.c)
 
 **Functions:**
 - `jg_init` (line 17) `void jg_init(jg_table *t)`
@@ -6428,7 +5962,7 @@ static int cb_append(char **bu...`
 - `JG_SLOT_EMPTY` (line 15) `#define JG_SLOT_EMPTY`
 
 #### `js_location.c`
-**Path:** [`src/js_location.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/js_location.c)
+**Path:** [`src/js_location.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/js_location.c)
 
 **Functions:**
 - `jd_lp_set` (line 24) `static void jd_lp_set(JSContext *ctx, JSValue obj, const char *name,
@@ -6440,7 +5974,7 @@ static int cb_append(char **bu...`
 - `jd_pop_state` (line 250) `int jd_pop_state(js_context *ctx, int index)`
 
 #### `js_policy.c`
-**Path:** [`src/js_policy.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/js_policy.c)
+**Path:** [`src/js_policy.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/js_policy.c)
 
 **Functions:**
 - `eq_ci` (line 12) `static int eq_ci(const char *a, const char *b)` - *js_policy — implementation: pure per-host JavaScript policy decision.  No I/O, no global state. Fail-closed: an unknown mode never enables JS.  #include "js_policy.h" #include <string.h> /* Case-insensitive ASCII equality (no locale dependence).*
@@ -6451,7 +5985,7 @@ static int cb_append(char **bu...`
 - `jsp_mode_str` (line 51) `const char *jsp_mode_str(jsp_mode mode)`
 
 #### `js_sandbox.c`
-**Path:** [`src/js_sandbox.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/js_sandbox.c)
+**Path:** [`src/js_sandbox.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/js_sandbox.c)
 
 **Functions:**
 - `jm_malloc` (line 55) `static void *jm_malloc(void *opaque, size_t size)`
@@ -6511,7 +6045,7 @@ static int cb_append(char **bu...`
 - `limit` (line 27) `typedef struct js_mem_state { size_t limit;` - *We enforce the heap cap ourselves (not via JS_SetMemoryLimit, whose check runs *inside* QuickJS before our allocator and is therefore unobservable). Leaving QuickJS's own limit at its default (0 == unlimited) makes this the * sole enforcer, so a denied allocation is a deterministic, testable signal.*
 
 #### `js_trusted.c`
-**Path:** [`src/js_trusted.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/js_trusted.c)
+**Path:** [`src/js_trusted.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/js_trusted.c)
 
 **Functions:**
 - `jt_enable_open` (line 26) `jd_status jt_enable_open(js_context *ctx)`
@@ -6533,7 +6067,7 @@ static const char JT_W...`
 - `jt_seed_ctx` (line 263)
 
 #### `link_nav.c`
-**Path:** [`src/link_nav.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/link_nav.c)
+**Path:** [`src/link_nav.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/link_nav.c)
 
 **Functions:**
 - `clean_href` (line 19) `static int clean_href(const char *href, char *out, size_t outsz)` - *Removes tab/newline/CR anywhere and trims leading/trailing spaces, in place * into out. Returns 0, or -1 if the href does not fit in out.*
@@ -6549,7 +6083,7 @@ static const char JT_W...`
 - `ln_block_reason_text` (line 241) `const char *ln_block_reason_text(ln_block_reason reason)`
 
 #### `local_store.c`
-**Path:** [`src/local_store.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/local_store.c)
+**Path:** [`src/local_store.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/local_store.c)
 
 **Functions:**
 - `cipher_for` (line 728) `static const EVP_CIPHER *cipher_for(ls_aead aead)`
@@ -6837,7 +6371,7 @@ static const char JT_W...`
 - `OFF_NONCE` (line 722) `#define OFF_NONCE`
 
 #### `media_decoder.c`
-**Path:** [`src/media_decoder.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/media_decoder.c)
+**Path:** [`src/media_decoder.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/media_decoder.c)
 
 **Functions:**
 - `open` (line 18) `*
@@ -6865,7 +6399,7 @@ static const char JT_W...`
 - `out_fd` (line 53) `typedef struct decoder_ctx { int out_fd;` - *#include <libavutil/imgutils.h> #include <libswscale/swscale.h> /* Sends an error response to the parent (non-fatal, stream continues). static void send_error(int fd, const char *msg) { uint8_t tag = MD_ERROR; size_t len = strlen(msg); write_full(fd, &tag, 1); write_full(fd, &len, sizeof len); write_full(fd, msg, len); } /* --- The decoder context (state lives across segments) ---*
 
 #### `net_realm.c`
-**Path:** [`src/net_realm.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/net_realm.c)
+**Path:** [`src/net_realm.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/net_realm.c)
 
 **Functions:**
 - `lower` (line 17) `static char lower(char c)`
@@ -6882,7 +6416,7 @@ static const char JT_W...`
 - `NR_MAX_HOST` (line 15) `#define NR_MAX_HOST`
 
 #### `os_sandbox.c`
-**Path:** [`src/os_sandbox.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/os_sandbox.c)
+**Path:** [`src/os_sandbox.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/os_sandbox.c)
 
 **Functions:**
 - `os_policy_allows` (line 52) `int os_policy_allows(long syscall_nr)`
@@ -6923,7 +6457,7 @@ int os_namespac...`
 - `LL_FS_BASE` (line 254) `#define LL_FS_BASE`
 
 #### `page_view.c`
-**Path:** [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/page_view.c)
+**Path:** [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/page_view.c)
 
 **Functions:**
 - `cp1252_to_ucs` (line 84) `static unsigned int cp1252_to_ucs(unsigned char c)` - *Unicode scalar for a Windows-1252 byte (only meaningful for c >= 0x80). 0xA0.. 0xFF map identically to Latin-1 (code point == byte). 0x80..0x9F carry the Windows-1252 printable glyphs; the five undefined positions return 0 (the caller * emits '?').*
@@ -7220,7 +6754,7 @@ static int root_els_match(void *ctx,...`
 - `chain` (line 2031) `typedef struct pv_var_node { cvr_chain chain;` - *One element's custom-property node: its own winning `--name` table and the chain it inherited. Allocated only for elements that declare something; every * other element shares its parent's chain pointer.*
 
 #### `pdf_export.c`
-**Path:** [`src/pdf_export.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/pdf_export.c)
+**Path:** [`src/pdf_export.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/pdf_export.c)
 
 **Functions:**
 - `pe_safe_basename` (line 25) `pe_status pe_safe_basename(const char *title, char *out, size_t outsz)`
@@ -7231,7 +6765,7 @@ static int root_els_match(void *ctx,...`
                    double...`
 
 #### `perf_trace.c`
-**Path:** [`src/perf_trace.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/perf_trace.c)
+**Path:** [`src/perf_trace.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/perf_trace.c)
 
 **Functions:**
 - `pt_init` (line 16) `void pt_init(pt_trace *t)`
@@ -7250,7 +6784,7 @@ static int root_els_match(void *ctx,...`
 - `PT_LINE_CAP` (line 107) `#define PT_LINE_CAP`
 
 #### `prefetch.c`
-**Path:** [`src/prefetch.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/prefetch.c)
+**Path:** [`src/prefetch.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/prefetch.c)
 
 **Functions:**
 - `is_ws` (line 23) `static int is_ws(char c)`
@@ -7279,7 +6813,7 @@ static int root_els_match(void *ctx,...`
 - `attr_span` (line 62)
 
 #### `prefs.c`
-**Path:** [`src/prefs.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/prefs.c)
+**Path:** [`src/prefs.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/prefs.c)
 
 **Functions:**
 - `url_valid` (line 26) `static int url_valid(const char *url)` - *A representable URL: 1..PREFS_MAX_URL-1 bytes, no control bytes, no DEL. * Space is allowed (local paths may carry it; fields are tab-separated).*
@@ -7317,7 +6851,7 @@ static int root_els_match(void *ctx,...`
 - `sbuf` (line 367)
 
 #### `profile.c`
-**Path:** [`src/profile.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/profile.c)
+**Path:** [`src/profile.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/profile.c)
 
 **Functions:**
 - `join_path` (line 29) `static int join_path(const profile_ctx *ctx, const char *name,
@@ -7335,7 +6869,7 @@ static int root_els_match(void *ctx,...`
 - `PROFILE_KEYFILE_LEN` (line 27) `#define PROFILE_KEYFILE_LEN`
 
 #### `render_doc.c`
-**Path:** [`src/render_doc.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/render_doc.c)
+**Path:** [`src/render_doc.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/render_doc.c)
 
 **Functions:**
 - `utf8_sanitized_dup` (line 28) `static char *utf8_sanitized_dup(const char *s)`
@@ -7364,7 +6898,7 @@ static int root_els_match(void *ctx,...`
 - `place` (line 221) `* judges it under the exact same policy an <img> already goes through: a data: * URI is judged in place (never resolved, never touches the network either way);`
 
 #### `render_policy.c`
-**Path:** [`src/render_policy.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/render_policy.c)
+**Path:** [`src/render_policy.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/render_policy.c)
 
 **Functions:**
 - `rdp_caps_safe` (line 17) `rdp_caps rdp_caps_safe(void)`
@@ -7375,7 +6909,7 @@ static int root_els_match(void *ctx,...`
 - `rdp_images_warning` (line 74) `const char *rdp_images_warning(void)`
 
 #### `renderer.c`
-**Path:** [`src/renderer.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/renderer.c)
+**Path:** [`src/renderer.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/renderer.c)
 
 **Functions:**
 - `child_render` (line 25) `static void child_render(int wfd, const char *html, size_t len)`
@@ -7388,7 +6922,7 @@ static int root_els_match(void *ctx,...`
 - `_POSIX_C_SOURCE` (line 7) `#define _POSIX_C_SOURCE`
 
 #### `request_policy.c`
-**Path:** [`src/request_policy.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/request_policy.c)
+**Path:** [`src/request_policy.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/request_policy.c)
 
 **Functions:**
 - `lower` (line 22) `static char lower(char c)`
@@ -7406,7 +6940,7 @@ static int root_els_match(void *ctx,...`
 - `RP_MAX_LABELS` (line 18) `#define RP_MAX_LABELS`
 
 #### `secure_fetch.c`
-**Path:** [`src/secure_fetch.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/secure_fetch.c)
+**Path:** [`src/secure_fetch.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/secure_fetch.c)
 
 **Functions:**
 - `ci_starts_with` (line 44) `static int ci_starts_with(const char *haystack, const char *prefix)` - */* --- small helpers (no libc locale dependence) --- static int ci_equal(const char *a, const char *b) { while (*a && *b) { int ca = (unsigned char)*a, cb = (unsigned char)*b; if (ca >= 'A' && ca <= 'Z') ca += 'a' - 'A'; if (cb >= 'A' && cb <= 'Z') cb += 'a' - 'A'; if (ca != cb) return 0; ++a; ++b; } return *a == '\0' && *b == '\0'; } /* Case-insensitive: does haystack start with prefix?*
@@ -7488,7 +7022,7 @@ static int root_els_match(void *ctx,...`
 - `sink` (line 456) `typedef struct fetch_ctx { body_sink sink;`
 
 #### `svg_render.c`
-**Path:** [`src/svg_render.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/svg_render.c)
+**Path:** [`src/svg_render.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/svg_render.c)
 **File Doc:** *svg_render — inline <svg> markup -> a bounded list of geometric shapes.*
 
 **Functions:**
@@ -7539,7 +7073,7 @@ static int root_els_match(void *ctx,...`
 - `stroke` (line 151) `typedef struct sv_ctx { int fill, stroke;` - *The presentation context an element inherits from its <g> chain, plus the accumulated transform. Copied by value at each level, so a group can never leak * its state to a later sibling.*
 
 #### `tab.c`
-**Path:** [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/tab.c)
+**Path:** [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/tab.c)
 
 **Functions:**
 - `child_reset_page` (line 155) `static void child_reset_page(child_state *cs)`
@@ -7687,7 +7221,7 @@ static void child_fetch_stylesheets(child_state *cs)`
 - `tab` (line 1922)
 
 #### `text_shape.c`
-**Path:** [`src/text_shape.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/text_shape.c)
+**Path:** [`src/text_shape.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/text_shape.c)
 
 **Functions:**
 - `generic_name` (line 55) `static const char *generic_name(int family)`
@@ -7727,7 +7261,7 @@ static void child_fetch_stylesheets(child_state *cs)`
 - `used` (line 170) `typedef struct tsh_web { int used;` - *Per-document @font-face table (spec/webfont.md): registered by the trusted parent from policy-gated fetches, keyed by (name hash, bold, italic). Memory only, freed by tsh_webfont_clear (navigation) and tsh_shutdown. Never the * worker: shaping a registered face runs on the painter side like every face. define TSH_WEB_SLOTS 16*
 
 #### `textfield.c`
-**Path:** [`src/textfield.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/textfield.c)
+**Path:** [`src/textfield.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/textfield.c)
 
 **Functions:**
 - `whole` (line 6) `* the buffer is rejected whole (fail closed), never applied partially.
@@ -7747,7 +7281,7 @@ static void child_fetch_stylesheets(child_state *cs)`
 - `tf_cursor` (line 91) `size_t tf_cursor(const tf_field *f)`
 
 #### `tls_impersonate.c`
-**Path:** [`src/tls_impersonate.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/tls_impersonate.c)
+**Path:** [`src/tls_impersonate.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/tls_impersonate.c)
 
 **Functions:**
 - `ti_should_impersonate` (line 18) `int ti_should_impersonate(int host_in_allowlist, int host_js_enabled,
@@ -7775,7 +7309,7 @@ static void child_fetch_stylesheets(child_state *cs)`
 - `ti_rd` (line 63)
 
 #### `ui_layout.c`
-**Path:** [`src/ui_layout.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/ui_layout.c)
+**Path:** [`src/ui_layout.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/ui_layout.c)
 
 **Functions:**
 - `layout_push` (line 13) `static int layout_push(ui_layout *lay, size_t offset, size_t len)`
@@ -7784,7 +7318,7 @@ static void child_fetch_stylesheets(child_state *cs)`
 - `ui_clamp_scroll` (line 99) `size_t ui_clamp_scroll(size_t desired, size_t total_lines, size_t viewport_lines)`
 
 #### `url.c`
-**Path:** [`src/url.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/url.c)
+**Path:** [`src/url.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/url.c)
 
 **Functions:**
 - `ci_prefix` (line 20) `static int ci_prefix(const char *haystack, const char *prefix)` - *produced; every assembly is bounded and reports overflow rather than truncate.  #define _POSIX_C_SOURCE 200809L #include "url.h" #include <stdlib.h> #include <string.h> #include <strings.h> /* --- small ASCII helpers (no locale dependence) --- /* Case-insensitive: does haystack start with prefix?*
@@ -7824,7 +7358,7 @@ static int looks_like_host(const c...`
 - `_POSIX_C_SOURCE` (line 9) `#define _POSIX_C_SOURCE`
 
 #### `web_storage.c`
-**Path:** [`src/web_storage.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/web_storage.c)
+**Path:** [`src/web_storage.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/web_storage.c)
 
 **Functions:**
 - `get_u32` (line 25) `static uint32_t get_u32(const unsigned char *p)`
@@ -7850,7 +7384,7 @@ static int looks_like_host(const c...`
 - `key_ref` (line 54)
 
 #### `webcaps.c`
-**Path:** [`src/webcaps.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/webcaps.c)
+**Path:** [`src/webcaps.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/webcaps.c)
 
 **Functions:**
 - `wc_safe` (line 10) `wc_caps wc_safe(void)`
@@ -7859,7 +7393,7 @@ static int looks_like_host(const c...`
 - `wc_render_caps` (line 46) `rdp_caps wc_render_caps(wc_caps c)`
 
 #### `webfont.c`
-**Path:** [`src/webfont.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/webfont.c)
+**Path:** [`src/webfont.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/webfont.c)
 
 **Functions:**
 - `is_ws` (line 19) `static int is_ws(char c)`
@@ -7883,7 +7417,7 @@ static int looks_like_host(const c...`
 - `candidates` (line 7) `* understanding just far enough to find candidates (family + first url() per * src entry + weight/style descriptors);`
 
 #### `webfont_load.c`
-**Path:** [`src/webfont_load.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/webfont_load.c)
+**Path:** [`src/webfont_load.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/webfont_load.c)
 
 **Functions:**
 - `ctype_ok` (line 24) `static int ctype_ok(const char *ct)` - *Content types worth downloading as fonts. Empty (like the css/js fetchers' tolerance) is allowed: magic at registration is authoritative, and servers routinely lie. Parameters after ';' are ignored. woff2 is deliberately NOT filtered here (a "" hint may still name one); unsupported bytes die at * tsh_webfont_register's magic check having cost only bounded bandwidth.*
@@ -7907,7 +7441,7 @@ static int looks_like_host(const c...`
 - `fetch` (line 56) `typedef struct wf_cursor { wf_fetch_fn fetch;` - *Loader cursor: keys, budgets and counters shared across sheets so * first-wins and caps hold document-wide, not per sheet.*
 
 #### `ws_hub.c`
-**Path:** [`src/ws_hub.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/ws_hub.c)
+**Path:** [`src/ws_hub.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/ws_hub.c)
 
 **Functions:**
 - `dup_str` (line 54) `static char *dup_str(const char *s)`
@@ -7945,7 +7479,7 @@ static int looks_like_host(const c...`
 - `wfd` (line 43) `typedef struct wh_job { int wfd;` - *One open, owned by its thread until handed over through the pipe. Every string * of the config is copied: the thread outlives the caller's buffers.*
 
 #### `zoom.c`
-**Path:** [`src/zoom.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/zoom.c)
+**Path:** [`src/zoom.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/zoom.c)
 
 **Functions:**
 - `zm_clamp` (line 14) `int zm_clamp(int pct)`
@@ -7959,7 +7493,7 @@ static int looks_like_host(const c...`
 - `ZM_LADDER_N` (line 12) `#define ZM_LADDER_N`
 
 #### `itest_secure_fetch.c`
-**Path:** [`tests/itest_secure_fetch.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/itest_secure_fetch.c)
+**Path:** [`tests/itest_secure_fetch.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/itest_secure_fetch.c)
 
 **Functions:**
 - `main` (line 26) `int main(void)`
@@ -7968,7 +7502,7 @@ static int looks_like_host(const c...`
 - `CHECK` (line 16) `#define CHECK(cond, msg)`
 
 #### `test_anti_fp.c`
-**Path:** [`tests/test_anti_fp.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_anti_fp.c)
+**Path:** [`tests/test_anti_fp.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_anti_fp.c)
 
 **Functions:**
 - `test_coarsen_time` (line 18) `static void test_coarsen_time(void **state)`
@@ -7988,7 +7522,7 @@ static int looks_like_host(const c...`
 - `main` (line 197) `int main(void)`
 
 #### `test_block_flow.c`
-**Path:** [`tests/test_block_flow.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_block_flow.c)
+**Path:** [`tests/test_block_flow.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_block_flow.c)
 
 **Functions:**
 - `dbl_eq` (line 21) `static int dbl_eq(double a, double b)`
@@ -8001,7 +7535,7 @@ static int looks_like_host(const c...`
 - `main` (line 105) `int main(void)`
 
 #### `test_box_style.c`
-**Path:** [`tests/test_box_style.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_box_style.c)
+**Path:** [`tests/test_box_style.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_box_style.c)
 
 **Functions:**
 - `dbl_eq` (line 22) `static int dbl_eq(double a, double b)` - *the display-name helper.  #include <setjmp.h> #include <stdarg.h> #include <stddef.h> #include <stdint.h> #include <string.h> #include <cmocka.h> #include "box_style.h" /* em values are doubles; compare with a small tolerance.*
@@ -8049,7 +7583,7 @@ static int looks_like_host(const c...`
 - `width` (line 552) `* a negative width (CSS Values 4 section 10.1: out-of-range calc() results are * clamped at used-value time). */ assert_true(dbl_eq(bx_width_cap(-900, 1000, 800.0), 0.0));`
 
 #### `test_box_tree.c`
-**Path:** [`tests/test_box_tree.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_box_tree.c)
+**Path:** [`tests/test_box_tree.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_box_tree.c)
 
 **Functions:**
 - `assert_rect` (line 28) `static void assert_rect(const bt_node *n, double x, double y, double w, double h)`
@@ -8113,7 +7647,7 @@ static int looks_like_host(const c...`
 - `UNSET4` (line 630) `#define UNSET4`
 
 #### `test_browser.c`
-**Path:** [`tests/test_browser.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_browser.c)
+**Path:** [`tests/test_browser.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_browser.c)
 
 **Functions:**
 - `test_init` (line 20) `static void test_init(void **state)`
@@ -8137,7 +7671,7 @@ static int looks_like_host(const c...`
 - `_POSIX_C_SOURCE` (line 8) `#define _POSIX_C_SOURCE`
 
 #### `test_compositor.c`
-**Path:** [`tests/test_compositor.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_compositor.c)
+**Path:** [`tests/test_compositor.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_compositor.c)
 
 **Functions:**
 - `test_sc_opacity` (line 26) `static void test_sc_opacity(void **state)`
@@ -8163,7 +7697,7 @@ static int looks_like_host(const c...`
 - `main` (line 231) `int main(void)`
 
 #### `test_css.c`
-**Path:** [`tests/test_css.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_css.c)
+**Path:** [`tests/test_css.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_css.c)
 
 **Functions:**
 - `test_inline_text_align` (line 35) `static void test_inline_text_align(void **state)`
@@ -8515,7 +8049,7 @@ static void test_vendor_prefixes(v...`
 - `terminator` (line 1946) `* terminator (consumed, not painted);`
 
 #### `test_css_atrule.c`
-**Path:** [`tests/test_css_atrule.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_css_atrule.c)
+**Path:** [`tests/test_css_atrule.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_css_atrule.c)
 **File Doc:** *test_css_atrule -- @supports evaluation and @layer ranks (spec/css_atrule.md).*
 
 **Functions:**
@@ -8531,7 +8065,7 @@ static void test_vendor_prefixes(v...`
 - `main` (line 102) `int main(void)`
 
 #### `test_css_box.c`
-**Path:** [`tests/test_css_box.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_css_box.c)
+**Path:** [`tests/test_css_box.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_css_box.c)
 
 **Functions:**
 - `test_interp_len_px` (line 9) `static void test_interp_len_px(void **state)`
@@ -8545,7 +8079,7 @@ static void test_vendor_prefixes(v...`
 - `main` (line 84) `int main(void)`
 
 #### `test_css_color.c`
-**Path:** [`tests/test_css_color.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_css_color.c)
+**Path:** [`tests/test_css_color.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_css_color.c)
 
 **Functions:**
 - `test_null_args` (line 22) `static void test_null_args(void **state)`
@@ -8589,7 +8123,7 @@ static void test...`
 - `rgba` (line 340) `* rgba(0,0,0,0)). Minifiers and frameworks write it as #0000, rgba(0,0,0,0) or * hsla(...,0);`
 
 #### `test_css_drops.c`
-**Path:** [`tests/test_css_drops.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_css_drops.c)
+**Path:** [`tests/test_css_drops.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_css_drops.c)
 **File Doc:** *Suite for the parser drop log (spec/css_drops.md).*
 
 **Functions:**
@@ -8621,7 +8155,7 @@ static void test_leading_b...`
 - `main` (line 392) `int main(void)`
 
 #### `test_css_gradient.c`
-**Path:** [`tests/test_css_gradient.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_css_gradient.c)
+**Path:** [`tests/test_css_gradient.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_css_gradient.c)
 
 **Functions:**
 - `test_linear_basic` (line 9) `static void test_linear_basic(void **state)`
@@ -8633,7 +8167,7 @@ static void test_leading_b...`
 - `main` (line 84) `int main(void)`
 
 #### `test_css_length.c`
-**Path:** [`tests/test_css_length.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_css_length.c)
+**Path:** [`tests/test_css_length.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_css_length.c)
 
 **Functions:**
 - `px_of` (line 21) `static double px_of(const char *value, const cl_ctx *ctx)`
@@ -8665,7 +8199,7 @@ static void test_leading_b...`
 - `EPS` (line 19) `#define EPS`
 
 #### `test_css_mq.c`
-**Path:** [`tests/test_css_mq.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_css_mq.c)
+**Path:** [`tests/test_css_mq.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_css_mq.c)
 
 **Functions:**
 - `m` (line 13) `static int m(const char *q)`
@@ -8677,7 +8211,7 @@ static void test_leading_b...`
 - `main` (line 91) `int main(void)`
 
 #### `test_css_text.c`
-**Path:** [`tests/test_css_text.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_css_text.c)
+**Path:** [`tests/test_css_text.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_css_text.c)
 
 **Functions:**
 - `test_fontfamily_bucket` (line 10) `static void test_fontfamily_bucket(void **state)`
@@ -8688,7 +8222,7 @@ static void test_leading_b...`
 - `main` (line 56) `int main(void)`
 
 #### `test_css_values.c`
-**Path:** [`tests/test_css_values.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_css_values.c)
+**Path:** [`tests/test_css_values.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_css_values.c)
 
 **Functions:**
 - `test_parse_named` (line 9) `static void test_parse_named(void **state)`
@@ -8700,7 +8234,7 @@ static void test_leading_b...`
 - `digit` (line 43) `* digit(s) -- the minifier writes `transparent` as #0000. */ assert_int_equal(cv_bg_alpha_of("#0000"), 0);`
 
 #### `test_css_vars.c`
-**Path:** [`tests/test_css_vars.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_css_vars.c)
+**Path:** [`tests/test_css_vars.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_css_vars.c)
 **File Doc:** *test_css_vars -- the custom-property table and var() substitution (spec/css_vars.md).*
 
 **Functions:**
@@ -8720,7 +8254,7 @@ static void test_leading_b...`
 - `main` (line 185) `int main(void)`
 
 #### `test_data_url.c`
-**Path:** [`tests/test_data_url.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_data_url.c)
+**Path:** [`tests/test_data_url.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_data_url.c)
 
 **Functions:**
 - `test_is_data_url_true` (line 23) `static void test_is_data_url_true(void **state)`
@@ -8751,7 +8285,7 @@ static void test_leading_b...`
 - `main` (line 317) `int main(void)`
 
 #### `test_disk_store.c`
-**Path:** [`tests/test_disk_store.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_disk_store.c)
+**Path:** [`tests/test_disk_store.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_disk_store.c)
 
 **Functions:**
 - `setup` (line 35) `static int setup(void **state)`
@@ -8778,7 +8312,7 @@ static void test_leading_b...`
 - `dir` (line 32) `typedef struct fixture { char dir[64];`
 
 #### `test_dom.c`
-**Path:** [`tests/test_dom.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_dom.c)
+**Path:** [`tests/test_dom.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_dom.c)
 
 **Functions:**
 - `setup_doc` (line 32) `static int setup_doc(void **state)` - *#include "dom.h" #include "html_parse.h" static const char HTML[] = "<!DOCTYPE html><html><head><title>T</title></head>" "<body>" "<div id=\"main\" class=\"container box\">" "<p class=\"text\">Hello</p>" "<p class=\"text muted\">World</p>" "<button id=\"go\" class=\"btn\">Go</button>" "</div>" "</body></html>"; /* Parses HTML and builds the index. Caller frees with teardown_doc.*
@@ -8827,7 +8361,7 @@ static void test_leading_b...`
 - `IDX` (line 56) `#define IDX(state)`
 
 #### `test_dom_debug.c`
-**Path:** [`tests/test_dom_debug.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_dom_debug.c)
+**Path:** [`tests/test_dom_debug.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_dom_debug.c)
 
 **Functions:**
 - `caps_css_on` (line 29) `static rdp_caps caps_css_on(void)`
@@ -8843,7 +8377,7 @@ static void test_leading_b...`
 - `main` (line 269) `int main(void)`
 
 #### `test_download.c`
-**Path:** [`tests/test_download.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_download.c)
+**Path:** [`tests/test_download.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_download.c)
 
 **Functions:**
 - `builder` (line 8) `* builder (join, separator rejection, overflow, NULL), and the size cap.
@@ -8872,7 +8406,7 @@ static void test_leading_b...`
 - `main` (line 204) `int main(void)`
 
 #### `test_flex_layout.c`
-**Path:** [`tests/test_flex_layout.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_flex_layout.c)
+**Path:** [`tests/test_flex_layout.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_flex_layout.c)
 
 **Functions:**
 - `assert_item` (line 26) `static void assert_item(fx_result r, double pos, double size)`
@@ -8946,7 +8480,7 @@ static void test_float_pack_m_holy_grail_pull_u...`
 - `to` (line 280) `* jumps to (1,0);`
 
 #### `test_form.c`
-**Path:** [`tests/test_form.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_form.c)
+**Path:** [`tests/test_form.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_form.c)
 
 **Functions:**
 - `test_encode_basic` (line 24) `static void test_encode_basic(void **state)`
@@ -8971,7 +8505,7 @@ static void test_float_pack_m_holy_grail_pull_u...`
 - `main` (line 207) `int main(void)`
 
 #### `test_frame_clock.c`
-**Path:** [`tests/test_frame_clock.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_frame_clock.c)
+**Path:** [`tests/test_frame_clock.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_frame_clock.c)
 
 **Functions:**
 - `test_set_active_and_needs_tick` (line 23) `static void test_set_active_and_needs_tick(void **state)`
@@ -8980,7 +8514,7 @@ static void test_float_pack_m_holy_grail_pull_u...`
 - `main` (line 53) `int main(void)`
 
 #### `test_freebug.c`
-**Path:** [`tests/test_freebug.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_freebug.c)
+**Path:** [`tests/test_freebug.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_freebug.c)
 
 **Functions:**
 - `test_push_and_read` (line 21) `static void test_push_and_read(void **state)`
@@ -8998,7 +8532,7 @@ static void test_float_pack_m_holy_grail_pull_u...`
 - `main` (line 228) `int main(void)`
 
 #### `test_freedom.c`
-**Path:** [`tests/test_freedom.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_freedom.c)
+**Path:** [`tests/test_freedom.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_freedom.c)
 
 **Functions:**
 - `run_freedom` (line 30) `static int run_freedom(const char *arg, char *out, size_t out_size, int *exit_status)`
@@ -9084,7 +8618,7 @@ static void tes...`
 - `ERR_FILE` (line 28) `#define ERR_FILE`
 
 #### `test_hls.c`
-**Path:** [`tests/test_hls.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_hls.c)
+**Path:** [`tests/test_hls.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_hls.c)
 
 **Functions:**
 - `test_not_m3u8_returns_parse_error` (line 15) `static void test_not_m3u8_returns_parse_error(void **state)`
@@ -9105,7 +8639,7 @@ static void tes...`
 - `main` (line 219) `int main(void)`
 
 #### `test_hostblock.c`
-**Path:** [`tests/test_hostblock.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_hostblock.c)
+**Path:** [`tests/test_hostblock.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_hostblock.c)
 
 **Functions:**
 - `test_free_null_idempotent` (line 32) `static void test_free_null_idempotent(void **state)`
@@ -9132,7 +8666,7 @@ static void tes...`
 - `main` (line 266) `int main(void)`
 
 #### `test_hostedit.c`
-**Path:** [`tests/test_hostedit.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_hostedit.c)
+**Path:** [`tests/test_hostedit.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_hostedit.c)
 
 **Functions:**
 - `test_make_line_lowercases` (line 11) `static void test_make_line_lowercases(void **state)`
@@ -9148,7 +8682,7 @@ static void tes...`
 - `main` (line 114) `int main(void)`
 
 #### `test_html_parse.c`
-**Path:** [`tests/test_html_parse.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_html_parse.c)
+**Path:** [`tests/test_html_parse.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_html_parse.c)
 
 **Functions:**
 - `test_config_default_is_secure` (line 37) `static void test_config_default_is_secure(void **state)`
@@ -9179,7 +8713,7 @@ static void tes...`
 - `LIT` (line 21) `#define LIT(s)`
 
 #### `test_image_decode.c`
-**Path:** [`tests/test_image_decode.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_image_decode.c)
+**Path:** [`tests/test_image_decode.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_image_decode.c)
 
 **Functions:**
 - `px` (line 65) `static uint32_t px(const img_pixels *p, uint32_t x, uint32_t y)`
@@ -9221,7 +8755,7 @@ static void tes...`
 - `main` (line 492) `int main(void)`
 
 #### `test_import_map.c`
-**Path:** [`tests/test_import_map.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_import_map.c)
+**Path:** [`tests/test_import_map.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_import_map.c)
 
 **Functions:**
 - `tres` (line 17) `static int tres(void *ctx, const char *base, const char *ref, char *out, size_t outsz)` - *Test URL resolver: absolute https passes, "/x" is origin-relative, "./x" and "../x" * are directory-relative to base; anything else (bare) fails.*
@@ -9236,7 +8770,7 @@ static void tes...`
 - `DOC` (line 36) `#define DOC`
 
 #### `test_interp.c`
-**Path:** [`tests/test_interp.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_interp.c)
+**Path:** [`tests/test_interp.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_interp.c)
 
 **Functions:**
 - `test_ease_endpoints` (line 31) `static void test_ease_endpoints(void **state)`
@@ -9278,7 +8812,7 @@ static void tes...`
 - `main` (line 474) `int main(void)`
 
 #### `test_js_dom.c`
-**Path:** [`tests/test_js_dom.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_js_dom.c)
+**Path:** [`tests/test_js_dom.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_js_dom.c)
 
 **Functions:**
 - `setup` (line 49) `static int setup(void **state)`
@@ -9472,7 +9006,7 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
 - `fake_net` (line 2101) - *Object.defineProperty(event, ...) -- it threw "not an object" on openstreetmap), * fired in lifecycle order: DOMContentLoaded before load, handleEvent objects too. static void test_lifecycle_listeners_get_event(void **state) { fixture *f = (fixture *)*state; EXPECT(f, "var L=[];" "window.addEventListener('load', function(e){ Object.defineProperty(e,'x',{value:1});" "  L.push(e.type+':'+(e.target===document)+':'+(e.currentTarget===window)+':'+e.x); });" "document.addEventListener('DOMContentLoaded', {handleEvent:function(e){ L.push(e.type+':'+(e.target===document)); }});" "window.onload=function(e){ L.push('on:'+(e&&e.type)); };" "__fireDeferred(); L.join('|')", "DOMContentLoaded:true|load:true:true:1|on:load"); } /* Fake host fetch: records what crossed to the parent and answers 200 JSON.*
 
 #### `test_js_env.c`
-**Path:** [`tests/test_js_env.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_js_env.c)
+**Path:** [`tests/test_js_env.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_js_env.c)
 
 **Functions:**
 - `setup` (line 29) `static int setup(void **state)`
@@ -9507,7 +9041,7 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
 - `fixture` (line 25)
 
 #### `test_js_geom.c`
-**Path:** [`tests/test_js_geom.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_js_geom.c)
+**Path:** [`tests/test_js_geom.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_js_geom.c)
 
 **Functions:**
 - `test_add_and_find` (line 29) `static void test_add_and_find(void **state)`
@@ -9523,7 +9057,7 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
 - `main` (line 213) `int main(void)`
 
 #### `test_js_policy.c`
-**Path:** [`tests/test_js_policy.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_js_policy.c)
+**Path:** [`tests/test_js_policy.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_js_policy.c)
 
 **Functions:**
 - `test_enabled_fail_closed_on_bad_mode` (line 31) `static void test_enabled_fail_closed_on_bad_mode(void **state)`
@@ -9533,7 +9067,7 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
 - `main` (line 89) `int main(void)`
 
 #### `test_js_sandbox.c`
-**Path:** [`tests/test_js_sandbox.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_js_sandbox.c)
+**Path:** [`tests/test_js_sandbox.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_js_sandbox.c)
 
 **Functions:**
 - `test_validate_rejects_null` (line 36) `static void test_validate_rejects_null(void **state)`
@@ -9584,7 +9118,7 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
 - `fetches` (line 343) `typedef struct mod_host { int fetches;` - *assert_int_equal(js_context_new(NULL, &ctx), JS_OK); js_result r; memset(&r, 0, sizeof r); /* A thrown non-Error has no .stack: location stays unknown, never crashes. assert_int_equal(js_eval_named(ctx, "throw 'oops';", 13, "s", &r), JS_ERR_RUNTIME); assert_int_equal(r.is_exception, 1); assert_null(r.file); assert_int_equal(r.line, 0); assert_int_equal(r.col, 0); js_result_free(&r); js_context_free(ctx); } /* --- ES modules (spec/js_sandbox.md 7b) ---*
 
 #### `test_link_nav.c`
-**Path:** [`tests/test_link_nav.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_link_nav.c)
+**Path:** [`tests/test_link_nav.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_link_nav.c)
 
 **Functions:**
 - `test_null_out` (line 24) `static void test_null_out(void **state)`
@@ -9611,7 +9145,7 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
 - `main` (line 273) `int main(void)`
 
 #### `test_local_store.c`
-**Path:** [`tests/test_local_store.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_local_store.c)
+**Path:** [`tests/test_local_store.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_local_store.c)
 
 **Functions:**
 - `roundtrip_raw` (line 30) `static void roundtrip_raw(ls_aead aead)`
@@ -9634,7 +9168,7 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
 - `local_store` (line 2) `* TDD suite for local_store (Hito 5 - Zero Knowledge: encrypted local state). * * RED state until src/local_store.c exists: this links and fails on purpose. * * Build: make test (cmocka + libcrypto) ;`
 
 #### `test_media_decoder.c`
-**Path:** [`tests/test_media_decoder.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_media_decoder.c)
+**Path:** [`tests/test_media_decoder.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_media_decoder.c)
 
 **Functions:**
 - `test_pacer_paces_by_pts_delta` (line 28) `static void test_pacer_paces_by_pts_delta(void **state)` - *#include "media_decoder.h" /* First frame anchors the epoch and displays immediately. static void test_pacer_first_frame_immediate(void **state) { (void)state; md_pacer p = {0, 0, 0}; assert_int_equal(md_pace_due_ms(&p, 1000, 7000000), 1000); assert_true(p.primed); assert_int_equal(p.epoch_ms, 1000); assert_true(p.pts0_us == 7000000); } /* Subsequent frames are due at epoch + delta-pts.*
@@ -9645,7 +9179,7 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
 - `main` (line 89) `int main(void)`
 
 #### `test_net_realm.c`
-**Path:** [`tests/test_net_realm.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_net_realm.c)
+**Path:** [`tests/test_net_realm.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_net_realm.c)
 
 **Functions:**
 - `test_classify_host_onion` (line 22) `static void test_classify_host_onion(void **state)`
@@ -9663,7 +9197,7 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
 - `main` (line 140) `int main(void)`
 
 #### `test_os_sandbox.c`
-**Path:** [`tests/test_os_sandbox.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_os_sandbox.c)
+**Path:** [`tests/test_os_sandbox.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_os_sandbox.c)
 
 **Functions:**
 - `test_policy_allows_safe` (line 43) `static void test_policy_allows_safe(void **state)`
@@ -9690,7 +9224,7 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
 - `_GNU_SOURCE` (line 14) `#define _GNU_SOURCE`
 
 #### `test_page_view.c`
-**Path:** [`tests/test_page_view.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_page_view.c)
+**Path:** [`tests/test_page_view.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_page_view.c)
 
 **Functions:**
 - `parse` (line 28) `static hp_document *parse(const char *html)` - *#include <stdlib.h> #include <setjmp.h> #include <string.h> #include <cmocka.h> #include "box_style.h" #include "css.h" #include "dom.h" #include "flex_layout.h" #include "html_parse.h" #include "page_view.h" #include "webfont.h" /* Parse helper: aborts the test on parse failure. Caller frees *doc.*
@@ -9882,7 +9416,7 @@ static void test_build_heading_own_relative_size_replac...`
 - `applies` (line 3615) `* <style>: an extern rule applies (presentation and display:none alike);`
 
 #### `test_pdf_export.c`
-**Path:** [`tests/test_pdf_export.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_pdf_export.c)
+**Path:** [`tests/test_pdf_export.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_pdf_export.c)
 
 **Functions:**
 - `pagination` (line 8) `* deterministic pagination (single/multi page, no row splitting, oversized row,
@@ -9918,7 +9452,7 @@ static void test_build_heading_own_relative_size_replac...`
 - `main` (line 290) `int main(void)`
 
 #### `test_perf_trace.c`
-**Path:** [`tests/test_perf_trace.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_perf_trace.c)
+**Path:** [`tests/test_perf_trace.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_perf_trace.c)
 
 **Functions:**
 - `test_single_record` (line 28) `static void test_single_record(void **state)`
@@ -9935,7 +9469,7 @@ static void test_build_heading_own_relative_size_replac...`
 - `main` (line 174) `int main(void)`
 
 #### `test_prefetch.c`
-**Path:** [`tests/test_prefetch.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_prefetch.c)
+**Path:** [`tests/test_prefetch.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_prefetch.c)
 **File Doc:** *Tests for prefetch (Hito 29): pure lookahead scanner + parallel download pool.*
 
 **Functions:**
@@ -9960,7 +9494,7 @@ static void test_build_heading_own_relative_size_replac...`
 - `barrier` (line 126) `typedef struct fake_ctx { pthread_barrier_t barrier;` - *Deterministic fake fetcher: body echoes the URL so take() can verify the per-URL mapping; a barrier proves REAL concurrency (the test only passes if * PF_MAX_THREADS fetches are simultaneously inside the callback).*
 
 #### `test_prefs.c`
-**Path:** [`tests/test_prefs.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_prefs.c)
+**Path:** [`tests/test_prefs.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_prefs.c)
 
 **Functions:**
 - `test_init_defaults` (line 25) `static void test_init_defaults(void **state)`
@@ -9982,7 +9516,7 @@ static void test_build_heading_own_relative_size_replac...`
 - `_POSIX_C_SOURCE` (line 9) `#define _POSIX_C_SOURCE`
 
 #### `test_profile.c`
-**Path:** [`tests/test_profile.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_profile.c)
+**Path:** [`tests/test_profile.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_profile.c)
 
 **Functions:**
 - `setup` (line 30) `static int setup(void **state)`
@@ -10010,7 +9544,7 @@ static void test_build_heading_own_relative_size_replac...`
 - `dir` (line 27) `typedef struct fixture { char dir[64];` - *include "prefs.h" include "profile.h"*
 
 #### `test_render_doc.c`
-**Path:** [`tests/test_render_doc.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_render_doc.c)
+**Path:** [`tests/test_render_doc.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_render_doc.c)
 
 **Functions:**
 - `caps_images_on` (line 28) `static rdp_caps caps_images_on(void)`
@@ -10051,7 +9585,7 @@ static void test_build_heading_own_relative_size_replac...`
 - `main` (line 826) `int main(void)`
 
 #### `test_render_policy.c`
-**Path:** [`tests/test_render_policy.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_render_policy.c)
+**Path:** [`tests/test_render_policy.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_render_policy.c)
 
 **Functions:**
 - `test_caps_safe_is_all_off` (line 18) `static void test_caps_safe_is_all_off(void **state)`
@@ -10077,7 +9611,7 @@ static void test_build_heading_own_relative_size_replac...`
 - `consulted` (line 76) `* is not even consulted (a bogus URL still yields BLOCK_DISABLED). */ assert_int_equal( rdp_image_decision(off, "https://example.com/", "https://example.com/a.png", 64, 64), RDP_IMG_BLOCK_DISABLED);`
 
 #### `test_renderer.c`
-**Path:** [`tests/test_renderer.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_renderer.c)
+**Path:** [`tests/test_renderer.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_renderer.c)
 
 **Functions:**
 - `test_render_basic` (line 27) `static void test_render_basic(void **state)`
@@ -10090,7 +9624,7 @@ static void test_build_heading_own_relative_size_replac...`
 - `main` (line 93) `int main(void)`
 
 #### `test_request_policy.c`
-**Path:** [`tests/test_request_policy.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_request_policy.c)
+**Path:** [`tests/test_request_policy.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_request_policy.c)
 
 **Functions:**
 - `test_host_of_basic` (line 18) `static void test_host_of_basic(void **state)`
@@ -10107,7 +9641,7 @@ static void test_build_heading_own_relative_size_replac...`
 - `main` (line 139) `int main(void)`
 
 #### `test_secure_fetch.c`
-**Path:** [`tests/test_secure_fetch.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_secure_fetch.c)
+**Path:** [`tests/test_secure_fetch.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_secure_fetch.c)
 
 **Functions:**
 - `test_config_blend_fields_default_null` (line 34) `static void test_config_blend_fields_default_null(void **state)`
@@ -10162,7 +9696,7 @@ static void test_build_heading_own_relative_size_replac...`
 - `main` (line 562) `int main(void)`
 
 #### `test_svg_render.c`
-**Path:** [`tests/test_svg_render.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_svg_render.c)
+**Path:** [`tests/test_svg_render.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_svg_render.c)
 **File Doc:** *tests/test_svg_render.c — CMocka suite for the pure inline-SVG parser (sv_).*
 
 **Functions:**
@@ -10184,7 +9718,7 @@ static void test_build_heading_own_relative_size_replac...`
 - `main` (line 328) `int main(void)`
 
 #### `test_tab.c`
-**Path:** [`tests/test_tab.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_tab.c)
+**Path:** [`tests/test_tab.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_tab.c)
 
 **Functions:**
 - `setup_loaded` (line 45) `static int setup_loaded(void **state)`
@@ -10321,7 +9855,7 @@ static void tes...`
 - `n` (line 1811) `typedef struct sink_cap { int n;` - *Served-stylesheet sink (spec/webfont.md b3b): the parent observes each served 2xx CSS body -- the @font-face pass input. Fires for the stylesheet, never * for a non-CSS body served on the same path.*
 
 #### `test_text_shape.c`
-**Path:** [`tests/test_text_shape.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_text_shape.c)
+**Path:** [`tests/test_text_shape.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_text_shape.c)
 
 **Functions:**
 - `test_null_and_bad_inputs` (line 30) `static void test_null_and_bad_inputs(void **state)`
@@ -10338,7 +9872,7 @@ static void tes...`
 - `main` (line 236) `int main(void)`
 
 #### `test_textfield.c`
-**Path:** [`tests/test_textfield.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_textfield.c)
+**Path:** [`tests/test_textfield.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_textfield.c)
 
 **Functions:**
 - `test_init_and_accessors` (line 20) `static void test_init_and_accessors(void **state)`
@@ -10351,7 +9885,7 @@ static void tes...`
 - `main` (line 140) `int main(void)`
 
 #### `test_tls_impersonate.c`
-**Path:** [`tests/test_tls_impersonate.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_tls_impersonate.c)
+**Path:** [`tests/test_tls_impersonate.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_tls_impersonate.c)
 
 **Functions:**
 - `test_gate_requires_all_three_signals` (line 22) `static void test_gate_requires_all_three_signals(void **state)`
@@ -10367,7 +9901,7 @@ static void tes...`
 - `main` (line 218) `int main(void)`
 
 #### `test_ui.c`
-**Path:** [`tests/test_ui.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_ui.c)
+**Path:** [`tests/test_ui.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_ui.c)
 
 **Functions:**
 - `assert_line` (line 20) `static void assert_line(const char *text, const ui_layout *lay, size_t n,
@@ -10385,7 +9919,7 @@ static void tes...`
 - `main` (line 130) `int main(void)`
 
 #### `test_url.c`
-**Path:** [`tests/test_url.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_url.c)
+**Path:** [`tests/test_url.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_url.c)
 
 **Functions:**
 - `test_is_https` (line 23) `static void test_is_https(void **state)`
@@ -10439,7 +9973,7 @@ static void tes...`
 - `main` (line 701) `int main(void)`
 
 #### `test_web_storage.c`
-**Path:** [`tests/test_web_storage.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_web_storage.c)
+**Path:** [`tests/test_web_storage.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_web_storage.c)
 
 **Functions:**
 - `build` (line 24) `static size_t build(char *b, const char *const *kv, uint32_t n)`
@@ -10453,7 +9987,7 @@ static void tes...`
 - `main` (line 182) `int main(void)`
 
 #### `test_webcaps.c`
-**Path:** [`tests/test_webcaps.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_webcaps.c)
+**Path:** [`tests/test_webcaps.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_webcaps.c)
 
 **Functions:**
 - `mk` (line 20) `static wc_input mk(jsp_mode mode, int in_js, int in_allow)` - *projection, and the headless operator-flag path.  #include <setjmp.h> #include <stdarg.h> #include <stddef.h> #include <stdint.h> #include <string.h> #include <cmocka.h> #include "webcaps.h" /* Convenience: an input with the given trust signals, no reader, no user toggles.*
@@ -10469,7 +10003,7 @@ static void tes...`
 - `main` (line 181) `int main(void)`
 
 #### `test_webfont.c`
-**Path:** [`tests/test_webfont.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_webfont.c)
+**Path:** [`tests/test_webfont.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_webfont.c)
 
 **Functions:**
 - `test_scan_basic_two_formats` (line 36) `static void test_scan_basic_two_formats(void **state)`
@@ -10487,7 +10021,7 @@ static void tes...`
 - `main` (line 229) `int main(void)`
 
 #### `test_webfont_load.c`
-**Path:** [`tests/test_webfont_load.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_webfont_load.c)
+**Path:** [`tests/test_webfont_load.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_webfont_load.c)
 
 **Functions:**
 - `stub_fetch` (line 38) `static int stub_fetch(void *ctx, const char *url,
@@ -10513,7 +10047,7 @@ static void tes...`
 - `stub` (line 30)
 
 #### `test_ws_hub.c`
-**Path:** [`tests/test_ws_hub.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_ws_hub.c)
+**Path:** [`tests/test_ws_hub.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_ws_hub.c)
 
 **Functions:**
 - `emit` (line 21) `static void emit(void *ctx, int id, int kind, int code, const char *data, size_t len)`
@@ -10537,7 +10071,7 @@ static void tes...`
 - `n` (line 18) `typedef struct rec { int n;` - *include "ws_hub.h"*
 
 #### `test_zoom.c`
-**Path:** [`tests/test_zoom.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tests/test_zoom.c)
+**Path:** [`tests/test_zoom.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tests/test_zoom.c)
 
 **Functions:**
 - `test_clamp_bounds` (line 17) `static void test_clamp_bounds(void **state)`
@@ -10553,7 +10087,7 @@ static void tes...`
 - `main` (line 112) `int main(void)`
 
 #### `gen_psl.c`
-**Path:** [`tools/gen_psl.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tools/gen_psl.c)
+**Path:** [`tools/gen_psl.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tools/gen_psl.c)
 
 **Functions:**
 - `vec_push` (line 27) `static void vec_push(vec *v, const char *s)`
@@ -10570,7 +10104,7 @@ static void tes...`
 - `vec` (line 21)
 
 #### `pngdiff.c`
-**Path:** [`tools/pngdiff.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tools/pngdiff.c)
+**Path:** [`tools/pngdiff.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tools/pngdiff.c)
 
 **Functions:**
 - `pd_reader_close` (line 79) `static void pd_reader_close(pd_reader *r)`
@@ -10597,7 +10131,7 @@ static void tes...`
 ### H (79 files)
 
 #### `browser_ui_internal.h`
-**Path:** [`gui/browser_ui_internal.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/gui/browser_ui_internal.h)
+**Path:** [`gui/browser_ui_internal.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/gui/browser_ui_internal.h)
 
 **Enums:**
 - `ui_theme_mode` (line 93) - *ui_rgb button_text; ui_rgb menu_bg; ui_rgb menu_border; ui_rgb menu_text; ui_rgb check_border; ui_rgb check_mark; ui_rgb toast_bg; ui_rgb toast_text; ui_rgb scrollbar_track; ui_rgb scrollbar_thumb; ui_rgb scrollbar_thumb_hot; /* thumb under the pointer / being dragged } ui_theme; /* Selectable palettes for the options menu.*
@@ -10620,7 +10154,7 @@ static void tes...`
 - `body_font` (line 42) `typedef struct ui_theme { double body_font;`
 
 #### `anti_fp.h`
-**Path:** [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/anti_fp.h)
+**Path:** [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/anti_fp.h)
 
 **Functions:**
 - `fp_timer_resolution_ms` (line 52) `uint64_t fp_timer_resolution_ms(void);`
@@ -10662,7 +10196,7 @@ static void tes...`
 - `FP_SEC_FETCH_USER_ON` (line 48) `#define FP_SEC_FETCH_USER_ON`
 
 #### `block_flow.h`
-**Path:** [`include/block_flow.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/block_flow.h)
+**Path:** [`include/block_flow.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/block_flow.h)
 **File Doc:** *block_flow (bf_) -- vertical margin collapsing for block-level boxes.*
 
 **Functions:**
@@ -10674,7 +10208,7 @@ static void tes...`
 - `FREEDOM_BLOCK_FLOW_H` (line 11) `#define FREEDOM_BLOCK_FLOW_H`
 
 #### `box_style.h`
-**Path:** [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/box_style.h)
+**Path:** [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/box_style.h)
 
 **Enums:**
 - `bx_display` (line 35)
@@ -10712,7 +10246,7 @@ static void tes...`
 - `nat_h` (line 267) `typedef struct bx_bg_layer { double nat_w, nat_h;` - *the explicit form, each component is a px value (CSS_LEN_AUTO = auto, CSS_LEN_UNSET = not declared, which is auto) plus a per-mille percentage of the positioning area. Both auto is the natural size; ONE auto preserves the intrinsic ratio, which is what makes `background-size: 44px` a scaled icon rather than a squashed one.  Positioning (3.6). A percentage aligns that fraction of the IMAGE with the same fraction of the AREA, so the offset is (area - image) * pct + px. That single rule also expresses left/center/right, which the caller passes as 0/500/1000.  Writes the used image size to out_w and out_h, and its offset from the area's top-left corner to out_x and out_y. Returns 0 (writing nothing) when a size is not usable -- a zero or negative natural size, area, or computed size -- so the * caller skips the layer instead of dividing by it. Pure.*
 
 #### `box_tree.h`
-**Path:** [`include/box_tree.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/box_tree.h)
+**Path:** [`include/box_tree.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/box_tree.h)
 
 **Enums:**
 - `bt_status` (line 135)
@@ -10757,7 +10291,7 @@ static void tes...`
 - `box_index` (line 128) `typedef struct bt_positioned { size_t box_index;` - *Stage 2: one positioned box in the final paint order. The GUI paints the in-flow rc_layout.rows first, then the bt_positioned list in this order (on top of in-flow content). Negative z_index entries are skipped by the GUI in * v1 (a two-pass painter would be needed to paint them behind in-flow).*
 
 #### `browser.h`
-**Path:** [`include/browser.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/browser.h)
+**Path:** [`include/browser.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/browser.h)
 
 **Enums:**
 - `browser_status` (line 52)
@@ -10787,7 +10321,7 @@ static void tes...`
 - `browser_state` (line 27)
 
 #### `compositor.h`
-**Path:** [`include/compositor.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/compositor.h)
+**Path:** [`include/compositor.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/compositor.h)
 
 **Enums:**
 - `cx_layer` (line 27) - *allocation: given a box's already-resolved style scalars it decides (a) whether the box establishes a stacking context and (b) which of the seven paint-order layers it paints in, and gives a deterministic total order for painting a set of boxes. It is the single source of truth for "what paints on top of what" -- the foundation the layer/compositor painter (M1.1) and transform/animation/filter (M1.2..M1.4) build on. Like js_policy/webcaps it is decision logic over validated scalars, so it is directly testable and needs no fuzzing (it parses no remote content). The Cairo orchestration (offscreen layer surfaces, group opacity, blend) lives on the trusted side and consumes this module.  See spec/compositor.md.  /* Paint-order layers within one stacking context, back to front (CSS 2.1 App E).*
@@ -10809,7 +10343,7 @@ static void tes...`
 - `layer` (line 69) `typedef struct cx_item { cx_layer layer;` - *One box to order for painting: its layer, z-index (z_auto treated as 0 within the ZERO_Z layer), document order (stable tie-break), and an opaque caller handle * (e.g. a box index) that this module never interprets.*
 
 #### `css.h`
-**Path:** [`include/css.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/css.h)
+**Path:** [`include/css.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/css.h)
 
 **Enums:**
 - `css_status` (line 28)
@@ -10953,7 +10487,7 @@ static void tes...`
 - `prop` (line 1002) `typedef struct css_drop { char prop[CSS_DROP_PROP_MAX];` - *One coalesced drop: every occurrence of the same (property, cause) pair folds into a single entry, because a real sheet repeats one unsupported property hundreds of times and an un-grouped listing is unreadable. `val` samples the FIRST occurrence, bounded and sanitised (control bytes -> '.'), because it is hostile remote text * headed for a terminal.*
 
 #### `css_atrule.h`
-**Path:** [`include/css_atrule.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/css_atrule.h)
+**Path:** [`include/css_atrule.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/css_atrule.h)
 
 **Functions:**
 - `car_supports` (line 29) `int car_supports(const char *s, size_t a, size_t b, const car_ops *ops);` - *The questions @supports asks the caller's own engine. prop is lowercased and * both strings are trimmed and NUL-terminated. Nonzero = supported. typedef struct car_ops { int (*decl_ok)(void *ctx, const char *prop, const char *value); int (*selector_ok)(void *ctx, const char *sel); void *ctx; } car_ops; /* Evaluates the @supports prelude s[a,b). 1 = true, 0 = false or malformed.*
@@ -10972,7 +10506,7 @@ static void tes...`
 - `car_layers` (line 31)
 
 #### `css_box.h`
-**Path:** [`include/css_box.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/css_box.h)
+**Path:** [`include/css_box.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/css_box.h)
 
 **Functions:**
 - `cb_length_px` (line 15) `int cb_length_px(const char *v, double *px);`
@@ -11004,7 +10538,7 @@ static void tes...`
 - `CB_AUTO_RESET_NONE` (line 13) `#define CB_AUTO_RESET_NONE`
 
 #### `css_chain.h`
-**Path:** [`include/css_chain.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/css_chain.h)
+**Path:** [`include/css_chain.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/css_chain.h)
 
 **Functions:**
 - `cch_element_matches` (line 69) `int cch_element_matches(lxb_dom_element_t *el, const css_sel *sel);` - *Nonzero iff the parsed selector *sel matches element `el`, built against the same bounded ancestor/sibling/attribute context as cch_element_style. This is the single source of truth for selector matching: the DOM's querySelector and the author-CSS cascade agree by construction. `sel` is a pre-parsed css_sel * (see csel_parse); NULL args return 0 (fail closed).*
@@ -11021,7 +10555,7 @@ static void tes...`
 - `cvr_table` (line 52)
 
 #### `css_color.h`
-**Path:** [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/css_color.h)
+**Path:** [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/css_color.h)
 
 **Enums:**
 - `cc_status` (line 31)
@@ -11041,7 +10575,7 @@ static void tes...`
 - `b` (line 26) `typedef struct cc_rgb { unsigned char r, g, b;` - *(hostile data with provenance) into an opaque 8-bit-per-channel RGB, or fails closed. It paints nothing; it only decodes, so the rule lives in exactly one auditable, tested place (page_view consults it when extracting an author color; the rest of the pipeline carries the validated result).  Supports #rgb / #rgba / #rrggbb / #rrggbbaa hex (alpha validated then dropped), rgb()/rgba() with integer or percentage components, hsl()/hsla() with integer H and percentage S/L, the extended set of CSS named colors, transparent (stores as rbga(0,0,0,0)), and currentColor (resolved at render time to the element's `color` property). Anything else (var(), color-mix(), unknown names, junk) is CC_ERR_SYNTAX so the caller can fall back to the theme.  See spec/css_color.md for the full contract.*
 
 #### `css_decl.h`
-**Path:** [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/css_decl.h)
+**Path:** [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/css_decl.h)
 **File Doc:** *Bound for the ::before/::after content string pool (and the grid-template*
 
 **Functions:**
@@ -11065,7 +10599,7 @@ static void tes...`
 - `prop` (line 186) `typedef struct css_decl { int prop;`
 
 #### `css_gradient.h`
-**Path:** [`include/css_gradient.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/css_gradient.h)
+**Path:** [`include/css_gradient.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/css_gradient.h)
 
 **Functions:**
 - `cg_expand_bg_image` (line 11) `int cg_expand_bg_image(const char *val, css_decl *dst, int cap, char (*urltab)[CSS_URL_MAX], size_t *nurl, size_t urlcap);`
@@ -11075,7 +10609,7 @@ static void tes...`
 - `FREEDOM_CSS_GRADIENT_H` (line 2) `#define FREEDOM_CSS_GRADIENT_H`
 
 #### `css_length.h`
-**Path:** [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/css_length.h)
+**Path:** [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/css_length.h)
 
 **Enums:**
 - `cl_status` (line 61)
@@ -11108,7 +10642,7 @@ static void tes...`
 - `px` (line 132) `typedef struct cl_lp { double px;` - *A resolved <length-percentage> (CSS Values 4 section 5.3): the absolute px component and the percentage component, kept SEPARATE because only the caller knows the containing block the percentage measures against.  The two coexist rather than being alternatives: `calc(100% - 10px)` is one computed value with px == -10 and pct == 100 (CSS Values 4 section 10.3), so a union or an "either/or" enum could not represent it.  pct is in PERCENT units (50% -> 50.0), not a fraction: it is what the author wrote. The engine's wire format stores per-mille integers, but that is the IPC codec's convention, not this type's.*
 
 #### `css_mq.h`
-**Path:** [`include/css_mq.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/css_mq.h)
+**Path:** [`include/css_mq.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/css_mq.h)
 
 **Functions:**
 - `cmq_matches` (line 28) `int cmq_matches(const char *s, size_t len, const cmq_env *env);` - *1 iff the media query list s[0,len) matches env; malformed/unknown parts fail * closed. An empty list matches (all). NULL s or env -> 0.*
@@ -11125,7 +10659,7 @@ static void tes...`
 - `width_px` (line 18) `typedef struct cmq_env { int width_px;` - *css_mq -- Media Queries 4 evaluation (spec/css_mq.md). Pure: no I/O, no DOM, no allocation. Device features answer the NORMALIZED desktop identity (anti-fingerprinting); only the render width is real.  #define CMQ_MAX_DEPTH 16   /* nested parentheses in one condition #define CMQ_TOK_MAX   128  /* bytes of one feature name or value*
 
 #### `css_select.h`
-**Path:** [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/css_select.h)
+**Path:** [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/css_select.h)
 
 **Functions:**
 - `csel_lower_ch` (line 195) `static inline char csel_lower_ch(char c)`
@@ -11170,7 +10704,7 @@ static void tes...`
 - `parts` (line 136) `typedef struct css_sel { css_compound parts[CSS_MAX_COMPOUNDS];` - *A complex selector: a chain of compounds, parts[nparts-1] being the subject (the element a rule styles). comb[k] (k>=1) is the combinator to the LEFT of parts[k]; comb[0] is unused. A single compound is nparts == 1. subs[] holds sub-selectors * for :not()/:is()/:where() pseudo-classes, indexed by css_pseudo_match.sub_first.*
 
 #### `css_text.h`
-**Path:** [`include/css_text.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/css_text.h)
+**Path:** [`include/css_text.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/css_text.h)
 
 **Functions:**
 - `ct_interp_fontfamily` (line 10) `int ct_interp_fontfamily(const char *v);`
@@ -11194,7 +10728,7 @@ static void tes...`
 - `FREEDOM_CSS_TEXT_H` (line 2) `#define FREEDOM_CSS_TEXT_H`
 
 #### `css_values.h`
-**Path:** [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/css_values.h)
+**Path:** [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/css_values.h)
 **File Doc:** *Single owner of CSS value interpretation for colors and backgrounds.*
 
 **Functions:**
@@ -11208,7 +10742,7 @@ static void tes...`
 - `FREEDOM_CSS_VALUES_H` (line 2) `#define FREEDOM_CSS_VALUES_H`
 
 #### `css_vars.h`
-**Path:** [`include/css_vars.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/css_vars.h)
+**Path:** [`include/css_vars.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/css_vars.h)
 
 **Functions:**
 - `name` (line 62) `* name (last declaration wins). Returns 1 when stored, 0 when dropped: a name that * is not "--" + at least one byte, a name or value at/over its bound, an empty * value, the entry bound reached, or O`
@@ -11236,7 +10770,7 @@ static void tes...`
 - `cvr_scope` (line 54) - *Lookup order for one substitution: first, then the inherited chain, then second (the sheet's page-global table), then initial (@property initial-value). Any may * be NULL; `first` wins a name collision.*
 
 #### `data_url.h`
-**Path:** [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/data_url.h)
+**Path:** [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/data_url.h)
 
 **Enums:**
 - `du_status` (line 27)
@@ -11251,7 +10785,7 @@ static void tes...`
 - `DU_MAX_ENCODED_LEN` (line 43) `#define DU_MAX_ENCODED_LEN`
 
 #### `disk_store.h`
-**Path:** [`include/disk_store.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/disk_store.h)
+**Path:** [`include/disk_store.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/disk_store.h)
 
 **Enums:**
 - `ds_status` (line 25)
@@ -11263,7 +10797,7 @@ static void tes...`
 - `FREEDOM_DISK_STORE_H` (line 2) `#define FREEDOM_DISK_STORE_H`
 
 #### `dom.h`
-**Path:** [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/dom.h)
+**Path:** [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/dom.h)
 
 **Enums:**
 - `dom_status` (line 26)
@@ -11302,7 +10836,7 @@ static void tes...`
 - `dom_index` (line 40) `typedef struct dom_index dom_index;` - *typedef enum dom_status { DOM_OK = 0, DOM_ERR_NULL_ARG,  /* doc/out was NULL, or the document had no root DOM_ERR_OOM,       /* allocation failed DOM_ERR_INTERNAL   /* backend returned an unexpected state } dom_status; /* Integer node handle. Assigned in document order at build time. typedef uint32_t dom_node_id; /* "No such node" sentinel returned by lookups and navigation. #define DOM_NODE_NONE ((dom_node_id)0xFFFFFFFFu) /* Opaque queryable index.*
 
 #### `dom_debug.h`
-**Path:** [`include/dom_debug.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/dom_debug.h)
+**Path:** [`include/dom_debug.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/dom_debug.h)
 
 **Functions:**
 - `dd_format` (line 36) `size_t dd_format(const rd_doc *doc, char *out, size_t cap);` - *Formats doc into out[0..cap) as a NUL-terminated, line-oriented dump (see the spec for the stable format). Returns the number of bytes that WOULD be written excluding the NUL (snprintf semantics): a value >= cap means the output was truncated. Never writes past out[cap-1]; always NUL-terminates when cap > 0. doc == NULL formats a valid empty tree. out == NULL or cap == 0 only measures (writes nothing). Allocates * nothing and cannot fail.*
@@ -11313,7 +10847,7 @@ static void tes...`
 - `DD_FIELD_MAX` (line 28) `#define DD_FIELD_MAX`
 
 #### `download.h`
-**Path:** [`include/download.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/download.h)
+**Path:** [`include/download.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/download.h)
 
 **Enums:**
 - `dl_status` (line 33)
@@ -11331,7 +10865,7 @@ static void tes...`
 - `DL_MAX_BYTES` (line 31) `#define DL_MAX_BYTES`
 
 #### `flex_layout.h`
-**Path:** [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/flex_layout.h)
+**Path:** [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/flex_layout.h)
 
 **Enums:**
 - `fx_justify` (line 30)
@@ -11379,7 +10913,7 @@ static void tes...`
 - `bottom` (line 193) `typedef struct fx_float_rect { double top, bottom;` - *One float exclusion (v3, spec/float.md §6b.2): the vertical band a float occupies and the INNER content edge it steals. `edge` is measured from the content start: for side 0 (left) it is the x just past the float's right margin; for side 1 * (right) it is the x of the float's left margin.*
 
 #### `form.h`
-**Path:** [`include/form.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/form.h)
+**Path:** [`include/form.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/form.h)
 
 **Enums:**
 - `fm_method` (line 33)
@@ -11404,7 +10938,7 @@ static void tes...`
 - `FM_CONTENT_TYPE_URLENCODED` (line 68) `extern const char FM_CONTENT_TYPE_URLENCODED[];` - *fm_block_reason reason;       /* meaningful only when kind == FM_BLOCKED char            url[FM_URL_MAX]; char            body[FM_BODY_MAX]; size_t          body_len;     /* bytes in body, excluding the NUL (0 for GET) const char     *content_type; /* static string for FM_POST_REQUEST; NULL otherwise } fm_plan; typedef enum fm_status { FM_OK = 0, FM_ERR_NULL_ARG, FM_ERR_OVERFLOW } fm_status; /* Static content type used for FM_POST_REQUEST plans.*
 
 #### `frame_clock.h`
-**Path:** [`include/frame_clock.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/frame_clock.h)
+**Path:** [`include/frame_clock.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/frame_clock.h)
 
 **Functions:**
 - `fc_init` (line 20) `void fc_init(fc_clock *c);`
@@ -11422,7 +10956,7 @@ static void tes...`
 - `active` (line 14) `typedef struct fc_clock { int active;` - *frame_clock (fc_) — pure animation frame scheduler. Phase R1a. Tracks whether a steady repaint clock should be active. The actual timerfd lives in the trusted-side GUI. No I/O, no allocation. See spec/frame_clock.md.*
 
 #### `freebug.h`
-**Path:** [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/freebug.h)
+**Path:** [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/freebug.h)
 
 **Enums:**
 - `fb_level` (line 24) - *freebug — a pure, bounded console-log buffer for the developer console.  The directly auditable surface of the "Freebug" devtools: it decides what is stored when page JS (or the user's REPL) writes to console.*, how much is kept, and how an overflowing / hostile stream is dropped (fail-closed, never unbounded). Shared by the confined worker (js_dom's native console binding + tab's uncaught-exception capture) and the trusted parent (GUI storage/display).  No QuickJS / Cairo / Wayland type, no I/O, no global state, reentrant. See spec/freebug.md for the full contract.  /* Severity of a console entry. Out-of-range integers clamp to FB_LOG.*
@@ -11453,7 +10987,7 @@ static void tes...`
 - `level` (line 36) `typedef struct fb_entry { int level;` - *One captured console message. text and file are owned by the buffer (NUL-terminated). file/line/col are an optional source location (developer aid): file is NULL and line/col 0 when the location is unknown (e.g. a plain * console.log, whose call site is not tracked).*
 
 #### `freedom_config.h`
-**Path:** [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/freedom_config.h)
+**Path:** [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/freedom_config.h)
 
 **Macros:**
 - `FREEDOM_CONFIG_H` (line 14) `#define FREEDOM_CONFIG_H`
@@ -11471,7 +11005,7 @@ static void tes...`
 - `FC_MAX_AUTHOR_CSS_BYTES` (line 77) `#define FC_MAX_AUTHOR_CSS_BYTES`
 
 #### `hls.h`
-**Path:** [`include/hls.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/hls.h)
+**Path:** [`include/hls.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/hls.h)
 
 **Enums:**
 - `hls_status` (line 21)
@@ -11490,7 +11024,7 @@ static void tes...`
 - `hls_playlist` (line 45) - *size_t url_len; double duration;     /* segment duration in seconds (from #EXTINF) } hls_segment; /* One variant (quality tier) in a multi-variant (master) playlist. typedef struct hls_variant { char  *url;          /* owned; the variant playlist URL size_t url_len; long   bandwidth;    /* BANDWIDTH from #EXT-X-STREAM-INF, or 0 if absent int    width;        /* RESOLUTION width, or 0 int    height;       /* RESOLUTION height, or 0 } hls_variant; /* Parsed playlist.*
 
 #### `hostblock.h`
-**Path:** [`include/hostblock.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/hostblock.h)
+**Path:** [`include/hostblock.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/hostblock.h)
 
 **Enums:**
 - `hb_list` (line 32)
@@ -11511,7 +11045,7 @@ static void tes...`
 - `hb_set` (line 29) `typedef struct hb_set hb_set;` - *caller reads the list files and passes their text in; this module parses them into hash tables and decides whether a host is blocked. It opens no sockets and reads no files. The orchestrator consults hb_check() BEFORE opening a socket.  A blocklist entry blocks a domain and all its subdomains; an allowlist entry re-enables a domain and its subdomains, so a single subdomain can be seen even when its parent domain is blocked. The allowlist wins over the blocklist.  This is an adblock-style filter, not the security boundary (that is the sandbox and the network policy): on any doubt it fails OPEN (does not over-block), since silently dropping content is worse here than letting one tracker through.  See spec/hostblock.md for the full contract.*
 
 #### `hostedit.h`
-**Path:** [`include/hostedit.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/hostedit.h)
+**Path:** [`include/hostedit.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/hostedit.h)
 
 **Enums:**
 - `he_status` (line 24)
@@ -11525,7 +11059,7 @@ static void tes...`
 - `HE_MAX_HOST` (line 32) `#define HE_MAX_HOST`
 
 #### `html_parse.h`
-**Path:** [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/html_parse.h)
+**Path:** [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/html_parse.h)
 
 **Enums:**
 - `hp_status` (line 22)
@@ -11562,7 +11096,7 @@ static void tes...`
 - `hp_document` (line 39) `typedef struct hp_document hp_document;` - *HP_ERR_EMPTY,      /* input length was zero HP_ERR_TOO_LARGE,  /* input exceeded max_bytes HP_ERR_PARSE,      /* backend failed to create or parse the document HP_ERR_OOM,        /* allocation failed HP_ERR_INTERNAL    /* backend returned an unexpected state } hp_status; typedef struct hp_config { size_t max_bytes;            /* hard cap on input; 0 => HP_DEFAULT_MAX_BYTES int    strip_scripts;        /* nonzero (default): remove <script> nodes int    strip_event_handlers; /* nonzero (default): remove inline on* attributes } hp_config; /* Opaque parsed document.*
 
 #### `image_decode.h`
-**Path:** [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/image_decode.h)
+**Path:** [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/image_decode.h)
 
 **Enums:**
 - `img_format` (line 33)
@@ -11588,7 +11122,7 @@ static void tes...`
 - `width` (line 56) `typedef struct img_pixels { uint32_t width;` - *A decoded bitmap that owns its pixel buffer. The pixel format is Cairo's native premultiplied ARGB32: each pixel is a uint32_t 0xAARRGGBB, i.e. bytes B,G,R,A in little-endian memory, colour premultiplied by alpha. stride == width*4 (tightly packed). This module never includes cairo.h; it only honours that layout so the * parent can wrap data in a cairo_surface_t without re-encoding.*
 
 #### `import_map.h`
-**Path:** [`include/import_map.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/import_map.h)
+**Path:** [`include/import_map.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/import_map.h)
 
 **Functions:**
 - `algorithm` (line 13) `* resolution algorithm (scopes, exact and prefix matches). URL resolution is the * caller's (the same resolver the module loader uses). See spec/import_map.md. */ #define IM_MAX_TEXT ((size_t)(1u * 10`
@@ -11607,7 +11141,7 @@ static void tes...`
 - `im_map` (line 23) `typedef struct im_map im_map;`
 
 #### `interp.h`
-**Path:** [`include/interp.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/interp.h)
+**Path:** [`include/interp.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/interp.h)
 
 **Enums:**
 - `ip_easing` (line 25)
@@ -11642,7 +11176,7 @@ static void tes...`
 - `val_kind` (line 100) `typedef struct ip_anim { ip_val_kind val_kind;`
 
 #### `js_dom.h`
-**Path:** [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/js_dom.h)
+**Path:** [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/js_dom.h)
 
 **Enums:**
 - `jd_status` (line 25)
@@ -11672,7 +11206,7 @@ static void tes...`
 - `processed` (line 41) `typedef struct jd_iframe_track { dom_node_id processed[JD_IFRAME_TRACK_MAX];` - *Tracks iframes already processed by jd_process_iframes, to avoid re-fetching the same iframe on repeated calls. Lives in jd_opaque (caller's stack), not * in a static — eliminates cross-page state leaks. Zero-init => fresh state. define JD_IFRAME_TRACK_MAX 16*
 
 #### `js_env.h`
-**Path:** [`include/js_env.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/js_env.h)
+**Path:** [`include/js_env.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/js_env.h)
 
 **Enums:**
 - `je_status` (line 27)
@@ -11684,7 +11218,7 @@ static void tes...`
 - `FREEDOM_JS_ENV_H` (line 2) `#define FREEDOM_JS_ENV_H`
 
 #### `js_geom.h`
-**Path:** [`include/js_geom.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/js_geom.h)
+**Path:** [`include/js_geom.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/js_geom.h)
 
 **Functions:**
 - `jg_init` (line 44) `void jg_init(jg_table *t);` - *typedef struct jg_rect { dom_node_id node; int32_t     x, y, w, h;       /* document coordinates, px } jg_rect; typedef struct jg_table { jg_rect *r; size_t   n, cap; int32_t  scroll_x, scroll_y;  /* document scroll offset int32_t  view_w, view_h;      /* viewport size int32_t  doc_w, doc_h;        /* document size } jg_table; /* Empty table.*
@@ -11714,7 +11248,7 @@ static void tes...`
 - `node` (line 29) `typedef struct jg_rect { dom_node_id node;` - *Pure, I/O-free, no global state. The trusted parent records one rectangle per element from its final layout (document coordinates, CSS px), the table crosses the IPC boundary as a flat int32 array (OP_GEOM), and the worker aggregates each rect into every ancestor so an element without a box of its own still measures the union of its descendants. Geometry is identity information: it is only ever sent for an allow.conf AND js.conf host. See spec/js_geom.md.  #define JG_MAX_RECTS  65536u      /* rects per table (memory / IPC bound) #define JG_MAX_DEPTH  4096u       /* ancestors walked per rect by jg_aggregate #define JG_COORD_MAX  (1 << 24)   /* |coordinate| and size bound, px #define JG_HEADER_N   6u          /* scroll_x, scroll_y, view_w, view_h, doc_w, doc_h #define JG_RECT_N     5u          /* node, x, y, w, h*
 
 #### `js_location.h`
-**Path:** [`include/js_location.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/js_location.h)
+**Path:** [`include/js_location.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/js_location.h)
 
 **Functions:**
 - `reads` (line 25) `* reads (NULL => only href is known, the rest fall back to stub defaults). Call after * jd_install, on the page's context. ctx == NULL => JD_ERR_NULL_ARG. */ jd_status jd_set_location(js_context *ctx,`
@@ -11727,7 +11261,7 @@ static void tes...`
 - `JD_HIST_MAX` (line 31) `#define JD_HIST_MAX`
 
 #### `js_policy.h`
-**Path:** [`include/js_policy.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/js_policy.h)
+**Path:** [`include/js_policy.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/js_policy.h)
 
 **Enums:**
 - `jsp_mode` (line 27)
@@ -11743,7 +11277,7 @@ static void tes...`
 - `FREEDOM_JS_POLICY_H` (line 2) `#define FREEDOM_JS_POLICY_H`
 
 #### `js_sandbox.h`
-**Path:** [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/js_sandbox.h)
+**Path:** [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/js_sandbox.h)
 
 **Enums:**
 - `js_status` (line 24)
@@ -11780,7 +11314,7 @@ static void tes...`
 - `status` (line 48) `typedef struct js_result { js_status status;`
 
 #### `js_trusted.h`
-**Path:** [`include/js_trusted.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/js_trusted.h)
+**Path:** [`include/js_trusted.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/js_trusted.h)
 
 **Enums:**
 - `jt_ws_kind` (line 39)
@@ -11809,7 +11343,7 @@ static void tes...`
 - `kind` (line 45) `typedef struct jt_ws_op { int kind;`
 
 #### `link_nav.h`
-**Path:** [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/link_nav.h)
+**Path:** [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/link_nav.h)
 
 **Enums:**
 - `ln_action` (line 40)
@@ -11833,7 +11367,7 @@ static void tes...`
 - `action` (line 61) `typedef struct ln_result { ln_action action;`
 
 #### `local_store.h`
-**Path:** [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/local_store.h)
+**Path:** [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/local_store.h)
 
 **Enums:**
 - `ls_aead` (line 34)
@@ -11853,7 +11387,7 @@ static void tes...`
 - `LS_MAX_PLAINTEXT` (line 32) `#define LS_MAX_PLAINTEXT`
 
 #### `media_decoder.h`
-**Path:** [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/media_decoder.h)
+**Path:** [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/media_decoder.h)
 
 **Enums:**
 - `md_cmd` (line 29) - *Communicates with the parent over two pipes: out_fd: decoder → parent (frames, stream info, errors) cmd_fd: parent → decoder (commands + segment data)  The decoder runs as a separate process (fork+exec, see media_decoder_spawn) and is the ONLY component in Freedom that touches untrusted video content. It keeps a minimal sandbox: no network, no new processes, reads its own shared libraries, writes nothing to the filesystem.  See spec/media_decoder.md for the full contract.  /* Remote command tags (parent → decoder).*
@@ -11879,7 +11413,7 @@ static void tes...`
 - `epoch_ms` (line 66) `typedef struct md_pacer { uint64_t epoch_ms;` - *A forward PTS jump larger than this is treated as a discontinuity and * re-anchors (a hostile PTS must never schedule a year-long sleep). #define MD_PACE_MAX_STEP_MS 5000u /* Frames drained per event-loop iteration when running behind. define MD_MAX_CATCHUP_READS 4*
 
 #### `net_realm.h`
-**Path:** [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/net_realm.h)
+**Path:** [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/net_realm.h)
 
 **Enums:**
 - `nr_realm` (line 29)
@@ -11902,7 +11436,7 @@ static void tes...`
 - `tor_enabled` (line 41) `typedef struct nr_config { int tor_enabled;`
 
 #### `os_sandbox.h`
-**Path:** [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/os_sandbox.h)
+**Path:** [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/os_sandbox.h)
 
 **Enums:**
 - `os_status` (line 21)
@@ -11925,7 +11459,7 @@ static void tes...`
 - `os_fs_rule` (line 108)
 
 #### `page_view.h`
-**Path:** [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/page_view.h)
+**Path:** [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/page_view.h)
 
 **Enums:**
 - `pv_status` (line 34)
@@ -12010,7 +11544,7 @@ static void tes...`
 - `word_spacing` (line 896) `typedef struct pv_text_ext { int font_family, text_transform, letter_spacing, word_spacing;` - *The author text-presentation extensions of one run, resolved from the nearest ancestor that sets each field (they all inherit in CSS). The 20+ fields used to be positional parameters of pv_set_text_ext -- a signature that grew with every property batch; the struct is the contract now. list_style is resolved here too but is NOT a run field: page_view bakes the <li> marker into the run text (structure), so pv_set_text_ext ignores it. Initialise with pv_text_ext_reset * (every field to its "unset" sentinel), then set what the caller resolved.*
 
 #### `pdf_export.h`
-**Path:** [`include/pdf_export.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/pdf_export.h)
+**Path:** [`include/pdf_export.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/pdf_export.h)
 
 **Enums:**
 - `pe_status` (line 33)
@@ -12029,7 +11563,7 @@ static void tes...`
 - `PE_FALLBACK_NAME` (line 31) `#define PE_FALLBACK_NAME`
 
 #### `perf_trace.h`
-**Path:** [`include/perf_trace.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/perf_trace.h)
+**Path:** [`include/perf_trace.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/perf_trace.h)
 
 **Enums:**
 - `order` (line 71)
@@ -12059,7 +11593,7 @@ static void tes...`
 - `stage` (line 40) `typedef struct pt_trace { pt_stage_stats stage[PT_STAGE_COUNT];`
 
 #### `prefetch.h`
-**Path:** [`include/prefetch.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/prefetch.h)
+**Path:** [`include/prefetch.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/prefetch.h)
 
 **Enums:**
 - `pf_kind` (line 35) - *Subresource kinds the lookahead scanner recognizes. Anything else (icons, preload hints, images) is deliberately NOT scanned: prefetch never widens what the page could request (images are pooled from the post-rd_build, policy-decided * list instead).*
@@ -12093,7 +11627,7 @@ static void tes...`
 - `inner` (line 129) `typedef struct pf_gated_fetch { pf_fetch_fn inner;` - *Cache-first fetcher adapter, shared by every frontend (DRY): install pf_pooled_fetch as the tab fetcher with a pf_gated_fetch as its ctx. A GET whose URL is pooled is served from the pool (a failed prefetch propagates the failure -- never refetched); everything else (POST, miss, pool == NULL) goes straight to the inner policy-gated fetcher. The pf_gated_fetch must outlive * the tab_load_full call; reset the tab's fetcher to the inner one afterwards.*
 
 #### `prefs.h`
-**Path:** [`include/prefs.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/prefs.h)
+**Path:** [`include/prefs.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/prefs.h)
 
 **Enums:**
 - `prefs_status` (line 36)
@@ -12124,7 +11658,7 @@ static void tes...`
 - `theme_mode` (line 49) `typedef struct prefs_state { int theme_mode;`
 
 #### `profile.h`
-**Path:** [`include/profile.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/profile.h)
+**Path:** [`include/profile.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/profile.h)
 
 **Enums:**
 - `profile_status` (line 35)
@@ -12146,7 +11680,7 @@ static void tes...`
 - `dir` (line 45) `typedef struct profile_ctx { char dir[1024];`
 
 #### `psl_data.h`
-**Path:** [`include/psl_data.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/psl_data.h)
+**Path:** [`include/psl_data.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/psl_data.h)
 
 **Macros:**
 - `FREEDOM_PSL_DATA_H` (line 2) `#define FREEDOM_PSL_DATA_H`
@@ -12160,7 +11694,7 @@ static void tes...`
 - `psl_exceptions_n` (line 26) `extern const size_t psl_exceptions_n;`
 
 #### `render_doc.h`
-**Path:** [`include/render_doc.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/render_doc.h)
+**Path:** [`include/render_doc.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/render_doc.h)
 
 **Enums:**
 - `img_fail_reason` (line 34) - *Reason an ALLOWed image could not be loaded (post-decision failure). Zero means no failure (loaded OK or not yet attempted). Fetched images that fail network/TLS get IMG_FAIL_FETCH; those that the worker cannot decode get IMG_FAIL_DECODE; local file reads that fail get IMG_FAIL_LOCAL_READ. Stored per block so the painter can give a diagnostic (e.g. "image (TLS/network error)") instead of a * generic placeholder.*
@@ -12199,7 +11733,7 @@ static void tes...`
 - `kind` (line 64) `typedef struct rd_block { rd_kind kind;` - *One paint-ready block in document order. text is owned, NUL-terminated and valid UTF-8. href is owned and NUL-terminated for RD_LINK (link target), RD_IMAGE (image src) and RD_INPUT (the owning form's action); NULL otherwise. img_decision is meaningful only for RD_IMAGE. The input_* fields are meaningful only for RD_INPUT: input_type is a pv_input_type; name/value are owned (NULL when absent) and carry the submitted bytes verbatim; form_id groups controls of one * form (-1 = none); form_method is a pv_form_method.*
 
 #### `render_policy.h`
-**Path:** [`include/render_policy.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/render_policy.h)
+**Path:** [`include/render_policy.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/render_policy.h)
 
 **Enums:**
 - `rdp_img_decision` (line 39) - *Render capabilities for a page. The zero value ({0}) is the safe baseline: every rich/risky capability off. The only way to opt in is to set a field to * true explicitly, which keeps every opt-in auditable. typedef struct rdp_caps { bool images;  /* load remote images (tracking risk) bool css;     /* apply author CSS bool js;      /* run page JavaScript } rdp_caps; /* Decision for one image subresource.*
@@ -12221,7 +11755,7 @@ static void tes...`
 - `images` (line 32) `typedef struct rdp_caps { bool images;` - *Render capabilities for a page. The zero value ({0}) is the safe baseline: every rich/risky capability off. The only way to opt in is to set a field to * true explicitly, which keeps every opt-in auditable.*
 
 #### `renderer.h`
-**Path:** [`include/renderer.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/renderer.h)
+**Path:** [`include/renderer.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/renderer.h)
 
 **Enums:**
 - `rd_status` (line 20)
@@ -12241,7 +11775,7 @@ static void tes...`
 - `status` (line 28) `typedef struct rd_result { rd_status status;`
 
 #### `request_policy.h`
-**Path:** [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/request_policy.h)
+**Path:** [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/request_policy.h)
 
 **Enums:**
 - `rp_decision` (line 21)
@@ -12255,7 +11789,7 @@ static void tes...`
 - `FREEDOM_REQUEST_POLICY_H` (line 2) `#define FREEDOM_REQUEST_POLICY_H`
 
 #### `secure_fetch.h`
-**Path:** [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/secure_fetch.h)
+**Path:** [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/secure_fetch.h)
 
 **Enums:**
 - `sf_status` (line 23) - *secure_fetch — the only network egress of the browser.  Secure by default: an insecure request is not representable through this API. The security logic lives in pure validators (no I/O); sf_get only orchestrates.  See spec/secure_fetch.md for the full contract.  /* Result codes. SF_OK == 0; every other value is a hard failure.*
@@ -12306,7 +11840,7 @@ static void tes...`
 - `sf_ws` (line 293) `typedef struct sf_ws sf_ws;` - *Performs an HTTPS GET under the given policy. cfg == NULL is treated as sf_config_default(). url == NULL or out == NULL => SF_ERR_NULL_ARG (no allocation). On SF_OK, *out is populated and must be released with sf_response_free. * On failure, out->status carries the reason and no body is allocated. sf_status sf_get(const char *url, const sf_config *cfg, sf_response *out); /* --- WebSocket (spec/secure_fetch.md 6quater): trusted-side only --- #define SF_WS_MAX_MESSAGE ((size_t)(1u * 1024u * 1024u)) /* per-message cap (anti-DoS)*
 
 #### `svg_paint.h`
-**Path:** [`include/svg_paint.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/svg_paint.h)
+**Path:** [`include/svg_paint.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/svg_paint.h)
 
 **Functions:**
 - `svp_draw` (line 31) `void svp_draw(cairo_t *cr, const sv_image *img, double x, double y, double w, double h, int current_rgb);` - *Paints `img` into the rect [x, y, w, h] of `cr`, scaled uniformly and centred ("xMidYMid meet"). current_rgb is the inherited text colour, substituted wherever a shape asked for `currentColor` (packed 0xRRGGBB). The Cairo state is saved and restored around the call, and painting is clipped to the rect, so a hostile transform can never draw outside the box the layout gave the image.  * No-ops on a NULL argument or a non-positive rect.*
@@ -12315,7 +11849,7 @@ static void tes...`
 - `FREEDOM_SVG_PAINT_H` (line 2) `#define FREEDOM_SVG_PAINT_H`
 
 #### `svg_render.h`
-**Path:** [`include/svg_render.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/svg_render.h)
+**Path:** [`include/svg_render.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/svg_render.h)
 
 **Enums:**
 - `sv_status` (line 25)
@@ -12347,7 +11881,7 @@ static void tes...`
 - `height` (line 104) `typedef struct sv_image { double width, height;` - *A parsed SVG. LARGE (fixed pools): allocate on the HEAP, never on the stack. width/height are the intrinsic pixel dimensions; the viewBox (when present) is the * user-space rect those dimensions map to.*
 
 #### `tab.h`
-**Path:** [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/tab.h)
+**Path:** [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/tab.h)
 
 **Enums:**
 - `tab_status` (line 31)
@@ -12401,7 +11935,7 @@ static void tes...`
 - `width` (line 140) `typedef struct tab_image { uint32_t width;` - *Pixels of a decoded image, produced inside the confined worker. data is owned and holds premultiplied ARGB32 (Cairo's CAIRO_FORMAT_ARGB32 layout: bytes B,G,R,A; stride == width*4). data == NULL means the worker could not decode the * bytes (not a PNG, corrupt, or out of bounds): the caller shows the placeholder.*
 
 #### `text_shape.h`
-**Path:** [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/text_shape.h)
+**Path:** [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/text_shape.h)
 
 **Enums:**
 - `tsh_status` (line 43)
@@ -12427,7 +11961,7 @@ static void tes...`
 - `family` (line 33) `typedef struct tsh_font { int family;` - *Font selector: a css_font_family bucket (CSS_FF_*) plus weight/slant flags. The engine matches the generic group only, never an exact author family -- unless wfh names a registered @font-face (spec/webfont.md): a wf_name_hash, 0 = none. A set-but-unregistered hash falls back to the bucket (fail-visible, * never fail-hard).*
 
 #### `textfield.h`
-**Path:** [`include/textfield.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/textfield.h)
+**Path:** [`include/textfield.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/textfield.h)
 
 **Enums:**
 - `tf_status` (line 31)
@@ -12455,7 +11989,7 @@ static void tes...`
 - `buf` (line 24) `typedef struct tf_field { char buf[TF_CAP];` - *textfield — a pure, single-line editable text buffer with a cursor.  No I/O, no global state, no dynamic allocation: a fixed-capacity buffer the GUI embeds in its own state and drives from the keyboard. The same primitive backs the configurable User-Agent field and the form text inputs, so the edit mechanics live in one tested place. Hostile/user bytes are inserted verbatim (the caller sanitises to valid UTF-8 when painting). Fails closed: an operation that would not fit is rejected whole, never a partial out-of-bounds write.  See spec/textfield.md for the full contract.  #define TF_CAP 1024u /* fixed buffer capacity, including the trailing NUL*
 
 #### `tls_impersonate.h`
-**Path:** [`include/tls_impersonate.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/tls_impersonate.h)
+**Path:** [`include/tls_impersonate.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/tls_impersonate.h)
 
 **Enums:**
 - `ti_profile` (line 41) - *Browser profile imitated on the wire. Owner decision (2026-07-12): TI_PROFILE_CHROME_CLASSIC — maximally-common JA3, CLASSICAL key exchange (no * X25519MLKEM768) on this route, accepted per-host via user opt-in (see below).*
@@ -12491,7 +12025,7 @@ static void tes...`
 - `status` (line 82) `typedef struct ti_resp { long status;` - *Request: parent -> helper. Pointers are borrowed by ti_encode_req (not copied); * ti_decode_req allocates its own copies, released by ti_req_free. typedef struct ti_req { const char   *url;        /* https only on this route (bounded TI_MAX_URL) const char   *method;     /* "GET" / "POST" (bounded TI_MAX_METHOD) const char   *headers;    /* CRLF-joined, already normalized by the parent const uint8_t *body; size_t        body_len; ti_profile    profile; } ti_req; /* Response: helper -> parent. ti_decode_resp allocates; ti_resp_free releases.*
 
 #### `ui.h`
-**Path:** [`include/ui.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/ui.h)
+**Path:** [`include/ui.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/ui.h)
 
 **Enums:**
 - `ui_status` (line 19)
@@ -12521,7 +12055,7 @@ static void tes...`
 - `offset` (line 29) `typedef struct ui_line { size_t offset;` - *A laid-out line is a contiguous slice [offset, offset+len) of the source * text (no copy): render with text + offset over len bytes.*
 
 #### `url.h`
-**Path:** [`include/url.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/url.h)
+**Path:** [`include/url.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/url.h)
 
 **Enums:**
 - `url_status` (line 32)
@@ -12546,7 +12080,7 @@ static void tes...`
 - `url_parts` (line 129) - *Components of a validated absolute https URL, sliced for a JS location object. Every field ALIASES the input url (not owned, valid while url is alive); lengths exclude any NUL. Absent components have length 0. pathname is the literal path * span and is empty when the URL has no path (the location shim presents "" as "/").*
 
 #### `util.h`
-**Path:** [`include/util.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/util.h)
+**Path:** [`include/util.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/util.h)
 **File Doc:** *util.h — shared pure helpers (no I/O except where noted). Static inline so each compilation unit gets its own copy without adding link dependencies.*
 
 **Functions:**
@@ -12560,7 +12094,7 @@ static void tes...`
 - `UTIL_H` (line 5) `#define UTIL_H`
 
 #### `web_storage.h`
-**Path:** [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/web_storage.h)
+**Path:** [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/web_storage.h)
 
 **Functions:**
 - `wst_new` (line 25) `wst_db *wst_new(void);` - *web_storage — in-MEMORY localStorage for trusted hosts (owner decision: nothing persists to disk). Pure, I/O-free: a per-origin key/value database with a quota, plus the bounded wire snapshot the confined worker sends back, validated in full before it may touch the database. See spec/web_storage.md.  #define WST_MAX_ORIGINS 256u #define WST_MAX_KEYS    65536u #define WST_QUOTA       ((size_t)(5u * 1024u * 1024u))   /* key + value bytes per origin #define WST_ORIGIN_MAX  512u typedef struct wst_db wst_db; /* Empty database, or NULL on OOM.*
@@ -12582,7 +12116,7 @@ static void tes...`
 - `wst_db` (line 21) `typedef struct wst_db wst_db;` - *web_storage — in-MEMORY localStorage for trusted hosts (owner decision: nothing persists to disk). Pure, I/O-free: a per-origin key/value database with a quota, plus the bounded wire snapshot the confined worker sends back, validated in full before it may touch the database. See spec/web_storage.md.  #define WST_MAX_ORIGINS 256u #define WST_MAX_KEYS    65536u #define WST_QUOTA       ((size_t)(5u * 1024u * 1024u))   /* key + value bytes per origin define WST_ORIGIN_MAX  512u*
 
 #### `webcaps.h`
-**Path:** [`include/webcaps.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/webcaps.h)
+**Path:** [`include/webcaps.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/webcaps.h)
 
 **Macros:**
 - `FREEDOM_WEBCAPS_H` (line 2) `#define FREEDOM_WEBCAPS_H`
@@ -12596,7 +12130,7 @@ static void tes...`
 - `js_mode` (line 57) `typedef struct wc_input { jsp_mode js_mode;` - *Per-host derivation inputs (GUI path). host_in_js / host_in_allow are nonzero iff the page host is on js.conf / allow.conf (e.g. hb_is_allowlisted, subdomain-aware). user_css / user_images are the user's session toggles; reader is distraction-free * (reader) mode.*
 
 #### `webfont.h`
-**Path:** [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/webfont.h)
+**Path:** [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/webfont.h)
 
 **Functions:**
 - `wf_name_hash` (line 69) `static inline unsigned wf_name_hash(const char *s, size_t n)` - *FNV-1a (32-bit) over s[0,n), lowercased per byte, for author family names. The worker hashes the cascaded first-name, the parent hashes scanned @font-face families; equal names hash equal on both sides regardless of the author's capitalisation. Empty/NULL hashes to 0 (="no webfont"); a nonempty name that hashes to 0 is remapped to 1 so 0 keeps its single meaning. Pure, no allocation. Static inline (like the csel_* ASCII helpers) so the * cascade side needs no new link edge: every css.o consumer already links.*
@@ -12624,7 +12158,7 @@ static void tes...`
 - `family` (line 30) `typedef struct wf_ref { char family[WF_FAMILY_MAX];` - *Upper bound on a data: font URL string: it must decode within the face cap (base64 inflates 4/3), plus scheme/mime slack. Longer is rejected before * decoding (fail closed, no big allocation). define WF_DATA_URL_MAX ((WF_MAX_FACE_BYTES * 4u) / 3u + 256u)*
 
 #### `webfont_load.h`
-**Path:** [`include/webfont_load.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/webfont_load.h)
+**Path:** [`include/webfont_load.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/webfont_load.h)
 
 **Functions:**
 - `free` (line 31) `* free()), *out_status the HTTP status. Nonzero on refusal/error (fail-closed: * the face is skipped, never the page). Implemented by the parent around its * own policy-gated fetcher. */ typedef int (`
@@ -12640,7 +12174,7 @@ static void tes...`
 - `wf_sheet` (line 24) - *One collected stylesheet: text plus the URL it was fetched from (the * resolution base for its relative font URLs; inline <style> uses page_url).*
 
 #### `ws_hub.h`
-**Path:** [`include/ws_hub.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/ws_hub.h)
+**Path:** [`include/ws_hub.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/ws_hub.h)
 
 **Functions:**
 - `wh_new` (line 34) `wh_hub *wh_new(void);` - *#define WH_MAX 8   /* == JD_WS_MAX: sockets per page /* Event kinds delivered to the page; values match tab_ws_event_kind. enum { WH_EV_OPEN = 1, WH_EV_TEXT = 2, WH_EV_BINARY = 3, WH_EV_CLOSE = 4, WH_EV_ERROR = 5 }; /* Abnormal closure code (RFC 6455 7.4.1) reported for a failed or broken socket. #define WH_CLOSE_ABNORMAL 1006 typedef void (*wh_emit_fn)(void *ctx, int id, int kind, int code, const char *data, size_t len); typedef struct wh_hub wh_hub; /* New empty hub with its notify pipe, or NULL on OOM / pipe failure.*
@@ -12664,7 +12198,7 @@ static void tes...`
 - `wh_hub` (line 30) `typedef struct wh_hub wh_hub;`
 
 #### `zoom.h`
-**Path:** [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/zoom.h)
+**Path:** [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/zoom.h)
 
 **Functions:**
 - `zm_clamp` (line 26) `int zm_clamp(int pct);` - *stops (50..300) so Ctrl + / Ctrl - land on predictable values, like a mainstream browser. Every function clamps its input to [ZM_MIN_PCT, ZM_MAX_PCT] first, so an out-of-range value (e.g. a corrupted restore) can never escape the bounds. No allocation, no I/O, no global state; reentrant.  The GUI owns the state (browser_window.zoom_pct) and the Cairo scaling; it only calls these. See spec/zoom.md.  #define ZM_MIN_PCT     50 #define ZM_MAX_PCT     300 #define ZM_DEFAULT_PCT 100 /* Clamp pct to [ZM_MIN_PCT, ZM_MAX_PCT].*
@@ -12681,7 +12215,7 @@ static void tes...`
 - `ZM_DEFAULT_PCT` (line 23) `#define ZM_DEFAULT_PCT`
 
 #### `js_dom_ext.h`
-**Path:** [`src/js_dom_ext.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/js_dom_ext.h)
+**Path:** [`src/js_dom_ext.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/js_dom_ext.h)
 **File Doc:** *Private to js_dom.c / js_dom_ext.c: installs the DOM Standard extras (tree*
 
 **Functions:**
@@ -12691,7 +12225,7 @@ static void tes...`
 - `FREEDOM_JS_DOM_EXT_H` (line 2) `#define FREEDOM_JS_DOM_EXT_H`
 
 #### `js_dom_internal.h`
-**Path:** [`src/js_dom_internal.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/js_dom_internal.h)
+**Path:** [`src/js_dom_internal.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/js_dom_internal.h)
 **File Doc:** *Private to the js_dom family (js_dom.c, js_fetch.c, js_events.c, js_embed.c): the context accessors every native needs. Engine types stay out of include/.*
 
 **Functions:**
@@ -12703,7 +12237,7 @@ static void tes...`
 - `FREEDOM_JS_DOM_INTERNAL_H` (line 2) `#define FREEDOM_JS_DOM_INTERNAL_H`
 
 #### `js_location_internal.h`
-**Path:** [`src/js_location_internal.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/js_location_internal.h)
+**Path:** [`src/js_location_internal.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/js_location_internal.h)
 **File Doc:** *Private to js_dom.c / js_location.c: the dom.histTarget native lives with the*
 
 **Functions:**
@@ -12714,8 +12248,8 @@ static void tes...`
 
 ### PY (5 files)
 
-#### [`app.py`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/app.py)
-**Path:** [`app.py`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/app.py)
+#### [`app.py`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/app.py)
+**Path:** [`app.py`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/app.py)
 **File Doc:** *app.py  Author: Gris Iscomeback Email: grisun0[at]proton[dot]me Creation Date: 06/18/2026 License: GPL v3  Description: MCP server to monitor AFL++ fuzzing sessions and execute FreeDom in headless mode.*
 
 **Functions:**
@@ -12727,7 +12261,7 @@ Args:
     payload_path: The relative or absolute path to the HTML/JS file to process (e.g., 'fuzz/in/seed.html').*
 
 #### `ffgeom.py`
-**Path:** [`tools/ffgeom.py`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tools/ffgeom.py)
+**Path:** [`tools/ffgeom.py`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tools/ffgeom.py)
 **File Doc:** *ffgeom -- Firefox geometry as TEXT, no image reading.  The `make geom` loop needs Firefox's getBoundingClientRect() numbers, and its only headless output here is a screenshot. This tool turns that screenshot into a text dump mechanically: the probe page replaces the body with a BIT-GRID canvas that encodes every measured rect as black/white cells, this script decodes the cells back into numbers, and prints one line per rect:  <index> <tag>.<class> top=<t> left=<l> w=<w> h=<h>  The encoding is a fixed grid, no OCR, no image model: - canvas 64px wide, each row 16 cells of 4x4px, one row per 16-bit VALUE - row 0: magic 0xC0DE (16 bits) + row count (16 bits) - then per rect: 4 rows (top, left, w, h), MSB first - rows continue per rect; the decoded count bounds the region read  The decoded values are what `make geom` prints beside Freedom's own --dump-layout, so a layout difference reads as two columns of numbers instead of being guessed from pixels. The canvas is white and fixed at the top-left of the viewport, so the grid region carries no underlying page ink.  Usage: ffgeom probe <page.html> <selector> <out.html> ffgeom decode <screenshot.png>  Both steps run through `make geom` (the Makefile is the single source of truth); this script is the thin worker it delegates to. Pure python, no dependencies, no network. It reads only local files the harness produced.*
 
 **Functions:**
@@ -12749,7 +12283,7 @@ one rect (its height), which decode() returns as the first element's h value.*
 - `word` (line 192) `def word(grid_row, origin)`
 
 #### `mutate.py`
-**Path:** [`tools/mutate.py`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tools/mutate.py)
+**Path:** [`tools/mutate.py`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tools/mutate.py)
 **File Doc:** *mutate -- compile-time mutation testing for the CMocka suites.  One mutant = one operator substitution in one src/ file that has a matching tests/test_<module>.c. The mutated source replaces the original for a single `make build/test_<module>` build and run, then the original is restored.  killed          the suite ran and at least one test failed survived        the suite passed on the mutated code (a blind spot) killed-by-build the mutation broke -Werror or the link (reported apart, because a syntax error is not the suite's work)  Exit status: 0 when every mutant died, 1 when any mutant survived.  The mutation set is deliberately mechanical (comparison/relational/logical/ arithmetic operators): each is one token swap on a line of the module's own code, never inside comments or strings. Only the first MUTATE_MAX sites per file are taken, in line order, so the run stays bounded.  Usage: tools/mutate.py [--max N] [--mods a,b,c] [--verbose]*
 
 **Functions:**
@@ -12761,7 +12295,7 @@ one rect (its height), which decode() returns as the first element's h value.*
 - `main` (line 137) `def main(argv)`
 
 #### `pngprof.py`
-**Path:** [`tools/pngprof.py`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tools/pngprof.py)
+**Path:** [`tools/pngprof.py`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tools/pngprof.py)
 **File Doc:** *pngprof -- structural ink-profile dump for page screenshots.  Build-time tool for Freedom layout work (companion to tools/pngdiff.c). Where pngdiff reduces two renders to one scalar score, pngprof prints WHERE the ink sits: the horizontal column profile split into vertical bands, and the cumulative vertical ink distribution. That is what turns a divergence like "slashdot col_mae 0.39" into a statement like "the article column spans x=120..600 in Firefox but x=0..950 in Freedom".  It answers the questions an agent cannot answer by looking at the PNG: with no image input available (or when the numbers matter more than the picture), the agent reads these profiles instead. Ink is defined against the image's modal background luminance, exactly like pngdiff, so a dark author theme and a forced light theme compare meaningfully.  Decoder: pure python (zlib + the five PNG filters), no third-party packages, so it runs anywhere the repo runs. RGBA/RGB/grey/16-bit screenshots all normalise to an 8-bit RGB row buffer. It reads only local files that the harness or the operator just produced; it never sees remote content and is not part of the browser's attack surface.  Usage: pngprof <image.png> [--bands N] [--cols C] [--rows R]  Output (stdout): - image width/height and the background luminance used - the column profile: C buckets, each printed as the ink fraction of that bucket's cells, repeated per vertical band*
 
 **Functions:**
@@ -12771,7 +12305,7 @@ one rect (its height), which decode() returns as the first element's h value.*
 - `main` (line 109) `def main(argv)`
 
 #### `snapshot.py`
-**Path:** [`tools/snapshot.py`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/tools/snapshot.py)
+**Path:** [`tools/snapshot.py`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/tools/snapshot.py)
 **File Doc:** *Freeze a live page into one self-contained HTML file for `make parity`.  Both engines must render the SAME document offline (spec/parity.md), so every same-site <link rel=stylesheet> is fetched once and inlined as <style>, and scripts are dropped: parity runs JS off on both sides. Nothing else is fetched.*
 
 **Functions:**
@@ -12785,31 +12319,31 @@ import carries a media condition), resolved against the SHEET url.*
 
 ### SH (5 files)
 
-#### [`docker-entrypoint.sh`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/docker-entrypoint.sh)
-**Path:** [`docker-entrypoint.sh`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/docker-entrypoint.sh)
+#### [`docker-entrypoint.sh`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/docker-entrypoint.sh)
+**Path:** [`docker-entrypoint.sh`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/docker-entrypoint.sh)
 
 *No symbols extracted*
 
-#### [`docker_run.sh`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/docker_run.sh)
-**Path:** [`docker_run.sh`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/docker_run.sh)
+#### [`docker_run.sh`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/docker_run.sh)
+**Path:** [`docker_run.sh`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/docker_run.sh)
 **File Doc:** *Thin wrapper. The docker build/run lives in the Makefile (single source of truth).*
 
 *No symbols extracted*
 
-#### [`fuzz.sh`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz.sh)
-**Path:** [`fuzz.sh`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/fuzz.sh)
+#### [`fuzz.sh`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz.sh)
+**Path:** [`fuzz.sh`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/fuzz.sh)
 **File Doc:** *Thin wrapper. The fuzz build/run logic now lives in the Makefile (single source of truth), so it can never drift from the real build the way this script used to. make fuzz-afl   -> AFL++ over the full headless pipeline (this script) make fuzz       -> libFuzzer over the HTML parser make fuzz-pv    -> libFuzzer over the display-list builder (page_view) make fuzz-js    -> libFuzzer over the JS sandbox make fuzz-img   -> libFuzzer over the PNG decoder*
 
 *No symbols extracted*
 
-#### [`install.sh`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/install.sh)
-**Path:** [`install.sh`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/install.sh)
+#### [`install.sh`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/install.sh)
+**Path:** [`install.sh`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/install.sh)
 **File Doc:** *Exit immediately if a command exits with a non-zero status,*
 
 *No symbols extracted*
 
-#### [`run_freedom.sh`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/run_freedom.sh)
-**Path:** [`run_freedom.sh`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/run_freedom.sh)
+#### [`run_freedom.sh`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/run_freedom.sh)
+**Path:** [`run_freedom.sh`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/run_freedom.sh)
 **File Doc:** *Thin wrapper. Launches a nested weston (for boxes without a Wayland session), then runs the browser through the Makefile (single source of truth for the build). Usage: ./run_freedom.sh [url]*
 
 *No symbols extracted*

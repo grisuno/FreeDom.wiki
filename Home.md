@@ -1,6 +1,6 @@
 # Second Brain
 
-*Last synthesized: 2026-10-10 | 262 files | 11 concept pages | offline, zero tokens*
+*Last synthesized: 2026-10-13 | 262 files | 11 concept pages | offline, zero tokens*
 
 > Raw sources -> readmenator wiki -> links (Karpathy LLM Wiki Pattern, deterministic).
 > Start here, then open one community page. Prefer grep over full reads.
@@ -56,11 +56,11 @@ readmenator query "<question>" --target freedom-0.0.3
 
 | File | Score |
 |------|-------|
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/gui/browser_ui.c) | 141.1 (large, maybe generated) |
-| [`include/css.h`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/include/css.h) | 81.1 |
-| [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/tab.c) | 56.0 |
-| [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/freedom.c) | 52.6 |
-| [`src/css.c`](https://github.com/grisuno/FreeDom/blob/315943dfd077d3f42857f89b6914642e4e65d6e1/src/css.c) | 51.1 (large, maybe generated) |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/gui/browser_ui.c) | 141.1 (large, maybe generated) |
+| [`include/css.h`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/include/css.h) | 81.1 |
+| [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/tab.c) | 56.0 |
+| [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/freedom.c) | 52.6 |
+| [`src/css.c`](https://github.com/grisuno/FreeDom/blob/a97699dc3a85d8a8e03e69eb236a7af5647c4324/src/css.c) | 51.1 (large, maybe generated) |
 
 ## Strongest Connections
 
