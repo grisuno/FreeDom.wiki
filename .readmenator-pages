@@ -43,6 +43,7 @@ Agent-SYMBOLS_p10.md
 Agent-SYMBOLS_p11.md
 Agent-SYMBOLS_p12.md
 Agent-SYMBOLS_p13.md
+Agent-SYMBOLS_p14.md
 Agent-SYMBOLS_p2.md
 Agent-SYMBOLS_p3.md
 Agent-SYMBOLS_p4.md
@@ -62,7 +63,6 @@ Recipe-reduce-complexity.md
 _Footer.md
 _Sidebar.md
 community_0_src.md
-community_10_orphans.md
 community_1_include_browser_ui.md
 community_2_include_css.md
 community_3_include_page_view.md
@@ -70,7 +70,7 @@ community_4_include_text_shape.md
 community_5_include_local_store.md
 community_6_gui.md
 community_7_include_secure_fetch.md
-community_8_include_download.md
-community_9_include_import_map.md
+community_8_include_prefetch.md
+community_9_orphans.md
 concepts.md
 queries.md
