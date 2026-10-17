@@ -1,6 +1,19 @@
 # Subsystem: tests (page 3 of 7)
 Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
 
+## tests/test_css_gradient.c
+- Layer: testing
+- Language: c
+- Symbols:
+  - `test_linear_basic` (function, line 9) `static void test_linear_basic(void **state)`
+  - `test_junk_drops` (function, line 22) `static void test_junk_drops(void **state)`
+  - `test_url_single` (function, line 32) `static void test_url_single(void **state)`
+  - `test_shorthand_resets` (function, line 43) `static void test_shorthand_resets(void **state)`
+  - `test_shorthand_broken_drops` (function, line 54) `static void test_shorthand_broken_drops(void **state)`
+  - `test_degree_prelude_edges` (function, line 64) `static void test_degree_prelude_edges(void **state)`
+  - `main` (function, line 84) `int main(void)`
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/include/css.h), [`include/css_gradient.h`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/include/css_gradient.h)
+
 ## tests/test_css_index.c
 - Doc: test_css_index -- cascade rule index (spec/css_index.md).
 - Layer: testing
@@ -16,7 +29,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `test_matching_implies_candidate` (function, line 105) `static void test_matching_implies_candidate(void **state)`
   - `test_invalid_index_reports_fallback` (function, line 140) `static void test_invalid_index_reports_fallback(void **state)`
   - `main` (function, line 153) `int main(void)`
-- Depends on: [`include/css_index.h`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/include/css_index.h)
+- Depends on: [`include/css_index.h`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/include/css_index.h)
 
 ## tests/test_css_length.c
 - Doc: test_unitless: static double px_of(const char *value, const cl_ctx *ctx) { double px = -12345.0...
@@ -48,7 +61,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `test_em_refit` (function, line 425) `static void test_em_refit(void **state)`
   - `main` (function, line 450) `int main(void)`
   - `EPS` (macro, line 19) `#define EPS`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/include/css.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/include/css_length.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/include/css.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/include/css_length.h)
 
 ## tests/test_css_mq.c
 - Layer: testing
@@ -61,7 +74,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `test_desktop_identity` (function, line 56) `static void test_desktop_identity(void **state)`
   - `test_fail_closed` (function, line 78) `static void test_fail_closed(void **state)`
   - `main` (function, line 91) `int main(void)`
-- Depends on: [`include/css_mq.h`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/include/css_mq.h)
+- Depends on: [`include/css_mq.h`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/include/css_mq.h)
 
 ## tests/test_css_text.c
 - Layer: testing
@@ -73,7 +86,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `test_shadow_needs_both_offsets` (function, line 34) `static void test_shadow_needs_both_offsets(void **state)`
   - `test_aspect_ratio` (function, line 44) `static void test_aspect_ratio(void **state)`
   - `main` (function, line 56) `int main(void)`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/include/css.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/include/css_decl.h), [`include/css_text.h`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/include/css_text.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/include/css.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/include/css_decl.h), [`include/css_text.h`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/include/css_text.h)
 
 ## tests/test_css_values.c
 - Layer: testing
@@ -86,7 +99,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `test_bg_skips_url` (function, line 65) `static void test_bg_skips_url(void **state)`
   - `main` (function, line 71) `int main(void)`
   - `digit` (function, line 43) `* digit(s) -- the minifier writes `transparent` as #0000. */ assert_int_equal(cv_bg_alpha_of("#0000"), 0);`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/include/css.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/include/css_values.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/include/css.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/include/css_values.h)
 
 ## tests/test_css_vars.c
 - Doc: test_css_vars -- the custom-property table and var() substitution (spec/css_vars.md).
@@ -107,7 +120,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `test_fallback_fanout_is_budgeted` (function, line 162) `static void test_fallback_fanout_is_budgeted(void **state)`
   - `test_resolve_overflow_fails` (function, line 174) `static void test_resolve_overflow_fails(void **state)`
   - `main` (function, line 185) `int main(void)`
-- Depends on: [`include/css_vars.h`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/include/css_vars.h)
+- Depends on: [`include/css_vars.h`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/include/css_vars.h)
 
 ## tests/test_data_url.c
 - Layer: testing
@@ -139,7 +152,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `test_decode_base64_forgiving_and_mime` (function, line 284) `static void test_decode_base64_forgiving_and_mime(void **state)`
   - `test_decode_rejects` (function, line 302) `static void test_decode_rejects(void **state)`
   - `main` (function, line 317) `int main(void)`
-- Depends on: [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/include/data_url.h)
+- Depends on: [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/include/data_url.h)
 
 ## tests/test_disk_store.c
 - Layer: testing
@@ -161,7 +174,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `test_missing_and_null` (function, line 168) `static void test_missing_and_null(void **state)`
   - `main` (function, line 181) `int main(void)`
   - `_POSIX_C_SOURCE` (macro, line 8) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/disk_store.h`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/include/disk_store.h), [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/include/local_store.h)
+- Depends on: [`include/disk_store.h`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/include/disk_store.h), [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/include/local_store.h)
 
 ## tests/test_dom.c
 - Doc: setup_doc: #include "dom.h" #include "html_parse.h" static const char HTML[] = "<!DOCTYPE...
@@ -210,7 +223,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `main` (function, line 636) `int main(void)`
   - `DOC` (macro, line 55) `#define DOC(state)`
   - `IDX` (macro, line 56) `#define IDX(state)`
-- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/include/dom.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/include/html_parse.h)
+- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/include/dom.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/include/html_parse.h)
 
 ## tests/test_dom_debug.c
 - Doc: build: #include "dom_debug.h" #include "page_view.h" #include "render_doc.h" #include...
@@ -228,7 +241,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `test_truncation_no_overflow` (function, line 217) `static void test_truncation_no_overflow(void **state)`
   - `test_control_bytes_kept_on_one_line` (function, line 245) `static void test_control_bytes_kept_on_one_line(void **state)`
   - `main` (function, line 269) `int main(void)`
-- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/include/css.h), [`include/dom_debug.h`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/include/dom_debug.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/include/flex_layout.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/include/page_view.h), [`include/render_doc.h`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/include/render_doc.h), [`include/render_policy.h`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/include/render_policy.h)
+- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/include/css.h), [`include/dom_debug.h`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/include/dom_debug.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/include/flex_layout.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/include/page_view.h), [`include/render_doc.h`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/include/render_doc.h), [`include/render_policy.h`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/include/render_policy.h)
 
 ## tests/test_download.c
 - Layer: testing
@@ -258,7 +271,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `test_build_path_null_args` (function, line 186) `static void test_build_path_null_args(void **state)`
   - `test_check_size` (function, line 197) `static void test_check_size(void **state)`
   - `main` (function, line 204) `int main(void)`
-- Depends on: [`include/download.h`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/include/download.h)
+- Depends on: [`include/download.h`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/include/download.h)
 
 ## tests/test_flex_layout.c
 - Doc: test_autofill_count: assert_item(out[0], 0.0, 100.0);  /* no divide-by-zero, behaves like start...
@@ -338,7 +351,7 @@ static void test_float_pack_m_holy_grail_pull_u...`
   - `test_column_place_auto_margins` (function, line 1133) `static void test_column_place_auto_margins(void **state)`
   - `main` (function, line 1174) `int main(void)`
   - `to` (function, line 280) `* jumps to (1,0);`
-- Depends on: [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/include/flex_layout.h)
+- Depends on: [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/include/flex_layout.h)
 
 ## tests/test_form.c
 - Layer: testing
@@ -364,7 +377,7 @@ static void test_float_pack_m_holy_grail_pull_u...`
   - `test_build_null_args` (function, line 192) `static void test_build_null_args(void **state)`
   - `test_get_no_fields_still_navigates` (function, line 199) `static void test_get_no_fields_still_navigates(void **state)`
   - `main` (function, line 207) `int main(void)`
-- Depends on: [`include/form.h`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/include/form.h)
+- Depends on: [`include/form.h`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/include/form.h)
 
 ## tests/test_frame_clock.c
 - Layer: testing
@@ -374,7 +387,7 @@ static void test_float_pack_m_holy_grail_pull_u...`
   - `test_set_active_twice` (function, line 36) `static void test_set_active_twice(void **state)`
   - `test_null_safe` (function, line 45) `static void test_null_safe(void **state)`
   - `main` (function, line 53) `int main(void)`
-- Depends on: [`include/frame_clock.h`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/include/frame_clock.h)
+- Depends on: [`include/frame_clock.h`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/include/frame_clock.h)
 
 ## tests/test_freebug.c
 - Layer: testing
@@ -393,95 +406,7 @@ static void test_float_pack_m_holy_grail_pull_u...`
   - `test_push_loc_null_file_and_negative_nums` (function, line 197) `static void test_push_loc_null_file_and_negative_nums(void **state)`
   - `test_push_loc_file_truncated` (function, line 214) `static void test_push_loc_file_truncated(void **state)`
   - `main` (function, line 228) `int main(void)`
-- Depends on: [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/include/freebug.h)
-
-## tests/test_freedom.c
-- Doc: run_freedom_raw: Runs the binary with a raw argument string (no implicit --headless), capturing...
-- Layer: testing
-- Language: c
-- Symbols:
-  - `run_freedom` (function, line 30) `static int run_freedom(const char *arg, char *out, size_t out_size, int *exit_status)`
-  - `run_freedom_raw` (function, line 52) `static int run_freedom_raw(const char *args, int *exit_status)`
-  - `is_pdf_file` (function, line 64) `static int is_pdf_file(const char *path)`
-  - `is_png_file` (function, line 74) `static int is_png_file(const char *path)`
-  - `cleanup_files` (function, line 84) `static void cleanup_files(void)`
-  - `read_file_all` (function, line 90) `static uint8_t *read_file_all(const char *path, size_t *out_len)`
-  - `test_help` (function, line 107) `static void test_help(void **state)`
-  - `test_version` (function, line 116) `static void test_version(void **state)`
-  - `test_no_args` (function, line 125) `static void test_no_args(void **state)`
-  - `test_local_html` (function, line 135) `static void test_local_html(void **state)`
-  - `test_headless_js_measures_real_geometry` (function, line 161) `static void test_headless_js_measures_real_geometry(void **state)`
-  - `test_headless_timer_navigation_followed` (function, line 187) `static void test_headless_timer_navigation_followed(void **state)`
-  - `test_local_form_renders_inputs` (function, line 210) `static void test_local_form_renders_inputs(void **state)`
-  - `test_missing_file` (function, line 236) `static void test_missing_file(void **state)`
-  - `test_download_pdf_local` (function, line 246) `static void test_download_pdf_local(void **state)`
-  - `test_download_pdf_requires_path` (function, line 272) `static void test_download_pdf_requires_path(void **state)`
-  - `test_download_png_local` (function, line 281) `static void test_download_png_local(void **state)`
-  - `test_download_png_images_local` (function, line 313) `static void test_download_png_images_local(void **state)`
-  - `test_download_png_requires_path` (function, line 374) `static void test_download_png_requires_path(void **state)`
-  - `test_download_png_negative_zindex_paints_behind_inflow` (function, line 390) `static void test_download_png_negative_zindex_paints_behind_inflow(void **state)`
-  - `test_download_png_positioned_overflow_clips_own_content` (function, line 494) `static void test_download_png_positioned_overflow_clips_own_content(void **state)`
-  - `blend` (function, line 542) `* not some other blend (double-composited or wrong alpha). */
-static void test_download_png_group...`
-  - `test_download_png_absolute_shrinks_and_anchors_right` (function, line 607) `static void test_download_png_absolute_shrinks_and_anchors_right(void **state)`
-  - `ink_width` (function, line 681) `static double ink_width(const char *html)`
-  - `test_absolute_font_size_lands_exact` (function, line 728) `static void test_absolute_font_size_lands_exact(void **state)`
-  - `test_author_font_size_on_heading_replaces_ua_scale` (function, line 746) `static void test_author_font_size_on_heading_replaces_ua_scale(void **state)`
-  - `test_heading_colour_matches_body_text` (function, line 766) `static void test_heading_colour_matches_body_text(void **state)`
-  - `test_author_can_unbold_a_heading` (function, line 821) `static void test_author_can_unbold_a_heading(void **state)`
-  - `test_absolute_span_honours_right_bottom` (function, line 840) `static void test_absolute_span_honours_right_bottom(void **state)`
-  - `test_download_png_nested_flex_lays_out_on_one_row` (function, line 910) `static void test_download_png_nested_flex_lays_out_on_one_row(void **state)`
-  - `test_download_png_inline_block_flows_in_line` (function, line 989) `static void test_download_png_inline_block_flows_in_line(void **state)`
-  - `test_inline_run_boundary_does_not_invent_space` (function, line 1062) `static void test_inline_run_boundary_does_not_invent_space(void **state)`
-  - `test_inline_run_boundary_collapses_runs_of_space` (function, line 1083) `static void test_inline_run_boundary_collapses_runs_of_space(void **state)`
-  - `test_download_png_inline_replaced_share_row` (function, line 1103) `static void test_download_png_inline_replaced_share_row(void **state)`
-  - `test_download_png_broken_image_keeps_row_order` (function, line 1163) `static void test_download_png_broken_image_keeps_row_order(void **state)`
-  - `test_download_png_replaced_pct_width` (function, line 1215) `static void test_download_png_replaced_pct_width(void **state)`
-  - `wf_test_host_font` (function, line 1294) `static uint8_t *wf_test_host_font(const char *name, size_t *out_n)`
-  - `test_download_png_webfont_shapes` (function, line 1315) `static void test_download_png_webfont_shapes(void **state)`
-  - `test_download_png_line_height_zero_does_not_shrink_line` (function, line 1437) `static void test_download_png_line_height_zero_does_not_shrink_line(void **state)`
-  - `blend` (function, line 1568) `* visibly different from either input color or an OVER blend (which would show
- * opaque blue). E...`
-  - `markup` (function, line 1698) `* against an unrotated control render of the identical markup (a 50-char-wide box
- * at x:[24,975...`
-  - `markup` (function, line 1757) `* unscaled control render of the identical markup (box y:[24,49] at x=500,
- * center y~36.5): y=2...`
-  - `test_dump_console_shows_output_and_error` (function, line 1816) `static void test_dump_console_shows_output_and_error(void **state)`
-  - `test_no_dump_console_without_flag` (function, line 1851) `static void test_no_dump_console_without_flag(void **state)`
-  - `test_dump_dom_prints_render_tree` (function, line 1876) `static void test_dump_dom_prints_render_tree(void **state)`
-  - `ballooned` (function, line 1909) `* ballooned (body + wrapper re-opened per child) and the LAST wrapper piece
- * became the contain...`
-  - `test_dump_layout_oof_subtree_real_layout` (function, line 1978) `static void test_dump_layout_oof_subtree_real_layout(void **state)`
-  - `test_dump_layout_flex_item_sibling_boxes` (function, line 2019) `static void test_dump_layout_flex_item_sibling_boxes(void **state)`
-  - `test_dump_layout_sticky_footer` (function, line 2093) `static void test_dump_layout_sticky_footer(void **state)`
-  - `test_dump_layout_root_box_survives_replaced_run` (function, line 2128) `static void test_dump_layout_root_box_survives_replaced_run(void **state)`
-  - `test_dump_layout_pulled_rail_single_margin` (function, line 2221) `static void test_dump_layout_pulled_rail_single_margin(void **state)`
-  - `test_dump_layout_row_nested_in_column` (function, line 2338) `static void test_dump_layout_row_nested_in_column(void **state)`
-  - `test_dump_layout_inline_box_second_run_stays` (function, line 2389) `static void test_dump_layout_inline_box_second_run_stays(void **state)`
-  - `band` (function, line 2418) `* band (which already recurses into nested containers) owns it. */
-static void test_dump_layout_c...`
-  - `test_dump_layout_line_opening_image_is_inline` (function, line 2461) `static void test_dump_layout_line_opening_image_is_inline(void **state)`
-  - `test_dump_layout_band_flushes_line_before_clear` (function, line 2487) `static void test_dump_layout_band_flushes_line_before_clear(void **state)`
-  - `test_dump_layout_flex_auto_margin_push_right` (function, line 2527) `static void test_dump_layout_flex_auto_margin_push_right(void **state)`
-  - `test_dump_layout_nested_column_takes_max` (function, line 2570) `static void test_dump_layout_nested_column_takes_max(void **state)`
-  - `test_rejects_http_url` (function, line 2620) `static void test_rejects_http_url(void **state)`
-  - `white` (function, line 2682) `* and not white (the old behaviour where only text rows got background fills). */
-static void tes...`
-  - `test_download_png_gradient_box_text_keeps_gradient` (function, line 2778) `static void test_download_png_gradient_box_text_keeps_gradient(void **state)`
-  - `test_download_png_flex_container_paints_one_band` (function, line 2803) `static void test_download_png_flex_container_paints_one_band(void **state)`
-  - `test_download_png_inline_block_shrinks_and_centers` (function, line 2823) `static void test_download_png_inline_block_shrinks_and_centers(void **state)`
-  - `test_download_png_inline_svg_path_and_drops_image` (function, line 2867) `static void test_download_png_inline_svg_path_and_drops_image(void **state)`
-  - `test_dump_timings_prints_stages` (function, line 2883) `static void test_dump_timings_prints_stages(void **state)`
-  - `test_dump_layout_shrink_pill_nested_container` (function, line 2913) `static void test_dump_layout_shrink_pill_nested_container(void **state)`
-  - `test_dump_layout_inline_input_shares_line` (function, line 2950) `static void test_dump_layout_inline_input_shares_line(void **state)`
-  - `main` (function, line 2968) `int main(void)`
-  - `rows` (function, line 1043) `* rows (the bug) made it several times taller. */ assert_true(px.height < 60);`
-  - `bottom` (function, line 2201) `* at the page bottom (the grey-stripe bug had npositioned pushing it away). */ /* (Each sized float now has a box of...`
-  - `_POSIX_C_SOURCE` (macro, line 11) `#define _POSIX_C_SOURCE`
-  - `FREEDOM_BIN` (macro, line 26) `#define FREEDOM_BIN`
-  - `OUT_FILE` (macro, line 27) `#define OUT_FILE`
-  - `ERR_FILE` (macro, line 28) `#define ERR_FILE`
-- Depends on: [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/include/image_decode.h)
+- Depends on: [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/include/freebug.h)
 
 
 Next: [KB_tests_p4.md](Agent-KB_tests_p4)

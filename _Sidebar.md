@@ -7,8 +7,8 @@
 
 - [community_0_src](community_0_src)
 - [community_10_orphans](community_10_orphans)
-- [community_1_include_browser_ui](community_1_include_browser_ui)
-- [community_2_include_css](community_2_include_css)
+- [community_1_include_css](community_1_include_css)
+- [community_2_include_browser_ui](community_2_include_browser_ui)
 - [community_3_include_page_view](community_3_include_page_view)
 - [community_4_include_text_shape](community_4_include_text_shape)
 - [community_5_include_local_store](community_5_include_local_store)

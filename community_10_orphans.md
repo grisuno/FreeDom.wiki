@@ -4,57 +4,57 @@
 
 ## Definition
 
-This community groups 12 file(s) rooted at `tools` with dominant language py (cohesion 0.00). Central symbols: `PD_COLS`, `PD_INK_DELTA`, `PD_ROWS`, `_POSIX_C_SOURCE`, `_append_probe`, `_word_reader`, `ascii_lower`, `bit`. Core file: [`tools/pngdiff.c`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/pngdiff.c) (14 symbols). Documented purpose: Author: Gris Iscomeback Email: grisun0[at]proton[dot]me Creation Date: 06/18/2026 License: GPL v3  Description: MCP server to monitor AFL++ fuzzing sessions and.
+This community groups 12 file(s) rooted at `tools` with dominant language py (cohesion 0.00). Central symbols: `PD_COLS`, `PD_INK_DELTA`, `PD_ROWS`, `_POSIX_C_SOURCE`, `_append_probe`, `_word_reader`, `ascii_lower`, `bit`. Core file: [`tools/pngdiff.c`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/pngdiff.c) (14 symbols). Documented purpose: Author: Gris Iscomeback Email: grisun0[at]proton[dot]me Creation Date: 06/18/2026 License: GPL v3  Description: MCP server to monitor AFL++ fuzzing sessions and.
 
 ## Files
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`app.py`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/app.py) | py | utility | 3 | yes |
-| [`docker-entrypoint.sh`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/docker-entrypoint.sh) | sh | utility | 0 | no |
-| [`docker_run.sh`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/docker_run.sh) | sh | utility | 0 | yes |
-| [`fuzz.sh`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/fuzz.sh) | sh | utility | 0 | yes |
-| [`install.sh`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/install.sh) | sh | utility | 0 | yes |
-| [`run_freedom.sh`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/run_freedom.sh) | sh | utility | 0 | yes |
-| [`tools/ffgeom.py`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/ffgeom.py) | py | utility | 12 | yes |
-| [`tools/gen_psl.c`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/gen_psl.c) | c | utility | 8 | no |
-| [`tools/mutate.py`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/mutate.py) | py | utility | 6 | yes |
-| [`tools/pngdiff.c`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/pngdiff.c) | c | utility | 14 | no |
-| [`tools/pngprof.py`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/pngprof.py) | py | utility | 4 | yes |
-| [`tools/snapshot.py`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/snapshot.py) | py | utility | 6 | yes |
+| [`app.py`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/app.py) | py | utility | 3 | yes |
+| [`docker-entrypoint.sh`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/docker-entrypoint.sh) | sh | utility | 0 | no |
+| [`docker_run.sh`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/docker_run.sh) | sh | utility | 0 | yes |
+| [`fuzz.sh`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/fuzz.sh) | sh | utility | 0 | yes |
+| [`install.sh`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/install.sh) | sh | utility | 0 | yes |
+| [`run_freedom.sh`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/run_freedom.sh) | sh | utility | 0 | yes |
+| [`tools/ffgeom.py`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/ffgeom.py) | py | utility | 12 | yes |
+| [`tools/gen_psl.c`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/gen_psl.c) | c | utility | 8 | no |
+| [`tools/mutate.py`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/mutate.py) | py | utility | 6 | yes |
+| [`tools/pngdiff.c`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/pngdiff.c) | c | utility | 14 | no |
+| [`tools/pngprof.py`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/pngprof.py) | py | utility | 4 | yes |
+| [`tools/snapshot.py`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/snapshot.py) | py | utility | 6 | yes |
 
 ## Key Symbols
 
-- `read_fuzz_stats` (function, [`app.py:30`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/app.py#L30)) `def read_fuzz_stats()` - Reads the current status of the active AFL++ fuzzing session.
-- `list_unique_crashes` (function, [`app.py:39`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/app.py#L39)) `def list_unique_crashes()` - Lists all unique crash files generated by the fuzzer that broke the browser.
-- `run_freedom_headless` (function, [`app.py:47`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/app.py#L47)) `def run_freedom_headless(payload_path)` - Executes the FreeDom browser in headless mode against a specific file input or mutated seed.
-- `load_rows` (function, [`tools/ffgeom.py:112`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/ffgeom.py#L112)) `def load_rows(path)`
-- `lum` (function, [`tools/ffgeom.py:165`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/ffgeom.py#L165)) `def lum(p)`
-- `_word_reader` (function, [`tools/ffgeom.py:169`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/ffgeom.py#L169)) `def _word_reader(path)` - Loads a probe screenshot and returns a function reading 16-bit words from
-- `lum_at` (function, [`tools/ffgeom.py:177`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/ffgeom.py#L177)) `def lum_at(x, y)`
-- `bit` (function, [`tools/ffgeom.py:202`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/ffgeom.py#L202)) `def bit(grid_row, cell, origin)`
-- `word` (function, [`tools/ffgeom.py:205`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/ffgeom.py#L205)) `def word(grid_row, origin)`
-- `decode` (function, [`tools/ffgeom.py:235`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/ffgeom.py#L235)) `def decode(path)`
-- `_append_probe` (function, [`tools/ffgeom.py:250`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/ffgeom.py#L250)) `def _append_probe(src, script)` - Inserts the probe script before </body> (else </html>, else at EOF: many
-- `probe` (function, [`tools/ffgeom.py:261`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/ffgeom.py#L261)) `def probe(page, selector, out_html)`
-- `height_probe` (function, [`tools/ffgeom.py:275`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/ffgeom.py#L275)) `def height_probe(page, out_html)`
-- `height` (function, [`tools/ffgeom.py:288`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/ffgeom.py#L288)) `def height(path)` - Decodes the scrollHeight carried by the #__ffh sentinel: the probe encodes
-- `main` (function, [`tools/ffgeom.py:297`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/ffgeom.py#L297)) `def main(argv)`
-- `_POSIX_C_SOURCE` (macro, [`tools/gen_psl.c:15`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/gen_psl.c#L15)) `#define _POSIX_C_SOURCE`
-- `vec` (struct, [`tools/gen_psl.c:21`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/gen_psl.c#L21))
-- `vec_push` (function, [`tools/gen_psl.c:27`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/gen_psl.c#L27)) `static void vec_push(vec *v, const char *s)`
-- `cmp_str` (function, [`tools/gen_psl.c:38`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/gen_psl.c#L38)) `static int cmp_str(const void *a, const void *b)`
-- `sort_unique` (function, [`tools/gen_psl.c:43`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/gen_psl.c#L43)) `static void sort_unique(vec *v)` - v->cap = v->cap ? v->cap * 2 : 1024; v->items = (char **)realloc(v->items, v->cap * sizeof *v->items
-- `ascii_lower` (function, [`tools/gen_psl.c:55`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/gen_psl.c#L55)) `static void ascii_lower(char *s)` - /* Sorts then drops adjacent duplicates in place. static void sort_unique(vec *v) { qsort(v->items,
-- `emit` (function, [`tools/gen_psl.c:61`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/gen_psl.c#L61)) `static void emit(const char *name, vec *v)`
-- `main` (function, [`tools/gen_psl.c:67`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/gen_psl.c#L67)) `int main(int argc, char **argv)`
-- `line_sites` (function, [`tools/mutate.py:41`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/mutate.py#L41)) `def line_sites(text)`
-- `mutate_line` (function, [`tools/mutate.py:75`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/mutate.py#L75)) `def mutate_line(line, op)`
-- `find_modules` (function, [`tools/mutate.py:107`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/mutate.py#L107)) `def find_modules(root)`
-- `run_make` (function, [`tools/mutate.py:116`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/mutate.py#L116)) `def run_make(root, target)`
-- `run_bin` (function, [`tools/mutate.py:125`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/mutate.py#L125)) `def run_bin(path)`
-- `main` (function, [`tools/mutate.py:137`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/mutate.py#L137)) `def main(argv)`
-- `PD_COLS` (macro, [`tools/pngdiff.c:57`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/pngdiff.c#L57)) `#define PD_COLS`
+- `read_fuzz_stats` (function, [`app.py:30`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/app.py#L30)) `def read_fuzz_stats()` - Reads the current status of the active AFL++ fuzzing session.
+- `list_unique_crashes` (function, [`app.py:39`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/app.py#L39)) `def list_unique_crashes()` - Lists all unique crash files generated by the fuzzer that broke the browser.
+- `run_freedom_headless` (function, [`app.py:47`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/app.py#L47)) `def run_freedom_headless(payload_path)` - Executes the FreeDom browser in headless mode against a specific file input or mutated seed.
+- `load_rows` (function, [`tools/ffgeom.py:116`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/ffgeom.py#L116)) `def load_rows(path)`
+- `lum` (function, [`tools/ffgeom.py:169`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/ffgeom.py#L169)) `def lum(p)`
+- `_word_reader` (function, [`tools/ffgeom.py:173`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/ffgeom.py#L173)) `def _word_reader(path)` - Loads a probe screenshot and returns a function reading 16-bit words from
+- `lum_at` (function, [`tools/ffgeom.py:181`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/ffgeom.py#L181)) `def lum_at(x, y)`
+- `bit` (function, [`tools/ffgeom.py:206`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/ffgeom.py#L206)) `def bit(grid_row, cell, origin)`
+- `word` (function, [`tools/ffgeom.py:209`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/ffgeom.py#L209)) `def word(grid_row, origin)`
+- `decode` (function, [`tools/ffgeom.py:239`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/ffgeom.py#L239)) `def decode(path)`
+- `_append_probe` (function, [`tools/ffgeom.py:254`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/ffgeom.py#L254)) `def _append_probe(src, script)` - Inserts the probe script before </body> (else </html>, else at EOF: many
+- `probe` (function, [`tools/ffgeom.py:265`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/ffgeom.py#L265)) `def probe(page, selector, out_html)`
+- `height_probe` (function, [`tools/ffgeom.py:279`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/ffgeom.py#L279)) `def height_probe(page, out_html)`
+- `height` (function, [`tools/ffgeom.py:292`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/ffgeom.py#L292)) `def height(path)` - Decodes the scrollHeight carried by the #__ffh sentinel: the probe encodes
+- `main` (function, [`tools/ffgeom.py:301`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/ffgeom.py#L301)) `def main(argv)`
+- `_POSIX_C_SOURCE` (macro, [`tools/gen_psl.c:15`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/gen_psl.c#L15)) `#define _POSIX_C_SOURCE`
+- `vec` (struct, [`tools/gen_psl.c:21`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/gen_psl.c#L21))
+- `vec_push` (function, [`tools/gen_psl.c:27`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/gen_psl.c#L27)) `static void vec_push(vec *v, const char *s)`
+- `cmp_str` (function, [`tools/gen_psl.c:38`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/gen_psl.c#L38)) `static int cmp_str(const void *a, const void *b)`
+- `sort_unique` (function, [`tools/gen_psl.c:43`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/gen_psl.c#L43)) `static void sort_unique(vec *v)` - v->cap = v->cap ? v->cap * 2 : 1024; v->items = (char **)realloc(v->items, v->cap * sizeof *v->items
+- `ascii_lower` (function, [`tools/gen_psl.c:55`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/gen_psl.c#L55)) `static void ascii_lower(char *s)` - /* Sorts then drops adjacent duplicates in place. static void sort_unique(vec *v) { qsort(v->items,
+- `emit` (function, [`tools/gen_psl.c:61`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/gen_psl.c#L61)) `static void emit(const char *name, vec *v)`
+- `main` (function, [`tools/gen_psl.c:67`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/gen_psl.c#L67)) `int main(int argc, char **argv)`
+- `line_sites` (function, [`tools/mutate.py:41`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/mutate.py#L41)) `def line_sites(text)`
+- `mutate_line` (function, [`tools/mutate.py:75`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/mutate.py#L75)) `def mutate_line(line, op)`
+- `find_modules` (function, [`tools/mutate.py:107`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/mutate.py#L107)) `def find_modules(root)`
+- `run_make` (function, [`tools/mutate.py:116`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/mutate.py#L116)) `def run_make(root, target)`
+- `run_bin` (function, [`tools/mutate.py:125`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/mutate.py#L125)) `def run_bin(path)`
+- `main` (function, [`tools/mutate.py:137`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/mutate.py#L137)) `def main(argv)`
+- `PD_COLS` (macro, [`tools/pngdiff.c:57`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/pngdiff.c#L57)) `#define PD_COLS`
 
 ## Internal vs External Edges
 
@@ -67,29 +67,29 @@ This community groups 12 file(s) rooted at `tools` with dominant language py (co
 
 ## Risks
 
-- [taint high] [`app.py`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/app.py) -> [`app.py`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/app.py) via `subprocess` (0 hops)
-- [taint high] [`tools/ffgeom.py`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/ffgeom.py) -> [`tools/ffgeom.py`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/ffgeom.py) via `subprocess` (0 hops)
-- [taint high] [`tools/mutate.py`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/mutate.py) -> [`tools/mutate.py`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/mutate.py) via `subprocess` (0 hops)
-- [taint medium] [`tools/snapshot.py`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/snapshot.py) -> [`tools/snapshot.py`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/snapshot.py) via `urllib.request` (0 hops)
+- [taint high] [`app.py`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/app.py) -> [`app.py`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/app.py) via `subprocess` (0 hops)
+- [taint high] [`tools/ffgeom.py`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/ffgeom.py) -> [`tools/ffgeom.py`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/ffgeom.py) via `subprocess` (0 hops)
+- [taint high] [`tools/mutate.py`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/mutate.py) -> [`tools/mutate.py`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/mutate.py) via `subprocess` (0 hops)
+- [taint medium] [`tools/snapshot.py`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/snapshot.py) -> [`tools/snapshot.py`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/snapshot.py) via `urllib.request` (0 hops)
 
 ## Open Questions
 
-- Why do 3 file(s) lack file-level docs (e.g. [`docker-entrypoint.sh`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/docker-entrypoint.sh))? What purpose do they serve?
-- Is the dangerous import `subprocess` in [`app.py`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/app.py) still required, or can it be isolated?
+- Why do 3 file(s) lack file-level docs (e.g. [`docker-entrypoint.sh`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/docker-entrypoint.sh))? What purpose do they serve?
+- Is the dangerous import `subprocess` in [`app.py`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/app.py) still required, or can it be isolated?
 - What would break if the most connected file in orphans changed?
 - Should orphans be split, given cohesion 0.00?
 
 ## Sources
 
-- [`app.py`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/app.py)
-- [`docker-entrypoint.sh`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/docker-entrypoint.sh)
-- [`docker_run.sh`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/docker_run.sh)
-- [`fuzz.sh`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/fuzz.sh)
-- [`install.sh`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/install.sh)
-- [`run_freedom.sh`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/run_freedom.sh)
-- [`tools/ffgeom.py`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/ffgeom.py)
-- [`tools/gen_psl.c`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/gen_psl.c)
-- [`tools/mutate.py`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/mutate.py)
-- [`tools/pngdiff.c`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/pngdiff.c)
-- [`tools/pngprof.py`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/pngprof.py)
-- [`tools/snapshot.py`](https://github.com/grisuno/FreeDom/blob/53c7b9d8228f786772727db90535f54b5bcdfa5a/tools/snapshot.py)
+- [`app.py`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/app.py)
+- [`docker-entrypoint.sh`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/docker-entrypoint.sh)
+- [`docker_run.sh`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/docker_run.sh)
+- [`fuzz.sh`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/fuzz.sh)
+- [`install.sh`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/install.sh)
+- [`run_freedom.sh`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/run_freedom.sh)
+- [`tools/ffgeom.py`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/ffgeom.py)
+- [`tools/gen_psl.c`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/gen_psl.c)
+- [`tools/mutate.py`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/mutate.py)
+- [`tools/pngdiff.c`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/pngdiff.c)
+- [`tools/pngprof.py`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/pngprof.py)
+- [`tools/snapshot.py`](https://github.com/grisuno/FreeDom/blob/dab9ed3d55f649d28ab4bae9ecdf4ebec2883131/tools/snapshot.py)
