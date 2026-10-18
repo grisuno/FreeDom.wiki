@@ -102,7 +102,7 @@ static void tes...`
   - `FREEDOM_BIN` (macro, line 26) `#define FREEDOM_BIN`
   - `OUT_FILE` (macro, line 27) `#define OUT_FILE`
   - `ERR_FILE` (macro, line 28) `#define ERR_FILE`
-- Depends on: [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/image_decode.h)
+- Depends on: [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/image_decode.h)
 
 ## tests/test_hls.c
 - Layer: testing
@@ -124,7 +124,7 @@ static void tes...`
   - `test_resolve_url_deep_relative` (function, line 200) `static void test_resolve_url_deep_relative(void **state)`
   - `test_handles_windows_line_endings` (function, line 209) `static void test_handles_windows_line_endings(void **state)`
   - `main` (function, line 219) `int main(void)`
-- Depends on: [`include/hls.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/hls.h)
+- Depends on: [`include/hls.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/hls.h)
 
 ## tests/test_hostblock.c
 - Layer: testing
@@ -152,7 +152,7 @@ static void tes...`
   - `test_is_allowlisted` (function, line 231) `static void test_is_allowlisted(void **state)`
   - `test_check_fail_open_edges` (function, line 252) `static void test_check_fail_open_edges(void **state)`
   - `main` (function, line 266) `int main(void)`
-- Depends on: [`include/hostblock.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/hostblock.h)
+- Depends on: [`include/hostblock.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/hostblock.h)
 
 ## tests/test_hostedit.c
 - Layer: testing
@@ -169,7 +169,7 @@ static void tes...`
   - `test_suggest_case_insensitive_and_dedup` (function, line 92) `static void test_suggest_case_insensitive_and_dedup(void **state)`
   - `test_suggest_empty_query_and_cap` (function, line 101) `static void test_suggest_empty_query_and_cap(void **state)`
   - `main` (function, line 114) `int main(void)`
-- Depends on: [`include/hostedit.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/hostedit.h)
+- Depends on: [`include/hostedit.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/hostedit.h)
 
 ## tests/test_html_parse.c
 - Doc: test_extract_script_list_external_semantics: External-script semantics (Hito 24 EXT): a <script...
@@ -200,7 +200,7 @@ static void tes...`
   - `test_extract_script_list_module_flags` (function, line 454) `static void test_extract_script_list_module_flags(void **state)`
   - `main` (function, line 507) `int main(void)`
   - `LIT` (macro, line 21) `#define LIT(s)`
-- Depends on: [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/html_parse.h)
+- Depends on: [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/html_parse.h)
 
 ## tests/test_image_decode.c
 - Layer: testing
@@ -243,7 +243,7 @@ static void tes...`
   - `test_decode_webp_fail_closed` (function, line 471) `static void test_decode_webp_fail_closed(void **state)`
   - `test_decode_dispatch_routes_webp` (function, line 483) `static void test_decode_dispatch_routes_webp(void **state)`
   - `main` (function, line 492) `int main(void)`
-- Depends on: [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/image_decode.h)
+- Depends on: [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/image_decode.h)
 
 ## tests/test_import_map.c
 - Doc: tres: Test URL resolver: absolute https passes, "/x" is origin-relative, "./x" and "../x" * are...
@@ -258,7 +258,7 @@ static void tes...`
   - `test_invalid_input_yields_empty_map` (function, line 102) `static void test_invalid_input_yields_empty_map(void **state)`
   - `main` (function, line 123) `int main(void)`
   - `DOC` (macro, line 36) `#define DOC`
-- Depends on: [`include/import_map.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/import_map.h)
+- Depends on: [`include/import_map.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/import_map.h)
 
 ## tests/test_interp.c
 - Doc: assert_float_equal: ip_ease_fn fns_0to0[] = { { .kind = IP_EASE_LINEAR }, { .kind = IP_EASE_EASE...
@@ -302,7 +302,7 @@ static void tes...`
   - `test_anim_negative_dt` (function, line 448) `static void test_anim_negative_dt(void **state)`
   - `test_anim_null_init` (function, line 463) `static void test_anim_null_init(void **state)`
   - `main` (function, line 474) `int main(void)`
-- Depends on: [`include/interp.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/interp.h)
+- Depends on: [`include/interp.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/interp.h)
 
 ## tests/test_js_dom.c
 - Doc: fake_net: Object.defineProperty(event, ...) -- it threw "not an object" on openstreetmap), *...
@@ -494,7 +494,7 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
   - `main` (function, line 2434) `int main(void)`
   - `identity` (function, line 362) `* identity (the same one innerWidth and the CSS viewport units use);`
   - `EXPECT` (macro, line 77) `#define EXPECT(f, src, expected)`
-- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/dom.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/html_parse.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/js_dom.h), [`include/js_geom.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/js_geom.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/js_sandbox.h), [`include/js_trusted.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/js_trusted.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/url.h), [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/web_storage.h)
+- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/dom.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/html_parse.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/js_dom.h), [`include/js_geom.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/js_geom.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/js_sandbox.h), [`include/js_trusted.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/js_trusted.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/url.h), [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/web_storage.h)
 
 
 Next: [KB_tests_p5.md](Agent-KB_tests_p5)

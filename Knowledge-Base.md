@@ -3,16 +3,16 @@
 > Generated offline by **readmenator**. 275 files, 6621 symbols, 1561 imports. Supports C, C++, Python, Go, Rust, JS/TS, Java, C#, Shell, PHP, Dart, GDScript, Nim, ASM, Ruby, Swift, Kotlin, Scala, Lua, Elixir.
 > No LLMs. No tokens. Pure static analysis. See more [here](https://github.com/grisuno/ReadMenator)
 
-**Start here:** Statistics Dashboard for scope, God Nodes for blast radius, Architecture Reference for per-file API. Agents: prefer [`readmenator-agent/INDEX.md`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/readmenator-agent/INDEX.md) + `SYMBOLS.md`.
+**Start here:** Statistics Dashboard for scope, God Nodes for blast radius, Architecture Reference for per-file API. Agents: prefer [`readmenator-agent/INDEX.md`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/readmenator-agent/INDEX.md) + `SYMBOLS.md`.
 
-**Wiki:** prefer [`readmenator-wiki/index.md`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/readmenator-wiki/index.md) for progressive disclosure: one synthesis page per community, `connections.json` with EXTRACTED vs INFERRED confidence, `queries.md` log, `REPORT.md` audit.
+**Wiki:** prefer [`readmenator-wiki/index.md`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/readmenator-wiki/index.md) for progressive disclosure: one synthesis page per community, `connections.json` with EXTRACTED vs INFERRED confidence, `queries.md` log, `REPORT.md` audit.
 
-**Confidence:** EXTRACTED = parsed from source, INFERRED = heuristic bridge, AMBIGUOUS = reported, never hidden. See [`readmenator-wiki/REPORT.md`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/readmenator-wiki/REPORT.md).
+**Confidence:** EXTRACTED = parsed from source, INFERRED = heuristic bridge, AMBIGUOUS = reported, never hidden. See [`readmenator-wiki/REPORT.md`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/readmenator-wiki/REPORT.md).
 
 **Total Files Parsed:** 275 | **Total Symbols Extracted:** 6621 | **Total Imports:** 1561
  | **Resolved Imports:** 527
 
-<!-- ranking_model: v1.0 | weights: {ppr:0.45,auth:0.2,test:0.15,doc:0.1,fresh:0.1} | alpha:0.85 | commit:a7d03df | date:2026-07-18 -->
+<!-- ranking_model: v1.0 | weights: {ppr:0.45,auth:0.2,test:0.15,doc:0.1,fresh:0.1} | alpha:0.85 | commit:c61e1e6 | date:2026-07-18 -->
 
 
 ## Table of Contents
@@ -95,10 +95,10 @@ Auto-detected from path patterns, naming conventions, and imported frameworks.
 
 ### utility
 
-- [`app.py`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/app.py) (py, 3 symbols)
-- [`docker-entrypoint.sh`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/docker-entrypoint.sh) (sh, 0 symbols)
-- [`docker_run.sh`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/docker_run.sh) (sh, 0 symbols)
-- [`fuzz.sh`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/fuzz.sh) (sh, 0 symbols)
+- [`app.py`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/app.py) (py, 3 symbols)
+- [`docker-entrypoint.sh`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/docker-entrypoint.sh) (sh, 0 symbols)
+- [`docker_run.sh`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/docker_run.sh) (sh, 0 symbols)
+- [`fuzz.sh`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/fuzz.sh) (sh, 0 symbols)
 - `fuzz_css.c` (c, 2 symbols)
 - `fuzz_dom.c` (c, 2 symbols)
 - `fuzz_dom_debug.c` (c, 1 symbols)
@@ -258,7 +258,7 @@ Entry points are scored from `__main__` guards, `main` functions, entry-style na
 
 ### `freedom_view.main`
 
-[`gui/freedom_view.c:37`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/gui/freedom_view.c#L37), score 11: `main` in a compiled-language file; entry-style name `main`.
+[`gui/freedom_view.c:37`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/gui/freedom_view.c#L37), score 11: `main` in a compiled-language file; entry-style name `main`.
 
 Call tree:
 
@@ -327,7 +327,7 @@ sequenceDiagram
 
 ### `freedom.main`
 
-[`src/freedom.c:1161`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/freedom.c#L1161), score 11: `main` in a compiled-language file; entry-style name `main`.
+[`src/freedom.c:1161`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/freedom.c#L1161), score 11: `main` in a compiled-language file; entry-style name `main`.
 
 Call tree:
 
@@ -450,7 +450,7 @@ sequenceDiagram
 
 ### `gen_psl.main`
 
-[`tools/gen_psl.c:67`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/gen_psl.c#L67), score 11: `main` in a compiled-language file; entry-style name `main`.
+[`tools/gen_psl.c:67`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/gen_psl.c#L67), score 11: `main` in a compiled-language file; entry-style name `main`.
 
 Call tree:
 
@@ -591,14 +591,14 @@ Files ranked by composite score for the current query context. The ranking combi
 
 | Rank | File | Composite | PPR | Authority | Test | Doc |
 |------|------|-----------|-----|-----------|------|-----|
-| 1 | [`app.py`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/app.py) | 0.1333 | 0.0000 | 0.0000 | 0.00 | 1.33 |
+| 1 | [`app.py`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/app.py) | 0.1333 | 0.0000 | 0.0000 | 0.00 | 1.33 |
 | 2 | `fuzz_prefetch.c` | 0.1013 | 0.0020 | 0.0020 | 0.00 | 1.00 |
 | 3 | `fuzz_text_case.c` | 0.1013 | 0.0020 | 0.0020 | 0.00 | 1.00 |
 | 4 | `fuzz_webfont.c` | 0.1013 | 0.0020 | 0.0020 | 0.00 | 1.00 |
-| 5 | [`docker_run.sh`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/docker_run.sh) | 0.1000 | 0.0000 | 0.0000 | 0.00 | 1.00 |
-| 6 | [`fuzz.sh`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/fuzz.sh) | 0.1000 | 0.0000 | 0.0000 | 0.00 | 1.00 |
-| 7 | [`install.sh`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/install.sh) | 0.1000 | 0.0000 | 0.0000 | 0.00 | 1.00 |
-| 8 | [`run_freedom.sh`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/run_freedom.sh) | 0.1000 | 0.0000 | 0.0000 | 0.00 | 1.00 |
+| 5 | [`docker_run.sh`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/docker_run.sh) | 0.1000 | 0.0000 | 0.0000 | 0.00 | 1.00 |
+| 6 | [`fuzz.sh`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/fuzz.sh) | 0.1000 | 0.0000 | 0.0000 | 0.00 | 1.00 |
+| 7 | [`install.sh`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/install.sh) | 0.1000 | 0.0000 | 0.0000 | 0.00 | 1.00 |
+| 8 | [`run_freedom.sh`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/run_freedom.sh) | 0.1000 | 0.0000 | 0.0000 | 0.00 | 1.00 |
 | 9 | `ffq.py` | 0.1000 | 0.0000 | 0.0000 | 0.00 | 1.00 |
 | 10 | `ffshot.py` | 0.1000 | 0.0000 | 0.0000 | 0.00 | 1.00 |
 
@@ -866,7 +866,7 @@ Auto-generated exploration prompts based on graph structure:
 
 ## Force-Graph Explorer
 
-Heterogeneous explorer payload (files, communities, layers, externals) rendered with force-graph physics, stable family colors, log2 node sizing, and convex-hull community overlays. Open [`readmenator-maps/graph-force.html`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/readmenator-maps/graph-force.html) (linked from the maps gallery) or run `explorer`.
+Heterogeneous explorer payload (files, communities, layers, externals) rendered with force-graph physics, stable family colors, log2 node sizing, and convex-hull community overlays. Open [`readmenator-maps/graph-force.html`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/readmenator-maps/graph-force.html) (linked from the maps gallery) or run `explorer`.
 
 - Nodes: 380 (community: 10, external: 89, file: 275, layer: 6)
 - Edges: 2096
@@ -899,7 +899,7 @@ Taint analysis traces how dangerous imports propagate through the codebase via t
 
 **Taint Sources:** 4 | **Taint Sinks:** 4 | **Propagation Paths:** 4
 
-- [`app.py`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/app.py) imports `subprocess` (0 hop to [`app.py`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/app.py)) [high]
+- [`app.py`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/app.py) imports `subprocess` (0 hop to [`app.py`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/app.py)) [high]
   Path: app.py
 - `ffgeom.py` imports `subprocess` (0 hop to `ffgeom.py`) [high]
   Path: ffgeom.py
@@ -916,14 +916,14 @@ Files ranked by combined complexity (symbol count) and centrality (connection co
 
 | File | Complexity | Centrality | Combined | Symbols | Connections |
 |------|-----------|------------|----------|---------|-------------|
-| [`app.py`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/app.py) | 0.005 | 0.042 | 0.027 | 3 | 5 |
+| [`app.py`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/app.py) | 0.005 | 0.042 | 0.027 | 3 | 5 |
 | `fuzz_prefetch.c` | 0.002 | 0.042 | 0.026 | 1 | 5 |
 | `fuzz_text_case.c` | 0.002 | 0.067 | 0.041 | 1 | 8 |
 | `fuzz_webfont.c` | 0.002 | 0.034 | 0.021 | 1 | 4 |
-| [`docker_run.sh`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/docker_run.sh) | 0.000 | 0.000 | 0.000 | 0 | 0 |
-| [`fuzz.sh`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/fuzz.sh) | 0.000 | 0.000 | 0.000 | 0 | 0 |
-| [`install.sh`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/install.sh) | 0.000 | 0.000 | 0.000 | 0 | 0 |
-| [`run_freedom.sh`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/run_freedom.sh) | 0.000 | 0.000 | 0.000 | 0 | 0 |
+| [`docker_run.sh`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/docker_run.sh) | 0.000 | 0.000 | 0.000 | 0 | 0 |
+| [`fuzz.sh`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/fuzz.sh) | 0.000 | 0.000 | 0.000 | 0 | 0 |
+| [`install.sh`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/install.sh) | 0.000 | 0.000 | 0.000 | 0 | 0 |
+| [`run_freedom.sh`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/run_freedom.sh) | 0.000 | 0.000 | 0.000 | 0 | 0 |
 | `ffq.py` | 0.002 | 0.050 | 0.031 | 1 | 6 |
 | `ffshot.py` | 0.002 | 0.050 | 0.031 | 1 | 6 |
 | `browser_ui.c` | 1.000 | 1.000 | 1.000 | 574 | 119 |
@@ -942,56 +942,56 @@ Procedural intra-function dataflow findings (zero tokens, regex-based heuristics
 
 | File | Function | Line | Kind | Variable | Description |
 |------|----------|------|------|----------|-------------|
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/gui/browser_ui.c) | `gui_subresource_fetch` | 1569 | `UNCHECKED_ALLOC` | `out_ctype` | Result of allocator stored in `out_ctype` is never checked against NULL. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/gui/browser_ui.c) | `first` | 1734 | `DEAD_STORE` | `dg` | `dg` assigned at line 1734 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/gui/browser_ui.c) | `flow_text` | 4325 | `DEAD_STORE` | `space_w` | `space_w` assigned at line 4325 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/gui/browser_ui.c) | `flow_text` | 4327 | `DEAD_STORE` | `i` | `i` assigned at line 4327 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/gui/browser_ui.c) | `table` | 5307 | `DEAD_STORE` | `parent` | `parent` assigned at line 5307 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/gui/browser_ui.c) | `table` | 5308 | `DEAD_STORE` | `seen` | `seen` assigned at line 5308 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/gui/browser_ui.c) | `table` | 5310 | `DEAD_STORE` | `j` | `j` assigned at line 5310 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/gui/browser_ui.c) | `nested_cont_basis` | 5576 | `DEAD_STORE` | `total` | `total` assigned at line 5576 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/gui/browser_ui.c) | `nested_cont_basis` | 5577 | `DEAD_STORE` | `n_items` | `n_items` assigned at line 5577 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/gui/browser_ui.c) | `button_box_width` | 9840 | `DEAD_STORE` | `cx` | `cx` assigned at line 9840 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/gui/browser_ui.c) | `paint_box_decoration` | 10984 | `DEAD_STORE` | `bt` | `bt` assigned at line 10984 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/gui/browser_ui.c) | `paint_box_decoration` | 10985 | `DEAD_STORE` | `bb` | `bb` assigned at line 10985 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/gui/browser_ui.c) | `layer` | 11114 | `DEAD_STORE` | `on` | `on` assigned at line 11114 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/gui/browser_ui.c) | `cairo_set_dash` | 11157 | `DEAD_STORE` | `on` | `on` assigned at line 11157 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/gui/browser_ui.c) | `convention` | 11192 | `DEAD_STORE` | `nr` | `nr` assigned at line 11192 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/gui/browser_ui.c) | `convention` | 11193 | `DEAD_STORE` | `ng` | `ng` assigned at line 11193 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/gui/browser_ui.c) | `convention` | 11194 | `DEAD_STORE` | `nb` | `nb` assigned at line 11194 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/gui/browser_ui.c) | `set_rgb` | 11218 | `DEAD_STORE` | `on` | `on` assigned at line 11218 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/gui/browser_ui.c) | `paint_deco_line` | 11313 | `DEAD_STORE` | `on` | `on` assigned at line 11313 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/gui/browser_ui.c) | `paint_box_and_direct_rows` | 12498 | `DEAD_STORE` | `cull_ty` | `cull_ty` assigned at line 12498 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/gui/browser_ui.c) | `paint_box_and_direct_rows` | 12504 | `DEAD_STORE` | `ov_stack` | `ov_stack` assigned at line 12504 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/gui/browser_ui.c) | `paint_box_and_direct_rows` | 12505 | `DEAD_STORE` | `ov_depth` | `ov_depth` assigned at line 12505 but never read afterwards. |
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/gui/browser_ui.c) | `drain_fetch_results` | 14412 | `DEAD_STORE` | `value` | `value` assigned at line 14412 but never read afterwards. |
-| [`src/box_tree.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/box_tree.c) | `layout_grid` | 286 | `DEAD_STORE` | `rgap` | `rgap` assigned at line 286 but never read afterwards. |
-| [`src/box_tree.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/box_tree.c) | `layout_grid` | 291 | `UNINIT_USE` | `col_x` | `col_x` may be read before initialization (declared line 288). |
-| [`src/box_tree.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/box_tree.c) | `layout_grid` | 291 | `UNINIT_USE` | `col_w` | `col_w` may be read before initialization (declared line 289). |
-| [`src/box_tree.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/box_tree.c) | `layout_grid` | 331 | `DEAD_STORE` | `tracked` | `tracked` assigned at line 331 but never read afterwards. |
-| [`src/box_tree.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/box_tree.c) | `layout_grid` | 334 | `DEAD_STORE` | `jx` | `jx` assigned at line 334 but never read afterwards. |
-| [`src/box_tree.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/box_tree.c) | `bt_containing_block` | 562 | `DEAD_STORE` | `ancestor` | `ancestor` assigned at line 562 but never read afterwards. |
-| [`src/box_tree.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/box_tree.c) | `bt_resolve_positioning_ex` | 716 | `DEAD_STORE` | `z_auto` | `z_auto` assigned at line 716 but never read afterwards. |
-| [`src/css.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/css.c) | `page_view` | 5433 | `DEAD_STORE` | `had_winner` | `had_winner` assigned at line 5433 but never read afterwards. |
-| [`src/css_color.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/css_color.c) | `parse_hex` | 155 | `DEAD_STORE` | `r` | `r` assigned at line 155 but never read afterwards. |
-| [`src/css_color.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/css_color.c) | `parse_hex` | 156 | `DEAD_STORE` | `g` | `g` assigned at line 156 but never read afterwards. |
-| [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/freedom.c) | `headless_fetch` | 469 | `UNCHECKED_ALLOC` | `oct` | Result of allocator stored in `oct` is never checked against NULL. |
-| [`src/hostblock.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/hostblock.c) | `hb_new` | 145 | `UNCHECKED_ALLOC` | `s` | Result of allocator stored in `s` is never checked against NULL. |
-| [`src/image_decode.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/image_decode.c) | `img_decode_jpeg` | 224 | `DEAD_STORE` | `dst` | `dst` assigned at line 224 but never read afterwards. |
-| [`src/js_events.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/js_events.c) | `jd_click_state_new` | 30 | `UNCHECKED_ALLOC` | `s` | Result of allocator stored in `s` is never checked against NULL. |
-| [`src/js_geom.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/js_geom.c) | `unite` | 71 | `DEAD_STORE` | `w` | `w` assigned at line 71 but never read afterwards. |
-| [`src/link_nav.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/link_nav.c) | `ci_prefix` | 58 | `DEAD_STORE` | `hash` | `hash` assigned at line 58 but never read afterwards. |
-| [`src/os_sandbox.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/os_sandbox.c) | `os_harden` | 154 | `DEAD_STORE` | `n` | `n` assigned at line 154 but never read afterwards. |
-| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/page_view.c) | `pv_ptrmap_put` | 316 | `UNCHECKED_ALLOC` | `g` | Result of allocator stored in `g` is never checked against NULL. |
-| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/page_view.c) | `css_hbox_resolve` | 1494 | `DEAD_STORE` | `l` | `l` assigned at line 1494 but never read afterwards. |
-| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/page_view.c) | `css_hbox_resolve` | 1495 | `DEAD_STORE` | `r` | `r` assigned at line 1495 but never read afterwards. |
-| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/page_view.c) | `box_reg_id_ex` | 2522 | `DEAD_STORE` | `before` | `before` assigned at line 2522 but never read afterwards. |
-| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/page_view.c) | `box_reg_id_ex` | 2523 | `DEAD_STORE` | `id` | `id` assigned at line 2523 but never read afterwards. |
-| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/page_view.c) | `resolve_context` | 3075 | `DEAD_STORE` | `color_inherits` | `color_inherits` assigned at line 3075 but never read afterwards. |
-| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/page_view.c) | `resolve_context` | 3076 | `DEAD_STORE` | `got_align` | `got_align` assigned at line 3076 but never read afterwards. |
-| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/page_view.c) | `resolve_context` | 3078 | `DEAD_STORE` | `row_align` | `row_align` assigned at line 3078 but never read afterwards. |
-| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/page_view.c) | `resolve_context` | 3085 | `DEAD_STORE` | `fs_rel` | `fs_rel` assigned at line 3085 but never read afterwards. |
-| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/page_view.c) | `resolve_context` | 3086 | `DEAD_STORE` | `fs_rel_any` | `fs_rel_any` assigned at line 3086 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/gui/browser_ui.c) | `gui_subresource_fetch` | 1569 | `UNCHECKED_ALLOC` | `out_ctype` | Result of allocator stored in `out_ctype` is never checked against NULL. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/gui/browser_ui.c) | `first` | 1734 | `DEAD_STORE` | `dg` | `dg` assigned at line 1734 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/gui/browser_ui.c) | `flow_text` | 4325 | `DEAD_STORE` | `space_w` | `space_w` assigned at line 4325 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/gui/browser_ui.c) | `flow_text` | 4327 | `DEAD_STORE` | `i` | `i` assigned at line 4327 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/gui/browser_ui.c) | `table` | 5307 | `DEAD_STORE` | `parent` | `parent` assigned at line 5307 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/gui/browser_ui.c) | `table` | 5308 | `DEAD_STORE` | `seen` | `seen` assigned at line 5308 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/gui/browser_ui.c) | `table` | 5310 | `DEAD_STORE` | `j` | `j` assigned at line 5310 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/gui/browser_ui.c) | `nested_cont_basis` | 5576 | `DEAD_STORE` | `total` | `total` assigned at line 5576 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/gui/browser_ui.c) | `nested_cont_basis` | 5577 | `DEAD_STORE` | `n_items` | `n_items` assigned at line 5577 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/gui/browser_ui.c) | `button_box_width` | 9840 | `DEAD_STORE` | `cx` | `cx` assigned at line 9840 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/gui/browser_ui.c) | `paint_box_decoration` | 10984 | `DEAD_STORE` | `bt` | `bt` assigned at line 10984 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/gui/browser_ui.c) | `paint_box_decoration` | 10985 | `DEAD_STORE` | `bb` | `bb` assigned at line 10985 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/gui/browser_ui.c) | `layer` | 11114 | `DEAD_STORE` | `on` | `on` assigned at line 11114 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/gui/browser_ui.c) | `cairo_set_dash` | 11157 | `DEAD_STORE` | `on` | `on` assigned at line 11157 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/gui/browser_ui.c) | `convention` | 11192 | `DEAD_STORE` | `nr` | `nr` assigned at line 11192 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/gui/browser_ui.c) | `convention` | 11193 | `DEAD_STORE` | `ng` | `ng` assigned at line 11193 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/gui/browser_ui.c) | `convention` | 11194 | `DEAD_STORE` | `nb` | `nb` assigned at line 11194 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/gui/browser_ui.c) | `set_rgb` | 11218 | `DEAD_STORE` | `on` | `on` assigned at line 11218 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/gui/browser_ui.c) | `paint_deco_line` | 11313 | `DEAD_STORE` | `on` | `on` assigned at line 11313 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/gui/browser_ui.c) | `paint_box_and_direct_rows` | 12498 | `DEAD_STORE` | `cull_ty` | `cull_ty` assigned at line 12498 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/gui/browser_ui.c) | `paint_box_and_direct_rows` | 12504 | `DEAD_STORE` | `ov_stack` | `ov_stack` assigned at line 12504 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/gui/browser_ui.c) | `paint_box_and_direct_rows` | 12505 | `DEAD_STORE` | `ov_depth` | `ov_depth` assigned at line 12505 but never read afterwards. |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/gui/browser_ui.c) | `drain_fetch_results` | 14412 | `DEAD_STORE` | `value` | `value` assigned at line 14412 but never read afterwards. |
+| [`src/box_tree.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/box_tree.c) | `layout_grid` | 286 | `DEAD_STORE` | `rgap` | `rgap` assigned at line 286 but never read afterwards. |
+| [`src/box_tree.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/box_tree.c) | `layout_grid` | 291 | `UNINIT_USE` | `col_x` | `col_x` may be read before initialization (declared line 288). |
+| [`src/box_tree.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/box_tree.c) | `layout_grid` | 291 | `UNINIT_USE` | `col_w` | `col_w` may be read before initialization (declared line 289). |
+| [`src/box_tree.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/box_tree.c) | `layout_grid` | 331 | `DEAD_STORE` | `tracked` | `tracked` assigned at line 331 but never read afterwards. |
+| [`src/box_tree.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/box_tree.c) | `layout_grid` | 334 | `DEAD_STORE` | `jx` | `jx` assigned at line 334 but never read afterwards. |
+| [`src/box_tree.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/box_tree.c) | `bt_containing_block` | 562 | `DEAD_STORE` | `ancestor` | `ancestor` assigned at line 562 but never read afterwards. |
+| [`src/box_tree.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/box_tree.c) | `bt_resolve_positioning_ex` | 716 | `DEAD_STORE` | `z_auto` | `z_auto` assigned at line 716 but never read afterwards. |
+| [`src/css.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/css.c) | `page_view` | 5433 | `DEAD_STORE` | `had_winner` | `had_winner` assigned at line 5433 but never read afterwards. |
+| [`src/css_color.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/css_color.c) | `parse_hex` | 155 | `DEAD_STORE` | `r` | `r` assigned at line 155 but never read afterwards. |
+| [`src/css_color.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/css_color.c) | `parse_hex` | 156 | `DEAD_STORE` | `g` | `g` assigned at line 156 but never read afterwards. |
+| [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/freedom.c) | `headless_fetch` | 469 | `UNCHECKED_ALLOC` | `oct` | Result of allocator stored in `oct` is never checked against NULL. |
+| [`src/hostblock.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/hostblock.c) | `hb_new` | 145 | `UNCHECKED_ALLOC` | `s` | Result of allocator stored in `s` is never checked against NULL. |
+| [`src/image_decode.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/image_decode.c) | `img_decode_jpeg` | 224 | `DEAD_STORE` | `dst` | `dst` assigned at line 224 but never read afterwards. |
+| [`src/js_events.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/js_events.c) | `jd_click_state_new` | 30 | `UNCHECKED_ALLOC` | `s` | Result of allocator stored in `s` is never checked against NULL. |
+| [`src/js_geom.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/js_geom.c) | `unite` | 71 | `DEAD_STORE` | `w` | `w` assigned at line 71 but never read afterwards. |
+| [`src/link_nav.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/link_nav.c) | `ci_prefix` | 58 | `DEAD_STORE` | `hash` | `hash` assigned at line 58 but never read afterwards. |
+| [`src/os_sandbox.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/os_sandbox.c) | `os_harden` | 154 | `DEAD_STORE` | `n` | `n` assigned at line 154 but never read afterwards. |
+| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/page_view.c) | `pv_ptrmap_put` | 316 | `UNCHECKED_ALLOC` | `g` | Result of allocator stored in `g` is never checked against NULL. |
+| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/page_view.c) | `css_hbox_resolve` | 1494 | `DEAD_STORE` | `l` | `l` assigned at line 1494 but never read afterwards. |
+| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/page_view.c) | `css_hbox_resolve` | 1495 | `DEAD_STORE` | `r` | `r` assigned at line 1495 but never read afterwards. |
+| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/page_view.c) | `box_reg_id_ex` | 2522 | `DEAD_STORE` | `before` | `before` assigned at line 2522 but never read afterwards. |
+| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/page_view.c) | `box_reg_id_ex` | 2523 | `DEAD_STORE` | `id` | `id` assigned at line 2523 but never read afterwards. |
+| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/page_view.c) | `resolve_context` | 3075 | `DEAD_STORE` | `color_inherits` | `color_inherits` assigned at line 3075 but never read afterwards. |
+| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/page_view.c) | `resolve_context` | 3076 | `DEAD_STORE` | `got_align` | `got_align` assigned at line 3076 but never read afterwards. |
+| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/page_view.c) | `resolve_context` | 3078 | `DEAD_STORE` | `row_align` | `row_align` assigned at line 3078 but never read afterwards. |
+| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/page_view.c) | `resolve_context` | 3085 | `DEAD_STORE` | `fs_rel` | `fs_rel` assigned at line 3085 but never read afterwards. |
+| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/page_view.c) | `resolve_context` | 3086 | `DEAD_STORE` | `fs_rel_any` | `fs_rel_any` assigned at line 3086 but never read afterwards. |
 
 ---
 
@@ -1100,8 +1100,8 @@ Files sorted by how many other files would be affected if they changed. High-imp
 
 | File | Direct Dependents | Transitive Dependents | Total Impact |
 |------|------------------|----------------------|--------------|
-| `css_color.h` | 13 | 40 | 53 |
-| `css.h` | 36 | 14 | 50 |
+| `css.h` | 36 | 19 | 55 |
+| `css_color.h` | 13 | 37 | 50 |
 | `html_parse.h` | 23 | 22 | 45 |
 | `dom.h` | 18 | 22 | 40 |
 | `url.h` | 18 | 10 | 28 |
@@ -1164,7 +1164,7 @@ Automatically suggested linting and security rules based on patterns detected in
 
 Files with no documentation or low connectivity. These are candidates for documentation investment or cleanup.
 
-- [`docker-entrypoint.sh`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/docker-entrypoint.sh) (0 symbols, no doc)
+- [`docker-entrypoint.sh`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/docker-entrypoint.sh) (0 symbols, no doc)
 - `fuzz_data_url.c` (1 symbols, no doc)
 - `fuzz_dom.c` (2 symbols, no doc)
 - `fuzz_dom_debug.c` (1 symbols, no doc)
@@ -2228,7 +2228,7 @@ graph LR
 
 Auto-generated Mermaid class diagrams from parsed class-level symbols, split into groups of at most 6 classes so each diagram stays readable. Per-module class diagrams with exact members live in `readmenator-apidocs/modules/`.
 
-#### [`fuzz/fuzz_js_geom.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/fuzz/fuzz_js_geom.c), [`fuzz/fuzz_js_sandbox.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/fuzz/fuzz_js_sandbox.c)
+#### [`fuzz/fuzz_js_geom.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/fuzz/fuzz_js_geom.c), [`fuzz/fuzz_js_sandbox.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/fuzz/fuzz_js_sandbox.c)
 
 ```mermaid
 classDiagram
@@ -2247,7 +2247,7 @@ classDiagram
   }
 ```
 
-#### [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/gui/browser_ui.c)
+#### [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/gui/browser_ui.c)
 
 ```mermaid
 classDiagram
@@ -2618,7 +2618,7 @@ classDiagram
   }
 ```
 
-#### [`gui/browser_ui_internal.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/gui/browser_ui_internal.h), [`gui/ui_render.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/gui/ui_render.c)
+#### [`gui/browser_ui_internal.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/gui/browser_ui_internal.h), [`gui/ui_render.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/gui/ui_render.c)
 
 ```mermaid
 classDiagram
@@ -2651,7 +2651,7 @@ classDiagram
   }
 ```
 
-#### [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/box_style.h)
+#### [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/box_style.h)
 
 ```mermaid
 classDiagram
@@ -2762,7 +2762,7 @@ classDiagram
   }
 ```
 
-#### [`include/box_tree.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/box_tree.h), [`include/browser.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/browser.h)
+#### [`include/box_tree.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/box_tree.h), [`include/browser.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/browser.h)
 
 ```mermaid
 classDiagram
@@ -2834,7 +2834,7 @@ classDiagram
   }
 ```
 
-#### [`include/compositor.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/compositor.h)
+#### [`include/compositor.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/compositor.h)
 
 ```mermaid
 classDiagram
@@ -2859,7 +2859,7 @@ classDiagram
   }
 ```
 
-#### [`include/css.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/css.h)
+#### [`include/css.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/css.h)
 
 ```mermaid
 classDiagram
@@ -3533,28 +3533,28 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 ### C (180 files)
 
 #### `fuzz_css.c`
-**Path:** [`fuzz/fuzz_css.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/fuzz/fuzz_css.c)
+**Path:** [`fuzz/fuzz_css.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/fuzz/fuzz_css.c)
 
 **Functions:**
 - `fuzz_root_match` (line 76) `static int fuzz_root_match(void *ctx, const css_sel *sel)` - *Root matcher for the attribute-scoped custom-property path: a fixed <html class="theme-dark" data-color-mode="dark"> answered by the real * selector engine, so hostile selectors reach csel_parse/csel_matches here.*
 - `LLVMFuzzerTestOneInput` (line 90) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
 
 #### `fuzz_data_url.c`
-**Path:** [`fuzz/fuzz_data_url.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/fuzz/fuzz_data_url.c)
+**Path:** [`fuzz/fuzz_data_url.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/fuzz/fuzz_data_url.c)
 
 **Functions:**
 - `worker` (line 6) `* confined tab worker (OP_DECODE_IMAGE_B64) on bytes the parent only sliced, never
  * interpreted...`
 
 #### `fuzz_dom.c`
-**Path:** [`fuzz/fuzz_dom.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/fuzz/fuzz_dom.c)
+**Path:** [`fuzz/fuzz_dom.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/fuzz/fuzz_dom.c)
 
 **Functions:**
 - `ensure_built` (line 41) `static void ensure_built(void)`
 - `LLVMFuzzerTestOneInput` (line 48) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
 
 #### `fuzz_dom_debug.c`
-**Path:** [`fuzz/fuzz_dom_debug.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/fuzz/fuzz_dom_debug.c)
+**Path:** [`fuzz/fuzz_dom_debug.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/fuzz/fuzz_dom_debug.c)
 
 **Functions:**
 - `pass` (line 8) `* the measure pass (cap 0) must agree with the would-write return value.
@@ -3562,38 +3562,38 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
  * Build & run: make ...`
 
 #### `fuzz_download.c`
-**Path:** [`fuzz/fuzz_download.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/fuzz/fuzz_download.c)
+**Path:** [`fuzz/fuzz_download.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/fuzz/fuzz_download.c)
 
 **Functions:**
 - `LLVMFuzzerTestOneInput` (line 31) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
 
 #### `fuzz_freebug.c`
-**Path:** [`fuzz/fuzz_freebug.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/fuzz/fuzz_freebug.c)
+**Path:** [`fuzz/fuzz_freebug.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/fuzz/fuzz_freebug.c)
 
 **Functions:**
 - `LLVMFuzzerTestOneInput` (line 37) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
 
 #### `fuzz_html_parse.c`
-**Path:** [`fuzz/fuzz_html_parse.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/fuzz/fuzz_html_parse.c)
+**Path:** [`fuzz/fuzz_html_parse.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/fuzz/fuzz_html_parse.c)
 
 *No symbols extracted*
 
 #### `fuzz_image_decode.c`
-**Path:** [`fuzz/fuzz_image_decode.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/fuzz/fuzz_image_decode.c)
+**Path:** [`fuzz/fuzz_image_decode.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/fuzz/fuzz_image_decode.c)
 
 **Functions:**
 - `poke_and_free` (line 21) `static void poke_and_free(img_pixels *px)` - *Touch every claimed pixel corner so the sanitizer flags an out-of-bounds extent, * then release. Safe on a zeroed (failed-decode) struct.*
 - `LLVMFuzzerTestOneInput` (line 32) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
 
 #### `fuzz_import_map.c`
-**Path:** [`fuzz/fuzz_import_map.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/fuzz/fuzz_import_map.c)
+**Path:** [`fuzz/fuzz_import_map.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/fuzz/fuzz_import_map.c)
 
 **Functions:**
 - `fres` (line 17) `static int fres(void *ctx, const char *base, const char *ref, char *out, size_t outsz)`
 - `LLVMFuzzerTestOneInput` (line 24) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
 
 #### `fuzz_js_dom.c`
-**Path:** [`fuzz/fuzz_js_dom.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/fuzz/fuzz_js_dom.c)
+**Path:** [`fuzz/fuzz_js_dom.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/fuzz/fuzz_js_dom.c)
 
 **Functions:**
 - `fz_dom_parent` (line 33) `static dom_node_id fz_dom_parent(void *ctx, dom_node_id n)`
@@ -3603,7 +3603,7 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 - `FUZZ_JSDOM_MAX_NODES` (line 38) `#define FUZZ_JSDOM_MAX_NODES`
 
 #### `fuzz_js_geom.c`
-**Path:** [`fuzz/fuzz_js_geom.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/fuzz/fuzz_js_geom.c)
+**Path:** [`fuzz/fuzz_js_geom.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/fuzz/fuzz_js_geom.c)
 
 **Functions:**
 - `fz_parent_of` (line 20) `static dom_node_id fz_parent_of(void *ctx, dom_node_id n)` - *trigger UB, and a decoded table must re-encode to a table that decodes again.  Build & run: make fuzz-geom   (clang + -fsanitize=fuzzer,address,undefined)  #include "js_geom.h" #include <stdint.h> #include <stdlib.h> #include <string.h> typedef struct fz_parent { const uint8_t *data; size_t size; } fz_parent; /* Parent from the fuzz bytes: may point anywhere, including cycles.*
@@ -3613,7 +3613,7 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 - `fz_parent` (line 17)
 
 #### `fuzz_js_sandbox.c`
-**Path:** [`fuzz/fuzz_js_sandbox.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/fuzz/fuzz_js_sandbox.c)
+**Path:** [`fuzz/fuzz_js_sandbox.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/fuzz/fuzz_js_sandbox.c)
 
 **Functions:**
 - `fz_resolve` (line 23) `static int fz_resolve(void *host, const char *base, const char *spec, char *out, size_t outsz)`
@@ -3625,44 +3625,44 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 - `fz_mod` (line 21) - *Module host for the fuzzer: every "./" specifier resolves, and "./self.js" loads the input itself (so hostile code imports hostile code, cycles included); anything * else loads a small fixed module or fails.*
 
 #### `fuzz_page_view.c`
-**Path:** [`fuzz/fuzz_page_view.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/fuzz/fuzz_page_view.c)
+**Path:** [`fuzz/fuzz_page_view.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/fuzz/fuzz_page_view.c)
 
 *No symbols extracted*
 
 #### `fuzz_pdf_export.c`
-**Path:** [`fuzz/fuzz_pdf_export.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/fuzz/fuzz_pdf_export.c)
+**Path:** [`fuzz/fuzz_pdf_export.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/fuzz/fuzz_pdf_export.c)
 
 **Functions:**
 - `LLVMFuzzerTestOneInput` (line 30) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
 
 #### `fuzz_prefetch.c`
-**Path:** [`fuzz/fuzz_prefetch.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/fuzz/fuzz_prefetch.c)
+**Path:** [`fuzz/fuzz_prefetch.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/fuzz/fuzz_prefetch.c)
 **File Doc:** *libFuzzer harness for the prefetch lookahead scanner (Hito 29). The scanned*
 
 **Functions:**
 - `LLVMFuzzerTestOneInput` (line 14) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
 
 #### `fuzz_prefs.c`
-**Path:** [`fuzz/fuzz_prefs.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/fuzz/fuzz_prefs.c)
+**Path:** [`fuzz/fuzz_prefs.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/fuzz/fuzz_prefs.c)
 
 **Functions:**
 - `LLVMFuzzerTestOneInput` (line 21) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
 
 #### `fuzz_svg_render.c`
-**Path:** [`fuzz/fuzz_svg_render.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/fuzz/fuzz_svg_render.c)
+**Path:** [`fuzz/fuzz_svg_render.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/fuzz/fuzz_svg_render.c)
 
 **Functions:**
 - `LLVMFuzzerTestOneInput` (line 24) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
 
 #### `fuzz_text_case.c`
-**Path:** [`fuzz/fuzz_text_case.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/fuzz/fuzz_text_case.c)
+**Path:** [`fuzz/fuzz_text_case.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/fuzz/fuzz_text_case.c)
 **File Doc:** *libFuzzer harness for text_case (spec/text_case.md): case mapping and the*
 
 **Functions:**
 - `LLVMFuzzerTestOneInput` (line 13) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
 
 #### `fuzz_text_shape.c`
-**Path:** [`fuzz/fuzz_text_shape.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/fuzz/fuzz_text_shape.c)
+**Path:** [`fuzz/fuzz_text_shape.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/fuzz/fuzz_text_shape.c)
 
 **Functions:**
 - `LLVMFuzzerTestOneInput` (line 25) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
@@ -3673,31 +3673,31 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 - `FZ_CAP` (line 23) `#define FZ_CAP`
 
 #### `fuzz_tls_impersonate.c`
-**Path:** [`fuzz/fuzz_tls_impersonate.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/fuzz/fuzz_tls_impersonate.c)
+**Path:** [`fuzz/fuzz_tls_impersonate.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/fuzz/fuzz_tls_impersonate.c)
 
 *No symbols extracted*
 
 #### `fuzz_url.c`
-**Path:** [`fuzz/fuzz_url.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/fuzz/fuzz_url.c)
+**Path:** [`fuzz/fuzz_url.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/fuzz/fuzz_url.c)
 
 **Functions:**
 - `check_split` (line 31) `static void check_split(const char *url)`
 - `LLVMFuzzerTestOneInput` (line 59) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
 
 #### `fuzz_web_storage.c`
-**Path:** [`fuzz/fuzz_web_storage.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/fuzz/fuzz_web_storage.c)
+**Path:** [`fuzz/fuzz_web_storage.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/fuzz/fuzz_web_storage.c)
 
 *No symbols extracted*
 
 #### `fuzz_webfont.c`
-**Path:** [`fuzz/fuzz_webfont.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/fuzz/fuzz_webfont.c)
+**Path:** [`fuzz/fuzz_webfont.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/fuzz/fuzz_webfont.c)
 **File Doc:** *libFuzzer harness for the webfont lookahead scanner (spec/webfont.md). The*
 
 **Functions:**
 - `LLVMFuzzerTestOneInput` (line 11) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
 
 #### `browser_ui.c`
-**Path:** [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/gui/browser_ui.c)
+**Path:** [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/gui/browser_ui.c)
 
 **Enums:**
 - `ui_menu_action` (line 170) - *The options-menu items. A capability item toggles a bool in rdp_caps by field offset (labels and the flag live in one place, no magic indices); a theme item * selects a palette; the force item ignores author colours.*
@@ -4418,7 +4418,7 @@ static void do_submit_post(browser_w...`
 - `col` (line 7751) `typedef struct rc_defer { rc_defer_col col[RC_DEFER_COLS];`
 
 #### `bui_theme.c`
-**Path:** [`gui/bui_theme.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/gui/bui_theme.c)
+**Path:** [`gui/bui_theme.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/gui/bui_theme.c)
 
 **Functions:**
 - `ui_theme_default` (line 14) `ui_theme ui_theme_default(void)` - *bui_theme — presentation palettes for the Wayland/Cairo GUI.  Carved out of browser_ui.c: the light/dark/sepia themes and the small colour helpers, none of which touch window state. The theme is the single source of truth for every font size, spacing and colour the renderer and chrome use.  #include "browser_ui_internal.h" #include "css_color.h" /* The single source of truth for the look of the browser.*
@@ -4429,7 +4429,7 @@ static void do_submit_post(browser_w...`
 - `set_rgb` (line 184) `void set_rgb(cairo_t *cr, ui_rgb c)`
 
 #### `freedom_view.c`
-**Path:** [`gui/freedom_view.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/gui/freedom_view.c)
+**Path:** [`gui/freedom_view.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/gui/freedom_view.c)
 
 **Functions:**
 - `main` (line 37) `int main(int argc, char **argv)`
@@ -4438,7 +4438,7 @@ static void do_submit_post(browser_w...`
 - `_POSIX_C_SOURCE` (line 10) `#define _POSIX_C_SOURCE`
 
 #### `svg_paint.c`
-**Path:** [`gui/svg_paint.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/gui/svg_paint.c)
+**Path:** [`gui/svg_paint.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/gui/svg_paint.c)
 **File Doc:** *svg_paint — Cairo back end for the shapes svg_render extracted.*
 
 **Functions:**
@@ -4450,7 +4450,7 @@ static void do_submit_post(browser_w...`
               double x, double y, double w, doubl...`
 
 #### `ui_render.c`
-**Path:** [`gui/ui_render.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/gui/ui_render.c)
+**Path:** [`gui/ui_render.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/gui/ui_render.c)
 
 **Functions:**
 - `sanitize_utf8_inplace` (line 39) `static void sanitize_utf8_inplace(char *s)` - *Rewrites s in place to well-formed UTF-8, replacing any byte that is not part of a valid sequence with '?'. cairo_show_text rejects invalid UTF-8 and then silently stops drawing, so a single bad byte (e.g. a Latin-1 page) would blank the rest of the frame. Mirrors browser.c's sanitizer for the freedom-view tool, * which does not route text through browser_set_page. Output length <= input.*
@@ -4493,7 +4493,7 @@ static void do_submit_post(browser_w...`
 - `ui_window` (line 67)
 
 #### `anti_fp.c`
-**Path:** [`src/anti_fp.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/anti_fp.c)
+**Path:** [`src/anti_fp.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/anti_fp.c)
 
 **Functions:**
 - `fp_coarsen_time_ms` (line 17) `uint64_t fp_coarsen_time_ms(uint64_t raw_ms)`
@@ -4521,7 +4521,7 @@ static void do_submit_post(browser_w...`
 - `fp_origin_key` (line 139) `uint64_t fp_origin_key(uint64_t session_key, const char *registrable_domain)`
 
 #### `block_flow.c`
-**Path:** [`src/block_flow.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/block_flow.c)
+**Path:** [`src/block_flow.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/block_flow.c)
 **File Doc:** *block_flow (bf_) -- vertical margin collapsing. See spec/block_flow.md.*
 
 **Functions:**
@@ -4531,7 +4531,7 @@ static void do_submit_post(browser_w...`
 - `bf_margins_adjoin` (line 35) `int bf_margins_adjoin(double border_px, double padding_px)`
 
 #### `box_blur.c`
-**Path:** [`src/box_blur.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/box_blur.c)
+**Path:** [`src/box_blur.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/box_blur.c)
 
 **Functions:**
 - `bb_box_sizes` (line 7) `int bb_box_sizes(double sigma, int sizes[3])`
@@ -4540,7 +4540,7 @@ static void do_submit_post(browser_w...`
 - `variance` (line 10) `* width w has variance (w^2 - 1) / 12): the ideal common width, rounded down * to an odd wl and up to wu = wl + 2, mixed so the sum lands on sigma^2. */ double wideal = sqrt(12.0 * sigma * sigma / 3.0`
 
 #### `box_style.c`
-**Path:** [`src/box_style.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/box_style.c)
+**Path:** [`src/box_style.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/box_style.c)
 
 **Functions:**
 - `is_ws` (line 31) `static int is_ws(char c)`
@@ -4607,7 +4607,7 @@ static void do_submit_post(browser_w...`
 - `disp_row` (line 241)
 
 #### `box_tree.c`
-**Path:** [`src/box_tree.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/box_tree.c)
+**Path:** [`src/box_tree.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/box_tree.c)
 
 **Functions:**
 - `layout_block` (line 37) `static bt_status layout_block(bt_node *node, bt_node *const *kids, size_t nk,
@@ -4648,7 +4648,7 @@ static void do_submit_post(browser_w...`
 - `BT_WRAP_EPS` (line 62) `#define BT_WRAP_EPS`
 
 #### `browser.c`
-**Path:** [`src/browser.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/browser.c)
+**Path:** [`src/browser.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/browser.c)
 
 **Functions:**
 - `free_page` (line 15) `static void free_page(browser_state *bs)`
@@ -4697,7 +4697,7 @@ static void do_submit_post(browser_w...`
 - `_POSIX_C_SOURCE` (line 7) `#define _POSIX_C_SOURCE`
 
 #### `compositor.c`
-**Path:** [`src/compositor.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/compositor.c)
+**Path:** [`src/compositor.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/compositor.c)
 
 **Functions:**
 - `cx_forms_stacking_context` (line 16) `int cx_forms_stacking_context(const cx_style *s)`
@@ -4707,7 +4707,7 @@ static void do_submit_post(browser_w...`
 - `cx_sort` (line 70) `void cx_sort(cx_item *items, size_t n)` - *Stable insertion sort: n is bounded by the caller (BT_MAX_POSITIONED), so O(n^2) is fine, and stability keeps equal-key boxes in their original relative order (document order is already the final tie-break, so this only matters on true * key collisions). No allocation.*
 
 #### `css.c`
-**Path:** [`src/css.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/css.c)
+**Path:** [`src/css.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/css.c)
 
 **Functions:**
 - `parse_num` (line 179) `static int parse_num(const char *s, double *out, const char **endp)` - *Parses a leading non-negative number (digits + optional fraction). Returns 1 on * success, setting *out and *endp to the first unconsumed char.*
@@ -5012,7 +5012,7 @@ void css_resolve_anim_keyframes(css_style *...`
 - `idx` (line 5859) `typedef struct css_cand { int imp, espec, ord, idx;` - *return fs; } static double computed_font_size(const css_style *o, const css_element *el) { return css_computed_font_size(o, (el != NULL) ? el->font_size : 0.0); } /* One matched selector, remembered between the passes of the element cascade. typedef struct css_match { const css_sel *sel; int            pseudo; } css_match; /* A competing `--name` declaration: cascade key, then its text.*
 
 #### `css_atrule.c`
-**Path:** [`src/css_atrule.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/css_atrule.c)
+**Path:** [`src/css_atrule.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/css_atrule.c)
 
 **Functions:**
 - `skip_ws` (line 17) `static size_t skip_ws(const char *s, size_t i, size_t b)`
@@ -5032,7 +5032,7 @@ void css_resolve_anim_keyframes(css_style *...`
 - `CAR_TEXT_MAX` (line 13) `#define CAR_TEXT_MAX`
 
 #### `css_box.c`
-**Path:** [`src/css_box.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/css_box.c)
+**Path:** [`src/css_box.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/css_box.c)
 
 **Functions:**
 - `cb_parse_num` (line 13) `static int cb_parse_num(const char *s, double *out, const char **endp)`
@@ -5099,7 +5099,7 @@ void css_resolve_anim_keyframes(css_style *...`
 - `px` (line 697) `typedef struct calc_val { double px;` - *`pct` is the percentage component, carried through the arithmetic exactly like `em` and for exactly the same reason: a calc() result is the affine combination a*1px + b*1em + c*1%, and CSS Values 4 section 10 lets an author mix all three. Collapsing the percentage at parse time is impossible -- its basis is the containing block, which the element-free cascade does not know -- so it travels symbolically to bx_lp_px, the one place a percentage becomes pixels.  Before this, calc() understood no percentage at all, so `width: calc(100% - 2rem)` * -- the single most common responsive idiom on the web -- was dropped whole.*
 
 #### `css_chain.c`
-**Path:** [`src/css_chain.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/css_chain.c)
+**Path:** [`src/css_chain.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/css_chain.c)
 
 **Functions:**
 - `cls_space` (line 42) `static int cls_space(char c)`
@@ -5133,7 +5133,7 @@ static const css_element *build_chain(lxb_dom_ele...`
 - `tag` (line 27) `typedef struct cch_node { char tag[CCH_TAG_MAX];` - *One element's selector inputs (tag/id/classes) plus its css_element view, with * backing storage so the css_element pointers stay valid for the chain's lifetime.*
 
 #### `css_color.c`
-**Path:** [`src/css_color.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/css_color.c)
+**Path:** [`src/css_color.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/css_color.c)
 
 **Functions:**
 - `ascii_lower` (line 118) `static int ascii_lower(int c)`
@@ -5170,7 +5170,7 @@ static const css_element *build_chain(lxb_dom_ele...`
 - `cc_named` (line 33)
 
 #### `css_gradient.c`
-**Path:** [`src/css_gradient.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/css_gradient.c)
+**Path:** [`src/css_gradient.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/css_gradient.c)
 
 **Functions:**
 - `cg_parse_num` (line 12) `static int cg_parse_num(const char *s, double *out, const char **endp)`
@@ -5196,7 +5196,7 @@ int cg_expand_bg_imag...`
 - `declaration` (line 443) `* declaration (fail closed);`
 
 #### `css_index.c`
-**Path:** [`src/css_index.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/css_index.c)
+**Path:** [`src/css_index.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/css_index.c)
 **File Doc:** *css_index -- see include/css_index.h and spec/css_index.md.*
 
 **Functions:**
@@ -5214,7 +5214,7 @@ int cg_expand_bg_imag...`
                       uint32_t...`
 
 #### `css_length.c`
-**Path:** [`src/css_length.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/css_length.c)
+**Path:** [`src/css_length.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/css_length.c)
 
 **Functions:**
 - `know` (line 7) `* this module cannot know (real font metrics, the viewport) arrives through
@@ -5241,7 +5241,7 @@ int cg_expand_bg_imag...`
 - `CL_PX_PER_IN` (line 21) `#define CL_PX_PER_IN`
 
 #### `css_mq.c`
-**Path:** [`src/css_mq.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/css_mq.c)
+**Path:** [`src/css_mq.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/css_mq.c)
 
 **Functions:**
 - `lower_ch` (line 31) `static char lower_ch(char c)`
@@ -5286,7 +5286,7 @@ int cg_expand_bg_imag...`
 - `kind` (line 95) `typedef struct fval { fv_kind kind;`
 
 #### `css_select.c`
-**Path:** [`src/css_select.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/css_select.c)
+**Path:** [`src/css_select.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/css_select.c)
 
 **Functions:**
 - `csel_hex_val` (line 23) `int csel_hex_val(char c)` - *CSS Syntax 4.3.7 escape consumption (moved from css.c; shared by quoted content values and selector identifiers). Backslash + 1-6 hex digits (then one optional whitespace, eaten as the terminator) is the codepoint, emitted UTF-8; backslash + newline eats both (continuation); backslash + anything else is that char; a trailing backslash is dropped. Null, surrogates and > U+10FFFF become U+FFFD. Decoded output only ever shrinks, except \0-like escapes (2 chars -> 3 bytes), so the write is capped and a * hostile value truncates instead of overflowing.*
@@ -5327,7 +5327,7 @@ int cg_expand_bg_imag...`
 - `HAS_MAX_DEPTH` (line 845) `#define HAS_MAX_DEPTH`
 
 #### `css_text.c`
-**Path:** [`src/css_text.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/css_text.c)
+**Path:** [`src/css_text.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/css_text.c)
 **File Doc:** *--- text-presentation extensions (Hito 23b-6) ---*
 
 **Functions:**
@@ -5350,7 +5350,7 @@ int cg_expand_bg_imag...`
 - `ct_expand_shadow` (line 313) `int ct_expand_shadow(const char *val, css_decl *dst, int cap)` - *text-shadow (single layer): collects up to three lengths (dx, dy, blur — blur is ignored) and an optional color, in any order. "none" emits an explicit no-shadow. Needs at least dx and dy or the whole declaration is dropped (fail closed). When no color is given it defaults to black. url() dropped: never fetch. Writes the three * contiguous P_SHADOW_* slots; offsets clamped to [-CSS_SHADOW_MAX, CSS_SHADOW_MAX].*
 
 #### `css_values.c`
-**Path:** [`src/css_values.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/css_values.c)
+**Path:** [`src/css_values.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/css_values.c)
 
 **Functions:**
 - `cv_parse_num` (line 11) `static int cv_parse_num(const char *s, double *out, const char **endp)`
@@ -5363,7 +5363,7 @@ int cg_expand_bg_imag...`
 - `cv_text_color` (line 222) `int cv_text_color(const char *v)`
 
 #### `css_vars.c`
-**Path:** [`src/css_vars.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/css_vars.c)
+**Path:** [`src/css_vars.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/css_vars.c)
 
 **Functions:**
 - `name_hash` (line 12) `static size_t name_hash(const char *s, size_t n)`
@@ -5385,7 +5385,7 @@ int cg_expand_bg_imag...`
 - `cvr_lookup` (line 239) `const char *cvr_lookup(const cvr_scope *sc, const char *name, size_t nlen)`
 
 #### `data_url.c`
-**Path:** [`src/data_url.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/data_url.c)
+**Path:** [`src/data_url.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/data_url.c)
 
 **Functions:**
 - `lower` (line 16) `static int lower(char c)`
@@ -5400,7 +5400,7 @@ int cg_expand_bg_imag...`
 - `du_decode` (line 131) `du_status du_decode(const char *url, char *mime, size_t mime_cap, uint8_t **out, size_t *out_len)`
 
 #### `disk_store.c`
-**Path:** [`src/disk_store.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/disk_store.c)
+**Path:** [`src/disk_store.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/disk_store.c)
 
 **Functions:**
 - `fsync_dir` (line 32) `static void fsync_dir(const char *path)` - *Best-effort fsync of the directory holding path, for crash durability of the * rename. Failures are non-fatal (some filesystems do not support it).*
@@ -5415,7 +5415,7 @@ int cg_expand_bg_imag...`
 - `_POSIX_C_SOURCE` (line 11) `#define _POSIX_C_SOURCE`
 
 #### `dom.c`
-**Path:** [`src/dom.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/dom.c)
+**Path:** [`src/dom.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/dom.c)
 
 **Functions:**
 - `to_lower_buf` (line 33) `static int to_lower_buf(const char *s, size_t n, char *out, size_t outcap)` - *#include <stdint.h> #include <stdlib.h> #include <string.h> #include <lexbor/dom/dom.h> #include <lexbor/html/html.h> /* --- small character helpers (no locale dependence) --- static int is_ws(int c) { return c == ' ' || c == '\t' || c == '\n' || c == '\f' || c == '\r'; } /* Lowercase s[0..n) into out (NUL-terminated). Fails if it would not fit.*
@@ -5512,7 +5512,7 @@ static dom_node_id qs_walk(const dom_inde...`
 - `ih_acc` (line 825)
 
 #### `dom_debug.c`
-**Path:** [`src/dom_debug.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/dom_debug.c)
+**Path:** [`src/dom_debug.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/dom_debug.c)
 
 **Functions:**
 - `dd_putc` (line 31) `static void dd_putc(dd_cursor *c, char ch)`
@@ -5543,7 +5543,7 @@ static dom_node_id qs_walk(const dom_inde...`
 - `dd_cursor` (line 24) - *Bounded write cursor: `pos` bytes are committed to `out` (always leaving room for the terminating NUL); `need` counts every byte that WOULD be written so the caller * gets snprintf semantics even when truncated.*
 
 #### `download.c`
-**Path:** [`src/download.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/download.c)
+**Path:** [`src/download.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/download.c)
 
 **Functions:**
 - `lc` (line 13) `static int lc(int c)` - *download — pure helpers for "save this resource to disk". See include/download.h and spec/download.md.  #include "download.h" #include "pdf_export.h"   /* pe_safe_basename: the single audited sanitizer #include <ctype.h> #include <string.h> /* ASCII lowercase, locale-independent (the C locale's tolower for bytes < 0x80).*
@@ -5561,7 +5561,7 @@ static dom_node_id qs_walk(const dom_inde...`
 - `dl_check_size` (line 213) `dl_status dl_check_size(size_t len)`
 
 #### `flex_layout.c`
-**Path:** [`src/flex_layout.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/flex_layout.c)
+**Path:** [`src/flex_layout.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/flex_layout.c)
 
 **Functions:**
 - `nn` (line 19) `static double nn(double v)` - *bounded by FX_MAX_ITEMS (no VLAs). The flex algorithm follows the CSS single-line model: grow distributes positive free space by grow factor; shrink distributes negative free space by (shrink * basis), freezing any item that hits its minimum and redistributing among the rest; justify-content then places leftover space.  #include "flex_layout.h" #include <stddef.h> #include <string.h> #define FX_EPS 1e-9 /* Negative inputs are clamped to zero (CSS treats them as invalid).*
@@ -5619,7 +5619,7 @@ static dom_node_id qs_walk(const dom_inde...`
 - `FX_EPS` (line 16) `#define FX_EPS`
 
 #### `form.c`
-**Path:** [`src/form.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/form.c)
+**Path:** [`src/form.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/form.c)
 
 **Functions:**
 - `put_char` (line 17) `static int put_char(char *out, size_t outsz, size_t *pos, char c)` - *No I/O, no global state. The action/names/values are hostile data: encoded (application/x-www-form-urlencoded) and resolved through the canonical url module, never executed. Fails closed: a non-https resolved target yields FM_BLOCKED rather than a downgraded request.  #include "form.h" #include <string.h> const char FM_CONTENT_TYPE_URLENCODED[] = "application/x-www-form-urlencoded"; /* Appends one byte, keeping room for the trailing NUL. Returns -1 on overflow.*
@@ -5635,7 +5635,7 @@ static dom_node_id qs_walk(const dom_inde...`
                    con...`
 
 #### `frame_clock.c`
-**Path:** [`src/frame_clock.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/frame_clock.c)
+**Path:** [`src/frame_clock.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/frame_clock.c)
 
 **Functions:**
 - `fc_set_active` (line 16) `void fc_set_active(fc_clock *c, int active)`
@@ -5646,7 +5646,7 @@ static dom_node_id qs_walk(const dom_inde...`
 - `FC_DEFAULT_INTERVAL_MS` (line 8) `#define FC_DEFAULT_INTERVAL_MS`
 
 #### `freebug.c`
-**Path:** [`src/freebug.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/freebug.c)
+**Path:** [`src/freebug.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/freebug.c)
 
 **Functions:**
 - `fb_buffer_init` (line 15) `void fb_buffer_init(fb_buffer *b)`
@@ -5661,7 +5661,7 @@ static dom_node_id qs_walk(const dom_inde...`
 - `whole` (line 5) `* FB_MAX_TOTAL_BYTES is dropped whole (overflow flag raised, prior entries kept);`
 
 #### `freedom.c`
-**Path:** [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/freedom.c)
+**Path:** [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/freedom.c)
 
 **Functions:**
 - `print_usage` (line 50) `static void print_usage(FILE *fp, const char *prog)`
@@ -5724,7 +5724,7 @@ static dom_node_id qs_walk(const dom_inde...`
 - `hl_font_stash` (line 541)
 
 #### `hls.c`
-**Path:** [`src/hls.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/hls.c)
+**Path:** [`src/hls.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/hls.c)
 
 **Functions:**
 - `last_char` (line 38) `static const char *last_char(const char *s, size_t n, int c)` - *Finds the last occurrence of character `c` in `s` (length `n`). * Returns NULL if not found. Pure, no _GNU_SOURCE dependency.*
@@ -5744,7 +5744,7 @@ static dom_node_id qs_walk(const dom_inde...`
 - `_POSIX_C_SOURCE` (line 22) `#define _POSIX_C_SOURCE`
 
 #### `hostblock.c`
-**Path:** [`src/hostblock.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/hostblock.c)
+**Path:** [`src/hostblock.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/hostblock.c)
 
 **Functions:**
 - `table_probe` (line 38) `static size_t table_probe(const hb_table *t, const char *key, size_t klen)` - *Finds the slot for key (length klen) in t, which must have a free slot. Returns * the index of either the matching entry or the first empty slot for it.*
@@ -5771,7 +5771,7 @@ static dom_node_id qs_walk(const dom_inde...`
 - `hb_set` (line 30)
 
 #### `hostedit.c`
-**Path:** [`src/hostedit.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/hostedit.c)
+**Path:** [`src/hostedit.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/hostedit.c)
 
 **Functions:**
 - `he_lower` (line 12) `static char he_lower(char c)`
@@ -5792,7 +5792,7 @@ static dom_node_id qs_walk(const dom_inde...`
 - `suggest_ctx` (line 136)
 
 #### `html_parse.c`
-**Path:** [`src/html_parse.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/html_parse.c)
+**Path:** [`src/html_parse.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/html_parse.c)
 
 **Functions:**
 - `dup_bytes` (line 27) `static char *dup_bytes(const lxb_char_t *src, size_t len)`
@@ -5832,7 +5832,7 @@ static dom_node_id qs_walk(const dom_inde...`
 - `hp_document` (line 21)
 
 #### `image_decode.c`
-**Path:** [`src/image_decode.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/image_decode.c)
+**Path:** [`src/image_decode.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/image_decode.c)
 
 **Functions:**
 - `read_be32` (line 52) `static uint32_t read_be32(const uint8_t *p)`
@@ -5871,7 +5871,7 @@ static dom_node_id qs_walk(const dom_inde...`
 - `gif_bits` (line 290) - *return 1; } /* Skips a chain of data sub-blocks up to and including the 0 terminator. static int gr_skip_subblocks(gif_reader *r) { uint8_t n; for (;;) { if (!gr_u8(r, &n)) return 0; if (n == 0u) return 1; if (!gr_skip(r, n)) return 0; } } /* Bit reader over the LZW data sub-block chain, LSB-first.*
 
 #### `import_map.c`
-**Path:** [`src/import_map.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/import_map.c)
+**Path:** [`src/import_map.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/import_map.c)
 
 **Functions:**
 - `ws` (line 39) `static void ws(jr *r)`
@@ -5907,7 +5907,7 @@ static dom_node_id qs_walk(const dom_inde...`
 - `scope` (line 18) `typedef struct im_entry { int scope;` - *The JSON reader accepts exactly what an import map is: a top-level object whose "imports" is an object of strings and whose "scopes" is an object of such objects. Other top-level members are skipped (bounded); anything malformed or over a bound yields an EMPTY map -- fail closed to "no mapping", the behaviour before import maps.  #include "import_map.h" #include <stdint.h> #include <stdlib.h> #include <string.h> #define IM_MAX_DEPTH 3          /* JSON nesting accepted anywhere in the text #define IM_URL_MAX   8192u      /* resolved URL buffer (url.h's URL_MAX_LEN)*
 
 #### `interp.c`
-**Path:** [`src/interp.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/interp.c)
+**Path:** [`src/interp.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/interp.c)
 
 **Functions:**
 - `sample_bezier_x` (line 18) `static double sample_bezier_x(double t, double cx1, double cx2)`
@@ -5937,7 +5937,7 @@ static dom_node_id qs_walk(const dom_inde...`
 - `ip_anim_done` (line 320) `int ip_anim_done(const ip_anim *a)`
 
 #### `js_dom.c`
-**Path:** [`src/js_dom.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/js_dom.c)
+**Path:** [`src/js_dom.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/js_dom.c)
 
 **Functions:**
 - `jd_opaque_get` (line 27) `jd_opaque *jd_opaque_get(JSContext *ctx)`
@@ -6032,7 +6032,7 @@ static int cb_append(char **bu...`
 - `jd_method` (line 428)
 
 #### `js_dom_ext.c`
-**Path:** [`src/js_dom_ext.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/js_dom_ext.c)
+**Path:** [`src/js_dom_ext.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/js_dom_ext.c)
 
 **Functions:**
 - `run` (line 366) `static int run(JSContext *ctx, const char *src, size_t len, const char *name)`
@@ -6040,7 +6040,7 @@ static int cb_append(char **bu...`
 - `identity` (line 96) `* identity (host/shadowRoot/mode preserved) but every mutation ALSO mirrors * into the host's light DOM via dom.*, so the next pv_build_styled paints it. * innerHTML/textContent append (never replace `
 
 #### `js_embed.c`
-**Path:** [`src/js_embed.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/js_embed.c)
+**Path:** [`src/js_embed.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/js_embed.c)
 
 **Functions:**
 - `try_create_iframe_from_script` (line 86) `static int try_create_iframe_from_script(dom_index *idx,
@@ -6057,7 +6057,7 @@ static int cb_append(char **bu...`
 - `_GNU_SOURCE` (line 6) `#define _GNU_SOURCE`
 
 #### `js_env.c`
-**Path:** [`src/js_env.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/js_env.c)
+**Path:** [`src/js_env.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/js_env.c)
 
 **Functions:**
 - `wall_clock_ms` (line 35) `static uint64_t wall_clock_ms(void)`
@@ -6101,7 +6101,7 @@ static int cb_append(char **bu...`
 - `PERF_ORIGIN_EPOCH` (line 344) `#define PERF_ORIGIN_EPOCH`
 
 #### `js_events.c`
-**Path:** [`src/js_events.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/js_events.c)
+**Path:** [`src/js_events.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/js_events.c)
 
 **Functions:**
 - `jd_click_state_new` (line 29) `jd_click_state *jd_click_state_new(void)`
@@ -6122,7 +6122,7 @@ static int cb_append(char **bu...`
 - `jd_click_state` (line 25)
 
 #### `js_fetch.c`
-**Path:** [`src/js_fetch.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/js_fetch.c)
+**Path:** [`src/js_fetch.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/js_fetch.c)
 
 **Functions:**
 - `jd_pack_ptr` (line 28) `static void jd_pack_ptr(JSContext *ctx, JSValue *out2, const void *p)` - *Carry the host fetch fn + its ctx as a function's closure data, each split into 32-bit halves (no assumption about JS number width). The data lives with the * function object and is freed with the context: no global state, no leak.*
@@ -6137,7 +6137,7 @@ static int cb_append(char **bu...`
 - `_GNU_SOURCE` (line 6) `#define _GNU_SOURCE`
 
 #### `js_geom.c`
-**Path:** [`src/js_geom.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/js_geom.c)
+**Path:** [`src/js_geom.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/js_geom.c)
 
 **Functions:**
 - `jg_init` (line 17) `void jg_init(jg_table *t)`
@@ -6166,7 +6166,7 @@ static int cb_append(char **bu...`
 - `JG_SLOT_EMPTY` (line 15) `#define JG_SLOT_EMPTY`
 
 #### `js_location.c`
-**Path:** [`src/js_location.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/js_location.c)
+**Path:** [`src/js_location.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/js_location.c)
 
 **Functions:**
 - `jd_lp_set` (line 24) `static void jd_lp_set(JSContext *ctx, JSValue obj, const char *name,
@@ -6178,7 +6178,7 @@ static int cb_append(char **bu...`
 - `jd_pop_state` (line 250) `int jd_pop_state(js_context *ctx, int index)`
 
 #### `js_policy.c`
-**Path:** [`src/js_policy.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/js_policy.c)
+**Path:** [`src/js_policy.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/js_policy.c)
 
 **Functions:**
 - `eq_ci` (line 12) `static int eq_ci(const char *a, const char *b)` - *js_policy — implementation: pure per-host JavaScript policy decision.  No I/O, no global state. Fail-closed: an unknown mode never enables JS.  #include "js_policy.h" #include <string.h> /* Case-insensitive ASCII equality (no locale dependence).*
@@ -6189,7 +6189,7 @@ static int cb_append(char **bu...`
 - `jsp_mode_str` (line 51) `const char *jsp_mode_str(jsp_mode mode)`
 
 #### `js_sandbox.c`
-**Path:** [`src/js_sandbox.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/js_sandbox.c)
+**Path:** [`src/js_sandbox.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/js_sandbox.c)
 
 **Functions:**
 - `jm_malloc` (line 55) `static void *jm_malloc(void *opaque, size_t size)`
@@ -6249,7 +6249,7 @@ static int cb_append(char **bu...`
 - `limit` (line 27) `typedef struct js_mem_state { size_t limit;` - *We enforce the heap cap ourselves (not via JS_SetMemoryLimit, whose check runs *inside* QuickJS before our allocator and is therefore unobservable). Leaving QuickJS's own limit at its default (0 == unlimited) makes this the * sole enforcer, so a denied allocation is a deterministic, testable signal.*
 
 #### `js_trusted.c`
-**Path:** [`src/js_trusted.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/js_trusted.c)
+**Path:** [`src/js_trusted.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/js_trusted.c)
 
 **Functions:**
 - `jt_enable_open` (line 26) `jd_status jt_enable_open(js_context *ctx)`
@@ -6271,7 +6271,7 @@ static const char JT_W...`
 - `jt_seed_ctx` (line 263)
 
 #### `link_nav.c`
-**Path:** [`src/link_nav.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/link_nav.c)
+**Path:** [`src/link_nav.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/link_nav.c)
 
 **Functions:**
 - `clean_href` (line 19) `static int clean_href(const char *href, char *out, size_t outsz)` - *Removes tab/newline/CR anywhere and trims leading/trailing spaces, in place * into out. Returns 0, or -1 if the href does not fit in out.*
@@ -6287,7 +6287,7 @@ static const char JT_W...`
 - `ln_block_reason_text` (line 241) `const char *ln_block_reason_text(ln_block_reason reason)`
 
 #### `local_store.c`
-**Path:** [`src/local_store.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/local_store.c)
+**Path:** [`src/local_store.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/local_store.c)
 
 **Functions:**
 - `cipher_for` (line 728) `static const EVP_CIPHER *cipher_for(ls_aead aead)`
@@ -6575,7 +6575,7 @@ static const char JT_W...`
 - `OFF_NONCE` (line 722) `#define OFF_NONCE`
 
 #### `media_decoder.c`
-**Path:** [`src/media_decoder.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/media_decoder.c)
+**Path:** [`src/media_decoder.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/media_decoder.c)
 
 **Functions:**
 - `open` (line 18) `*
@@ -6603,7 +6603,7 @@ static const char JT_W...`
 - `out_fd` (line 53) `typedef struct decoder_ctx { int out_fd;` - *#include <libavutil/imgutils.h> #include <libswscale/swscale.h> /* Sends an error response to the parent (non-fatal, stream continues). static void send_error(int fd, const char *msg) { uint8_t tag = MD_ERROR; size_t len = strlen(msg); write_full(fd, &tag, 1); write_full(fd, &len, sizeof len); write_full(fd, msg, len); } /* --- The decoder context (state lives across segments) ---*
 
 #### `net_realm.c`
-**Path:** [`src/net_realm.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/net_realm.c)
+**Path:** [`src/net_realm.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/net_realm.c)
 
 **Functions:**
 - `lower` (line 17) `static char lower(char c)`
@@ -6620,7 +6620,7 @@ static const char JT_W...`
 - `NR_MAX_HOST` (line 15) `#define NR_MAX_HOST`
 
 #### `os_sandbox.c`
-**Path:** [`src/os_sandbox.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/os_sandbox.c)
+**Path:** [`src/os_sandbox.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/os_sandbox.c)
 
 **Functions:**
 - `os_policy_allows` (line 52) `int os_policy_allows(long syscall_nr)`
@@ -6661,7 +6661,7 @@ int os_namespac...`
 - `LL_FS_BASE` (line 254) `#define LL_FS_BASE`
 
 #### `page_view.c`
-**Path:** [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/page_view.c)
+**Path:** [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/page_view.c)
 
 **Functions:**
 - `cp1252_to_ucs` (line 89) `static unsigned int cp1252_to_ucs(unsigned char c)` - *Unicode scalar for a Windows-1252 byte (only meaningful for c >= 0x80). 0xA0.. 0xFF map identically to Latin-1 (code point == byte). 0x80..0x9F carry the Windows-1252 printable glyphs; the five undefined positions return 0 (the caller * emits '?').*
@@ -6980,7 +6980,7 @@ static int root_els_match(void *ctx,...`
 - `chain` (line 2176) `typedef struct pv_var_node { cvr_chain chain;` - *One element's custom-property node: its own winning `--name` table and the chain it inherited. Allocated only for elements that declare something; every * other element shares its parent's chain pointer.*
 
 #### `pdf_export.c`
-**Path:** [`src/pdf_export.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/pdf_export.c)
+**Path:** [`src/pdf_export.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/pdf_export.c)
 
 **Functions:**
 - `pe_safe_basename` (line 25) `pe_status pe_safe_basename(const char *title, char *out, size_t outsz)`
@@ -6991,7 +6991,7 @@ static int root_els_match(void *ctx,...`
                    double...`
 
 #### `perf_trace.c`
-**Path:** [`src/perf_trace.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/perf_trace.c)
+**Path:** [`src/perf_trace.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/perf_trace.c)
 
 **Functions:**
 - `pt_init` (line 16) `void pt_init(pt_trace *t)`
@@ -7010,7 +7010,7 @@ static int root_els_match(void *ctx,...`
 - `PT_LINE_CAP` (line 107) `#define PT_LINE_CAP`
 
 #### `prefetch.c`
-**Path:** [`src/prefetch.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/prefetch.c)
+**Path:** [`src/prefetch.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/prefetch.c)
 
 **Functions:**
 - `is_ws` (line 26) `static int is_ws(char c)`
@@ -7055,7 +7055,7 @@ static int root_els_match(void *ctx,...`
 - `attr_span` (line 65)
 
 #### `prefs.c`
-**Path:** [`src/prefs.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/prefs.c)
+**Path:** [`src/prefs.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/prefs.c)
 
 **Functions:**
 - `url_valid` (line 26) `static int url_valid(const char *url)` - *A representable URL: 1..PREFS_MAX_URL-1 bytes, no control bytes, no DEL. * Space is allowed (local paths may carry it; fields are tab-separated).*
@@ -7093,7 +7093,7 @@ static int root_els_match(void *ctx,...`
 - `sbuf` (line 367)
 
 #### `profile.c`
-**Path:** [`src/profile.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/profile.c)
+**Path:** [`src/profile.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/profile.c)
 
 **Functions:**
 - `join_path` (line 29) `static int join_path(const profile_ctx *ctx, const char *name,
@@ -7111,7 +7111,7 @@ static int root_els_match(void *ctx,...`
 - `PROFILE_KEYFILE_LEN` (line 27) `#define PROFILE_KEYFILE_LEN`
 
 #### `render_doc.c`
-**Path:** [`src/render_doc.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/render_doc.c)
+**Path:** [`src/render_doc.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/render_doc.c)
 
 **Functions:**
 - `utf8_sanitized_dup` (line 28) `static char *utf8_sanitized_dup(const char *s)`
@@ -7140,7 +7140,7 @@ static int root_els_match(void *ctx,...`
 - `place` (line 233) `* judges it under the exact same policy an <img> already goes through: a data: * URI is judged in place (never resolved, never touches the network either way);`
 
 #### `render_policy.c`
-**Path:** [`src/render_policy.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/render_policy.c)
+**Path:** [`src/render_policy.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/render_policy.c)
 
 **Functions:**
 - `rdp_caps_safe` (line 17) `rdp_caps rdp_caps_safe(void)`
@@ -7151,7 +7151,7 @@ static int root_els_match(void *ctx,...`
 - `rdp_images_warning` (line 74) `const char *rdp_images_warning(void)`
 
 #### `renderer.c`
-**Path:** [`src/renderer.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/renderer.c)
+**Path:** [`src/renderer.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/renderer.c)
 
 **Functions:**
 - `child_render` (line 25) `static void child_render(int wfd, const char *html, size_t len)`
@@ -7164,7 +7164,7 @@ static int root_els_match(void *ctx,...`
 - `_POSIX_C_SOURCE` (line 7) `#define _POSIX_C_SOURCE`
 
 #### `request_policy.c`
-**Path:** [`src/request_policy.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/request_policy.c)
+**Path:** [`src/request_policy.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/request_policy.c)
 
 **Functions:**
 - `lower` (line 22) `static char lower(char c)`
@@ -7182,7 +7182,7 @@ static int root_els_match(void *ctx,...`
 - `RP_MAX_LABELS` (line 18) `#define RP_MAX_LABELS`
 
 #### `secure_fetch.c`
-**Path:** [`src/secure_fetch.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/secure_fetch.c)
+**Path:** [`src/secure_fetch.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/secure_fetch.c)
 
 **Functions:**
 - `ci_starts_with` (line 44) `static int ci_starts_with(const char *haystack, const char *prefix)` - */* --- small helpers (no libc locale dependence) --- static int ci_equal(const char *a, const char *b) { while (*a && *b) { int ca = (unsigned char)*a, cb = (unsigned char)*b; if (ca >= 'A' && ca <= 'Z') ca += 'a' - 'A'; if (cb >= 'A' && cb <= 'Z') cb += 'a' - 'A'; if (ca != cb) return 0; ++a; ++b; } return *a == '\0' && *b == '\0'; } /* Case-insensitive: does haystack start with prefix?*
@@ -7264,7 +7264,7 @@ static int root_els_match(void *ctx,...`
 - `sink` (line 456) `typedef struct fetch_ctx { body_sink sink;`
 
 #### `svg_render.c`
-**Path:** [`src/svg_render.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/svg_render.c)
+**Path:** [`src/svg_render.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/svg_render.c)
 **File Doc:** *svg_render — inline <svg> markup -> a bounded list of geometric shapes.*
 
 **Functions:**
@@ -7315,7 +7315,7 @@ static int root_els_match(void *ctx,...`
 - `stroke` (line 151) `typedef struct sv_ctx { int fill, stroke;` - *The presentation context an element inherits from its <g> chain, plus the accumulated transform. Copied by value at each level, so a group can never leak * its state to a later sibling.*
 
 #### `tab.c`
-**Path:** [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/tab.c)
+**Path:** [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/tab.c)
 
 **Functions:**
 - `child_reset_page` (line 156) `static void child_reset_page(child_state *cs)`
@@ -7465,7 +7465,7 @@ static void child_fetch_stylesheets(child_state *cs)`
 - `tab` (line 1964)
 
 #### `text_case.c`
-**Path:** [`src/text_case.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/text_case.c)
+**Path:** [`src/text_case.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/text_case.c)
 **File Doc:** *Latin Extended-A and the Cyrillic historic block pair letters on adjacent code*
 
 **Functions:**
@@ -7481,7 +7481,7 @@ static void child_fetch_stylesheets(child_state *cs)`
 - `tc_smallcaps_runs` (line 117) `size_t tc_smallcaps_runs(const char *s, size_t n, tc_run *out, size_t cap)`
 
 #### `text_shape.c`
-**Path:** [`src/text_shape.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/text_shape.c)
+**Path:** [`src/text_shape.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/text_shape.c)
 
 **Functions:**
 - `generic_name` (line 55) `static const char *generic_name(int family)`
@@ -7559,7 +7559,7 @@ static void child_fetch_stylesheets(child_state *cs)`
 - `file` (line 650) `typedef struct tsh_fb { char file[512];` - *Fallback faces, one per font file fontconfig picked (bold/italic folded into the match). The block cache maps (code point >> 8, bold) to a slot + 1, or -1 * for "no installed face covers this block" (0 = not asked yet). define TSH_FB_SLOTS 24 define TSH_FB_BLOCKS (0x110000u >> 8)*
 
 #### `textfield.c`
-**Path:** [`src/textfield.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/textfield.c)
+**Path:** [`src/textfield.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/textfield.c)
 
 **Functions:**
 - `whole` (line 6) `* the buffer is rejected whole (fail closed), never applied partially.
@@ -7579,7 +7579,7 @@ static void child_fetch_stylesheets(child_state *cs)`
 - `tf_cursor` (line 91) `size_t tf_cursor(const tf_field *f)`
 
 #### `tls_impersonate.c`
-**Path:** [`src/tls_impersonate.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/tls_impersonate.c)
+**Path:** [`src/tls_impersonate.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/tls_impersonate.c)
 
 **Functions:**
 - `ti_should_impersonate` (line 18) `int ti_should_impersonate(int host_in_allowlist, int host_js_enabled,
@@ -7607,7 +7607,7 @@ static void child_fetch_stylesheets(child_state *cs)`
 - `ti_rd` (line 63)
 
 #### `ui_layout.c`
-**Path:** [`src/ui_layout.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/ui_layout.c)
+**Path:** [`src/ui_layout.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/ui_layout.c)
 
 **Functions:**
 - `layout_push` (line 13) `static int layout_push(ui_layout *lay, size_t offset, size_t len)`
@@ -7616,7 +7616,7 @@ static void child_fetch_stylesheets(child_state *cs)`
 - `ui_clamp_scroll` (line 99) `size_t ui_clamp_scroll(size_t desired, size_t total_lines, size_t viewport_lines)`
 
 #### `url.c`
-**Path:** [`src/url.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/url.c)
+**Path:** [`src/url.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/url.c)
 
 **Functions:**
 - `ci_prefix` (line 20) `static int ci_prefix(const char *haystack, const char *prefix)` - *produced; every assembly is bounded and reports overflow rather than truncate.  #define _POSIX_C_SOURCE 200809L #include "url.h" #include <stdlib.h> #include <string.h> #include <strings.h> /* --- small ASCII helpers (no locale dependence) --- /* Case-insensitive: does haystack start with prefix?*
@@ -7656,7 +7656,7 @@ static int looks_like_host(const c...`
 - `_POSIX_C_SOURCE` (line 9) `#define _POSIX_C_SOURCE`
 
 #### `web_storage.c`
-**Path:** [`src/web_storage.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/web_storage.c)
+**Path:** [`src/web_storage.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/web_storage.c)
 
 **Functions:**
 - `get_u32` (line 25) `static uint32_t get_u32(const unsigned char *p)`
@@ -7682,7 +7682,7 @@ static int looks_like_host(const c...`
 - `key_ref` (line 54)
 
 #### `webcaps.c`
-**Path:** [`src/webcaps.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/webcaps.c)
+**Path:** [`src/webcaps.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/webcaps.c)
 
 **Functions:**
 - `wc_safe` (line 10) `wc_caps wc_safe(void)`
@@ -7691,7 +7691,7 @@ static int looks_like_host(const c...`
 - `wc_render_caps` (line 46) `rdp_caps wc_render_caps(wc_caps c)`
 
 #### `webfont.c`
-**Path:** [`src/webfont.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/webfont.c)
+**Path:** [`src/webfont.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/webfont.c)
 
 **Functions:**
 - `is_ws` (line 19) `static int is_ws(char c)`
@@ -7715,7 +7715,7 @@ static int looks_like_host(const c...`
 - `candidates` (line 7) `* understanding just far enough to find candidates (family + first url() per * src entry + weight/style descriptors);`
 
 #### `webfont_load.c`
-**Path:** [`src/webfont_load.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/webfont_load.c)
+**Path:** [`src/webfont_load.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/webfont_load.c)
 
 **Functions:**
 - `ctype_ok` (line 24) `static int ctype_ok(const char *ct)` - *Content types worth downloading as fonts. Empty (like the css/js fetchers' tolerance) is allowed: magic at registration is authoritative, and servers routinely lie. Parameters after ';' are ignored. woff2 is deliberately NOT filtered here (a "" hint may still name one); unsupported bytes die at * tsh_webfont_register's magic check having cost only bounded bandwidth.*
@@ -7739,7 +7739,7 @@ static int looks_like_host(const c...`
 - `fetch` (line 56) `typedef struct wf_cursor { wf_fetch_fn fetch;` - *Loader cursor: keys, budgets and counters shared across sheets so * first-wins and caps hold document-wide, not per sheet.*
 
 #### `ws_hub.c`
-**Path:** [`src/ws_hub.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/ws_hub.c)
+**Path:** [`src/ws_hub.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/ws_hub.c)
 
 **Functions:**
 - `dup_str` (line 54) `static char *dup_str(const char *s)`
@@ -7777,7 +7777,7 @@ static int looks_like_host(const c...`
 - `wfd` (line 43) `typedef struct wh_job { int wfd;` - *One open, owned by its thread until handed over through the pipe. Every string * of the config is copied: the thread outlives the caller's buffers.*
 
 #### `zoom.c`
-**Path:** [`src/zoom.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/zoom.c)
+**Path:** [`src/zoom.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/zoom.c)
 
 **Functions:**
 - `zm_clamp` (line 14) `int zm_clamp(int pct)`
@@ -7791,7 +7791,7 @@ static int looks_like_host(const c...`
 - `ZM_LADDER_N` (line 12) `#define ZM_LADDER_N`
 
 #### `itest_secure_fetch.c`
-**Path:** [`tests/itest_secure_fetch.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/itest_secure_fetch.c)
+**Path:** [`tests/itest_secure_fetch.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/itest_secure_fetch.c)
 
 **Functions:**
 - `main` (line 26) `int main(void)`
@@ -7800,7 +7800,7 @@ static int looks_like_host(const c...`
 - `CHECK` (line 16) `#define CHECK(cond, msg)`
 
 #### `test_anti_fp.c`
-**Path:** [`tests/test_anti_fp.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_anti_fp.c)
+**Path:** [`tests/test_anti_fp.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_anti_fp.c)
 
 **Functions:**
 - `test_coarsen_time` (line 18) `static void test_coarsen_time(void **state)`
@@ -7820,7 +7820,7 @@ static int looks_like_host(const c...`
 - `main` (line 197) `int main(void)`
 
 #### `test_block_flow.c`
-**Path:** [`tests/test_block_flow.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_block_flow.c)
+**Path:** [`tests/test_block_flow.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_block_flow.c)
 
 **Functions:**
 - `dbl_eq` (line 21) `static int dbl_eq(double a, double b)`
@@ -7833,7 +7833,7 @@ static int looks_like_host(const c...`
 - `main` (line 105) `int main(void)`
 
 #### `test_box_blur.c`
-**Path:** [`tests/test_box_blur.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_box_blur.c)
+**Path:** [`tests/test_box_blur.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_box_blur.c)
 
 **Functions:**
 - `mass` (line 11) `static long mass(const unsigned char *b, int n)`
@@ -7845,7 +7845,7 @@ static int looks_like_host(const c...`
 - `main` (line 78) `int main(void)`
 
 #### `test_box_style.c`
-**Path:** [`tests/test_box_style.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_box_style.c)
+**Path:** [`tests/test_box_style.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_box_style.c)
 
 **Functions:**
 - `dbl_eq` (line 23) `static int dbl_eq(double a, double b)` - *#include <setjmp.h> #include <stdarg.h> #include <stddef.h> #include <stdint.h> #include <string.h> #include <cmocka.h> #include <math.h> #include "box_style.h" /* em values are doubles; compare with a small tolerance.*
@@ -7900,7 +7900,7 @@ static int looks_like_host(const c...`
 - `width` (line 553) `* a negative width (CSS Values 4 section 10.1: out-of-range calc() results are * clamped at used-value time). */ assert_true(dbl_eq(bx_width_cap(-900, 1000, 800.0), 0.0));`
 
 #### `test_box_tree.c`
-**Path:** [`tests/test_box_tree.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_box_tree.c)
+**Path:** [`tests/test_box_tree.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_box_tree.c)
 
 **Functions:**
 - `assert_rect` (line 28) `static void assert_rect(const bt_node *n, double x, double y, double w, double h)`
@@ -7968,7 +7968,7 @@ static int looks_like_host(const c...`
 - `UNSET4` (line 630) `#define UNSET4`
 
 #### `test_browser.c`
-**Path:** [`tests/test_browser.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_browser.c)
+**Path:** [`tests/test_browser.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_browser.c)
 
 **Functions:**
 - `test_init` (line 20) `static void test_init(void **state)`
@@ -7992,7 +7992,7 @@ static int looks_like_host(const c...`
 - `_POSIX_C_SOURCE` (line 8) `#define _POSIX_C_SOURCE`
 
 #### `test_compositor.c`
-**Path:** [`tests/test_compositor.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_compositor.c)
+**Path:** [`tests/test_compositor.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_compositor.c)
 
 **Functions:**
 - `test_sc_opacity` (line 26) `static void test_sc_opacity(void **state)`
@@ -8018,7 +8018,7 @@ static int looks_like_host(const c...`
 - `main` (line 231) `int main(void)`
 
 #### `test_css.c`
-**Path:** [`tests/test_css.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_css.c)
+**Path:** [`tests/test_css.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_css.c)
 
 **Functions:**
 - `test_inline_text_align` (line 36) `static void test_inline_text_align(void **state)`
@@ -8388,7 +8388,7 @@ static void test_vendor_prefixes(v...`
 - `terminator` (line 2007) `* terminator (consumed, not painted);`
 
 #### `test_css_atrule.c`
-**Path:** [`tests/test_css_atrule.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_css_atrule.c)
+**Path:** [`tests/test_css_atrule.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_css_atrule.c)
 **File Doc:** *test_css_atrule -- @supports evaluation and @layer ranks (spec/css_atrule.md).*
 
 **Functions:**
@@ -8404,7 +8404,7 @@ static void test_vendor_prefixes(v...`
 - `main` (line 102) `int main(void)`
 
 #### `test_css_box.c`
-**Path:** [`tests/test_css_box.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_css_box.c)
+**Path:** [`tests/test_css_box.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_css_box.c)
 
 **Functions:**
 - `test_interp_len_px` (line 9) `static void test_interp_len_px(void **state)`
@@ -8419,7 +8419,7 @@ static void test_vendor_prefixes(v...`
 - `main` (line 99) `int main(void)`
 
 #### `test_css_color.c`
-**Path:** [`tests/test_css_color.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_css_color.c)
+**Path:** [`tests/test_css_color.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_css_color.c)
 
 **Functions:**
 - `test_null_args` (line 22) `static void test_null_args(void **state)`
@@ -8463,7 +8463,7 @@ static void test...`
 - `rgba` (line 340) `* rgba(0,0,0,0)). Minifiers and frameworks write it as #0000, rgba(0,0,0,0) or * hsla(...,0);`
 
 #### `test_css_drops.c`
-**Path:** [`tests/test_css_drops.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_css_drops.c)
+**Path:** [`tests/test_css_drops.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_css_drops.c)
 **File Doc:** *Suite for the parser drop log (spec/css_drops.md).*
 
 **Functions:**
@@ -8495,7 +8495,7 @@ static void test_leading_b...`
 - `main` (line 392) `int main(void)`
 
 #### `test_css_gradient.c`
-**Path:** [`tests/test_css_gradient.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_css_gradient.c)
+**Path:** [`tests/test_css_gradient.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_css_gradient.c)
 
 **Functions:**
 - `test_linear_basic` (line 9) `static void test_linear_basic(void **state)`
@@ -8507,7 +8507,7 @@ static void test_leading_b...`
 - `main` (line 84) `int main(void)`
 
 #### `test_css_index.c`
-**Path:** [`tests/test_css_index.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_css_index.c)
+**Path:** [`tests/test_css_index.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_css_index.c)
 **File Doc:** *test_css_index -- cascade rule index (spec/css_index.md).*
 
 **Functions:**
@@ -8523,7 +8523,7 @@ static void test_leading_b...`
 - `main` (line 153) `int main(void)`
 
 #### `test_css_length.c`
-**Path:** [`tests/test_css_length.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_css_length.c)
+**Path:** [`tests/test_css_length.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_css_length.c)
 
 **Functions:**
 - `px_of` (line 21) `static double px_of(const char *value, const cl_ctx *ctx)`
@@ -8555,7 +8555,7 @@ static void test_leading_b...`
 - `EPS` (line 19) `#define EPS`
 
 #### `test_css_mq.c`
-**Path:** [`tests/test_css_mq.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_css_mq.c)
+**Path:** [`tests/test_css_mq.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_css_mq.c)
 
 **Functions:**
 - `m` (line 13) `static int m(const char *q)`
@@ -8567,7 +8567,7 @@ static void test_leading_b...`
 - `main` (line 91) `int main(void)`
 
 #### `test_css_text.c`
-**Path:** [`tests/test_css_text.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_css_text.c)
+**Path:** [`tests/test_css_text.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_css_text.c)
 
 **Functions:**
 - `test_fontfamily_bucket` (line 10) `static void test_fontfamily_bucket(void **state)`
@@ -8578,7 +8578,7 @@ static void test_leading_b...`
 - `main` (line 56) `int main(void)`
 
 #### `test_css_values.c`
-**Path:** [`tests/test_css_values.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_css_values.c)
+**Path:** [`tests/test_css_values.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_css_values.c)
 
 **Functions:**
 - `test_parse_named` (line 9) `static void test_parse_named(void **state)`
@@ -8590,7 +8590,7 @@ static void test_leading_b...`
 - `digit` (line 43) `* digit(s) -- the minifier writes `transparent` as #0000. */ assert_int_equal(cv_bg_alpha_of("#0000"), 0);`
 
 #### `test_css_vars.c`
-**Path:** [`tests/test_css_vars.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_css_vars.c)
+**Path:** [`tests/test_css_vars.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_css_vars.c)
 **File Doc:** *test_css_vars -- the custom-property table and var() substitution (spec/css_vars.md).*
 
 **Functions:**
@@ -8610,7 +8610,7 @@ static void test_leading_b...`
 - `main` (line 185) `int main(void)`
 
 #### `test_data_url.c`
-**Path:** [`tests/test_data_url.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_data_url.c)
+**Path:** [`tests/test_data_url.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_data_url.c)
 
 **Functions:**
 - `test_is_data_url_true` (line 23) `static void test_is_data_url_true(void **state)`
@@ -8641,7 +8641,7 @@ static void test_leading_b...`
 - `main` (line 317) `int main(void)`
 
 #### `test_disk_store.c`
-**Path:** [`tests/test_disk_store.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_disk_store.c)
+**Path:** [`tests/test_disk_store.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_disk_store.c)
 
 **Functions:**
 - `setup` (line 35) `static int setup(void **state)`
@@ -8668,7 +8668,7 @@ static void test_leading_b...`
 - `dir` (line 32) `typedef struct fixture { char dir[64];`
 
 #### `test_dom.c`
-**Path:** [`tests/test_dom.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_dom.c)
+**Path:** [`tests/test_dom.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_dom.c)
 
 **Functions:**
 - `setup_doc` (line 32) `static int setup_doc(void **state)` - *#include "dom.h" #include "html_parse.h" static const char HTML[] = "<!DOCTYPE html><html><head><title>T</title></head>" "<body>" "<div id=\"main\" class=\"container box\">" "<p class=\"text\">Hello</p>" "<p class=\"text muted\">World</p>" "<button id=\"go\" class=\"btn\">Go</button>" "</div>" "</body></html>"; /* Parses HTML and builds the index. Caller frees with teardown_doc.*
@@ -8717,7 +8717,7 @@ static void test_leading_b...`
 - `IDX` (line 56) `#define IDX(state)`
 
 #### `test_dom_debug.c`
-**Path:** [`tests/test_dom_debug.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_dom_debug.c)
+**Path:** [`tests/test_dom_debug.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_dom_debug.c)
 
 **Functions:**
 - `caps_css_on` (line 29) `static rdp_caps caps_css_on(void)`
@@ -8733,7 +8733,7 @@ static void test_leading_b...`
 - `main` (line 269) `int main(void)`
 
 #### `test_download.c`
-**Path:** [`tests/test_download.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_download.c)
+**Path:** [`tests/test_download.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_download.c)
 
 **Functions:**
 - `builder` (line 8) `* builder (join, separator rejection, overflow, NULL), and the size cap.
@@ -8762,7 +8762,7 @@ static void test_leading_b...`
 - `main` (line 204) `int main(void)`
 
 #### `test_flex_layout.c`
-**Path:** [`tests/test_flex_layout.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_flex_layout.c)
+**Path:** [`tests/test_flex_layout.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_flex_layout.c)
 
 **Functions:**
 - `assert_item` (line 26) `static void assert_item(fx_result r, double pos, double size)`
@@ -8840,7 +8840,7 @@ static void test_float_pack_m_holy_grail_pull_u...`
 - `to` (line 280) `* jumps to (1,0);`
 
 #### `test_form.c`
-**Path:** [`tests/test_form.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_form.c)
+**Path:** [`tests/test_form.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_form.c)
 
 **Functions:**
 - `test_encode_basic` (line 24) `static void test_encode_basic(void **state)`
@@ -8865,7 +8865,7 @@ static void test_float_pack_m_holy_grail_pull_u...`
 - `main` (line 207) `int main(void)`
 
 #### `test_frame_clock.c`
-**Path:** [`tests/test_frame_clock.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_frame_clock.c)
+**Path:** [`tests/test_frame_clock.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_frame_clock.c)
 
 **Functions:**
 - `test_set_active_and_needs_tick` (line 23) `static void test_set_active_and_needs_tick(void **state)`
@@ -8874,7 +8874,7 @@ static void test_float_pack_m_holy_grail_pull_u...`
 - `main` (line 53) `int main(void)`
 
 #### `test_freebug.c`
-**Path:** [`tests/test_freebug.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_freebug.c)
+**Path:** [`tests/test_freebug.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_freebug.c)
 
 **Functions:**
 - `test_push_and_read` (line 21) `static void test_push_and_read(void **state)`
@@ -8892,7 +8892,7 @@ static void test_float_pack_m_holy_grail_pull_u...`
 - `main` (line 228) `int main(void)`
 
 #### `test_freedom.c`
-**Path:** [`tests/test_freedom.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_freedom.c)
+**Path:** [`tests/test_freedom.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_freedom.c)
 
 **Functions:**
 - `run_freedom` (line 30) `static int run_freedom(const char *arg, char *out, size_t out_size, int *exit_status)`
@@ -8995,7 +8995,7 @@ static void tes...`
 - `ERR_FILE` (line 28) `#define ERR_FILE`
 
 #### `test_hls.c`
-**Path:** [`tests/test_hls.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_hls.c)
+**Path:** [`tests/test_hls.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_hls.c)
 
 **Functions:**
 - `test_not_m3u8_returns_parse_error` (line 15) `static void test_not_m3u8_returns_parse_error(void **state)`
@@ -9016,7 +9016,7 @@ static void tes...`
 - `main` (line 219) `int main(void)`
 
 #### `test_hostblock.c`
-**Path:** [`tests/test_hostblock.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_hostblock.c)
+**Path:** [`tests/test_hostblock.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_hostblock.c)
 
 **Functions:**
 - `test_free_null_idempotent` (line 32) `static void test_free_null_idempotent(void **state)`
@@ -9043,7 +9043,7 @@ static void tes...`
 - `main` (line 266) `int main(void)`
 
 #### `test_hostedit.c`
-**Path:** [`tests/test_hostedit.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_hostedit.c)
+**Path:** [`tests/test_hostedit.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_hostedit.c)
 
 **Functions:**
 - `test_make_line_lowercases` (line 11) `static void test_make_line_lowercases(void **state)`
@@ -9059,7 +9059,7 @@ static void tes...`
 - `main` (line 114) `int main(void)`
 
 #### `test_html_parse.c`
-**Path:** [`tests/test_html_parse.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_html_parse.c)
+**Path:** [`tests/test_html_parse.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_html_parse.c)
 
 **Functions:**
 - `test_config_default_is_secure` (line 37) `static void test_config_default_is_secure(void **state)`
@@ -9090,7 +9090,7 @@ static void tes...`
 - `LIT` (line 21) `#define LIT(s)`
 
 #### `test_image_decode.c`
-**Path:** [`tests/test_image_decode.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_image_decode.c)
+**Path:** [`tests/test_image_decode.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_image_decode.c)
 
 **Functions:**
 - `px` (line 65) `static uint32_t px(const img_pixels *p, uint32_t x, uint32_t y)`
@@ -9132,7 +9132,7 @@ static void tes...`
 - `main` (line 492) `int main(void)`
 
 #### `test_import_map.c`
-**Path:** [`tests/test_import_map.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_import_map.c)
+**Path:** [`tests/test_import_map.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_import_map.c)
 
 **Functions:**
 - `tres` (line 17) `static int tres(void *ctx, const char *base, const char *ref, char *out, size_t outsz)` - *Test URL resolver: absolute https passes, "/x" is origin-relative, "./x" and "../x" * are directory-relative to base; anything else (bare) fails.*
@@ -9147,7 +9147,7 @@ static void tes...`
 - `DOC` (line 36) `#define DOC`
 
 #### `test_interp.c`
-**Path:** [`tests/test_interp.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_interp.c)
+**Path:** [`tests/test_interp.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_interp.c)
 
 **Functions:**
 - `test_ease_endpoints` (line 31) `static void test_ease_endpoints(void **state)`
@@ -9189,7 +9189,7 @@ static void tes...`
 - `main` (line 474) `int main(void)`
 
 #### `test_js_dom.c`
-**Path:** [`tests/test_js_dom.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_js_dom.c)
+**Path:** [`tests/test_js_dom.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_js_dom.c)
 
 **Functions:**
 - `setup` (line 49) `static int setup(void **state)`
@@ -9383,7 +9383,7 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
 - `fake_net` (line 2101) - *Object.defineProperty(event, ...) -- it threw "not an object" on openstreetmap), * fired in lifecycle order: DOMContentLoaded before load, handleEvent objects too. static void test_lifecycle_listeners_get_event(void **state) { fixture *f = (fixture *)*state; EXPECT(f, "var L=[];" "window.addEventListener('load', function(e){ Object.defineProperty(e,'x',{value:1});" "  L.push(e.type+':'+(e.target===document)+':'+(e.currentTarget===window)+':'+e.x); });" "document.addEventListener('DOMContentLoaded', {handleEvent:function(e){ L.push(e.type+':'+(e.target===document)); }});" "window.onload=function(e){ L.push('on:'+(e&&e.type)); };" "__fireDeferred(); L.join('|')", "DOMContentLoaded:true|load:true:true:1|on:load"); } /* Fake host fetch: records what crossed to the parent and answers 200 JSON.*
 
 #### `test_js_env.c`
-**Path:** [`tests/test_js_env.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_js_env.c)
+**Path:** [`tests/test_js_env.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_js_env.c)
 
 **Functions:**
 - `setup` (line 29) `static int setup(void **state)`
@@ -9418,7 +9418,7 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
 - `fixture` (line 25)
 
 #### `test_js_geom.c`
-**Path:** [`tests/test_js_geom.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_js_geom.c)
+**Path:** [`tests/test_js_geom.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_js_geom.c)
 
 **Functions:**
 - `test_add_and_find` (line 29) `static void test_add_and_find(void **state)`
@@ -9434,7 +9434,7 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
 - `main` (line 213) `int main(void)`
 
 #### `test_js_policy.c`
-**Path:** [`tests/test_js_policy.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_js_policy.c)
+**Path:** [`tests/test_js_policy.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_js_policy.c)
 
 **Functions:**
 - `test_enabled_fail_closed_on_bad_mode` (line 31) `static void test_enabled_fail_closed_on_bad_mode(void **state)`
@@ -9444,7 +9444,7 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
 - `main` (line 89) `int main(void)`
 
 #### `test_js_sandbox.c`
-**Path:** [`tests/test_js_sandbox.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_js_sandbox.c)
+**Path:** [`tests/test_js_sandbox.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_js_sandbox.c)
 
 **Functions:**
 - `test_validate_rejects_null` (line 36) `static void test_validate_rejects_null(void **state)`
@@ -9495,7 +9495,7 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
 - `fetches` (line 343) `typedef struct mod_host { int fetches;` - *assert_int_equal(js_context_new(NULL, &ctx), JS_OK); js_result r; memset(&r, 0, sizeof r); /* A thrown non-Error has no .stack: location stays unknown, never crashes. assert_int_equal(js_eval_named(ctx, "throw 'oops';", 13, "s", &r), JS_ERR_RUNTIME); assert_int_equal(r.is_exception, 1); assert_null(r.file); assert_int_equal(r.line, 0); assert_int_equal(r.col, 0); js_result_free(&r); js_context_free(ctx); } /* --- ES modules (spec/js_sandbox.md 7b) ---*
 
 #### `test_link_nav.c`
-**Path:** [`tests/test_link_nav.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_link_nav.c)
+**Path:** [`tests/test_link_nav.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_link_nav.c)
 
 **Functions:**
 - `test_null_out` (line 24) `static void test_null_out(void **state)`
@@ -9522,7 +9522,7 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
 - `main` (line 273) `int main(void)`
 
 #### `test_local_store.c`
-**Path:** [`tests/test_local_store.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_local_store.c)
+**Path:** [`tests/test_local_store.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_local_store.c)
 
 **Functions:**
 - `roundtrip_raw` (line 30) `static void roundtrip_raw(ls_aead aead)`
@@ -9545,7 +9545,7 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
 - `local_store` (line 2) `* TDD suite for local_store (Hito 5 - Zero Knowledge: encrypted local state). * * RED state until src/local_store.c exists: this links and fails on purpose. * * Build: make test (cmocka + libcrypto) ;`
 
 #### `test_media_decoder.c`
-**Path:** [`tests/test_media_decoder.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_media_decoder.c)
+**Path:** [`tests/test_media_decoder.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_media_decoder.c)
 
 **Functions:**
 - `test_pacer_paces_by_pts_delta` (line 28) `static void test_pacer_paces_by_pts_delta(void **state)` - *#include "media_decoder.h" /* First frame anchors the epoch and displays immediately. static void test_pacer_first_frame_immediate(void **state) { (void)state; md_pacer p = {0, 0, 0}; assert_int_equal(md_pace_due_ms(&p, 1000, 7000000), 1000); assert_true(p.primed); assert_int_equal(p.epoch_ms, 1000); assert_true(p.pts0_us == 7000000); } /* Subsequent frames are due at epoch + delta-pts.*
@@ -9556,7 +9556,7 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
 - `main` (line 89) `int main(void)`
 
 #### `test_net_realm.c`
-**Path:** [`tests/test_net_realm.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_net_realm.c)
+**Path:** [`tests/test_net_realm.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_net_realm.c)
 
 **Functions:**
 - `test_classify_host_onion` (line 22) `static void test_classify_host_onion(void **state)`
@@ -9574,7 +9574,7 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
 - `main` (line 140) `int main(void)`
 
 #### `test_os_sandbox.c`
-**Path:** [`tests/test_os_sandbox.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_os_sandbox.c)
+**Path:** [`tests/test_os_sandbox.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_os_sandbox.c)
 
 **Functions:**
 - `test_policy_allows_safe` (line 43) `static void test_policy_allows_safe(void **state)`
@@ -9601,7 +9601,7 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
 - `_GNU_SOURCE` (line 14) `#define _GNU_SOURCE`
 
 #### `test_page_view.c`
-**Path:** [`tests/test_page_view.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_page_view.c)
+**Path:** [`tests/test_page_view.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_page_view.c)
 
 **Functions:**
 - `parse` (line 29) `static hp_document *parse(const char *html)` - *#include <setjmp.h> #include <stdio.h> #include <string.h> #include <cmocka.h> #include "box_style.h" #include "css.h" #include "dom.h" #include "flex_layout.h" #include "html_parse.h" #include "page_view.h" #include "webfont.h" /* Parse helper: aborts the test on parse failure. Caller frees *doc.*
@@ -9814,7 +9814,7 @@ static void test_build_heading_own_relative_size_replac...`
 - `applies` (line 4101) `* <style>: an extern rule applies (presentation and display:none alike);`
 
 #### `test_pdf_export.c`
-**Path:** [`tests/test_pdf_export.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_pdf_export.c)
+**Path:** [`tests/test_pdf_export.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_pdf_export.c)
 
 **Functions:**
 - `pagination` (line 8) `* deterministic pagination (single/multi page, no row splitting, oversized row,
@@ -9850,7 +9850,7 @@ static void test_build_heading_own_relative_size_replac...`
 - `main` (line 290) `int main(void)`
 
 #### `test_perf_trace.c`
-**Path:** [`tests/test_perf_trace.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_perf_trace.c)
+**Path:** [`tests/test_perf_trace.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_perf_trace.c)
 
 **Functions:**
 - `test_single_record` (line 28) `static void test_single_record(void **state)`
@@ -9867,7 +9867,7 @@ static void test_build_heading_own_relative_size_replac...`
 - `main` (line 174) `int main(void)`
 
 #### `test_prefetch.c`
-**Path:** [`tests/test_prefetch.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_prefetch.c)
+**Path:** [`tests/test_prefetch.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_prefetch.c)
 **File Doc:** *Tests for prefetch (Hito 29): pure lookahead scanner + parallel download pool.*
 
 **Functions:**
@@ -9900,7 +9900,7 @@ static void test_build_heading_own_relative_size_replac...`
 - `barrier` (line 126) `typedef struct fake_ctx { pthread_barrier_t barrier;` - *Deterministic fake fetcher: body echoes the URL so take() can verify the per-URL mapping; a barrier proves REAL concurrency (the test only passes if * PF_MAX_THREADS fetches are simultaneously inside the callback).*
 
 #### `test_prefs.c`
-**Path:** [`tests/test_prefs.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_prefs.c)
+**Path:** [`tests/test_prefs.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_prefs.c)
 
 **Functions:**
 - `test_init_defaults` (line 25) `static void test_init_defaults(void **state)`
@@ -9922,7 +9922,7 @@ static void test_build_heading_own_relative_size_replac...`
 - `_POSIX_C_SOURCE` (line 9) `#define _POSIX_C_SOURCE`
 
 #### `test_profile.c`
-**Path:** [`tests/test_profile.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_profile.c)
+**Path:** [`tests/test_profile.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_profile.c)
 
 **Functions:**
 - `setup` (line 30) `static int setup(void **state)`
@@ -9950,7 +9950,7 @@ static void test_build_heading_own_relative_size_replac...`
 - `dir` (line 27) `typedef struct fixture { char dir[64];` - *include "prefs.h" include "profile.h"*
 
 #### `test_render_doc.c`
-**Path:** [`tests/test_render_doc.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_render_doc.c)
+**Path:** [`tests/test_render_doc.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_render_doc.c)
 
 **Functions:**
 - `caps_images_on` (line 28) `static rdp_caps caps_images_on(void)`
@@ -9991,7 +9991,7 @@ static void test_build_heading_own_relative_size_replac...`
 - `main` (line 826) `int main(void)`
 
 #### `test_render_policy.c`
-**Path:** [`tests/test_render_policy.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_render_policy.c)
+**Path:** [`tests/test_render_policy.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_render_policy.c)
 
 **Functions:**
 - `test_caps_safe_is_all_off` (line 18) `static void test_caps_safe_is_all_off(void **state)`
@@ -10017,7 +10017,7 @@ static void test_build_heading_own_relative_size_replac...`
 - `consulted` (line 76) `* is not even consulted (a bogus URL still yields BLOCK_DISABLED). */ assert_int_equal( rdp_image_decision(off, "https://example.com/", "https://example.com/a.png", 64, 64), RDP_IMG_BLOCK_DISABLED);`
 
 #### `test_renderer.c`
-**Path:** [`tests/test_renderer.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_renderer.c)
+**Path:** [`tests/test_renderer.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_renderer.c)
 
 **Functions:**
 - `test_render_basic` (line 27) `static void test_render_basic(void **state)`
@@ -10030,7 +10030,7 @@ static void test_build_heading_own_relative_size_replac...`
 - `main` (line 93) `int main(void)`
 
 #### `test_request_policy.c`
-**Path:** [`tests/test_request_policy.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_request_policy.c)
+**Path:** [`tests/test_request_policy.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_request_policy.c)
 
 **Functions:**
 - `test_host_of_basic` (line 18) `static void test_host_of_basic(void **state)`
@@ -10047,7 +10047,7 @@ static void test_build_heading_own_relative_size_replac...`
 - `main` (line 139) `int main(void)`
 
 #### `test_secure_fetch.c`
-**Path:** [`tests/test_secure_fetch.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_secure_fetch.c)
+**Path:** [`tests/test_secure_fetch.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_secure_fetch.c)
 
 **Functions:**
 - `test_config_blend_fields_default_null` (line 34) `static void test_config_blend_fields_default_null(void **state)`
@@ -10102,7 +10102,7 @@ static void test_build_heading_own_relative_size_replac...`
 - `main` (line 562) `int main(void)`
 
 #### `test_svg_render.c`
-**Path:** [`tests/test_svg_render.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_svg_render.c)
+**Path:** [`tests/test_svg_render.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_svg_render.c)
 **File Doc:** *tests/test_svg_render.c — CMocka suite for the pure inline-SVG parser (sv_).*
 
 **Functions:**
@@ -10124,7 +10124,7 @@ static void test_build_heading_own_relative_size_replac...`
 - `main` (line 328) `int main(void)`
 
 #### `test_tab.c`
-**Path:** [`tests/test_tab.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_tab.c)
+**Path:** [`tests/test_tab.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_tab.c)
 
 **Functions:**
 - `setup_loaded` (line 45) `static int setup_loaded(void **state)`
@@ -10263,7 +10263,7 @@ static void tes...`
 - `n` (line 1844) `typedef struct sink_cap { int n;` - *Served-stylesheet sink (spec/webfont.md b3b): the parent observes each served 2xx CSS body -- the @font-face pass input. Fires for the stylesheet, never * for a non-CSS body served on the same path.*
 
 #### `test_text_case.c`
-**Path:** [`tests/test_text_case.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_text_case.c)
+**Path:** [`tests/test_text_case.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_text_case.c)
 
 **Functions:**
 - `test_upper_lower_ascii_latin` (line 10) `static void test_upper_lower_ascii_latin(void **state)`
@@ -10272,7 +10272,7 @@ static void tes...`
 - `main` (line 73) `int main(void)`
 
 #### `test_text_shape.c`
-**Path:** [`tests/test_text_shape.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_text_shape.c)
+**Path:** [`tests/test_text_shape.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_text_shape.c)
 
 **Functions:**
 - `test_null_and_bad_inputs` (line 30) `static void test_null_and_bad_inputs(void **state)`
@@ -10298,7 +10298,7 @@ static void tes...`
 - `main` (line 395) `int main(void)`
 
 #### `test_textfield.c`
-**Path:** [`tests/test_textfield.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_textfield.c)
+**Path:** [`tests/test_textfield.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_textfield.c)
 
 **Functions:**
 - `test_init_and_accessors` (line 20) `static void test_init_and_accessors(void **state)`
@@ -10311,7 +10311,7 @@ static void tes...`
 - `main` (line 140) `int main(void)`
 
 #### `test_tls_impersonate.c`
-**Path:** [`tests/test_tls_impersonate.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_tls_impersonate.c)
+**Path:** [`tests/test_tls_impersonate.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_tls_impersonate.c)
 
 **Functions:**
 - `test_gate_requires_all_three_signals` (line 22) `static void test_gate_requires_all_three_signals(void **state)`
@@ -10327,7 +10327,7 @@ static void tes...`
 - `main` (line 218) `int main(void)`
 
 #### `test_ui.c`
-**Path:** [`tests/test_ui.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_ui.c)
+**Path:** [`tests/test_ui.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_ui.c)
 
 **Functions:**
 - `assert_line` (line 20) `static void assert_line(const char *text, const ui_layout *lay, size_t n,
@@ -10345,7 +10345,7 @@ static void tes...`
 - `main` (line 130) `int main(void)`
 
 #### `test_url.c`
-**Path:** [`tests/test_url.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_url.c)
+**Path:** [`tests/test_url.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_url.c)
 
 **Functions:**
 - `test_is_https` (line 23) `static void test_is_https(void **state)`
@@ -10399,7 +10399,7 @@ static void tes...`
 - `main` (line 701) `int main(void)`
 
 #### `test_web_storage.c`
-**Path:** [`tests/test_web_storage.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_web_storage.c)
+**Path:** [`tests/test_web_storage.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_web_storage.c)
 
 **Functions:**
 - `build` (line 24) `static size_t build(char *b, const char *const *kv, uint32_t n)`
@@ -10413,7 +10413,7 @@ static void tes...`
 - `main` (line 182) `int main(void)`
 
 #### `test_webcaps.c`
-**Path:** [`tests/test_webcaps.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_webcaps.c)
+**Path:** [`tests/test_webcaps.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_webcaps.c)
 
 **Functions:**
 - `mk` (line 20) `static wc_input mk(jsp_mode mode, int in_js, int in_allow)` - *projection, and the headless operator-flag path.  #include <setjmp.h> #include <stdarg.h> #include <stddef.h> #include <stdint.h> #include <string.h> #include <cmocka.h> #include "webcaps.h" /* Convenience: an input with the given trust signals, no reader, no user toggles.*
@@ -10429,7 +10429,7 @@ static void tes...`
 - `main` (line 181) `int main(void)`
 
 #### `test_webfont.c`
-**Path:** [`tests/test_webfont.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_webfont.c)
+**Path:** [`tests/test_webfont.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_webfont.c)
 
 **Functions:**
 - `test_scan_basic_two_formats` (line 36) `static void test_scan_basic_two_formats(void **state)`
@@ -10447,7 +10447,7 @@ static void tes...`
 - `main` (line 229) `int main(void)`
 
 #### `test_webfont_load.c`
-**Path:** [`tests/test_webfont_load.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_webfont_load.c)
+**Path:** [`tests/test_webfont_load.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_webfont_load.c)
 
 **Functions:**
 - `stub_fetch` (line 38) `static int stub_fetch(void *ctx, const char *url,
@@ -10473,7 +10473,7 @@ static void tes...`
 - `stub` (line 30)
 
 #### `test_ws_hub.c`
-**Path:** [`tests/test_ws_hub.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_ws_hub.c)
+**Path:** [`tests/test_ws_hub.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_ws_hub.c)
 
 **Functions:**
 - `emit` (line 21) `static void emit(void *ctx, int id, int kind, int code, const char *data, size_t len)`
@@ -10497,7 +10497,7 @@ static void tes...`
 - `n` (line 18) `typedef struct rec { int n;` - *include "ws_hub.h"*
 
 #### `test_zoom.c`
-**Path:** [`tests/test_zoom.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tests/test_zoom.c)
+**Path:** [`tests/test_zoom.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tests/test_zoom.c)
 
 **Functions:**
 - `test_clamp_bounds` (line 17) `static void test_clamp_bounds(void **state)`
@@ -10513,7 +10513,7 @@ static void tes...`
 - `main` (line 112) `int main(void)`
 
 #### `gen_psl.c`
-**Path:** [`tools/gen_psl.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/gen_psl.c)
+**Path:** [`tools/gen_psl.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/gen_psl.c)
 
 **Functions:**
 - `vec_push` (line 27) `static void vec_push(vec *v, const char *s)`
@@ -10530,7 +10530,7 @@ static void tes...`
 - `vec` (line 21)
 
 #### `pngdiff.c`
-**Path:** [`tools/pngdiff.c`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/pngdiff.c)
+**Path:** [`tools/pngdiff.c`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/pngdiff.c)
 
 **Functions:**
 - `pd_reader_close` (line 79) `static void pd_reader_close(pd_reader *r)`
@@ -10557,7 +10557,7 @@ static void tes...`
 ### H (82 files)
 
 #### `browser_ui_internal.h`
-**Path:** [`gui/browser_ui_internal.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/gui/browser_ui_internal.h)
+**Path:** [`gui/browser_ui_internal.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/gui/browser_ui_internal.h)
 
 **Enums:**
 - `ui_theme_mode` (line 92) - *ui_rgb button_text; ui_rgb menu_bg; ui_rgb menu_border; ui_rgb menu_text; ui_rgb check_border; ui_rgb check_mark; ui_rgb toast_bg; ui_rgb toast_text; ui_rgb scrollbar_track; ui_rgb scrollbar_thumb; ui_rgb scrollbar_thumb_hot; /* thumb under the pointer / being dragged } ui_theme; /* Selectable palettes for the options menu.*
@@ -10580,7 +10580,7 @@ static void tes...`
 - `body_font` (line 42) `typedef struct ui_theme { double body_font;`
 
 #### `anti_fp.h`
-**Path:** [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/anti_fp.h)
+**Path:** [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/anti_fp.h)
 
 **Functions:**
 - `fp_timer_resolution_ms` (line 52) `uint64_t fp_timer_resolution_ms(void);`
@@ -10622,7 +10622,7 @@ static void tes...`
 - `FP_SEC_FETCH_USER_ON` (line 48) `#define FP_SEC_FETCH_USER_ON`
 
 #### `block_flow.h`
-**Path:** [`include/block_flow.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/block_flow.h)
+**Path:** [`include/block_flow.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/block_flow.h)
 **File Doc:** *block_flow (bf_) -- vertical margin collapsing for block-level boxes.*
 
 **Functions:**
@@ -10634,7 +10634,7 @@ static void tes...`
 - `FREEDOM_BLOCK_FLOW_H` (line 11) `#define FREEDOM_BLOCK_FLOW_H`
 
 #### `box_blur.h`
-**Path:** [`include/box_blur.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/box_blur.h)
+**Path:** [`include/box_blur.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/box_blur.h)
 **File Doc:** *Gaussian blur of an 8-bit alpha mask by three box passes per axis (spec/box_blur.md). Pure: no I/O, one scratch allocation freed before return.*
 
 **Functions:**
@@ -10646,7 +10646,7 @@ static void tes...`
 - `BB_MAX_PIXELS` (line 12) `#define BB_MAX_PIXELS`
 
 #### `box_style.h`
-**Path:** [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/box_style.h)
+**Path:** [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/box_style.h)
 
 **Enums:**
 - `bx_display` (line 35)
@@ -10690,7 +10690,7 @@ static void tes...`
 - `nat_h` (line 321) `typedef struct bx_bg_layer { double nat_w, nat_h;` - *the explicit form, each component is a px value (CSS_LEN_AUTO = auto, CSS_LEN_UNSET = not declared, which is auto) plus a per-mille percentage of the positioning area. Both auto is the natural size; ONE auto preserves the intrinsic ratio, which is what makes `background-size: 44px` a scaled icon rather than a squashed one.  Positioning (3.6). A percentage aligns that fraction of the IMAGE with the same fraction of the AREA, so the offset is (area - image) * pct + px. That single rule also expresses left/center/right, which the caller passes as 0/500/1000.  Writes the used image size to out_w and out_h, and its offset from the area's top-left corner to out_x and out_y. Returns 0 (writing nothing) when a size is not usable -- a zero or negative natural size, area, or computed size -- so the * caller skips the layer instead of dividing by it. Pure.*
 
 #### `box_tree.h`
-**Path:** [`include/box_tree.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/box_tree.h)
+**Path:** [`include/box_tree.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/box_tree.h)
 
 **Enums:**
 - `bt_status` (line 153)
@@ -10735,7 +10735,7 @@ static void tes...`
 - `box_index` (line 146) `typedef struct bt_positioned { size_t box_index;` - *Stage 2: one positioned box in the final paint order. The GUI paints the in-flow rc_layout.rows first, then the bt_positioned list in this order (on top of in-flow content). Negative z_index entries are skipped by the GUI in * v1 (a two-pass painter would be needed to paint them behind in-flow).*
 
 #### `browser.h`
-**Path:** [`include/browser.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/browser.h)
+**Path:** [`include/browser.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/browser.h)
 
 **Enums:**
 - `browser_status` (line 52)
@@ -10765,7 +10765,7 @@ static void tes...`
 - `browser_state` (line 27)
 
 #### `compositor.h`
-**Path:** [`include/compositor.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/compositor.h)
+**Path:** [`include/compositor.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/compositor.h)
 
 **Enums:**
 - `cx_layer` (line 27) - *allocation: given a box's already-resolved style scalars it decides (a) whether the box establishes a stacking context and (b) which of the seven paint-order layers it paints in, and gives a deterministic total order for painting a set of boxes. It is the single source of truth for "what paints on top of what" -- the foundation the layer/compositor painter (M1.1) and transform/animation/filter (M1.2..M1.4) build on. Like js_policy/webcaps it is decision logic over validated scalars, so it is directly testable and needs no fuzzing (it parses no remote content). The Cairo orchestration (offscreen layer surfaces, group opacity, blend) lives on the trusted side and consumes this module.  See spec/compositor.md.  /* Paint-order layers within one stacking context, back to front (CSS 2.1 App E).*
@@ -10787,7 +10787,7 @@ static void tes...`
 - `layer` (line 69) `typedef struct cx_item { cx_layer layer;` - *One box to order for painting: its layer, z-index (z_auto treated as 0 within the ZERO_Z layer), document order (stable tie-break), and an opaque caller handle * (e.g. a box index) that this module never interprets.*
 
 #### `css.h`
-**Path:** [`include/css.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/css.h)
+**Path:** [`include/css.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/css.h)
 
 **Enums:**
 - `css_status` (line 28)
@@ -10938,7 +10938,7 @@ static void tes...`
 - `prop` (line 1042) `typedef struct css_drop { char prop[CSS_DROP_PROP_MAX];` - *One coalesced drop: every occurrence of the same (property, cause) pair folds into a single entry, because a real sheet repeats one unsupported property hundreds of times and an un-grouped listing is unreadable. `val` samples the FIRST occurrence, bounded and sanitised (control bytes -> '.'), because it is hostile remote text * headed for a terminal.*
 
 #### `css_atrule.h`
-**Path:** [`include/css_atrule.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/css_atrule.h)
+**Path:** [`include/css_atrule.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/css_atrule.h)
 
 **Functions:**
 - `car_supports` (line 29) `int car_supports(const char *s, size_t a, size_t b, const car_ops *ops);` - *The questions @supports asks the caller's own engine. prop is lowercased and * both strings are trimmed and NUL-terminated. Nonzero = supported. typedef struct car_ops { int (*decl_ok)(void *ctx, const char *prop, const char *value); int (*selector_ok)(void *ctx, const char *sel); void *ctx; } car_ops; /* Evaluates the @supports prelude s[a,b). 1 = true, 0 = false or malformed.*
@@ -10957,7 +10957,7 @@ static void tes...`
 - `car_layers` (line 31)
 
 #### `css_box.h`
-**Path:** [`include/css_box.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/css_box.h)
+**Path:** [`include/css_box.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/css_box.h)
 
 **Functions:**
 - `cb_length_px` (line 15) `int cb_length_px(const char *v, double *px);`
@@ -10990,7 +10990,7 @@ static void tes...`
 - `CB_AUTO_RESET_NONE` (line 13) `#define CB_AUTO_RESET_NONE`
 
 #### `css_chain.h`
-**Path:** [`include/css_chain.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/css_chain.h)
+**Path:** [`include/css_chain.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/css_chain.h)
 
 **Functions:**
 - `cch_element_matches` (line 69) `int cch_element_matches(lxb_dom_element_t *el, const css_sel *sel);` - *Nonzero iff the parsed selector *sel matches element `el`, built against the same bounded ancestor/sibling/attribute context as cch_element_style. This is the single source of truth for selector matching: the DOM's querySelector and the author-CSS cascade agree by construction. `sel` is a pre-parsed css_sel * (see csel_parse); NULL args return 0 (fail closed).*
@@ -11007,7 +11007,7 @@ static void tes...`
 - `cvr_table` (line 52)
 
 #### `css_color.h`
-**Path:** [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/css_color.h)
+**Path:** [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/css_color.h)
 
 **Enums:**
 - `cc_status` (line 31)
@@ -11027,7 +11027,7 @@ static void tes...`
 - `b` (line 26) `typedef struct cc_rgb { unsigned char r, g, b;` - *(hostile data with provenance) into an opaque 8-bit-per-channel RGB, or fails closed. It paints nothing; it only decodes, so the rule lives in exactly one auditable, tested place (page_view consults it when extracting an author color; the rest of the pipeline carries the validated result).  Supports #rgb / #rgba / #rrggbb / #rrggbbaa hex (alpha validated then dropped), rgb()/rgba() with integer or percentage components, hsl()/hsla() with integer H and percentage S/L, the extended set of CSS named colors, transparent (stores as rbga(0,0,0,0)), and currentColor (resolved at render time to the element's `color` property). Anything else (var(), color-mix(), unknown names, junk) is CC_ERR_SYNTAX so the caller can fall back to the theme.  See spec/css_color.md for the full contract.*
 
 #### `css_decl.h`
-**Path:** [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/css_decl.h)
+**Path:** [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/css_decl.h)
 **File Doc:** *The sheet's two string pools -- background url()s, and the ::before/::after*
 
 **Functions:**
@@ -11053,7 +11053,7 @@ static void tes...`
 - `prop` (line 209) `typedef struct css_decl { int prop;`
 
 #### `css_gradient.h`
-**Path:** [`include/css_gradient.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/css_gradient.h)
+**Path:** [`include/css_gradient.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/css_gradient.h)
 
 **Functions:**
 - `cg_expand_bg_image` (line 11) `int cg_expand_bg_image(const char *val, css_decl *dst, int cap, char (*urltab)[CSS_URL_MAX], size_t *nurl, size_t urlcap);`
@@ -11063,7 +11063,7 @@ static void tes...`
 - `FREEDOM_CSS_GRADIENT_H` (line 2) `#define FREEDOM_CSS_GRADIENT_H`
 
 #### `css_index.h`
-**Path:** [`include/css_index.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/css_index.h)
+**Path:** [`include/css_index.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/css_index.h)
 
 **Functions:**
 - `cix_build` (line 34) `void cix_build(const css_sel *sels, size_t n, cix_index *idx);` - *Builds the index over sels[0,n) into *idx, overwriting it (a built index must be * cix_free'd first). On OOM leaves *idx invalid (valid == 0).*
@@ -11081,7 +11081,7 @@ static void tes...`
 - `key` (line 17) `typedef struct cix_entry { uint64_t key;` - *include <stddef.h> include <stdint.h>*
 
 #### `css_length.h`
-**Path:** [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/css_length.h)
+**Path:** [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/css_length.h)
 
 **Enums:**
 - `cl_status` (line 61)
@@ -11114,7 +11114,7 @@ static void tes...`
 - `px` (line 132) `typedef struct cl_lp { double px;` - *A resolved <length-percentage> (CSS Values 4 section 5.3): the absolute px component and the percentage component, kept SEPARATE because only the caller knows the containing block the percentage measures against.  The two coexist rather than being alternatives: `calc(100% - 10px)` is one computed value with px == -10 and pct == 100 (CSS Values 4 section 10.3), so a union or an "either/or" enum could not represent it.  pct is in PERCENT units (50% -> 50.0), not a fraction: it is what the author wrote. The engine's wire format stores per-mille integers, but that is the IPC codec's convention, not this type's.*
 
 #### `css_mq.h`
-**Path:** [`include/css_mq.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/css_mq.h)
+**Path:** [`include/css_mq.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/css_mq.h)
 
 **Functions:**
 - `cmq_matches` (line 28) `int cmq_matches(const char *s, size_t len, const cmq_env *env);` - *1 iff the media query list s[0,len) matches env; malformed/unknown parts fail * closed. An empty list matches (all). NULL s or env -> 0.*
@@ -11131,7 +11131,7 @@ static void tes...`
 - `width_px` (line 18) `typedef struct cmq_env { int width_px;` - *css_mq -- Media Queries 4 evaluation (spec/css_mq.md). Pure: no I/O, no DOM, no allocation. Device features answer the NORMALIZED desktop identity (anti-fingerprinting); only the render width is real.  #define CMQ_MAX_DEPTH 16   /* nested parentheses in one condition #define CMQ_TOK_MAX   128  /* bytes of one feature name or value*
 
 #### `css_select.h`
-**Path:** [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/css_select.h)
+**Path:** [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/css_select.h)
 
 **Functions:**
 - `csel_lower_ch` (line 198) `static inline char csel_lower_ch(char c)`
@@ -11176,7 +11176,7 @@ static void tes...`
 - `parts` (line 139) `typedef struct css_sel { css_compound parts[CSS_MAX_COMPOUNDS];` - *A complex selector: a chain of compounds, parts[nparts-1] being the subject (the element a rule styles). comb[k] (k>=1) is the combinator to the LEFT of parts[k]; comb[0] is unused. A single compound is nparts == 1. subs[] holds sub-selectors * for :not()/:is()/:where() pseudo-classes, indexed by css_pseudo_match.sub_first.*
 
 #### `css_text.h`
-**Path:** [`include/css_text.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/css_text.h)
+**Path:** [`include/css_text.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/css_text.h)
 
 **Functions:**
 - `ct_interp_fontfamily` (line 10) `int ct_interp_fontfamily(const char *v);`
@@ -11200,7 +11200,7 @@ static void tes...`
 - `FREEDOM_CSS_TEXT_H` (line 2) `#define FREEDOM_CSS_TEXT_H`
 
 #### `css_values.h`
-**Path:** [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/css_values.h)
+**Path:** [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/css_values.h)
 **File Doc:** *Single owner of CSS value interpretation for colors and backgrounds.*
 
 **Functions:**
@@ -11216,7 +11216,7 @@ static void tes...`
 - `FREEDOM_CSS_VALUES_H` (line 2) `#define FREEDOM_CSS_VALUES_H`
 
 #### `css_vars.h`
-**Path:** [`include/css_vars.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/css_vars.h)
+**Path:** [`include/css_vars.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/css_vars.h)
 
 **Functions:**
 - `name` (line 62) `* name (last declaration wins). Returns 1 when stored, 0 when dropped: a name that * is not "--" + at least one byte, a name or value at/over its bound, an empty * value, the entry bound reached, or O`
@@ -11244,7 +11244,7 @@ static void tes...`
 - `cvr_scope` (line 54) - *Lookup order for one substitution: first, then the inherited chain, then second (the sheet's page-global table), then initial (@property initial-value). Any may * be NULL; `first` wins a name collision.*
 
 #### `data_url.h`
-**Path:** [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/data_url.h)
+**Path:** [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/data_url.h)
 
 **Enums:**
 - `du_status` (line 27)
@@ -11259,7 +11259,7 @@ static void tes...`
 - `DU_MAX_ENCODED_LEN` (line 43) `#define DU_MAX_ENCODED_LEN`
 
 #### `disk_store.h`
-**Path:** [`include/disk_store.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/disk_store.h)
+**Path:** [`include/disk_store.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/disk_store.h)
 
 **Enums:**
 - `ds_status` (line 25)
@@ -11271,7 +11271,7 @@ static void tes...`
 - `FREEDOM_DISK_STORE_H` (line 2) `#define FREEDOM_DISK_STORE_H`
 
 #### `dom.h`
-**Path:** [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/dom.h)
+**Path:** [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/dom.h)
 
 **Enums:**
 - `dom_status` (line 26)
@@ -11310,7 +11310,7 @@ static void tes...`
 - `dom_index` (line 40) `typedef struct dom_index dom_index;` - *typedef enum dom_status { DOM_OK = 0, DOM_ERR_NULL_ARG,  /* doc/out was NULL, or the document had no root DOM_ERR_OOM,       /* allocation failed DOM_ERR_INTERNAL   /* backend returned an unexpected state } dom_status; /* Integer node handle. Assigned in document order at build time. typedef uint32_t dom_node_id; /* "No such node" sentinel returned by lookups and navigation. #define DOM_NODE_NONE ((dom_node_id)0xFFFFFFFFu) /* Opaque queryable index.*
 
 #### `dom_debug.h`
-**Path:** [`include/dom_debug.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/dom_debug.h)
+**Path:** [`include/dom_debug.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/dom_debug.h)
 
 **Functions:**
 - `dd_format` (line 36) `size_t dd_format(const rd_doc *doc, char *out, size_t cap);` - *Formats doc into out[0..cap) as a NUL-terminated, line-oriented dump (see the spec for the stable format). Returns the number of bytes that WOULD be written excluding the NUL (snprintf semantics): a value >= cap means the output was truncated. Never writes past out[cap-1]; always NUL-terminates when cap > 0. doc == NULL formats a valid empty tree. out == NULL or cap == 0 only measures (writes nothing). Allocates * nothing and cannot fail.*
@@ -11321,7 +11321,7 @@ static void tes...`
 - `DD_FIELD_MAX` (line 28) `#define DD_FIELD_MAX`
 
 #### `download.h`
-**Path:** [`include/download.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/download.h)
+**Path:** [`include/download.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/download.h)
 
 **Enums:**
 - `dl_status` (line 33)
@@ -11339,7 +11339,7 @@ static void tes...`
 - `DL_MAX_BYTES` (line 31) `#define DL_MAX_BYTES`
 
 #### `flex_layout.h`
-**Path:** [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/flex_layout.h)
+**Path:** [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/flex_layout.h)
 
 **Enums:**
 - `fx_justify` (line 30)
@@ -11395,7 +11395,7 @@ static void tes...`
 - `bottom` (line 214) `typedef struct fx_float_rect { double top, bottom;` - *One float exclusion (v3, spec/float.md §6b.2): the vertical band a float occupies and the INNER content edge it steals. `edge` is measured from the content start: for side 0 (left) it is the x just past the float's right margin; for side 1 * (right) it is the x of the float's left margin.*
 
 #### `form.h`
-**Path:** [`include/form.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/form.h)
+**Path:** [`include/form.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/form.h)
 
 **Enums:**
 - `fm_method` (line 33)
@@ -11420,7 +11420,7 @@ static void tes...`
 - `FM_CONTENT_TYPE_URLENCODED` (line 68) `extern const char FM_CONTENT_TYPE_URLENCODED[];` - *fm_block_reason reason;       /* meaningful only when kind == FM_BLOCKED char            url[FM_URL_MAX]; char            body[FM_BODY_MAX]; size_t          body_len;     /* bytes in body, excluding the NUL (0 for GET) const char     *content_type; /* static string for FM_POST_REQUEST; NULL otherwise } fm_plan; typedef enum fm_status { FM_OK = 0, FM_ERR_NULL_ARG, FM_ERR_OVERFLOW } fm_status; /* Static content type used for FM_POST_REQUEST plans.*
 
 #### `frame_clock.h`
-**Path:** [`include/frame_clock.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/frame_clock.h)
+**Path:** [`include/frame_clock.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/frame_clock.h)
 
 **Functions:**
 - `fc_init` (line 20) `void fc_init(fc_clock *c);`
@@ -11438,7 +11438,7 @@ static void tes...`
 - `active` (line 14) `typedef struct fc_clock { int active;` - *frame_clock (fc_) — pure animation frame scheduler. Phase R1a. Tracks whether a steady repaint clock should be active. The actual timerfd lives in the trusted-side GUI. No I/O, no allocation. See spec/frame_clock.md.*
 
 #### `freebug.h`
-**Path:** [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/freebug.h)
+**Path:** [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/freebug.h)
 
 **Enums:**
 - `fb_level` (line 24) - *freebug — a pure, bounded console-log buffer for the developer console.  The directly auditable surface of the "Freebug" devtools: it decides what is stored when page JS (or the user's REPL) writes to console.*, how much is kept, and how an overflowing / hostile stream is dropped (fail-closed, never unbounded). Shared by the confined worker (js_dom's native console binding + tab's uncaught-exception capture) and the trusted parent (GUI storage/display).  No QuickJS / Cairo / Wayland type, no I/O, no global state, reentrant. See spec/freebug.md for the full contract.  /* Severity of a console entry. Out-of-range integers clamp to FB_LOG.*
@@ -11469,7 +11469,7 @@ static void tes...`
 - `level` (line 36) `typedef struct fb_entry { int level;` - *One captured console message. text and file are owned by the buffer (NUL-terminated). file/line/col are an optional source location (developer aid): file is NULL and line/col 0 when the location is unknown (e.g. a plain * console.log, whose call site is not tracked).*
 
 #### `freedom_config.h`
-**Path:** [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/freedom_config.h)
+**Path:** [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/freedom_config.h)
 
 **Macros:**
 - `FREEDOM_CONFIG_H` (line 14) `#define FREEDOM_CONFIG_H`
@@ -11487,7 +11487,7 @@ static void tes...`
 - `FC_MAX_AUTHOR_CSS_BYTES` (line 77) `#define FC_MAX_AUTHOR_CSS_BYTES`
 
 #### `hls.h`
-**Path:** [`include/hls.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/hls.h)
+**Path:** [`include/hls.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/hls.h)
 
 **Enums:**
 - `hls_status` (line 21)
@@ -11506,7 +11506,7 @@ static void tes...`
 - `hls_playlist` (line 45) - *size_t url_len; double duration;     /* segment duration in seconds (from #EXTINF) } hls_segment; /* One variant (quality tier) in a multi-variant (master) playlist. typedef struct hls_variant { char  *url;          /* owned; the variant playlist URL size_t url_len; long   bandwidth;    /* BANDWIDTH from #EXT-X-STREAM-INF, or 0 if absent int    width;        /* RESOLUTION width, or 0 int    height;       /* RESOLUTION height, or 0 } hls_variant; /* Parsed playlist.*
 
 #### `hostblock.h`
-**Path:** [`include/hostblock.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/hostblock.h)
+**Path:** [`include/hostblock.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/hostblock.h)
 
 **Enums:**
 - `hb_list` (line 32)
@@ -11527,7 +11527,7 @@ static void tes...`
 - `hb_set` (line 29) `typedef struct hb_set hb_set;` - *caller reads the list files and passes their text in; this module parses them into hash tables and decides whether a host is blocked. It opens no sockets and reads no files. The orchestrator consults hb_check() BEFORE opening a socket.  A blocklist entry blocks a domain and all its subdomains; an allowlist entry re-enables a domain and its subdomains, so a single subdomain can be seen even when its parent domain is blocked. The allowlist wins over the blocklist.  This is an adblock-style filter, not the security boundary (that is the sandbox and the network policy): on any doubt it fails OPEN (does not over-block), since silently dropping content is worse here than letting one tracker through.  See spec/hostblock.md for the full contract.*
 
 #### `hostedit.h`
-**Path:** [`include/hostedit.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/hostedit.h)
+**Path:** [`include/hostedit.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/hostedit.h)
 
 **Enums:**
 - `he_status` (line 24)
@@ -11541,7 +11541,7 @@ static void tes...`
 - `HE_MAX_HOST` (line 32) `#define HE_MAX_HOST`
 
 #### `html_parse.h`
-**Path:** [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/html_parse.h)
+**Path:** [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/html_parse.h)
 
 **Enums:**
 - `hp_status` (line 22)
@@ -11578,7 +11578,7 @@ static void tes...`
 - `hp_document` (line 39) `typedef struct hp_document hp_document;` - *HP_ERR_EMPTY,      /* input length was zero HP_ERR_TOO_LARGE,  /* input exceeded max_bytes HP_ERR_PARSE,      /* backend failed to create or parse the document HP_ERR_OOM,        /* allocation failed HP_ERR_INTERNAL    /* backend returned an unexpected state } hp_status; typedef struct hp_config { size_t max_bytes;            /* hard cap on input; 0 => HP_DEFAULT_MAX_BYTES int    strip_scripts;        /* nonzero (default): remove <script> nodes int    strip_event_handlers; /* nonzero (default): remove inline on* attributes } hp_config; /* Opaque parsed document.*
 
 #### `image_decode.h`
-**Path:** [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/image_decode.h)
+**Path:** [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/image_decode.h)
 
 **Enums:**
 - `img_format` (line 33)
@@ -11604,7 +11604,7 @@ static void tes...`
 - `width` (line 56) `typedef struct img_pixels { uint32_t width;` - *A decoded bitmap that owns its pixel buffer. The pixel format is Cairo's native premultiplied ARGB32: each pixel is a uint32_t 0xAARRGGBB, i.e. bytes B,G,R,A in little-endian memory, colour premultiplied by alpha. stride == width*4 (tightly packed). This module never includes cairo.h; it only honours that layout so the * parent can wrap data in a cairo_surface_t without re-encoding.*
 
 #### `import_map.h`
-**Path:** [`include/import_map.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/import_map.h)
+**Path:** [`include/import_map.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/import_map.h)
 
 **Functions:**
 - `algorithm` (line 13) `* resolution algorithm (scopes, exact and prefix matches). URL resolution is the * caller's (the same resolver the module loader uses). See spec/import_map.md. */ #define IM_MAX_TEXT ((size_t)(1u * 10`
@@ -11623,7 +11623,7 @@ static void tes...`
 - `im_map` (line 23) `typedef struct im_map im_map;`
 
 #### `interp.h`
-**Path:** [`include/interp.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/interp.h)
+**Path:** [`include/interp.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/interp.h)
 
 **Enums:**
 - `ip_easing` (line 25)
@@ -11658,7 +11658,7 @@ static void tes...`
 - `val_kind` (line 100) `typedef struct ip_anim { ip_val_kind val_kind;`
 
 #### `js_dom.h`
-**Path:** [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/js_dom.h)
+**Path:** [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/js_dom.h)
 
 **Enums:**
 - `jd_status` (line 25)
@@ -11688,7 +11688,7 @@ static void tes...`
 - `processed` (line 41) `typedef struct jd_iframe_track { dom_node_id processed[JD_IFRAME_TRACK_MAX];` - *Tracks iframes already processed by jd_process_iframes, to avoid re-fetching the same iframe on repeated calls. Lives in jd_opaque (caller's stack), not * in a static — eliminates cross-page state leaks. Zero-init => fresh state. define JD_IFRAME_TRACK_MAX 16*
 
 #### `js_env.h`
-**Path:** [`include/js_env.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/js_env.h)
+**Path:** [`include/js_env.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/js_env.h)
 
 **Enums:**
 - `je_status` (line 27)
@@ -11700,7 +11700,7 @@ static void tes...`
 - `FREEDOM_JS_ENV_H` (line 2) `#define FREEDOM_JS_ENV_H`
 
 #### `js_geom.h`
-**Path:** [`include/js_geom.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/js_geom.h)
+**Path:** [`include/js_geom.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/js_geom.h)
 
 **Functions:**
 - `jg_init` (line 44) `void jg_init(jg_table *t);` - *typedef struct jg_rect { dom_node_id node; int32_t     x, y, w, h;       /* document coordinates, px } jg_rect; typedef struct jg_table { jg_rect *r; size_t   n, cap; int32_t  scroll_x, scroll_y;  /* document scroll offset int32_t  view_w, view_h;      /* viewport size int32_t  doc_w, doc_h;        /* document size } jg_table; /* Empty table.*
@@ -11730,7 +11730,7 @@ static void tes...`
 - `node` (line 29) `typedef struct jg_rect { dom_node_id node;` - *Pure, I/O-free, no global state. The trusted parent records one rectangle per element from its final layout (document coordinates, CSS px), the table crosses the IPC boundary as a flat int32 array (OP_GEOM), and the worker aggregates each rect into every ancestor so an element without a box of its own still measures the union of its descendants. Geometry is identity information: it is only ever sent for an allow.conf AND js.conf host. See spec/js_geom.md.  #define JG_MAX_RECTS  65536u      /* rects per table (memory / IPC bound) #define JG_MAX_DEPTH  4096u       /* ancestors walked per rect by jg_aggregate #define JG_COORD_MAX  (1 << 24)   /* |coordinate| and size bound, px #define JG_HEADER_N   6u          /* scroll_x, scroll_y, view_w, view_h, doc_w, doc_h #define JG_RECT_N     5u          /* node, x, y, w, h*
 
 #### `js_location.h`
-**Path:** [`include/js_location.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/js_location.h)
+**Path:** [`include/js_location.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/js_location.h)
 
 **Functions:**
 - `reads` (line 25) `* reads (NULL => only href is known, the rest fall back to stub defaults). Call after * jd_install, on the page's context. ctx == NULL => JD_ERR_NULL_ARG. */ jd_status jd_set_location(js_context *ctx,`
@@ -11743,7 +11743,7 @@ static void tes...`
 - `JD_HIST_MAX` (line 31) `#define JD_HIST_MAX`
 
 #### `js_policy.h`
-**Path:** [`include/js_policy.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/js_policy.h)
+**Path:** [`include/js_policy.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/js_policy.h)
 
 **Enums:**
 - `jsp_mode` (line 27)
@@ -11759,7 +11759,7 @@ static void tes...`
 - `FREEDOM_JS_POLICY_H` (line 2) `#define FREEDOM_JS_POLICY_H`
 
 #### `js_sandbox.h`
-**Path:** [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/js_sandbox.h)
+**Path:** [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/js_sandbox.h)
 
 **Enums:**
 - `js_status` (line 24)
@@ -11796,7 +11796,7 @@ static void tes...`
 - `status` (line 48) `typedef struct js_result { js_status status;`
 
 #### `js_trusted.h`
-**Path:** [`include/js_trusted.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/js_trusted.h)
+**Path:** [`include/js_trusted.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/js_trusted.h)
 
 **Enums:**
 - `jt_ws_kind` (line 39)
@@ -11825,7 +11825,7 @@ static void tes...`
 - `kind` (line 45) `typedef struct jt_ws_op { int kind;`
 
 #### `link_nav.h`
-**Path:** [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/link_nav.h)
+**Path:** [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/link_nav.h)
 
 **Enums:**
 - `ln_action` (line 40)
@@ -11849,7 +11849,7 @@ static void tes...`
 - `action` (line 61) `typedef struct ln_result { ln_action action;`
 
 #### `local_store.h`
-**Path:** [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/local_store.h)
+**Path:** [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/local_store.h)
 
 **Enums:**
 - `ls_aead` (line 34)
@@ -11869,7 +11869,7 @@ static void tes...`
 - `LS_MAX_PLAINTEXT` (line 32) `#define LS_MAX_PLAINTEXT`
 
 #### `media_decoder.h`
-**Path:** [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/media_decoder.h)
+**Path:** [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/media_decoder.h)
 
 **Enums:**
 - `md_cmd` (line 29) - *Communicates with the parent over two pipes: out_fd: decoder → parent (frames, stream info, errors) cmd_fd: parent → decoder (commands + segment data)  The decoder runs as a separate process (fork+exec, see media_decoder_spawn) and is the ONLY component in Freedom that touches untrusted video content. It keeps a minimal sandbox: no network, no new processes, reads its own shared libraries, writes nothing to the filesystem.  See spec/media_decoder.md for the full contract.  /* Remote command tags (parent → decoder).*
@@ -11895,7 +11895,7 @@ static void tes...`
 - `epoch_ms` (line 66) `typedef struct md_pacer { uint64_t epoch_ms;` - *A forward PTS jump larger than this is treated as a discontinuity and * re-anchors (a hostile PTS must never schedule a year-long sleep). #define MD_PACE_MAX_STEP_MS 5000u /* Frames drained per event-loop iteration when running behind. define MD_MAX_CATCHUP_READS 4*
 
 #### `net_realm.h`
-**Path:** [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/net_realm.h)
+**Path:** [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/net_realm.h)
 
 **Enums:**
 - `nr_realm` (line 29)
@@ -11918,7 +11918,7 @@ static void tes...`
 - `tor_enabled` (line 41) `typedef struct nr_config { int tor_enabled;`
 
 #### `os_sandbox.h`
-**Path:** [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/os_sandbox.h)
+**Path:** [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/os_sandbox.h)
 
 **Enums:**
 - `os_status` (line 21)
@@ -11941,7 +11941,7 @@ static void tes...`
 - `os_fs_rule` (line 108)
 
 #### `page_view.h`
-**Path:** [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/page_view.h)
+**Path:** [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/page_view.h)
 
 **Enums:**
 - `pv_status` (line 34)
@@ -12040,7 +12040,7 @@ static void tes...`
 - `word_spacing` (line 979) `typedef struct pv_text_ext { int font_family, text_transform, letter_spacing, word_spacing;` - *The author text-presentation extensions of one run, resolved from the nearest ancestor that sets each field (they all inherit in CSS). The 20+ fields used to be positional parameters of pv_set_text_ext -- a signature that grew with every property batch; the struct is the contract now. list_style is resolved here too but is NOT a run field: page_view bakes the <li> marker into the run text (structure), so pv_set_text_ext ignores it. Initialise with pv_text_ext_reset * (every field to its "unset" sentinel), then set what the caller resolved.*
 
 #### `pdf_export.h`
-**Path:** [`include/pdf_export.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/pdf_export.h)
+**Path:** [`include/pdf_export.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/pdf_export.h)
 
 **Enums:**
 - `pe_status` (line 33)
@@ -12059,7 +12059,7 @@ static void tes...`
 - `PE_FALLBACK_NAME` (line 31) `#define PE_FALLBACK_NAME`
 
 #### `perf_trace.h`
-**Path:** [`include/perf_trace.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/perf_trace.h)
+**Path:** [`include/perf_trace.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/perf_trace.h)
 
 **Enums:**
 - `order` (line 71)
@@ -12089,7 +12089,7 @@ static void tes...`
 - `stage` (line 40) `typedef struct pt_trace { pt_stage_stats stage[PT_STAGE_COUNT];`
 
 #### `prefetch.h`
-**Path:** [`include/prefetch.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/prefetch.h)
+**Path:** [`include/prefetch.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/prefetch.h)
 
 **Enums:**
 - `pf_kind` (line 35) - *Subresource kinds the lookahead scanner recognizes. Anything else (icons, preload hints, images) is deliberately NOT scanned: prefetch never widens what the page could request (images are pooled from the post-rd_build, policy-decided * list instead).*
@@ -12130,7 +12130,7 @@ static void tes...`
 - `inner` (line 159) `typedef struct pf_gated_fetch { pf_fetch_fn inner;` - *Cache-first fetcher adapter, shared by every frontend (DRY): install pf_pooled_fetch as the tab fetcher with a pf_gated_fetch as its ctx. A GET whose URL is pooled is served from the pool (a failed prefetch propagates the failure -- never refetched); everything else (POST, miss, pool == NULL) goes straight to the inner policy-gated fetcher. The pf_gated_fetch must outlive * the tab_load_full call; reset the tab's fetcher to the inner one afterwards.*
 
 #### `prefs.h`
-**Path:** [`include/prefs.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/prefs.h)
+**Path:** [`include/prefs.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/prefs.h)
 
 **Enums:**
 - `prefs_status` (line 36)
@@ -12161,7 +12161,7 @@ static void tes...`
 - `theme_mode` (line 49) `typedef struct prefs_state { int theme_mode;`
 
 #### `profile.h`
-**Path:** [`include/profile.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/profile.h)
+**Path:** [`include/profile.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/profile.h)
 
 **Enums:**
 - `profile_status` (line 35)
@@ -12183,7 +12183,7 @@ static void tes...`
 - `dir` (line 45) `typedef struct profile_ctx { char dir[1024];`
 
 #### `psl_data.h`
-**Path:** [`include/psl_data.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/psl_data.h)
+**Path:** [`include/psl_data.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/psl_data.h)
 
 **Macros:**
 - `FREEDOM_PSL_DATA_H` (line 2) `#define FREEDOM_PSL_DATA_H`
@@ -12197,7 +12197,7 @@ static void tes...`
 - `psl_exceptions_n` (line 26) `extern const size_t psl_exceptions_n;`
 
 #### `render_doc.h`
-**Path:** [`include/render_doc.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/render_doc.h)
+**Path:** [`include/render_doc.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/render_doc.h)
 
 **Enums:**
 - `img_fail_reason` (line 34) - *Reason an ALLOWed image could not be loaded (post-decision failure). Zero means no failure (loaded OK or not yet attempted). Fetched images that fail network/TLS get IMG_FAIL_FETCH; those that the worker cannot decode get IMG_FAIL_DECODE; local file reads that fail get IMG_FAIL_LOCAL_READ. Stored per block so the painter can give a diagnostic (e.g. "image (TLS/network error)") instead of a * generic placeholder.*
@@ -12236,7 +12236,7 @@ static void tes...`
 - `kind` (line 64) `typedef struct rd_block { rd_kind kind;` - *One paint-ready block in document order. text is owned, NUL-terminated and valid UTF-8. href is owned and NUL-terminated for RD_LINK (link target), RD_IMAGE (image src) and RD_INPUT (the owning form's action); NULL otherwise. img_decision is meaningful only for RD_IMAGE. The input_* fields are meaningful only for RD_INPUT: input_type is a pv_input_type; name/value are owned (NULL when absent) and carry the submitted bytes verbatim; form_id groups controls of one * form (-1 = none); form_method is a pv_form_method.*
 
 #### `render_policy.h`
-**Path:** [`include/render_policy.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/render_policy.h)
+**Path:** [`include/render_policy.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/render_policy.h)
 
 **Enums:**
 - `rdp_img_decision` (line 39) - *Render capabilities for a page. The zero value ({0}) is the safe baseline: every rich/risky capability off. The only way to opt in is to set a field to * true explicitly, which keeps every opt-in auditable. typedef struct rdp_caps { bool images;  /* load remote images (tracking risk) bool css;     /* apply author CSS bool js;      /* run page JavaScript } rdp_caps; /* Decision for one image subresource.*
@@ -12258,7 +12258,7 @@ static void tes...`
 - `images` (line 32) `typedef struct rdp_caps { bool images;` - *Render capabilities for a page. The zero value ({0}) is the safe baseline: every rich/risky capability off. The only way to opt in is to set a field to * true explicitly, which keeps every opt-in auditable.*
 
 #### `renderer.h`
-**Path:** [`include/renderer.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/renderer.h)
+**Path:** [`include/renderer.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/renderer.h)
 
 **Enums:**
 - `rd_status` (line 20)
@@ -12278,7 +12278,7 @@ static void tes...`
 - `status` (line 28) `typedef struct rd_result { rd_status status;`
 
 #### `request_policy.h`
-**Path:** [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/request_policy.h)
+**Path:** [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/request_policy.h)
 
 **Enums:**
 - `rp_decision` (line 21)
@@ -12292,7 +12292,7 @@ static void tes...`
 - `FREEDOM_REQUEST_POLICY_H` (line 2) `#define FREEDOM_REQUEST_POLICY_H`
 
 #### `secure_fetch.h`
-**Path:** [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/secure_fetch.h)
+**Path:** [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/secure_fetch.h)
 
 **Enums:**
 - `sf_status` (line 23) - *secure_fetch — the only network egress of the browser.  Secure by default: an insecure request is not representable through this API. The security logic lives in pure validators (no I/O); sf_get only orchestrates.  See spec/secure_fetch.md for the full contract.  /* Result codes. SF_OK == 0; every other value is a hard failure.*
@@ -12343,7 +12343,7 @@ static void tes...`
 - `sf_ws` (line 293) `typedef struct sf_ws sf_ws;` - *Performs an HTTPS GET under the given policy. cfg == NULL is treated as sf_config_default(). url == NULL or out == NULL => SF_ERR_NULL_ARG (no allocation). On SF_OK, *out is populated and must be released with sf_response_free. * On failure, out->status carries the reason and no body is allocated. sf_status sf_get(const char *url, const sf_config *cfg, sf_response *out); /* --- WebSocket (spec/secure_fetch.md 6quater): trusted-side only --- #define SF_WS_MAX_MESSAGE ((size_t)(1u * 1024u * 1024u)) /* per-message cap (anti-DoS)*
 
 #### `svg_paint.h`
-**Path:** [`include/svg_paint.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/svg_paint.h)
+**Path:** [`include/svg_paint.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/svg_paint.h)
 
 **Functions:**
 - `svp_draw` (line 31) `void svp_draw(cairo_t *cr, const sv_image *img, double x, double y, double w, double h, int current_rgb);` - *Paints `img` into the rect [x, y, w, h] of `cr`, scaled uniformly and centred ("xMidYMid meet"). current_rgb is the inherited text colour, substituted wherever a shape asked for `currentColor` (packed 0xRRGGBB). The Cairo state is saved and restored around the call, and painting is clipped to the rect, so a hostile transform can never draw outside the box the layout gave the image.  * No-ops on a NULL argument or a non-positive rect.*
@@ -12352,7 +12352,7 @@ static void tes...`
 - `FREEDOM_SVG_PAINT_H` (line 2) `#define FREEDOM_SVG_PAINT_H`
 
 #### `svg_render.h`
-**Path:** [`include/svg_render.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/svg_render.h)
+**Path:** [`include/svg_render.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/svg_render.h)
 
 **Enums:**
 - `sv_status` (line 25)
@@ -12384,7 +12384,7 @@ static void tes...`
 - `height` (line 104) `typedef struct sv_image { double width, height;` - *A parsed SVG. LARGE (fixed pools): allocate on the HEAP, never on the stack. width/height are the intrinsic pixel dimensions; the viewBox (when present) is the * user-space rect those dimensions map to.*
 
 #### `tab.h`
-**Path:** [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/tab.h)
+**Path:** [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/tab.h)
 
 **Enums:**
 - `tab_status` (line 31)
@@ -12439,7 +12439,7 @@ static void tes...`
 - `width` (line 140) `typedef struct tab_image { uint32_t width;` - *Pixels of a decoded image, produced inside the confined worker. data is owned and holds premultiplied ARGB32 (Cairo's CAIRO_FORMAT_ARGB32 layout: bytes B,G,R,A; stride == width*4). data == NULL means the worker could not decode the * bytes (not a PNG, corrupt, or out of bounds): the caller shows the placeholder.*
 
 #### `text_case.h`
-**Path:** [`include/text_case.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/text_case.h)
+**Path:** [`include/text_case.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/text_case.h)
 **File Doc:** *Case mapping for text-transform and synthesized small caps (spec/text_case.md). Pure: no I/O, no state, no allocation.*
 
 **Functions:**
@@ -12457,7 +12457,7 @@ static void tes...`
 - `tc_run` (line 33) - *Copies s[0,n) to out applying transform (CSS_TT_UPPERCASE / _LOWERCASE / _CAPITALIZE; any other value copies verbatim). word_start says s begins a word * (for capitalize). Returns n, or 0 (out untouched) when s/out is NULL or cap < n. size_t tc_transform(const char *s, size_t n, int transform, int word_start, char *out, size_t cap); /* One maximal run of tc_smallcaps_runs.*
 
 #### `text_shape.h`
-**Path:** [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/text_shape.h)
+**Path:** [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/text_shape.h)
 
 **Enums:**
 - `tsh_status` (line 80)
@@ -12494,7 +12494,7 @@ static void tes...`
 - `end` (line 132) `typedef struct tsh_run { size_t start, end;` - *Per-glyph font fallback (spec/text_shape.md 8). One maximal run of [text,len) drawn with one face: bytes [start, end), face id as returned by the cover * callback (0 = the requested face).*
 
 #### `textfield.h`
-**Path:** [`include/textfield.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/textfield.h)
+**Path:** [`include/textfield.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/textfield.h)
 
 **Enums:**
 - `tf_status` (line 31)
@@ -12522,7 +12522,7 @@ static void tes...`
 - `buf` (line 24) `typedef struct tf_field { char buf[TF_CAP];` - *textfield — a pure, single-line editable text buffer with a cursor.  No I/O, no global state, no dynamic allocation: a fixed-capacity buffer the GUI embeds in its own state and drives from the keyboard. The same primitive backs the configurable User-Agent field and the form text inputs, so the edit mechanics live in one tested place. Hostile/user bytes are inserted verbatim (the caller sanitises to valid UTF-8 when painting). Fails closed: an operation that would not fit is rejected whole, never a partial out-of-bounds write.  See spec/textfield.md for the full contract.  #define TF_CAP 1024u /* fixed buffer capacity, including the trailing NUL*
 
 #### `tls_impersonate.h`
-**Path:** [`include/tls_impersonate.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/tls_impersonate.h)
+**Path:** [`include/tls_impersonate.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/tls_impersonate.h)
 
 **Enums:**
 - `ti_profile` (line 41) - *Browser profile imitated on the wire. Owner decision (2026-07-12): TI_PROFILE_CHROME_CLASSIC — maximally-common JA3, CLASSICAL key exchange (no * X25519MLKEM768) on this route, accepted per-host via user opt-in (see below).*
@@ -12558,7 +12558,7 @@ static void tes...`
 - `status` (line 82) `typedef struct ti_resp { long status;` - *Request: parent -> helper. Pointers are borrowed by ti_encode_req (not copied); * ti_decode_req allocates its own copies, released by ti_req_free. typedef struct ti_req { const char   *url;        /* https only on this route (bounded TI_MAX_URL) const char   *method;     /* "GET" / "POST" (bounded TI_MAX_METHOD) const char   *headers;    /* CRLF-joined, already normalized by the parent const uint8_t *body; size_t        body_len; ti_profile    profile; } ti_req; /* Response: helper -> parent. ti_decode_resp allocates; ti_resp_free releases.*
 
 #### `ui.h`
-**Path:** [`include/ui.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/ui.h)
+**Path:** [`include/ui.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/ui.h)
 
 **Enums:**
 - `ui_status` (line 19)
@@ -12588,7 +12588,7 @@ static void tes...`
 - `offset` (line 29) `typedef struct ui_line { size_t offset;` - *A laid-out line is a contiguous slice [offset, offset+len) of the source * text (no copy): render with text + offset over len bytes.*
 
 #### `url.h`
-**Path:** [`include/url.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/url.h)
+**Path:** [`include/url.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/url.h)
 
 **Enums:**
 - `url_status` (line 32)
@@ -12613,7 +12613,7 @@ static void tes...`
 - `url_parts` (line 129) - *Components of a validated absolute https URL, sliced for a JS location object. Every field ALIASES the input url (not owned, valid while url is alive); lengths exclude any NUL. Absent components have length 0. pathname is the literal path * span and is empty when the URL has no path (the location shim presents "" as "/").*
 
 #### `util.h`
-**Path:** [`include/util.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/util.h)
+**Path:** [`include/util.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/util.h)
 **File Doc:** *util.h — shared pure helpers (no I/O except where noted). Static inline so each compilation unit gets its own copy without adding link dependencies.*
 
 **Functions:**
@@ -12627,7 +12627,7 @@ static void tes...`
 - `UTIL_H` (line 5) `#define UTIL_H`
 
 #### `web_storage.h`
-**Path:** [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/web_storage.h)
+**Path:** [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/web_storage.h)
 
 **Functions:**
 - `wst_new` (line 25) `wst_db *wst_new(void);` - *web_storage — in-MEMORY localStorage for trusted hosts (owner decision: nothing persists to disk). Pure, I/O-free: a per-origin key/value database with a quota, plus the bounded wire snapshot the confined worker sends back, validated in full before it may touch the database. See spec/web_storage.md.  #define WST_MAX_ORIGINS 256u #define WST_MAX_KEYS    65536u #define WST_QUOTA       ((size_t)(5u * 1024u * 1024u))   /* key + value bytes per origin #define WST_ORIGIN_MAX  512u typedef struct wst_db wst_db; /* Empty database, or NULL on OOM.*
@@ -12649,7 +12649,7 @@ static void tes...`
 - `wst_db` (line 21) `typedef struct wst_db wst_db;` - *web_storage — in-MEMORY localStorage for trusted hosts (owner decision: nothing persists to disk). Pure, I/O-free: a per-origin key/value database with a quota, plus the bounded wire snapshot the confined worker sends back, validated in full before it may touch the database. See spec/web_storage.md.  #define WST_MAX_ORIGINS 256u #define WST_MAX_KEYS    65536u #define WST_QUOTA       ((size_t)(5u * 1024u * 1024u))   /* key + value bytes per origin define WST_ORIGIN_MAX  512u*
 
 #### `webcaps.h`
-**Path:** [`include/webcaps.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/webcaps.h)
+**Path:** [`include/webcaps.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/webcaps.h)
 
 **Macros:**
 - `FREEDOM_WEBCAPS_H` (line 2) `#define FREEDOM_WEBCAPS_H`
@@ -12663,7 +12663,7 @@ static void tes...`
 - `js_mode` (line 57) `typedef struct wc_input { jsp_mode js_mode;` - *Per-host derivation inputs (GUI path). host_in_js / host_in_allow are nonzero iff the page host is on js.conf / allow.conf (e.g. hb_is_allowlisted, subdomain-aware). user_css / user_images are the user's session toggles; reader is distraction-free * (reader) mode.*
 
 #### `webfont.h`
-**Path:** [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/webfont.h)
+**Path:** [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/webfont.h)
 
 **Functions:**
 - `wf_name_hash` (line 69) `static inline unsigned wf_name_hash(const char *s, size_t n)` - *FNV-1a (32-bit) over s[0,n), lowercased per byte, for author family names. The worker hashes the cascaded first-name, the parent hashes scanned @font-face families; equal names hash equal on both sides regardless of the author's capitalisation. Empty/NULL hashes to 0 (="no webfont"); a nonempty name that hashes to 0 is remapped to 1 so 0 keeps its single meaning. Pure, no allocation. Static inline (like the csel_* ASCII helpers) so the * cascade side needs no new link edge: every css.o consumer already links.*
@@ -12691,7 +12691,7 @@ static void tes...`
 - `family` (line 30) `typedef struct wf_ref { char family[WF_FAMILY_MAX];` - *Upper bound on a data: font URL string: it must decode within the face cap (base64 inflates 4/3), plus scheme/mime slack. Longer is rejected before * decoding (fail closed, no big allocation). define WF_DATA_URL_MAX ((WF_MAX_FACE_BYTES * 4u) / 3u + 256u)*
 
 #### `webfont_load.h`
-**Path:** [`include/webfont_load.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/webfont_load.h)
+**Path:** [`include/webfont_load.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/webfont_load.h)
 
 **Functions:**
 - `free` (line 31) `* free()), *out_status the HTTP status. Nonzero on refusal/error (fail-closed: * the face is skipped, never the page). Implemented by the parent around its * own policy-gated fetcher. */ typedef int (`
@@ -12707,7 +12707,7 @@ static void tes...`
 - `wf_sheet` (line 24) - *One collected stylesheet: text plus the URL it was fetched from (the * resolution base for its relative font URLs; inline <style> uses page_url).*
 
 #### `ws_hub.h`
-**Path:** [`include/ws_hub.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/ws_hub.h)
+**Path:** [`include/ws_hub.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/ws_hub.h)
 
 **Functions:**
 - `wh_new` (line 34) `wh_hub *wh_new(void);` - *#define WH_MAX 8   /* == JD_WS_MAX: sockets per page /* Event kinds delivered to the page; values match tab_ws_event_kind. enum { WH_EV_OPEN = 1, WH_EV_TEXT = 2, WH_EV_BINARY = 3, WH_EV_CLOSE = 4, WH_EV_ERROR = 5 }; /* Abnormal closure code (RFC 6455 7.4.1) reported for a failed or broken socket. #define WH_CLOSE_ABNORMAL 1006 typedef void (*wh_emit_fn)(void *ctx, int id, int kind, int code, const char *data, size_t len); typedef struct wh_hub wh_hub; /* New empty hub with its notify pipe, or NULL on OOM / pipe failure.*
@@ -12731,7 +12731,7 @@ static void tes...`
 - `wh_hub` (line 30) `typedef struct wh_hub wh_hub;`
 
 #### `zoom.h`
-**Path:** [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/zoom.h)
+**Path:** [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/zoom.h)
 
 **Functions:**
 - `zm_clamp` (line 26) `int zm_clamp(int pct);` - *stops (50..300) so Ctrl + / Ctrl - land on predictable values, like a mainstream browser. Every function clamps its input to [ZM_MIN_PCT, ZM_MAX_PCT] first, so an out-of-range value (e.g. a corrupted restore) can never escape the bounds. No allocation, no I/O, no global state; reentrant.  The GUI owns the state (browser_window.zoom_pct) and the Cairo scaling; it only calls these. See spec/zoom.md.  #define ZM_MIN_PCT     50 #define ZM_MAX_PCT     300 #define ZM_DEFAULT_PCT 100 /* Clamp pct to [ZM_MIN_PCT, ZM_MAX_PCT].*
@@ -12748,7 +12748,7 @@ static void tes...`
 - `ZM_DEFAULT_PCT` (line 23) `#define ZM_DEFAULT_PCT`
 
 #### `js_dom_ext.h`
-**Path:** [`src/js_dom_ext.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/js_dom_ext.h)
+**Path:** [`src/js_dom_ext.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/js_dom_ext.h)
 **File Doc:** *Private to js_dom.c / js_dom_ext.c: installs the DOM Standard extras (tree*
 
 **Functions:**
@@ -12758,7 +12758,7 @@ static void tes...`
 - `FREEDOM_JS_DOM_EXT_H` (line 2) `#define FREEDOM_JS_DOM_EXT_H`
 
 #### `js_dom_internal.h`
-**Path:** [`src/js_dom_internal.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/js_dom_internal.h)
+**Path:** [`src/js_dom_internal.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/js_dom_internal.h)
 **File Doc:** *Private to the js_dom family (js_dom.c, js_fetch.c, js_events.c, js_embed.c): the context accessors every native needs. Engine types stay out of include/.*
 
 **Functions:**
@@ -12770,7 +12770,7 @@ static void tes...`
 - `FREEDOM_JS_DOM_INTERNAL_H` (line 2) `#define FREEDOM_JS_DOM_INTERNAL_H`
 
 #### `js_location_internal.h`
-**Path:** [`src/js_location_internal.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/js_location_internal.h)
+**Path:** [`src/js_location_internal.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/js_location_internal.h)
 **File Doc:** *Private to js_dom.c / js_location.c: the dom.histTarget native lives with the*
 
 **Functions:**
@@ -12781,8 +12781,8 @@ static void tes...`
 
 ### PY (8 files)
 
-#### [`app.py`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/app.py)
-**Path:** [`app.py`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/app.py)
+#### [`app.py`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/app.py)
+**Path:** [`app.py`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/app.py)
 **File Doc:** *app.py  Author: Gris Iscomeback Email: grisun0[at]proton[dot]me Creation Date: 06/18/2026 License: GPL v3  Description: MCP server to monitor AFL++ fuzzing sessions and execute FreeDom in headless mode.*
 
 **Functions:**
@@ -12794,7 +12794,7 @@ Args:
     payload_path: The relative or absolute path to the HTML/JS file to process (e.g., 'fuzz/in/seed.html').*
 
 #### `ffgeom.py`
-**Path:** [`tools/ffgeom.py`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/ffgeom.py)
+**Path:** [`tools/ffgeom.py`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/ffgeom.py)
 **File Doc:** *ffgeom -- Firefox geometry as TEXT, no image reading.  The `make geom` loop needs Firefox's getBoundingClientRect() numbers, and its only headless output here is a screenshot. This tool turns that screenshot into a text dump mechanically: the probe page replaces the body with a BIT-GRID canvas that encodes every measured rect as black/white cells, this script decodes the cells back into numbers, and prints one line per rect:  <index> <tag>.<class> top=<t> left=<l> w=<w> h=<h>  The encoding is a fixed grid, no OCR, no image model: - canvas 64px wide, each row 16 cells of 4x4px, one row per 16-bit VALUE - row 0: magic 0xC0DE (16 bits) + row count (16 bits) - then per rect: 4 rows (top, left, w, h), MSB first - rows continue per rect; the decoded count bounds the region read  The decoded values are what `make geom` prints beside Freedom's own --dump-layout, so a layout difference reads as two columns of numbers instead of being guessed from pixels. The canvas is white and fixed at the top-left of the viewport, so the grid region carries no underlying page ink.  Usage: ffgeom probe <page.html> <selector> <out.html> ffgeom decode <screenshot.png>  Both steps run through `make geom` (the Makefile is the single source of truth); this script is the thin worker it delegates to. Pure python, no dependencies, no network. It reads only local files the harness produced.*
 
 **Functions:**
@@ -12816,21 +12816,21 @@ one rect (its height), which decode() returns as the first element's h value.*
 - `word` (line 209) `def word(grid_row, origin)`
 
 #### `ffq.py`
-**Path:** [`tools/ffq.py`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/ffq.py)
+**Path:** [`tools/ffq.py`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/ffq.py)
 **File Doc:** *ffq -- ask Firefox what it computed, as TEXT.  `make geom` prints Firefox's rects as an image; this tool prints them (and any computed property) as plain lines, so a layout difference is one grep away instead of a guess. The page loads with JavaScript OFF and the network dead, exactly like `make parity` (file:// stays reachable); the query itself runs through geckodriver, which executes outside the page's own script policy.  Usage: ffq.py <page.html> <css-selector> [prop ...] [--width N] [--height N] [--max N] Prints one line per match: <i> <tag>.<class> x=.. y=.. w=.. h=..  prop=value ... Coordinates are document coordinates (scroll included), integers.*
 
 **Functions:**
 - `main` (line 22) `def main()`
 
 #### `ffshot.py`
-**Path:** [`tools/ffshot.py`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/ffshot.py)
+**Path:** [`tools/ffshot.py`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/ffshot.py)
 **File Doc:** *ffshot -- full-page Firefox screenshot at a FIXED viewport, for `make parity`/`make wpt`.  `firefox --screenshot` sizes its viewport itself, so a page whose layout depends on `vh` (a hero of `min-height:100vh`, a sticky sidebar capped at `100vh`) rendered against a different viewport than Freedom's normalised 1080px one and scored as an engine bug. This drives the same Firefox through geckodriver with an explicit window size and asks for the full-page capture, so both engines see the same `vh`.  Same policy as the rest of the harness: JavaScript off and every network request sent to a dead proxy (file:// and data: stay reachable), because Freedom renders with JS off and blocks third parties by doctrine -- the reference has to measure the same document.  Usage: ffshot.py <page.html> <out.png> [width] [height] Exit 0 on success; any failure prints one line to stderr and exits 1.*
 
 **Functions:**
 - `main` (line 24) `def main()`
 
 #### `mutate.py`
-**Path:** [`tools/mutate.py`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/mutate.py)
+**Path:** [`tools/mutate.py`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/mutate.py)
 **File Doc:** *mutate -- compile-time mutation testing for the CMocka suites.  One mutant = one operator substitution in one src/ file that has a matching tests/test_<module>.c. The mutated source replaces the original for a single `make build/test_<module>` build and run, then the original is restored.  killed          the suite ran and at least one test failed survived        the suite passed on the mutated code (a blind spot) killed-by-build the mutation broke -Werror or the link (reported apart, because a syntax error is not the suite's work)  Exit status: 0 when every mutant died, 1 when any mutant survived.  The mutation set is deliberately mechanical (comparison/relational/logical/ arithmetic operators): each is one token swap on a line of the module's own code, never inside comments or strings. Only the first MUTATE_MAX sites per file are taken, in line order, so the run stays bounded.  Usage: tools/mutate.py [--max N] [--mods a,b,c] [--verbose]*
 
 **Functions:**
@@ -12842,7 +12842,7 @@ one rect (its height), which decode() returns as the first element's h value.*
 - `main` (line 137) `def main(argv)`
 
 #### `pngprof.py`
-**Path:** [`tools/pngprof.py`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/pngprof.py)
+**Path:** [`tools/pngprof.py`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/pngprof.py)
 **File Doc:** *pngprof -- structural ink-profile dump for page screenshots.  Build-time tool for Freedom layout work (companion to tools/pngdiff.c). Where pngdiff reduces two renders to one scalar score, pngprof prints WHERE the ink sits: the horizontal column profile split into vertical bands, and the cumulative vertical ink distribution. That is what turns a divergence like "slashdot col_mae 0.39" into a statement like "the article column spans x=120..600 in Firefox but x=0..950 in Freedom".  It answers the questions an agent cannot answer by looking at the PNG: with no image input available (or when the numbers matter more than the picture), the agent reads these profiles instead. Ink is defined against the image's modal background luminance, exactly like pngdiff, so a dark author theme and a forced light theme compare meaningfully.  Decoder: pure python (zlib + the five PNG filters), no third-party packages, so it runs anywhere the repo runs. RGBA/RGB/grey/16-bit screenshots all normalise to an 8-bit RGB row buffer. It reads only local files that the harness or the operator just produced; it never sees remote content and is not part of the browser's attack surface.  Usage: pngprof <image.png> [--bands N] [--cols C] [--rows R]  Output (stdout): - image width/height and the background luminance used - the column profile: C buckets, each printed as the ink fraction of that bucket's cells, repeated per vertical band*
 
 **Functions:**
@@ -12852,14 +12852,14 @@ one rect (its height), which decode() returns as the first element's h value.*
 - `main` (line 109) `def main(argv)`
 
 #### `prune.py`
-**Path:** [`tools/prune.py`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/prune.py)
+**Path:** [`tools/prune.py`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/prune.py)
 **File Doc:** *prune -- cut a corpus page down to ONE subtree, keeping its whole ancestor chain.  Isolating a layout bug on a 400 KB page by eye is slow; isolating it by deleting everything that is not on the path to the element is mechanical. The <head> (every <style> and <link>) is kept as is, so the cascade is untouched; in the <body> only the target subtree and its ancestors survive, with every other sibling dropped along the path. Scripts are removed (both engines render with JS off anyway).  Usage: prune.py <page.html> <xpath> <out.html> xpath  selects the element(s) to keep, e.g. '//nav[@class="nav-primary"]' Prints the number of matched elements; exits 1 when none matched.*
 
 **Functions:**
 - `main` (line 21) `def main()`
 
 #### `snapshot.py`
-**Path:** [`tools/snapshot.py`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/snapshot.py)
+**Path:** [`tools/snapshot.py`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/snapshot.py)
 **File Doc:** *Freeze a live page into one self-contained HTML file for `make parity`.  Both engines must render the SAME document offline (spec/parity.md), so every same-site <link rel=stylesheet> is fetched once and inlined as <style>, and scripts are dropped: parity runs JS off on both sides. Nothing else is fetched.*
 
 **Functions:**
@@ -12873,31 +12873,31 @@ import carries a media condition), resolved against the SHEET url.*
 
 ### SH (5 files)
 
-#### [`docker-entrypoint.sh`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/docker-entrypoint.sh)
-**Path:** [`docker-entrypoint.sh`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/docker-entrypoint.sh)
+#### [`docker-entrypoint.sh`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/docker-entrypoint.sh)
+**Path:** [`docker-entrypoint.sh`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/docker-entrypoint.sh)
 
 *No symbols extracted*
 
-#### [`docker_run.sh`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/docker_run.sh)
-**Path:** [`docker_run.sh`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/docker_run.sh)
+#### [`docker_run.sh`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/docker_run.sh)
+**Path:** [`docker_run.sh`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/docker_run.sh)
 **File Doc:** *Thin wrapper. The docker build/run lives in the Makefile (single source of truth).*
 
 *No symbols extracted*
 
-#### [`fuzz.sh`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/fuzz.sh)
-**Path:** [`fuzz.sh`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/fuzz.sh)
+#### [`fuzz.sh`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/fuzz.sh)
+**Path:** [`fuzz.sh`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/fuzz.sh)
 **File Doc:** *Thin wrapper. The fuzz build/run logic now lives in the Makefile (single source of truth), so it can never drift from the real build the way this script used to. make fuzz-afl   -> AFL++ over the full headless pipeline (this script) make fuzz       -> libFuzzer over the HTML parser make fuzz-pv    -> libFuzzer over the display-list builder (page_view) make fuzz-js    -> libFuzzer over the JS sandbox make fuzz-img   -> libFuzzer over the PNG decoder*
 
 *No symbols extracted*
 
-#### [`install.sh`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/install.sh)
-**Path:** [`install.sh`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/install.sh)
+#### [`install.sh`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/install.sh)
+**Path:** [`install.sh`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/install.sh)
 **File Doc:** *Exit immediately if a command exits with a non-zero status,*
 
 *No symbols extracted*
 
-#### [`run_freedom.sh`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/run_freedom.sh)
-**Path:** [`run_freedom.sh`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/run_freedom.sh)
+#### [`run_freedom.sh`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/run_freedom.sh)
+**Path:** [`run_freedom.sh`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/run_freedom.sh)
 **File Doc:** *Thin wrapper. Launches a nested weston (for boxes without a Wayland session), then runs the browser through the Makefile (single source of truth for the build). Usage: ./run_freedom.sh [url]*
 
 *No symbols extracted*

@@ -2,94 +2,94 @@
 Previous: [API_p9.md](Agent-API_p9)
 
 ## src/ws_hub.c
-Depends on: [`include/ws_hub.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/ws_hub.h)
-- `dup_str` (function) [`src/ws_hub.c:54`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/ws_hub.c#L54) `static char *dup_str(const char *s)`
-- `job_free` (function) [`src/ws_hub.c:63`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/ws_hub.c#L63) `static void job_free(wh_job *j)`
-- `job_str` (function) [`src/ws_hub.c:71`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/ws_hub.c#L71) `static int job_str(wh_job *j, size_t slot, const char **field)` -- if (n == (size_t)-1) return NULL; char *d = (char *)malloc(n + 1); if (d != NULL) memcpy(d, s, n + 1); return d; }...
-- `open_thread` (function) [`src/ws_hub.c:79`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/ws_hub.c#L79) `static void *open_thread(void *arg)`
-- `conn_clear` (function) [`src/ws_hub.c:98`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/ws_hub.c#L98) `static void conn_clear(wh_conn *c)`
-- `find_id` (function) [`src/ws_hub.c:104`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/ws_hub.c#L104) `static wh_conn *find_id(wh_hub *h, int id)`
-- `find_token` (function) [`src/ws_hub.c:110`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/ws_hub.c#L110) `static wh_conn *find_token(wh_hub *h, uint64_t token)`
-- `wh_new` (function) [`src/ws_hub.c:116`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/ws_hub.c#L116) `wh_hub *wh_new(void)`
-- `wh_free` (function) [`src/ws_hub.c:129`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/ws_hub.c#L129) `void wh_free(wh_hub *h)`
-- `wh_notify_fd` (function) [`src/ws_hub.c:144`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/ws_hub.c#L144) `int wh_notify_fd(const wh_hub *h)`
-- `wh_open_async` (function) [`src/ws_hub.c:148`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/ws_hub.c#L148) `int wh_open_async(wh_hub *h, int id, const char *url, const sf_config *cfg)`
-- `wh_on_notify` (function) [`src/ws_hub.c:192`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/ws_hub.c#L192) `void wh_on_notify(wh_hub *h, wh_emit_fn emit, void *ctx)`
-- `wh_send` (function) [`src/ws_hub.c:221`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/ws_hub.c#L221) `int wh_send(wh_hub *h, int id, const void *data, size_t len, int binary)`
-- `wh_close` (function) [`src/ws_hub.c:228`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/ws_hub.c#L228) `void wh_close(wh_hub *h, int id)`
-- `wh_close_all` (function) [`src/ws_hub.c:234`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/ws_hub.c#L234) `void wh_close_all(wh_hub *h)`
-- `wh_poll_fds` (function) [`src/ws_hub.c:240`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/ws_hub.c#L240) `size_t wh_poll_fds(const wh_hub *h, struct pollfd *out, int *ids, size_t cap)`
-- `fail_conn` (function) [`src/ws_hub.c:258`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/ws_hub.c#L258) `static void fail_conn(wh_conn *c, int id, wh_emit_fn emit, void *ctx)` -- const wh_conn *c = &h->c[i]; if (!c->used || c->pending || c->ws == NULL) continue; int fd = sf_ws_fd(c->ws); if (fd...
-- `wh_on_readable` (function) [`src/ws_hub.c:266`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/ws_hub.c#L266) `void wh_on_readable(wh_hub *h, int id, wh_emit_fn emit, void *ctx)`
-- `wh_count` (function) [`src/ws_hub.c:314`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/ws_hub.c#L314) `size_t wh_count(const wh_hub *h)`
+Depends on: [`include/ws_hub.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/ws_hub.h)
+- `dup_str` (function) [`src/ws_hub.c:54`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/ws_hub.c#L54) `static char *dup_str(const char *s)`
+- `job_free` (function) [`src/ws_hub.c:63`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/ws_hub.c#L63) `static void job_free(wh_job *j)`
+- `job_str` (function) [`src/ws_hub.c:71`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/ws_hub.c#L71) `static int job_str(wh_job *j, size_t slot, const char **field)` -- if (n == (size_t)-1) return NULL; char *d = (char *)malloc(n + 1); if (d != NULL) memcpy(d, s, n + 1); return d; }...
+- `open_thread` (function) [`src/ws_hub.c:79`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/ws_hub.c#L79) `static void *open_thread(void *arg)`
+- `conn_clear` (function) [`src/ws_hub.c:98`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/ws_hub.c#L98) `static void conn_clear(wh_conn *c)`
+- `find_id` (function) [`src/ws_hub.c:104`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/ws_hub.c#L104) `static wh_conn *find_id(wh_hub *h, int id)`
+- `find_token` (function) [`src/ws_hub.c:110`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/ws_hub.c#L110) `static wh_conn *find_token(wh_hub *h, uint64_t token)`
+- `wh_new` (function) [`src/ws_hub.c:116`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/ws_hub.c#L116) `wh_hub *wh_new(void)`
+- `wh_free` (function) [`src/ws_hub.c:129`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/ws_hub.c#L129) `void wh_free(wh_hub *h)`
+- `wh_notify_fd` (function) [`src/ws_hub.c:144`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/ws_hub.c#L144) `int wh_notify_fd(const wh_hub *h)`
+- `wh_open_async` (function) [`src/ws_hub.c:148`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/ws_hub.c#L148) `int wh_open_async(wh_hub *h, int id, const char *url, const sf_config *cfg)`
+- `wh_on_notify` (function) [`src/ws_hub.c:192`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/ws_hub.c#L192) `void wh_on_notify(wh_hub *h, wh_emit_fn emit, void *ctx)`
+- `wh_send` (function) [`src/ws_hub.c:221`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/ws_hub.c#L221) `int wh_send(wh_hub *h, int id, const void *data, size_t len, int binary)`
+- `wh_close` (function) [`src/ws_hub.c:228`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/ws_hub.c#L228) `void wh_close(wh_hub *h, int id)`
+- `wh_close_all` (function) [`src/ws_hub.c:234`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/ws_hub.c#L234) `void wh_close_all(wh_hub *h)`
+- `wh_poll_fds` (function) [`src/ws_hub.c:240`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/ws_hub.c#L240) `size_t wh_poll_fds(const wh_hub *h, struct pollfd *out, int *ids, size_t cap)`
+- `fail_conn` (function) [`src/ws_hub.c:258`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/ws_hub.c#L258) `static void fail_conn(wh_conn *c, int id, wh_emit_fn emit, void *ctx)` -- const wh_conn *c = &h->c[i]; if (!c->used || c->pending || c->ws == NULL) continue; int fd = sf_ws_fd(c->ws); if (fd...
+- `wh_on_readable` (function) [`src/ws_hub.c:266`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/ws_hub.c#L266) `void wh_on_readable(wh_hub *h, int id, wh_emit_fn emit, void *ctx)`
+- `wh_count` (function) [`src/ws_hub.c:314`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/ws_hub.c#L314) `size_t wh_count(const wh_hub *h)`
 
 ## src/zoom.c
-Depends on: [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/include/zoom.h)
-- `zm_clamp` (function) [`src/zoom.c:14`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/zoom.c#L14) `int zm_clamp(int pct)`
-- `zm_zoom_in` (function) [`src/zoom.c:20`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/zoom.c#L20) `int zm_zoom_in(int pct)`
-- `zm_zoom_out` (function) [`src/zoom.c:28`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/zoom.c#L28) `int zm_zoom_out(int pct)`
-- `zm_reset` (function) [`src/zoom.c:36`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/zoom.c#L36) `int zm_reset(void)`
-- `zm_scale` (function) [`src/zoom.c:40`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/zoom.c#L40) `double zm_scale(int pct)`
-- `zm_apply` (function) [`src/zoom.c:44`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/src/zoom.c#L44) `double zm_apply(double base_px, int pct)`
+Depends on: [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/include/zoom.h)
+- `zm_clamp` (function) [`src/zoom.c:14`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/zoom.c#L14) `int zm_clamp(int pct)`
+- `zm_zoom_in` (function) [`src/zoom.c:20`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/zoom.c#L20) `int zm_zoom_in(int pct)`
+- `zm_zoom_out` (function) [`src/zoom.c:28`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/zoom.c#L28) `int zm_zoom_out(int pct)`
+- `zm_reset` (function) [`src/zoom.c:36`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/zoom.c#L36) `int zm_reset(void)`
+- `zm_scale` (function) [`src/zoom.c:40`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/zoom.c#L40) `double zm_scale(int pct)`
+- `zm_apply` (function) [`src/zoom.c:44`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/src/zoom.c#L44) `double zm_apply(double base_px, int pct)`
 
 ## tools/ffgeom.py
-- `load_rows` (function) [`tools/ffgeom.py:116`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/ffgeom.py#L116) `def load_rows(path)`
-- `lum` (function) [`tools/ffgeom.py:169`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/ffgeom.py#L169) `def lum(p)`
-- `lum_at` (function) [`tools/ffgeom.py:181`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/ffgeom.py#L181) `def lum_at(x, y)`
-- `bit` (function) [`tools/ffgeom.py:206`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/ffgeom.py#L206) `def bit(grid_row, cell, origin)`
-- `word` (function) [`tools/ffgeom.py:209`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/ffgeom.py#L209) `def word(grid_row, origin)`
-- `decode` (function) [`tools/ffgeom.py:239`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/ffgeom.py#L239) `def decode(path)`
-- `probe` (function) [`tools/ffgeom.py:265`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/ffgeom.py#L265) `def probe(page, selector, out_html)`
-- `height_probe` (function) [`tools/ffgeom.py:279`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/ffgeom.py#L279) `def height_probe(page, out_html)`
-- `height` (function) [`tools/ffgeom.py:292`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/ffgeom.py#L292) `def height(path)` -- Decodes the scrollHeight carried by the #__ffh sentinel: the probe encodes one rect (its height), which decode()...
-- `main` (function) [`tools/ffgeom.py:301`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/ffgeom.py#L301) `def main(argv)`
+- `load_rows` (function) [`tools/ffgeom.py:116`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/ffgeom.py#L116) `def load_rows(path)`
+- `lum` (function) [`tools/ffgeom.py:169`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/ffgeom.py#L169) `def lum(p)`
+- `lum_at` (function) [`tools/ffgeom.py:181`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/ffgeom.py#L181) `def lum_at(x, y)`
+- `bit` (function) [`tools/ffgeom.py:206`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/ffgeom.py#L206) `def bit(grid_row, cell, origin)`
+- `word` (function) [`tools/ffgeom.py:209`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/ffgeom.py#L209) `def word(grid_row, origin)`
+- `decode` (function) [`tools/ffgeom.py:239`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/ffgeom.py#L239) `def decode(path)`
+- `probe` (function) [`tools/ffgeom.py:265`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/ffgeom.py#L265) `def probe(page, selector, out_html)`
+- `height_probe` (function) [`tools/ffgeom.py:279`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/ffgeom.py#L279) `def height_probe(page, out_html)`
+- `height` (function) [`tools/ffgeom.py:292`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/ffgeom.py#L292) `def height(path)` -- Decodes the scrollHeight carried by the #__ffh sentinel: the probe encodes one rect (its height), which decode()...
+- `main` (function) [`tools/ffgeom.py:301`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/ffgeom.py#L301) `def main(argv)`
 
 ## tools/ffq.py
-- `main` (function) [`tools/ffq.py:22`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/ffq.py#L22) `def main()`
+- `main` (function) [`tools/ffq.py:22`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/ffq.py#L22) `def main()`
 
 ## tools/ffshot.py
-- `main` (function) [`tools/ffshot.py:24`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/ffshot.py#L24) `def main()`
+- `main` (function) [`tools/ffshot.py:24`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/ffshot.py#L24) `def main()`
 
 ## tools/gen_psl.c
-- `vec_push` (function) [`tools/gen_psl.c:27`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/gen_psl.c#L27) `static void vec_push(vec *v, const char *s)`
-- `cmp_str` (function) [`tools/gen_psl.c:38`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/gen_psl.c#L38) `static int cmp_str(const void *a, const void *b)`
-- `sort_unique` (function) [`tools/gen_psl.c:43`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/gen_psl.c#L43) `static void sort_unique(vec *v)` -- v->cap = v->cap ? v->cap * 2 : 1024; v->items = (char **)realloc(v->items, v->cap * sizeof *v->items); if (v->items...
-- `ascii_lower` (function) [`tools/gen_psl.c:55`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/gen_psl.c#L55) `static void ascii_lower(char *s)` -- /* Sorts then drops adjacent duplicates in place. static void sort_unique(vec *v) { qsort(v->items, v->len, sizeof...
-- `emit` (function) [`tools/gen_psl.c:61`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/gen_psl.c#L61) `static void emit(const char *name, vec *v)`
-- `main` (function) [`tools/gen_psl.c:67`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/gen_psl.c#L67) `int main(int argc, char **argv)`
+- `vec_push` (function) [`tools/gen_psl.c:27`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/gen_psl.c#L27) `static void vec_push(vec *v, const char *s)`
+- `cmp_str` (function) [`tools/gen_psl.c:38`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/gen_psl.c#L38) `static int cmp_str(const void *a, const void *b)`
+- `sort_unique` (function) [`tools/gen_psl.c:43`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/gen_psl.c#L43) `static void sort_unique(vec *v)` -- v->cap = v->cap ? v->cap * 2 : 1024; v->items = (char **)realloc(v->items, v->cap * sizeof *v->items); if (v->items...
+- `ascii_lower` (function) [`tools/gen_psl.c:55`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/gen_psl.c#L55) `static void ascii_lower(char *s)` -- /* Sorts then drops adjacent duplicates in place. static void sort_unique(vec *v) { qsort(v->items, v->len, sizeof...
+- `emit` (function) [`tools/gen_psl.c:61`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/gen_psl.c#L61) `static void emit(const char *name, vec *v)`
+- `main` (function) [`tools/gen_psl.c:67`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/gen_psl.c#L67) `int main(int argc, char **argv)`
 
 ## tools/mutate.py
-- `line_sites` (function) [`tools/mutate.py:41`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/mutate.py#L41) `def line_sites(text)`
-- `mutate_line` (function) [`tools/mutate.py:75`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/mutate.py#L75) `def mutate_line(line, op)`
-- `find_modules` (function) [`tools/mutate.py:107`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/mutate.py#L107) `def find_modules(root)`
-- `run_make` (function) [`tools/mutate.py:116`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/mutate.py#L116) `def run_make(root, target)`
-- `run_bin` (function) [`tools/mutate.py:125`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/mutate.py#L125) `def run_bin(path)`
-- `main` (function) [`tools/mutate.py:137`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/mutate.py#L137) `def main(argv)`
+- `line_sites` (function) [`tools/mutate.py:41`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/mutate.py#L41) `def line_sites(text)`
+- `mutate_line` (function) [`tools/mutate.py:75`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/mutate.py#L75) `def mutate_line(line, op)`
+- `find_modules` (function) [`tools/mutate.py:107`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/mutate.py#L107) `def find_modules(root)`
+- `run_make` (function) [`tools/mutate.py:116`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/mutate.py#L116) `def run_make(root, target)`
+- `run_bin` (function) [`tools/mutate.py:125`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/mutate.py#L125) `def run_bin(path)`
+- `main` (function) [`tools/mutate.py:137`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/mutate.py#L137) `def main(argv)`
 
 ## tools/pngdiff.c
-- `pd_reader_close` (function) [`tools/pngdiff.c:79`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/pngdiff.c#L79) `static void pd_reader_close(pd_reader *r)`
-- `pd_reader_open` (function) [`tools/pngdiff.c:88`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/pngdiff.c#L88) `static int pd_reader_open(pd_reader *r, const char *path)` -- Opens `path` and normalises whatever colour type it carries into 8-bit RGB, so * the two passes below can assume...
-- `png_set_background` (function) [`tools/pngdiff.c:116`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/pngdiff.c#L116) `png_set_background(r->png, &(png_color_16)` -- Compose against white rather than dropping alpha: a transparent region of a screenshot is what the viewer would see...
-- `pd_lum` (function) [`tools/pngdiff.c:141`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/pngdiff.c#L141) `static double pd_lum(const png_byte *p)`
-- `pd_background` (function) [`tools/pngdiff.c:147`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/pngdiff.c#L147) `static int pd_background(const char *path, double *out_bg)` -- Pass 1: the modal luminance IS the page background.
-- `pd_profile_of` (function) [`tools/pngdiff.c:175`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/pngdiff.c#L175) `static int pd_profile_of(const char *path, pd_profile *out)` -- int b = (int)(pd_lum(&r.row[(size_t)x * 3u]) + 0.5); if (b < 0) b = 0; if (b > 255) b = 255; hist[b]++; } } int best...
-- `pd_mae` (function) [`tools/pngdiff.c:227`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/pngdiff.c#L227) `static double pd_mae(const double *a, const double *b, size_t n)`
-- `main` (function) [`tools/pngdiff.c:233`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/pngdiff.c#L233) `int main(int argc, char **argv)`
+- `pd_reader_close` (function) [`tools/pngdiff.c:79`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/pngdiff.c#L79) `static void pd_reader_close(pd_reader *r)`
+- `pd_reader_open` (function) [`tools/pngdiff.c:88`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/pngdiff.c#L88) `static int pd_reader_open(pd_reader *r, const char *path)` -- Opens `path` and normalises whatever colour type it carries into 8-bit RGB, so * the two passes below can assume...
+- `png_set_background` (function) [`tools/pngdiff.c:116`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/pngdiff.c#L116) `png_set_background(r->png, &(png_color_16)` -- Compose against white rather than dropping alpha: a transparent region of a screenshot is what the viewer would see...
+- `pd_lum` (function) [`tools/pngdiff.c:141`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/pngdiff.c#L141) `static double pd_lum(const png_byte *p)`
+- `pd_background` (function) [`tools/pngdiff.c:147`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/pngdiff.c#L147) `static int pd_background(const char *path, double *out_bg)` -- Pass 1: the modal luminance IS the page background.
+- `pd_profile_of` (function) [`tools/pngdiff.c:175`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/pngdiff.c#L175) `static int pd_profile_of(const char *path, pd_profile *out)` -- int b = (int)(pd_lum(&r.row[(size_t)x * 3u]) + 0.5); if (b < 0) b = 0; if (b > 255) b = 255; hist[b]++; } } int best...
+- `pd_mae` (function) [`tools/pngdiff.c:227`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/pngdiff.c#L227) `static double pd_mae(const double *a, const double *b, size_t n)`
+- `main` (function) [`tools/pngdiff.c:233`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/pngdiff.c#L233) `int main(int argc, char **argv)`
 
 ## tools/pngprof.py
-- `load_rows` (function) [`tools/pngprof.py:41`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/pngprof.py#L41) `def load_rows(path)`
-- `lum` (function) [`tools/pngprof.py:95`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/pngprof.py#L95) `def lum(p)`
-- `render_glyph` (function) [`tools/pngprof.py:99`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/pngprof.py#L99) `def render_glyph(v)`
-- `main` (function) [`tools/pngprof.py:109`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/pngprof.py#L109) `def main(argv)`
+- `load_rows` (function) [`tools/pngprof.py:41`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/pngprof.py#L41) `def load_rows(path)`
+- `lum` (function) [`tools/pngprof.py:95`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/pngprof.py#L95) `def lum(p)`
+- `render_glyph` (function) [`tools/pngprof.py:99`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/pngprof.py#L99) `def render_glyph(v)`
+- `main` (function) [`tools/pngprof.py:109`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/pngprof.py#L109) `def main(argv)`
 
 ## tools/prune.py
-- `main` (function) [`tools/prune.py:21`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/prune.py#L21) `def main()`
+- `main` (function) [`tools/prune.py:21`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/prune.py#L21) `def main()`
 
 ## tools/snapshot.py
-- `fetch` (function) [`tools/snapshot.py:17`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/snapshot.py#L17) `def fetch(url)`
-- `expand_imports` (function) [`tools/snapshot.py:31`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/snapshot.py#L31) `def expand_imports(css, base, depth)` -- Replace each @import with the imported text (wrapped in @media when the import carries a media condition), resolved...
-- `repl` (function) [`tools/snapshot.py:34`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/snapshot.py#L34) `def repl(m)`
-- `inline_css` (function) [`tools/snapshot.py:48`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/snapshot.py#L48) `def inline_css(html, base)`
-- `repl` (function) [`tools/snapshot.py:49`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/snapshot.py#L49) `def repl(m)`
-- `main` (function) [`tools/snapshot.py:69`](https://github.com/grisuno/FreeDom/blob/a7d03dff12577c98fd2342475367e29b2a3889d9/tools/snapshot.py#L69) `def main()`
+- `fetch` (function) [`tools/snapshot.py:17`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/snapshot.py#L17) `def fetch(url)`
+- `expand_imports` (function) [`tools/snapshot.py:31`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/snapshot.py#L31) `def expand_imports(css, base, depth)` -- Replace each @import with the imported text (wrapped in @media when the import carries a media condition), resolved...
+- `repl` (function) [`tools/snapshot.py:34`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/snapshot.py#L34) `def repl(m)`
+- `inline_css` (function) [`tools/snapshot.py:48`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/snapshot.py#L48) `def inline_css(html, base)`
+- `repl` (function) [`tools/snapshot.py:49`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/snapshot.py#L49) `def repl(m)`
+- `main` (function) [`tools/snapshot.py:69`](https://github.com/grisuno/FreeDom/blob/c61e1e6bc23d8947fd2c44602e430a15a2857f13/tools/snapshot.py#L69) `def main()`
 
