@@ -56,11 +56,11 @@ readmenator query "<question>" --target freedom-0.0.3
 
 | File | Score |
 |------|-------|
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/gui/browser_ui.c) | 150.4 (large, maybe generated) |
-| [`include/css.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/css.h) | 87.8 |
-| [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/src/tab.c) | 58.2 |
-| [`src/css.c`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/src/css.c) | 54.4 (large, maybe generated) |
-| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/src/page_view.c) | 54.0 (large, maybe generated) |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/gui/browser_ui.c) | 150.4 (large, maybe generated) |
+| [`include/css.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/css.h) | 87.8 |
+| [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/src/tab.c) | 58.2 |
+| [`src/css.c`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/src/css.c) | 54.4 (large, maybe generated) |
+| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/src/page_view.c) | 54.0 (large, maybe generated) |
 
 ## Strongest Connections
 

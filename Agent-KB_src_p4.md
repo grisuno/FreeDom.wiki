@@ -60,7 +60,7 @@ Previous: [KB_src_p3.md](Agent-KB_src_p3)
   - `HL_FONT_MAX_SHEETS` (macro, line 538) `#define HL_FONT_MAX_SHEETS`
   - `HL_FONT_MAX_BYTES` (macro, line 539) `#define HL_FONT_MAX_BYTES`
   - `HL_JS_NAV_MAX` (macro, line 867) `#define HL_JS_NAV_MAX`
-- Depends on: [`include/dom_debug.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/dom_debug.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/freebug.h), [`include/hls.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/hls.h), [`include/hostblock.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/hostblock.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/html_parse.h), [`include/js_policy.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/js_policy.h), [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/link_nav.h), [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/media_decoder.h), [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/net_realm.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/page_view.h), [`include/perf_trace.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/perf_trace.h), [`include/prefetch.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/prefetch.h), [`include/render_doc.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/render_doc.h), [`include/render_policy.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/render_policy.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/request_policy.h), [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/secure_fetch.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/tab.h), [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/text_shape.h), [`include/tls_impersonate.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/tls_impersonate.h), [`include/ui.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/ui.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/url.h), [`include/webcaps.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/webcaps.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/webfont.h), [`include/webfont_load.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/webfont_load.h)
+- Depends on: [`include/dom_debug.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/dom_debug.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/freebug.h), [`include/hls.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/hls.h), [`include/hostblock.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/hostblock.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/html_parse.h), [`include/js_policy.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/js_policy.h), [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/link_nav.h), [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/media_decoder.h), [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/net_realm.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/page_view.h), [`include/perf_trace.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/perf_trace.h), [`include/prefetch.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/prefetch.h), [`include/render_doc.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/render_doc.h), [`include/render_policy.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/render_policy.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/request_policy.h), [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/secure_fetch.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/tab.h), [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/text_shape.h), [`include/tls_impersonate.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/tls_impersonate.h), [`include/ui.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/ui.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/url.h), [`include/webcaps.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/webcaps.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/webfont.h), [`include/webfont_load.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/webfont_load.h)
 
 ## src/hls.c
 - Doc: last_char: Finds the last occurrence of character `c` in `s` (length `n`). * Returns NULL if not...
@@ -80,7 +80,7 @@ Previous: [KB_src_p3.md](Agent-KB_src_p3)
   - `name` (function, line 46) `* attr is the attribute name (e.g. "BANDWIDTH=");`
   - `_GNU_SOURCE` (macro, line 21) `#define _GNU_SOURCE`
   - `_POSIX_C_SOURCE` (macro, line 22) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/hls.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/hls.h)
+- Depends on: [`include/hls.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/hls.h)
 
 ## src/hostblock.c
 - Doc: table_probe: Finds the slot for key (length klen) in t, which must have a free slot.
@@ -105,7 +105,7 @@ Previous: [KB_src_p3.md](Agent-KB_src_p3)
   - `hb_count` (function, line 238) `size_t hb_count(const hb_set *s, hb_list list)`
   - `HB_MAX_HOST` (macro, line 19) `#define HB_MAX_HOST`
   - `HB_INIT_CAP` (macro, line 20) `#define HB_INIT_CAP`
-- Depends on: [`include/hostblock.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/hostblock.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/util.h)
+- Depends on: [`include/hostblock.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/hostblock.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/util.h)
 
 ## src/hostedit.c
 - Doc: valid_host: #include "hostedit.h" #include <string.h> static char he_lower(char c) { return (c...
@@ -126,7 +126,7 @@ Previous: [KB_src_p3.md](Agent-KB_src_p3)
   - `suggest_cb` (function, line 144) `static int suggest_cb(const char *ts, size_t tl, void *vctx)`
   - `he_suggest` (function, line 164) `int he_suggest(const char *text, const char *query,
                char results[][HE_MAX_HOST + 1...`
-- Depends on: [`include/hostedit.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/hostedit.h)
+- Depends on: [`include/hostedit.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/hostedit.h)
 
 ## src/html_parse.c
 - Doc: node_next: }; /* --- helpers --- static char *dup_bytes(const lxb_char_t *src, size_t len) { if...
@@ -164,7 +164,7 @@ Previous: [KB_src_p3.md](Agent-KB_src_p3)
   - `hp_document_root` (function, line 489) `const void *hp_document_root(const hp_document *doc)`
   - `lxb_dom_element_has_attribute` (function, line 230) `&& lxb_dom_element_has_attribute(sel, (const lxb_char_t *)"nomodule", 8);`
   - `_POSIX_C_SOURCE` (macro, line 9) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/dom.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/html_parse.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/util.h)
+- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/dom.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/html_parse.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/util.h)
 
 ## src/image_decode.c
 - Doc: jpeg_err_ctx: libjpeg error manager that longjmps instead of calling exit(), so a hostile JPEG *...
@@ -201,7 +201,7 @@ Previous: [KB_src_p3.md](Agent-KB_src_p3)
   - `exit` (function, line 6) `* malformed stream fails closed instead of calling exit(). GIF uses an own pure-C * bounded LZW decoder (no giflib)....`
   - `PNG_IHDR_MIN` (macro, line 34) `#define PNG_IHDR_MIN`
   - `GIF_LZW_MAX_CODES` (macro, line 253) `#define GIF_LZW_MAX_CODES`
-- Depends on: [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/image_decode.h)
+- Depends on: [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/image_decode.h)
 
 ## src/import_map.c
 - Doc: str: A JSON string into an owned UTF-8 buffer (escapes decoded; a lone surrogate or a * raw...
@@ -233,7 +233,7 @@ Previous: [KB_src_p3.md](Agent-KB_src_p3)
   - `im_free` (function, line 343) `void im_free(im_map *m)`
   - `IM_MAX_DEPTH` (macro, line 16) `#define IM_MAX_DEPTH`
   - `IM_URL_MAX` (macro, line 17) `#define IM_URL_MAX`
-- Depends on: [`include/import_map.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/import_map.h)
+- Depends on: [`include/import_map.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/import_map.h)
 
 ## src/interp.c
 - Doc: solve_bezier_t: } static double sample_bezier_dx(double t, double cx1, double cx2) { return 3.0...
@@ -265,7 +265,7 @@ Previous: [KB_src_p3.md](Agent-KB_src_p3)
   - `ip_anim_tick` (function, line 236) `int ip_anim_tick(ip_anim *a, double dt_ms)`
   - `ip_anim_current` (function, line 282) `double ip_anim_current(const ip_anim *a)`
   - `ip_anim_done` (function, line 320) `int ip_anim_done(const ip_anim *a)`
-- Depends on: [`include/interp.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/interp.h)
+- Depends on: [`include/interp.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/interp.h)
 
 ## src/js_dom.c
 - Doc: jd_handle: Coerces a JS argument to a node handle.
@@ -358,7 +358,7 @@ static int cb_append(char **bu...`
   - `geometry` (function, line 1217) `* constant geometry (zero real leak);`
   - `size` (function, line 1220) `* the viewport reads a fixed normalized size (matches the 1920 width * anti_fp uses for @media, not the real window);`
   - `_GNU_SOURCE` (macro, line 10) `#define _GNU_SOURCE`
-- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/dom.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/freebug.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/html_parse.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/js_dom.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/js_sandbox.h), [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/web_storage.h), [`src/js_dom_ext.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/src/js_dom_ext.h), [`src/js_dom_internal.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/src/js_dom_internal.h), [`src/js_location_internal.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/src/js_location_internal.h)
+- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/dom.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/freebug.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/html_parse.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/js_dom.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/js_sandbox.h), [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/web_storage.h), [`src/js_dom_ext.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/src/js_dom_ext.h), [`src/js_dom_internal.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/src/js_dom_internal.h), [`src/js_location_internal.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/src/js_location_internal.h)
 
 ## src/js_dom_ext.c
 - Layer: utility
@@ -367,7 +367,7 @@ static int cb_append(char **bu...`
   - `run` (function, line 366) `static int run(JSContext *ctx, const char *src, size_t len, const char *name)`
   - `jdx_install` (function, line 374) `int jdx_install(JSContext *ctx)`
   - `identity` (function, line 96) `* identity (host/shadowRoot/mode preserved) but every mutation ALSO mirrors * into the host's light DOM via dom.*...`
-- Depends on: [`src/js_dom_ext.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/src/js_dom_ext.h)
+- Depends on: [`src/js_dom_ext.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/src/js_dom_ext.h)
 
 ## src/js_dom_ext.h
 - Doc: Private to js_dom.c / js_dom_ext.c: installs the DOM Standard extras (tree
@@ -376,7 +376,7 @@ static int cb_append(char **bu...`
 - Symbols:
   - `jdx_install` (function, line 10) `int jdx_install(JSContext *ctx);`
   - `FREEDOM_JS_DOM_EXT_H` (macro, line 2) `#define FREEDOM_JS_DOM_EXT_H`
-- Imported by: [`src/js_dom.c`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/src/js_dom.c), [`src/js_dom_ext.c`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/src/js_dom_ext.c)
+- Imported by: [`src/js_dom.c`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/src/js_dom.c), [`src/js_dom_ext.c`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/src/js_dom_ext.c)
 
 ## src/js_dom_internal.h
 - Doc: Private to the js_dom family (js_dom.c, js_fetch.c, js_events.c, js_embed.c): the context...
@@ -387,8 +387,8 @@ static int cb_append(char **bu...`
   - `jd_idx` (function, line 12) `dom_index *jd_idx(JSContext *ctx);`
   - `jd_handle` (function, line 14) `int jd_handle(JSContext *ctx, JSValueConst v, dom_node_id *out);`
   - `FREEDOM_JS_DOM_INTERNAL_H` (macro, line 2) `#define FREEDOM_JS_DOM_INTERNAL_H`
-- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/dom.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/js_dom.h)
-- Imported by: [`src/js_dom.c`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/src/js_dom.c), [`src/js_embed.c`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/src/js_embed.c), [`src/js_events.c`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/src/js_events.c), [`src/js_fetch.c`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/src/js_fetch.c)
+- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/dom.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/js_dom.h)
+- Imported by: [`src/js_dom.c`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/src/js_dom.c), [`src/js_embed.c`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/src/js_embed.c), [`src/js_events.c`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/src/js_events.c), [`src/js_fetch.c`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/src/js_fetch.c)
 
 ## src/js_embed.c
 - Doc: try_create_iframe_from_script: Scans an inline script body for `video[N]` or `video_data`...
@@ -405,7 +405,7 @@ static int cb_append(char **bu...`
   - `jd_process_iframes` (function, line 294) `void jd_process_iframes(js_context *ctx, dom_index *idx,
                         jd_fetch_fn fn, ...`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/dom.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/freebug.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/html_parse.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/js_dom.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/js_sandbox.h), [`src/js_dom_internal.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/src/js_dom_internal.h)
+- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/dom.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/freebug.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/html_parse.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/js_dom.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/js_sandbox.h), [`src/js_dom_internal.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/src/js_dom_internal.h)
 
 ## src/js_env.c
 - Doc: m_perf_now: performance.now: coarsened elapsed since the origin bound at install time, so * it...
@@ -449,7 +449,7 @@ static int cb_append(char **bu...`
   - `_POSIX_C_SOURCE` (macro, line 17) `#define _POSIX_C_SOURCE`
   - `FP_MIME_COUNT` (macro, line 260) `#define FP_MIME_COUNT`
   - `PERF_ORIGIN_EPOCH` (macro, line 344) `#define PERF_ORIGIN_EPOCH`
-- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/anti_fp.h), [`include/js_env.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/js_env.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/js_sandbox.h)
+- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/anti_fp.h), [`include/js_env.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/js_env.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/js_sandbox.h)
 
 ## src/js_events.c
 - Doc: jd_eval_default_action: Runs one engine event-dispatch expression and maps its result to the C...
@@ -468,7 +468,7 @@ static int cb_append(char **bu...`
   - `jd_fire_mouse_event` (function, line 163) `int jd_fire_mouse_event(js_context *ctx, dom_node_id node_id,
                         const char ...`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/dom.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/freebug.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/html_parse.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/js_dom.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/js_sandbox.h), [`src/js_dom_internal.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/src/js_dom_internal.h)
+- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/dom.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/freebug.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/html_parse.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/js_dom.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/js_sandbox.h), [`src/js_dom_internal.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/src/js_dom_internal.h)
 
 ## src/js_fetch.c
 - Doc: jd_pack_ptr: Carry the host fetch fn + its ctx as a function's closure data, each split into...
@@ -483,7 +483,7 @@ static int cb_append(char **bu...`
   - `send` (function, line 92) `* callbacks fire right after send();`
   - `task` (function, line 179) `* current task (the page never waits on it);`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/dom.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/freebug.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/html_parse.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/js_dom.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/js_sandbox.h), [`src/js_dom_internal.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/src/js_dom_internal.h)
+- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/dom.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/freebug.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/html_parse.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/js_dom.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/js_sandbox.h), [`src/js_dom_internal.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/src/js_dom_internal.h)
 
 
 Next: [KB_src_p5.md](Agent-KB_src_p5)

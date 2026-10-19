@@ -4,61 +4,61 @@
 
 ## Definition
 
-This community groups 16 file(s) rooted at `include` with dominant language c (cohesion 0.83). Central symbols: `FREEDOM_DISK_STORE_H`, `FREEDOM_LOCAL_STORE_H`, `FREEDOM_PREFS_H`, `FREEDOM_PROFILE_H`, `FREEDOM_ZOOM_H`, `LLVMFuzzerTestOneInput`, `LS_ARGON2_M_KIB`, `LS_ARGON2_P`. Core file: [`src/local_store.c`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/src/local_store.c) (271 symbols).
+This community groups 16 file(s) rooted at `include` with dominant language c (cohesion 0.83). Central symbols: `FREEDOM_DISK_STORE_H`, `FREEDOM_LOCAL_STORE_H`, `FREEDOM_PREFS_H`, `FREEDOM_PROFILE_H`, `FREEDOM_ZOOM_H`, `LLVMFuzzerTestOneInput`, `LS_ARGON2_M_KIB`, `LS_ARGON2_P`. Core file: [`src/local_store.c`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/src/local_store.c) (271 symbols).
 
 ## Files
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`fuzz/fuzz_prefs.c`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/fuzz/fuzz_prefs.c) | c | utility | 1 | no |
-| [`include/disk_store.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/disk_store.h) | h | data_access | 3 | no |
-| [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/local_store.h) | h | data_access | 11 | no |
-| [`include/prefs.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/prefs.h) | h | utility | 18 | no |
-| [`include/profile.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/profile.h) | h | utility | 9 | no |
-| [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/zoom.h) | h | utility | 10 | no |
-| [`src/disk_store.c`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/src/disk_store.c) | c | data_access | 6 | no |
-| [`src/local_store.c`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/src/local_store.c) | c | data_access | 271 | no |
-| [`src/prefs.c`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/src/prefs.c) | c | utility | 26 | no |
-| [`src/profile.c`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/src/profile.c) | c | utility | 9 | no |
-| [`src/zoom.c`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/src/zoom.c) | c | utility | 7 | no |
-| [`tests/test_disk_store.c`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/tests/test_disk_store.c) | c | testing | 16 | no |
-| [`tests/test_local_store.c`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/tests/test_local_store.c) | c | testing | 18 | no |
-| [`tests/test_prefs.c`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/tests/test_prefs.c) | c | testing | 15 | no |
-| [`tests/test_profile.c`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/tests/test_profile.c) | c | testing | 17 | no |
-| [`tests/test_zoom.c`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/tests/test_zoom.c) | c | testing | 11 | no |
+| [`fuzz/fuzz_prefs.c`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/fuzz/fuzz_prefs.c) | c | utility | 1 | no |
+| [`include/disk_store.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/disk_store.h) | h | data_access | 3 | no |
+| [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/local_store.h) | h | data_access | 11 | no |
+| [`include/prefs.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/prefs.h) | h | utility | 18 | no |
+| [`include/profile.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/profile.h) | h | utility | 9 | no |
+| [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/zoom.h) | h | utility | 10 | no |
+| [`src/disk_store.c`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/src/disk_store.c) | c | data_access | 6 | no |
+| [`src/local_store.c`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/src/local_store.c) | c | data_access | 271 | no |
+| [`src/prefs.c`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/src/prefs.c) | c | utility | 26 | no |
+| [`src/profile.c`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/src/profile.c) | c | utility | 9 | no |
+| [`src/zoom.c`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/src/zoom.c) | c | utility | 7 | no |
+| [`tests/test_disk_store.c`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/tests/test_disk_store.c) | c | testing | 16 | no |
+| [`tests/test_local_store.c`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/tests/test_local_store.c) | c | testing | 18 | no |
+| [`tests/test_prefs.c`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/tests/test_prefs.c) | c | testing | 15 | no |
+| [`tests/test_profile.c`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/tests/test_profile.c) | c | testing | 17 | no |
+| [`tests/test_zoom.c`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/tests/test_zoom.c) | c | testing | 11 | no |
 
 ## Key Symbols
 
-- `LLVMFuzzerTestOneInput` (function, [`fuzz/fuzz_prefs.c:21`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/fuzz/fuzz_prefs.c#L21)) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
-- `FREEDOM_DISK_STORE_H` (macro, [`include/disk_store.h:2`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/disk_store.h#L2)) `#define FREEDOM_DISK_STORE_H`
-- `ds_status` (enum, [`include/disk_store.h:25`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/disk_store.h#L25))
-- `ds_free` (function, [`include/disk_store.h:47`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/disk_store.h#L47)) `void ds_free(uint8_t *buf, size_t len);` - Reads and decrypts path. Wrong key / tampering => DS_ERR_AUTH (no plaintext). * *out is owned; relea
-- `FREEDOM_LOCAL_STORE_H` (macro, [`include/local_store.h:2`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/local_store.h#L2)) `#define FREEDOM_LOCAL_STORE_H`
-- `LS_KEY_LEN` (macro, [`include/local_store.h:26`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/local_store.h#L26)) `#define LS_KEY_LEN`
-- `LS_SALT_LEN` (macro, [`include/local_store.h:27`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/local_store.h#L27)) `#define LS_SALT_LEN`
-- `LS_NONCE_LEN` (macro, [`include/local_store.h:28`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/local_store.h#L28)) `#define LS_NONCE_LEN`
-- `LS_TAG_LEN` (macro, [`include/local_store.h:29`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/local_store.h#L29)) `#define LS_TAG_LEN`
-- `LS_HEADER_LEN` (macro, [`include/local_store.h:30`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/local_store.h#L30)) `#define LS_HEADER_LEN`
-- `LS_OVERHEAD` (macro, [`include/local_store.h:31`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/local_store.h#L31)) `#define LS_OVERHEAD`
-- `LS_MAX_PLAINTEXT` (macro, [`include/local_store.h:32`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/local_store.h#L32)) `#define LS_MAX_PLAINTEXT`
-- `ls_aead` (enum, [`include/local_store.h:34`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/local_store.h#L34))
-- `ls_status` (enum, [`include/local_store.h:39`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/local_store.h#L39))
-- `ls_free` (function, [`include/local_store.h:80`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/local_store.h#L80)) `void ls_free(uint8_t *buf, size_t len);` - Passphrase variant: generates a random salt, derives the key with Argon2id, * and stores the salt in
-- `FREEDOM_PREFS_H` (macro, [`include/prefs.h:2`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/prefs.h#L2)) `#define FREEDOM_PREFS_H`
-- `PREFS_VERSION` (macro, [`include/prefs.h:26`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/prefs.h#L26)) `#define PREFS_VERSION`
-- `PREFS_MAX_URL` (macro, [`include/prefs.h:27`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/prefs.h#L27)) `#define PREFS_MAX_URL`
-- `PREFS_MAX_TITLE` (macro, [`include/prefs.h:28`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/prefs.h#L28)) `#define PREFS_MAX_TITLE`
-- `PREFS_MAX_BOOKMARKS` (macro, [`include/prefs.h:29`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/prefs.h#L29)) `#define PREFS_MAX_BOOKMARKS`
-- `PREFS_MAX_HISTORY` (macro, [`include/prefs.h:30`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/prefs.h#L30)) `#define PREFS_MAX_HISTORY`
-- `PREFS_MAX_TEXT` (macro, [`include/prefs.h:31`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/prefs.h#L31)) `#define PREFS_MAX_TEXT`
-- `PREFS_PAGE_HISTORY` (macro, [`include/prefs.h:34`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/prefs.h#L34)) `#define PREFS_PAGE_HISTORY`
-- `prefs_status` (enum, [`include/prefs.h:36`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/prefs.h#L36))
-- `prefs_entry` (struct, [`include/prefs.h:45`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/prefs.h#L45))
-- `theme_mode` (type_alias, [`include/prefs.h:49`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/prefs.h#L49)) `typedef struct prefs_state { int theme_mode;`
-- `prefs_state` (struct, [`include/prefs.h:50`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/prefs.h#L50))
-- `prefs_init` (function, [`include/prefs.h:65`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/prefs.h#L65)) `void prefs_init(prefs_state *p);` - Safe defaults (a virgin session: everything private/off, zoom 100%, * remember_history on). NULL-saf
-- `prefs_free` (function, [`include/prefs.h:68`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/prefs.h#L68)) `void prefs_free(prefs_state *p);` - Safe defaults (a virgin session: everything private/off, zoom 100%, * remember_history on). NULL-saf
-- `free` (function, [`include/prefs.h:71`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/prefs.h#L71)) `* free(). */ prefs_status prefs_format(const prefs_state *p, char **out, size_t`
+- `LLVMFuzzerTestOneInput` (function, [`fuzz/fuzz_prefs.c:21`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/fuzz/fuzz_prefs.c#L21)) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
+- `FREEDOM_DISK_STORE_H` (macro, [`include/disk_store.h:2`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/disk_store.h#L2)) `#define FREEDOM_DISK_STORE_H`
+- `ds_status` (enum, [`include/disk_store.h:25`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/disk_store.h#L25))
+- `ds_free` (function, [`include/disk_store.h:47`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/disk_store.h#L47)) `void ds_free(uint8_t *buf, size_t len);` - Reads and decrypts path. Wrong key / tampering => DS_ERR_AUTH (no plaintext). * *out is owned; relea
+- `FREEDOM_LOCAL_STORE_H` (macro, [`include/local_store.h:2`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/local_store.h#L2)) `#define FREEDOM_LOCAL_STORE_H`
+- `LS_KEY_LEN` (macro, [`include/local_store.h:26`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/local_store.h#L26)) `#define LS_KEY_LEN`
+- `LS_SALT_LEN` (macro, [`include/local_store.h:27`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/local_store.h#L27)) `#define LS_SALT_LEN`
+- `LS_NONCE_LEN` (macro, [`include/local_store.h:28`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/local_store.h#L28)) `#define LS_NONCE_LEN`
+- `LS_TAG_LEN` (macro, [`include/local_store.h:29`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/local_store.h#L29)) `#define LS_TAG_LEN`
+- `LS_HEADER_LEN` (macro, [`include/local_store.h:30`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/local_store.h#L30)) `#define LS_HEADER_LEN`
+- `LS_OVERHEAD` (macro, [`include/local_store.h:31`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/local_store.h#L31)) `#define LS_OVERHEAD`
+- `LS_MAX_PLAINTEXT` (macro, [`include/local_store.h:32`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/local_store.h#L32)) `#define LS_MAX_PLAINTEXT`
+- `ls_aead` (enum, [`include/local_store.h:34`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/local_store.h#L34))
+- `ls_status` (enum, [`include/local_store.h:39`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/local_store.h#L39))
+- `ls_free` (function, [`include/local_store.h:80`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/local_store.h#L80)) `void ls_free(uint8_t *buf, size_t len);` - Passphrase variant: generates a random salt, derives the key with Argon2id, * and stores the salt in
+- `FREEDOM_PREFS_H` (macro, [`include/prefs.h:2`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/prefs.h#L2)) `#define FREEDOM_PREFS_H`
+- `PREFS_VERSION` (macro, [`include/prefs.h:26`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/prefs.h#L26)) `#define PREFS_VERSION`
+- `PREFS_MAX_URL` (macro, [`include/prefs.h:27`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/prefs.h#L27)) `#define PREFS_MAX_URL`
+- `PREFS_MAX_TITLE` (macro, [`include/prefs.h:28`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/prefs.h#L28)) `#define PREFS_MAX_TITLE`
+- `PREFS_MAX_BOOKMARKS` (macro, [`include/prefs.h:29`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/prefs.h#L29)) `#define PREFS_MAX_BOOKMARKS`
+- `PREFS_MAX_HISTORY` (macro, [`include/prefs.h:30`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/prefs.h#L30)) `#define PREFS_MAX_HISTORY`
+- `PREFS_MAX_TEXT` (macro, [`include/prefs.h:31`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/prefs.h#L31)) `#define PREFS_MAX_TEXT`
+- `PREFS_PAGE_HISTORY` (macro, [`include/prefs.h:34`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/prefs.h#L34)) `#define PREFS_PAGE_HISTORY`
+- `prefs_status` (enum, [`include/prefs.h:36`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/prefs.h#L36))
+- `prefs_entry` (struct, [`include/prefs.h:45`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/prefs.h#L45))
+- `theme_mode` (type_alias, [`include/prefs.h:49`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/prefs.h#L49)) `typedef struct prefs_state { int theme_mode;`
+- `prefs_state` (struct, [`include/prefs.h:50`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/prefs.h#L50))
+- `prefs_init` (function, [`include/prefs.h:65`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/prefs.h#L65)) `void prefs_init(prefs_state *p);` - Safe defaults (a virgin session: everything private/off, zoom 100%, * remember_history on). NULL-saf
+- `prefs_free` (function, [`include/prefs.h:68`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/prefs.h#L68)) `void prefs_free(prefs_state *p);` - Safe defaults (a virgin session: everything private/off, zoom 100%, * remember_history on). NULL-saf
+- `free` (function, [`include/prefs.h:71`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/prefs.h#L71)) `* free(). */ prefs_status prefs_format(const prefs_state *p, char **out, size_t`
 
 ## Internal vs External Edges
 
@@ -76,25 +76,25 @@ This community groups 16 file(s) rooted at `include` with dominant language c (c
 
 ## Open Questions
 
-- Why do 16 file(s) lack file-level docs (e.g. [`fuzz/fuzz_prefs.c`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/fuzz/fuzz_prefs.c))? What purpose do they serve?
+- Why do 16 file(s) lack file-level docs (e.g. [`fuzz/fuzz_prefs.c`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/fuzz/fuzz_prefs.c))? What purpose do they serve?
 - What would break if the most connected file in include: local_store changed?
 - Should include: local_store be split, given cohesion 0.83?
 
 ## Sources
 
-- [`fuzz/fuzz_prefs.c`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/fuzz/fuzz_prefs.c)
-- [`include/disk_store.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/disk_store.h)
-- [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/local_store.h)
-- [`include/prefs.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/prefs.h)
-- [`include/profile.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/profile.h)
-- [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/include/zoom.h)
-- [`src/disk_store.c`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/src/disk_store.c)
-- [`src/local_store.c`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/src/local_store.c)
-- [`src/prefs.c`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/src/prefs.c)
-- [`src/profile.c`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/src/profile.c)
-- [`src/zoom.c`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/src/zoom.c)
-- [`tests/test_disk_store.c`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/tests/test_disk_store.c)
-- [`tests/test_local_store.c`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/tests/test_local_store.c)
-- [`tests/test_prefs.c`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/tests/test_prefs.c)
-- [`tests/test_profile.c`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/tests/test_profile.c)
-- [`tests/test_zoom.c`](https://github.com/grisuno/FreeDom/blob/618feefae08e2ba9ce218802de3297f4fe7fe899/tests/test_zoom.c)
+- [`fuzz/fuzz_prefs.c`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/fuzz/fuzz_prefs.c)
+- [`include/disk_store.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/disk_store.h)
+- [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/local_store.h)
+- [`include/prefs.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/prefs.h)
+- [`include/profile.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/profile.h)
+- [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/zoom.h)
+- [`src/disk_store.c`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/src/disk_store.c)
+- [`src/local_store.c`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/src/local_store.c)
+- [`src/prefs.c`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/src/prefs.c)
+- [`src/profile.c`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/src/profile.c)
+- [`src/zoom.c`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/src/zoom.c)
+- [`tests/test_disk_store.c`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/tests/test_disk_store.c)
+- [`tests/test_local_store.c`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/tests/test_local_store.c)
+- [`tests/test_prefs.c`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/tests/test_prefs.c)
+- [`tests/test_profile.c`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/tests/test_profile.c)
+- [`tests/test_zoom.c`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/tests/test_zoom.c)
