@@ -18,13 +18,13 @@ Open work clusters around documentation (14% file coverage), 0 security findings
 | Metric | Value |
 |--------|-------|
 | Files | 284 |
-| Symbols | 6801 |
+| Symbols | 6805 |
 | Resolved imports | 544 |
 | Languages | c, h, py, sh |
 | Communities | 11 |
 | Doc coverage | 14% (40/284 files) |
 | Security findings | 0 |
-| Estimated read cost | ~199754 tokens (chars/4, offline so $0) |
+| Estimated read cost | ~199776 tokens (chars/4, offline so $0) |
 | Large files (>256KB, maybe generated) | 4: `browser_ui.c`, `css.c`, `page_view.c`, `test_css.c` |
 
 ## Reading Order
@@ -56,11 +56,11 @@ readmenator query "<question>" --target freedom-0.0.3
 
 | File | Score |
 |------|-------|
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/aa6bae7aa56d423083abf0e979d086c193dd6e3a/gui/browser_ui.c) | 159.3 (large, maybe generated) |
-| [`include/css.h`](https://github.com/grisuno/FreeDom/blob/aa6bae7aa56d423083abf0e979d086c193dd6e3a/include/css.h) | 90.0 |
-| [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/aa6bae7aa56d423083abf0e979d086c193dd6e3a/src/tab.c) | 60.3 |
-| [`src/css.c`](https://github.com/grisuno/FreeDom/blob/aa6bae7aa56d423083abf0e979d086c193dd6e3a/src/css.c) | 56.6 (large, maybe generated) |
-| [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/aa6bae7aa56d423083abf0e979d086c193dd6e3a/src/freedom.c) | 54.7 |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/d714f50964620fddff07aec4e22b199dc2e46126/gui/browser_ui.c) | 159.3 (large, maybe generated) |
+| [`include/css.h`](https://github.com/grisuno/FreeDom/blob/d714f50964620fddff07aec4e22b199dc2e46126/include/css.h) | 90.0 |
+| [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/d714f50964620fddff07aec4e22b199dc2e46126/src/tab.c) | 60.3 |
+| [`src/css.c`](https://github.com/grisuno/FreeDom/blob/d714f50964620fddff07aec4e22b199dc2e46126/src/css.c) | 56.6 (large, maybe generated) |
+| [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/d714f50964620fddff07aec4e22b199dc2e46126/src/freedom.c) | 54.7 |
 
 ## Strongest Connections
 
