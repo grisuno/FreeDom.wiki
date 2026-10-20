@@ -175,23 +175,37 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
   - `test_ext_is_equal_node` (function, line 2146) `static void test_ext_is_equal_node(void **state)`
   - `EXPECT` (function, line 2148) `EXPECT(f, "function mk(h)`
   - `test_trusted_send_beacon` (function, line 2187) `static void test_trusted_send_beacon(void **state)`
-  - `pump_ticks` (function, line 2204) `static void pump_ticks(fixture *f, int n)`
-  - `test_trusted_worker` (function, line 2211) `static void test_trusted_worker(void **state)`
-  - `test_video_shim_no_video` (function, line 2244) `static void test_video_shim_no_video(void **state)`
-  - `test_video_shim_uses_index_1` (function, line 2252) `static void test_video_shim_uses_index_1(void **state)`
-  - `test_video_shim_video_data_wins` (function, line 2276) `static void test_video_shim_video_data_wins(void **state)`
-  - `test_video_shim_relative_url_resolved` (function, line 2300) `static void test_video_shim_relative_url_resolved(void **state)`
-  - `test_video_shim_empty_html` (function, line 2318) `static void test_video_shim_empty_html(void **state)`
-  - `test_video_shim_null_ctx` (function, line 2330) `static void test_video_shim_null_ctx(void **state)`
-  - `test_video_from_scripts_video_data_is_variable` (function, line 2362) `static void test_video_from_scripts_video_data_is_variable(void **state)`
-  - `test_video_from_scripts_relative_resolved` (function, line 2377) `static void test_video_from_scripts_relative_resolved(void **state)`
-  - `test_video_from_scripts_video_data_string` (function, line 2395) `static void test_video_from_scripts_video_data_string(void **state)`
-  - `test_video_from_scripts_no_video` (function, line 2412) `static void test_video_from_scripts_no_video(void **state)`
-  - `test_video_from_scripts_null_args` (function, line 2423) `static void test_video_from_scripts_null_args(void **state)`
-  - `main` (function, line 2434) `int main(void)`
+  - `test_trusted_send_beacon_can_be_patched` (function, line 2208) `static void test_trusted_send_beacon_can_be_patched(void **state)`
+  - `EXPECT` (function, line 2213) `EXPECT(f, "(function()`
+  - `test_ce_create_runs_constructor` (function, line 2223) `static void test_ce_create_runs_constructor(void **state)`
+  - `EXPECT` (function, line 2225) `EXPECT(f, "(function()`
+  - `test_ce_define_upgrades_existing` (function, line 2233) `static void test_ce_define_upgrades_existing(void **state)`
+  - `EXPECT` (function, line 2235) `EXPECT(f, "(function()`
+  - `test_ce_connected_callbacks` (function, line 2244) `static void test_ce_connected_callbacks(void **state)`
+  - `EXPECT` (function, line 2246) `EXPECT(f, "(function()`
+  - `test_ce_attribute_changed` (function, line 2253) `static void test_ce_attribute_changed(void **state)`
+  - `EXPECT` (function, line 2255) `EXPECT(f, "(function()`
+  - `test_ce_sync_on_mutation` (function, line 2266) `static void test_ce_sync_on_mutation(void **state)`
+  - `EXPECT` (function, line 2268) `EXPECT(f, "(function()`
+  - `test_ce_define_validation` (function, line 2277) `static void test_ce_define_validation(void **state)`
+  - `EXPECT` (function, line 2279) `EXPECT(f, "(function()`
+  - `pump_ticks` (function, line 2289) `static void pump_ticks(fixture *f, int n)`
+  - `test_trusted_worker` (function, line 2296) `static void test_trusted_worker(void **state)`
+  - `test_video_shim_no_video` (function, line 2329) `static void test_video_shim_no_video(void **state)`
+  - `test_video_shim_uses_index_1` (function, line 2337) `static void test_video_shim_uses_index_1(void **state)`
+  - `test_video_shim_video_data_wins` (function, line 2361) `static void test_video_shim_video_data_wins(void **state)`
+  - `test_video_shim_relative_url_resolved` (function, line 2385) `static void test_video_shim_relative_url_resolved(void **state)`
+  - `test_video_shim_empty_html` (function, line 2403) `static void test_video_shim_empty_html(void **state)`
+  - `test_video_shim_null_ctx` (function, line 2415) `static void test_video_shim_null_ctx(void **state)`
+  - `test_video_from_scripts_video_data_is_variable` (function, line 2447) `static void test_video_from_scripts_video_data_is_variable(void **state)`
+  - `test_video_from_scripts_relative_resolved` (function, line 2462) `static void test_video_from_scripts_relative_resolved(void **state)`
+  - `test_video_from_scripts_video_data_string` (function, line 2480) `static void test_video_from_scripts_video_data_string(void **state)`
+  - `test_video_from_scripts_no_video` (function, line 2497) `static void test_video_from_scripts_no_video(void **state)`
+  - `test_video_from_scripts_null_args` (function, line 2508) `static void test_video_from_scripts_null_args(void **state)`
+  - `main` (function, line 2519) `int main(void)`
   - `identity` (function, line 362) `* identity (the same one innerWidth and the CSS viewport units use);`
   - `EXPECT` (macro, line 77) `#define EXPECT(f, src, expected)`
-- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/dom.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/html_parse.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/js_dom.h), [`include/js_geom.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/js_geom.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/js_sandbox.h), [`include/js_trusted.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/js_trusted.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/url.h), [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/web_storage.h)
+- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/aa6bae7aa56d423083abf0e979d086c193dd6e3a/include/dom.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/aa6bae7aa56d423083abf0e979d086c193dd6e3a/include/html_parse.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/aa6bae7aa56d423083abf0e979d086c193dd6e3a/include/js_dom.h), [`include/js_geom.h`](https://github.com/grisuno/FreeDom/blob/aa6bae7aa56d423083abf0e979d086c193dd6e3a/include/js_geom.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/aa6bae7aa56d423083abf0e979d086c193dd6e3a/include/js_sandbox.h), [`include/js_trusted.h`](https://github.com/grisuno/FreeDom/blob/aa6bae7aa56d423083abf0e979d086c193dd6e3a/include/js_trusted.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/aa6bae7aa56d423083abf0e979d086c193dd6e3a/include/url.h), [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/aa6bae7aa56d423083abf0e979d086c193dd6e3a/include/web_storage.h)
 
 ## tests/test_js_env.c
 - Doc: test_performance_timing_identity_safe: performance.timing / navigation / getEntries*: present...
@@ -224,7 +238,7 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
   - `test_coexists_with_dom` (function, line 326) `static void test_coexists_with_dom(void **state)`
   - `main` (function, line 355) `int main(void)`
   - `EXPECT` (macro, line 51) `#define EXPECT(f, src, expected)`
-- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/dom.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/html_parse.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/js_dom.h), [`include/js_env.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/js_env.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/js_sandbox.h)
+- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/aa6bae7aa56d423083abf0e979d086c193dd6e3a/include/dom.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/aa6bae7aa56d423083abf0e979d086c193dd6e3a/include/html_parse.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/aa6bae7aa56d423083abf0e979d086c193dd6e3a/include/js_dom.h), [`include/js_env.h`](https://github.com/grisuno/FreeDom/blob/aa6bae7aa56d423083abf0e979d086c193dd6e3a/include/js_env.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/aa6bae7aa56d423083abf0e979d086c193dd6e3a/include/js_sandbox.h)
 
 ## tests/test_js_geom.c
 - Doc: test_same_node_unions: assert_int_equal(jg_add(&t, 2, 0, 0, 5, 5), 0)...
@@ -242,7 +256,7 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
   - `test_wire_roundtrip` (function, line 149) `static void test_wire_roundtrip(void **state)`
   - `test_decode_fails_closed` (function, line 179) `static void test_decode_fails_closed(void **state)`
   - `main` (function, line 213) `int main(void)`
-- Depends on: [`include/js_geom.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/js_geom.h)
+- Depends on: [`include/js_geom.h`](https://github.com/grisuno/FreeDom/blob/aa6bae7aa56d423083abf0e979d086c193dd6e3a/include/js_geom.h)
 
 ## tests/test_js_policy.c
 - Doc: test_trusted_requires_both_signals: Hito 28: a host is TRUSTED (full author CSS + images, on top...
@@ -254,7 +268,7 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
   - `test_mode_str_roundtrip` (function, line 53) `static void test_mode_str_roundtrip(void **state)`
   - `test_trusted_requires_both_signals` (function, line 68) `static void test_trusted_requires_both_signals(void **state)`
   - `main` (function, line 89) `int main(void)`
-- Depends on: [`include/js_policy.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/js_policy.h)
+- Depends on: [`include/js_policy.h`](https://github.com/grisuno/FreeDom/blob/aa6bae7aa56d423083abf0e979d086c193dd6e3a/include/js_policy.h)
 
 ## tests/test_js_sandbox.c
 - Doc: test_set_time_budget_applies: js_set_time_budget lowers the wall-clock cap armed on subsequent...
@@ -296,14 +310,14 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
   - `mh_fetch` (function, line 361) `static char *mh_fetch(void *host, const char *url, size_t *len)`
   - `test_module_imports_resolve_and_run` (function, line 383) `static void test_module_imports_resolve_and_run(void **state)`
   - `test_module_errors_are_reported` (function, line 404) `static void test_module_errors_are_reported(void **state)`
-  - `test_module_without_host_cannot_import` (function, line 433) `static void test_module_without_host_cannot_import(void **state)`
-  - `self_fetch` (function, line 455) `static char *self_fetch(void *host, const char *url, size_t *len)`
-  - `test_module_self_await_teardown` (function, line 465) `static void test_module_self_await_teardown(void **state)`
-  - `realm_expect` (function, line 494) `static void realm_expect(js_context *ctx, const char *src, const char *want)`
-  - `test_realms_isolate_and_clone` (function, line 502) `static void test_realms_isolate_and_clone(void **state)`
-  - `test_realm_shares_time_budget` (function, line 533) `static void test_realm_shares_time_budget(void **state)`
-  - `main` (function, line 547) `int main(void)`
-- Depends on: [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/js_sandbox.h)
+  - `test_module_without_host_cannot_import` (function, line 456) `static void test_module_without_host_cannot_import(void **state)`
+  - `self_fetch` (function, line 478) `static char *self_fetch(void *host, const char *url, size_t *len)`
+  - `test_module_self_await_teardown` (function, line 488) `static void test_module_self_await_teardown(void **state)`
+  - `realm_expect` (function, line 517) `static void realm_expect(js_context *ctx, const char *src, const char *want)`
+  - `test_realms_isolate_and_clone` (function, line 525) `static void test_realms_isolate_and_clone(void **state)`
+  - `test_realm_shares_time_budget` (function, line 556) `static void test_realm_shares_time_budget(void **state)`
+  - `main` (function, line 570) `int main(void)`
+- Depends on: [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/aa6bae7aa56d423083abf0e979d086c193dd6e3a/include/js_sandbox.h)
 
 ## tests/test_link_nav.c
 - Doc: test_resolve_long_bundle_target: Modern bundle URLs exceed the old 4096 target cap (google's xjs...
@@ -332,7 +346,7 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
   - `test_block_reason_text` (function, line 234) `static void test_block_reason_text(void **state)`
   - `test_fragment_capture` (function, line 244) `static void test_fragment_capture(void **state)`
   - `main` (function, line 273) `int main(void)`
-- Depends on: [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/link_nav.h)
+- Depends on: [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/aa6bae7aa56d423083abf0e979d086c193dd6e3a/include/link_nav.h)
 
 ## tests/test_local_store.c
 - Layer: testing
@@ -356,7 +370,7 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
   - `test_null_and_limits` (function, line 181) `static void test_null_and_limits(void **s)`
   - `main` (function, line 193) `int main(void)`
   - `local_store` (function, line 2) `* TDD suite for local_store (Hito 5 - Zero Knowledge: encrypted local state). * * RED state until src/local_store.c...`
-- Depends on: [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/local_store.h)
+- Depends on: [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/aa6bae7aa56d423083abf0e979d086c193dd6e3a/include/local_store.h)
 
 ## tests/test_media_decoder.c
 - Doc: test_pacer_paces_by_pts_delta: #include "media_decoder.h" /* First frame anchors the epoch and...
@@ -369,7 +383,7 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
   - `test_pacer_hostile_pts_bounded` (function, line 69) `static void test_pacer_hostile_pts_bounded(void **state)`
   - `test_pacer_null_safe` (function, line 84) `static void test_pacer_null_safe(void **state)`
   - `main` (function, line 89) `int main(void)`
-- Depends on: [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/media_decoder.h)
+- Depends on: [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/aa6bae7aa56d423083abf0e979d086c193dd6e3a/include/media_decoder.h)
 
 ## tests/test_net_realm.c
 - Doc: test_classify_host_lookalikes: static void test_classify_host_i2p(void **state) { (void)state...
@@ -389,7 +403,7 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
   - `test_realm_allows_http` (function, line 118) `static void test_realm_allows_http(void **state)`
   - `test_names` (function, line 126) `static void test_names(void **state)`
   - `main` (function, line 140) `int main(void)`
-- Depends on: [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/net_realm.h)
+- Depends on: [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/aa6bae7aa56d423083abf0e979d086c193dd6e3a/include/net_realm.h)
 
 ## tests/test_os_sandbox.c
 - Doc: test_policy_denies_io_uring: io_uring is a seccomp-bypass primitive (its IORING_OP_* operations...
@@ -416,7 +430,7 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
  * isolation mus...`
   - `main` (function, line 335) `int main(void)`
   - `_GNU_SOURCE` (macro, line 14) `#define _GNU_SOURCE`
-- Depends on: [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/e4e2185ca7bb19c8814734f14535aaba63fda4e3/include/os_sandbox.h)
+- Depends on: [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/aa6bae7aa56d423083abf0e979d086c193dd6e3a/include/os_sandbox.h)
 
 
 Next: [KB_tests_p6.md](Agent-KB_tests_p6)
