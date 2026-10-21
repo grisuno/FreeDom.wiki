@@ -5,28 +5,28 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
 - Layer: data_access
 - Language: c
 - Symbols:
-  - `cipher_for` (function, line 783) `static const EVP_CIPHER *cipher_for(ls_aead aead)`
-  - `argon2id_derive` (function, line 793) `static ls_status argon2id_derive(const uint8_t *pass, size_t pass_len,
+  - `cipher_for` (function, line 805) `static const EVP_CIPHER *cipher_for(ls_aead aead)`
+  - `argon2id_derive` (function, line 815) `static ls_status argon2id_derive(const uint8_t *pass, size_t pass_len,
                           ...`
-  - `ls_derive_key` (function, line 822) `ls_status ls_derive_key(const uint8_t *passphrase, size_t pass_len,
+  - `ls_derive_key` (function, line 844) `ls_status ls_derive_key(const uint8_t *passphrase, size_t pass_len,
                         const...`
-  - `aead_encrypt` (function, line 831) `static ls_status aead_encrypt(const EVP_CIPHER *cipher, const uint8_t *key,
+  - `aead_encrypt` (function, line 853) `static ls_status aead_encrypt(const EVP_CIPHER *cipher, const uint8_t *key,
                      ...`
-  - `aead_decrypt` (function, line 857) `static ls_status aead_decrypt(const EVP_CIPHER *cipher, const uint8_t *key,
+  - `aead_decrypt` (function, line 879) `static ls_status aead_decrypt(const EVP_CIPHER *cipher, const uint8_t *key,
                      ...`
-  - `seal_core` (function, line 885) `static ls_status seal_core(const uint8_t *key, ls_aead aead, uint8_t kdf_id,
+  - `seal_core` (function, line 907) `static ls_status seal_core(const uint8_t *key, ls_aead aead, uint8_t kdf_id,
                     ...`
-  - `decrypt_blob` (function, line 922) `static ls_status decrypt_blob(const uint8_t *key, const uint8_t *blob, size_t blob_len,
+  - `decrypt_blob` (function, line 944) `static ls_status decrypt_blob(const uint8_t *key, const uint8_t *blob, size_t blob_len,
          ...`
-  - `ls_seal` (function, line 953) `ls_status ls_seal(const uint8_t key[LS_KEY_LEN], ls_aead aead,
+  - `ls_seal` (function, line 975) `ls_status ls_seal(const uint8_t key[LS_KEY_LEN], ls_aead aead,
                   const uint8_t *p...`
-  - `ls_open` (function, line 966) `ls_status ls_open(const uint8_t key[LS_KEY_LEN],
+  - `ls_open` (function, line 988) `ls_status ls_open(const uint8_t key[LS_KEY_LEN],
                   const uint8_t *blob, size_t bl...`
-  - `ls_seal_passphrase` (function, line 977) `ls_status ls_seal_passphrase(const uint8_t *passphrase, size_t pass_len, ls_aead aead,
+  - `ls_seal_passphrase` (function, line 999) `ls_status ls_seal_passphrase(const uint8_t *passphrase, size_t pass_len, ls_aead aead,
           ...`
-  - `ls_open_passphrase` (function, line 998) `ls_status ls_open_passphrase(const uint8_t *passphrase, size_t pass_len,
+  - `ls_open_passphrase` (function, line 1020) `ls_status ls_open_passphrase(const uint8_t *passphrase, size_t pass_len,
                         ...`
-  - `ls_free` (function, line 1018) `void ls_free(uint8_t *buf, size_t len)`
+  - `ls_free` (function, line 1040) `void ls_free(uint8_t *buf, size_t len)`
   - `OSSL_KDF_PARAM_ARGON2_LANES` (macro, line 3) `#define OSSL_KDF_PARAM_ARGON2_LANES`
   - `OSSL_KDF_PARAM_ARGON2_MEMCOST` (macro, line 6) `#define OSSL_KDF_PARAM_ARGON2_MEMCOST`
   - `OSSL_KDF_PARAM_THREADS` (macro, line 9) `#define OSSL_KDF_PARAM_THREADS`
@@ -291,22 +291,30 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `OSSL_KDF_PARAM_ARGON2_MEMCOST` (macro, line 721) `#define OSSL_KDF_PARAM_ARGON2_MEMCOST`
   - `OSSL_KDF_PARAM_THREADS` (macro, line 724) `#define OSSL_KDF_PARAM_THREADS`
   - `_GNU_SOURCE` (macro, line 726) `#define _GNU_SOURCE`
-  - `OSSL_KDF_PARAM_ARGON2_LANES` (macro, line 753) `#define OSSL_KDF_PARAM_ARGON2_LANES`
-  - `OSSL_KDF_PARAM_ARGON2_MEMCOST` (macro, line 756) `#define OSSL_KDF_PARAM_ARGON2_MEMCOST`
-  - `OSSL_KDF_PARAM_THREADS` (macro, line 759) `#define OSSL_KDF_PARAM_THREADS`
-  - `LS_VERSION` (macro, line 762) `#define LS_VERSION`
-  - `LS_KDF_NONE` (macro, line 763) `#define LS_KDF_NONE`
-  - `LS_KDF_ARGON2ID` (macro, line 764) `#define LS_KDF_ARGON2ID`
-  - `LS_ARGON2_T` (macro, line 767) `#define LS_ARGON2_T`
-  - `LS_ARGON2_M_KIB` (macro, line 768) `#define LS_ARGON2_M_KIB`
-  - `LS_ARGON2_P` (macro, line 769) `#define LS_ARGON2_P`
-  - `OFF_MAGIC` (macro, line 772) `#define OFF_MAGIC`
-  - `OFF_VERSION` (macro, line 773) `#define OFF_VERSION`
-  - `OFF_AEAD` (macro, line 774) `#define OFF_AEAD`
-  - `OFF_KDF` (macro, line 775) `#define OFF_KDF`
-  - `OFF_SALT` (macro, line 776) `#define OFF_SALT`
-  - `OFF_NONCE` (macro, line 777) `#define OFF_NONCE`
-- Depends on: [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/include/local_store.h)
+  - `OSSL_KDF_PARAM_ARGON2_LANES` (macro, line 729) `#define OSSL_KDF_PARAM_ARGON2_LANES`
+  - `OSSL_KDF_PARAM_ARGON2_MEMCOST` (macro, line 732) `#define OSSL_KDF_PARAM_ARGON2_MEMCOST`
+  - `OSSL_KDF_PARAM_THREADS` (macro, line 735) `#define OSSL_KDF_PARAM_THREADS`
+  - `_GNU_SOURCE` (macro, line 737) `#define _GNU_SOURCE`
+  - `OSSL_KDF_PARAM_ARGON2_LANES` (macro, line 740) `#define OSSL_KDF_PARAM_ARGON2_LANES`
+  - `OSSL_KDF_PARAM_ARGON2_MEMCOST` (macro, line 743) `#define OSSL_KDF_PARAM_ARGON2_MEMCOST`
+  - `OSSL_KDF_PARAM_THREADS` (macro, line 746) `#define OSSL_KDF_PARAM_THREADS`
+  - `_GNU_SOURCE` (macro, line 748) `#define _GNU_SOURCE`
+  - `OSSL_KDF_PARAM_ARGON2_LANES` (macro, line 775) `#define OSSL_KDF_PARAM_ARGON2_LANES`
+  - `OSSL_KDF_PARAM_ARGON2_MEMCOST` (macro, line 778) `#define OSSL_KDF_PARAM_ARGON2_MEMCOST`
+  - `OSSL_KDF_PARAM_THREADS` (macro, line 781) `#define OSSL_KDF_PARAM_THREADS`
+  - `LS_VERSION` (macro, line 784) `#define LS_VERSION`
+  - `LS_KDF_NONE` (macro, line 785) `#define LS_KDF_NONE`
+  - `LS_KDF_ARGON2ID` (macro, line 786) `#define LS_KDF_ARGON2ID`
+  - `LS_ARGON2_T` (macro, line 789) `#define LS_ARGON2_T`
+  - `LS_ARGON2_M_KIB` (macro, line 790) `#define LS_ARGON2_M_KIB`
+  - `LS_ARGON2_P` (macro, line 791) `#define LS_ARGON2_P`
+  - `OFF_MAGIC` (macro, line 794) `#define OFF_MAGIC`
+  - `OFF_VERSION` (macro, line 795) `#define OFF_VERSION`
+  - `OFF_AEAD` (macro, line 796) `#define OFF_AEAD`
+  - `OFF_KDF` (macro, line 797) `#define OFF_KDF`
+  - `OFF_SALT` (macro, line 798) `#define OFF_SALT`
+  - `OFF_NONCE` (macro, line 799) `#define OFF_NONCE`
+- Depends on: [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/local_store.h)
 
 ## src/media_decoder.c
 - Doc: decoder_close: AVFrame         *frame;  /* decoded frame (YUV) AVFrame         *rgb;    /*...
@@ -330,7 +338,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `dropped` (function, line 369) `* the codec in permanent EOF state: every segment after the first decoded * one was silently dropped ("plays a...`
   - `fd` (function, line 469) `* prevent the Wayland display fd (inherited from the parent) from * surviving the exec. An inherited Wayland fd...`
   - `_POSIX_C_SOURCE` (macro, line 23) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/include/media_decoder.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/include/util.h)
+- Depends on: [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/media_decoder.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/util.h)
 
 ## src/net_realm.c
 - Doc: ends_with_realm: True if the lowercased host (length n) ends with ".suffix" AND has at least one...
@@ -347,7 +355,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `nr_realm_name` (function, line 94) `const char *nr_realm_name(nr_realm r)`
   - `nr_route_name` (function, line 103) `const char *nr_route_name(nr_route r)`
   - `NR_MAX_HOST` (macro, line 15) `#define NR_MAX_HOST`
-- Depends on: [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/include/net_realm.h)
+- Depends on: [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/net_realm.h)
 
 ## src/os_sandbox.c
 - Doc: os_prot_allowed: W^X mirror: mmap/mprotect keep their membership but lose any request that asks...
@@ -388,7 +396,7 @@ int os_namespac...`
   - `OS_SECCOMP_ARCH` (macro, line 140) `#  define OS_SECCOMP_ARCH`
   - `OS_SECCOMP_ARCH` (macro, line 142) `#  define OS_SECCOMP_ARCH`
   - `LL_FS_BASE` (macro, line 254) `#define LL_FS_BASE`
-- Depends on: [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/include/os_sandbox.h)
+- Depends on: [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/os_sandbox.h)
 
 
 Next: [KB_src_p7.md](Agent-KB_src_p7)

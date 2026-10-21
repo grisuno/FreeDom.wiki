@@ -1,6 +1,6 @@
 # Recipe: Change a File Safely
 
-Riskiest file: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/include/css.h) (53 dependents)
+Riskiest file: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/css.h) (52 dependents)
 
 1. Who depends on it: `grep -n -- '-> `<file>`' readmenator-agent/ARCHITECTURE*.md`
 2. Its public surface: `grep -n '`<file>:' readmenator-agent/API*.md`

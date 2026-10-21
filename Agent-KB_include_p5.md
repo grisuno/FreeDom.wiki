@@ -21,8 +21,8 @@ Previous: [KB_include_p4.md](Agent-KB_include_p4)
   - `FREEDOM_WS_HUB_H` (macro, line 2) `#define FREEDOM_WS_HUB_H`
   - `WH_MAX` (macro, line 21) `#define WH_MAX`
   - `WH_CLOSE_ABNORMAL` (macro, line 27) `#define WH_CLOSE_ABNORMAL`
-- Depends on: [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/include/secure_fetch.h)
-- Imported by: [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c), [`src/ws_hub.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/src/ws_hub.c), [`tests/test_ws_hub.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/tests/test_ws_hub.c)
+- Depends on: [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/secure_fetch.h)
+- Imported by: [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/gui/browser_ui.c), [`src/ws_hub.c`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/src/ws_hub.c), [`tests/test_ws_hub.c`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/tests/test_ws_hub.c)
 
 ## include/zoom.h
 - Doc: zm_clamp: stops (50..300) so Ctrl + / Ctrl - land on predictable values, like a mainstream browser.
@@ -39,5 +39,5 @@ Previous: [KB_include_p4.md](Agent-KB_include_p4)
   - `ZM_MIN_PCT` (macro, line 21) `#define ZM_MIN_PCT`
   - `ZM_MAX_PCT` (macro, line 22) `#define ZM_MAX_PCT`
   - `ZM_DEFAULT_PCT` (macro, line 23) `#define ZM_DEFAULT_PCT`
-- Imported by: [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c), [`src/prefs.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/src/prefs.c), [`src/zoom.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/src/zoom.c), [`tests/test_prefs.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/tests/test_prefs.c), [`tests/test_zoom.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/tests/test_zoom.c)
+- Imported by: [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/gui/browser_ui.c), [`src/prefs.c`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/src/prefs.c), [`src/zoom.c`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/src/zoom.c), [`tests/test_prefs.c`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/tests/test_prefs.c), [`tests/test_zoom.c`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/tests/test_zoom.c)
 
