@@ -4,7 +4,7 @@
 
 ## Definition
 
-This community groups 38 file(s) rooted at `tests` with dominant language c (cohesion 0.47). Central symbols: `ABSENT`, `ALIVE`, `BALANCE_MAX_LINES`, `BB_MAX_PIXELS`, `BROWSER_STATUS_DURATION_MS`, `BROWSER_STATUS_MAX`, `BROWSER_URL_MAX`, `BUI_CONIC_SLICES`. Core file: [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c) (602 symbols). Documented purpose: block_flow (bf_) -- vertical margin collapsing for block-level boxes..
+This community groups 38 file(s) rooted at `tests` with dominant language c (cohesion 0.47). Central symbols: `ABSENT`, `ALIVE`, `BALANCE_MAX_LINES`, `BB_MAX_PIXELS`, `BROWSER_STATUS_DURATION_MS`, `BROWSER_STATUS_MAX`, `BROWSER_URL_MAX`, `BUI_CONIC_SLICES`. Core file: [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c) (606 symbols). Documented purpose: block_flow (bf_) -- vertical margin collapsing for block-level boxes..
 
 ## Files
 
@@ -12,82 +12,82 @@ This community groups 38 file(s) rooted at `tests` with dominant language c (coh
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`tests/test_block_flow.c`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/tests/test_block_flow.c) | c | testing | 8 | no |
-| [`tests/test_box_blur.c`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/tests/test_box_blur.c) | c | testing | 7 | no |
-| [`tests/test_browser.c`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/tests/test_browser.c) | c | testing | 17 | no |
-| [`tests/test_download.c`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/tests/test_download.c) | c | testing | 21 | no |
-| [`tests/test_form.c`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/tests/test_form.c) | c | testing | 20 | no |
-| [`tests/test_frame_clock.c`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/tests/test_frame_clock.c) | c | testing | 4 | no |
+| [`tests/test_block_flow.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/tests/test_block_flow.c) | c | testing | 8 | no |
+| [`tests/test_box_blur.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/tests/test_box_blur.c) | c | testing | 7 | no |
+| [`tests/test_browser.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/tests/test_browser.c) | c | testing | 17 | no |
+| [`tests/test_download.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/tests/test_download.c) | c | testing | 21 | no |
+| [`tests/test_form.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/tests/test_form.c) | c | testing | 20 | no |
+| [`tests/test_frame_clock.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/tests/test_frame_clock.c) | c | testing | 4 | no |
 
 ### `include` (11 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`include/block_flow.h`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/include/block_flow.h) | h | utility | 4 | yes |
-| [`include/box_blur.h`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/include/box_blur.h) | h | utility | 4 | yes |
-| [`include/browser.h`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/include/browser.h) | h | utility | 19 | no |
-| [`include/download.h`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/include/download.h) | h | utility | 9 | no |
-| [`include/form.h`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/include/form.h) | h | utility | 12 | no |
+| [`include/block_flow.h`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/include/block_flow.h) | h | utility | 4 | yes |
+| [`include/box_blur.h`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/include/box_blur.h) | h | utility | 4 | yes |
+| [`include/browser.h`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/include/browser.h) | h | utility | 19 | no |
+| [`include/download.h`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/include/download.h) | h | utility | 9 | no |
+| [`include/form.h`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/include/form.h) | h | utility | 12 | no |
 
 ### `src` (11 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`src/block_flow.c`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/src/block_flow.c) | c | utility | 4 | yes |
-| [`src/box_blur.c`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/src/box_blur.c) | c | utility | 4 | no |
-| [`src/browser.c`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/src/browser.c) | c | utility | 41 | no |
-| [`src/download.c`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/src/download.c) | c | utility | 12 | no |
-| [`src/form.c`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/src/form.c) | c | utility | 8 | no |
+| [`src/block_flow.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/src/block_flow.c) | c | utility | 4 | yes |
+| [`src/box_blur.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/src/box_blur.c) | c | utility | 4 | no |
+| [`src/browser.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/src/browser.c) | c | utility | 41 | no |
+| [`src/download.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/src/download.c) | c | utility | 12 | no |
+| [`src/form.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/src/form.c) | c | utility | 8 | no |
 
 ### `fuzz` (3 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`fuzz/fuzz_download.c`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/fuzz/fuzz_download.c) | c | utility | 1 | no |
-| [`fuzz/fuzz_image_decode.c`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/fuzz/fuzz_image_decode.c) | c | utility | 2 | no |
-| [`fuzz/fuzz_pdf_export.c`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/fuzz/fuzz_pdf_export.c) | c | utility | 1 | no |
+| [`fuzz/fuzz_download.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/fuzz/fuzz_download.c) | c | utility | 1 | no |
+| [`fuzz/fuzz_image_decode.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/fuzz/fuzz_image_decode.c) | c | utility | 2 | no |
+| [`fuzz/fuzz_pdf_export.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/fuzz/fuzz_pdf_export.c) | c | utility | 1 | no |
 
 ### `gui` (1 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c) | c | presentation | 602 | no |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c) | c | presentation | 606 | no |
 
 *... and 18 more files in this community.*
 
 
 ## Key Symbols
 
-- `LLVMFuzzerTestOneInput` (function, [`fuzz/fuzz_download.c:31`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/fuzz/fuzz_download.c#L31)) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
-- `poke_and_free` (function, [`fuzz/fuzz_image_decode.c:21`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/fuzz/fuzz_image_decode.c#L21)) `static void poke_and_free(img_pixels *px)` - Touch every claimed pixel corner so the sanitizer flags an out-of-bounds extent, * then release. Saf
-- `LLVMFuzzerTestOneInput` (function, [`fuzz/fuzz_image_decode.c:32`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/fuzz/fuzz_image_decode.c#L32)) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
-- `LLVMFuzzerTestOneInput` (function, [`fuzz/fuzz_pdf_export.c:30`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/fuzz/fuzz_pdf_export.c#L30)) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
-- `_GNU_SOURCE` (macro, [`gui/browser_ui.c:12`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L12)) `#define _GNU_SOURCE`
-- `UI_TOOLBAR_H` (macro, [`gui/browser_ui.c:89`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L89)) `#define UI_TOOLBAR_H`
-- `UI_TITLEBAR_H` (macro, [`gui/browser_ui.c:90`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L90)) `#define UI_TITLEBAR_H`
-- `UI_TABBAR_H` (macro, [`gui/browser_ui.c:91`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L91)) `#define UI_TABBAR_H`
-- `UI_TAB_MIN_W` (macro, [`gui/browser_ui.c:92`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L92)) `#define UI_TAB_MIN_W`
-- `UI_TAB_MAX_W` (macro, [`gui/browser_ui.c:93`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L93)) `#define UI_TAB_MAX_W`
-- `UI_TAB_NEW_W` (macro, [`gui/browser_ui.c:94`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L94)) `#define UI_TAB_NEW_W`
-- `UI_TAB_CLOSE_W` (macro, [`gui/browser_ui.c:95`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L95)) `#define UI_TAB_CLOSE_W`
-- `UI_BTN_W` (macro, [`gui/browser_ui.c:96`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L96)) `#define UI_BTN_W`
-- `UI_WIN_BTN_W` (macro, [`gui/browser_ui.c:97`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L97)) `#define UI_WIN_BTN_W`
-- `UI_MARGIN` (macro, [`gui/browser_ui.c:98`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L98)) `#define UI_MARGIN`
-- `UI_BTN_LEFT` (macro, [`gui/browser_ui.c:99`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L99)) `#define UI_BTN_LEFT`
-- `UI_LIST_INDENT` (macro, [`gui/browser_ui.c:103`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L103)) `#define UI_LIST_INDENT`
-- `UI_SCROLLBAR_W` (macro, [`gui/browser_ui.c:108`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L108)) `#define UI_SCROLLBAR_W`
-- `UI_SCROLLBAR_MIN` (macro, [`gui/browser_ui.c:109`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L109)) `#define UI_SCROLLBAR_MIN`
-- `UI_SCROLLBAR_PAD` (macro, [`gui/browser_ui.c:110`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L110)) `#define UI_SCROLLBAR_PAD`
-- `UI_RESIZE_MARGIN` (macro, [`gui/browser_ui.c:114`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L114)) `#define UI_RESIZE_MARGIN`
-- `UI_MENU_W` (macro, [`gui/browser_ui.c:119`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L119)) `#define UI_MENU_W`
-- `UI_MENU_ITEM_H` (macro, [`gui/browser_ui.c:120`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L120)) `#define UI_MENU_ITEM_H`
-- `UI_MENU_PAD` (macro, [`gui/browser_ui.c:121`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L121)) `#define UI_MENU_PAD`
-- `UI_CHECK_SZ` (macro, [`gui/browser_ui.c:122`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L122)) `#define UI_CHECK_SZ`
-- `UI_MENU_LABEL_H` (macro, [`gui/browser_ui.c:123`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L123)) `#define UI_MENU_LABEL_H`
-- `UI_MENU_INPUT_H` (macro, [`gui/browser_ui.c:124`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L124)) `#define UI_MENU_INPUT_H`
-- `UI_HAMBURGER_W` (macro, [`gui/browser_ui.c:125`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L125)) `#define UI_HAMBURGER_W`
-- `UI_HAMBURGER_GAP` (macro, [`gui/browser_ui.c:126`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L126)) `#define UI_HAMBURGER_GAP`
-- `UI_CURSOR_SIZE` (macro, [`gui/browser_ui.c:127`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L127)) `#define UI_CURSOR_SIZE`
+- `LLVMFuzzerTestOneInput` (function, [`fuzz/fuzz_download.c:31`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/fuzz/fuzz_download.c#L31)) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
+- `poke_and_free` (function, [`fuzz/fuzz_image_decode.c:21`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/fuzz/fuzz_image_decode.c#L21)) `static void poke_and_free(img_pixels *px)` - Touch every claimed pixel corner so the sanitizer flags an out-of-bounds extent, * then release. Saf
+- `LLVMFuzzerTestOneInput` (function, [`fuzz/fuzz_image_decode.c:32`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/fuzz/fuzz_image_decode.c#L32)) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
+- `LLVMFuzzerTestOneInput` (function, [`fuzz/fuzz_pdf_export.c:30`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/fuzz/fuzz_pdf_export.c#L30)) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
+- `_GNU_SOURCE` (macro, [`gui/browser_ui.c:12`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L12)) `#define _GNU_SOURCE`
+- `UI_TOOLBAR_H` (macro, [`gui/browser_ui.c:89`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L89)) `#define UI_TOOLBAR_H`
+- `UI_TITLEBAR_H` (macro, [`gui/browser_ui.c:90`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L90)) `#define UI_TITLEBAR_H`
+- `UI_TABBAR_H` (macro, [`gui/browser_ui.c:91`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L91)) `#define UI_TABBAR_H`
+- `UI_TAB_MIN_W` (macro, [`gui/browser_ui.c:92`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L92)) `#define UI_TAB_MIN_W`
+- `UI_TAB_MAX_W` (macro, [`gui/browser_ui.c:93`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L93)) `#define UI_TAB_MAX_W`
+- `UI_TAB_NEW_W` (macro, [`gui/browser_ui.c:94`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L94)) `#define UI_TAB_NEW_W`
+- `UI_TAB_CLOSE_W` (macro, [`gui/browser_ui.c:95`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L95)) `#define UI_TAB_CLOSE_W`
+- `UI_BTN_W` (macro, [`gui/browser_ui.c:96`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L96)) `#define UI_BTN_W`
+- `UI_WIN_BTN_W` (macro, [`gui/browser_ui.c:97`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L97)) `#define UI_WIN_BTN_W`
+- `UI_MARGIN` (macro, [`gui/browser_ui.c:98`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L98)) `#define UI_MARGIN`
+- `UI_BTN_LEFT` (macro, [`gui/browser_ui.c:99`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L99)) `#define UI_BTN_LEFT`
+- `UI_LIST_INDENT` (macro, [`gui/browser_ui.c:103`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L103)) `#define UI_LIST_INDENT`
+- `UI_SCROLLBAR_W` (macro, [`gui/browser_ui.c:108`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L108)) `#define UI_SCROLLBAR_W`
+- `UI_SCROLLBAR_MIN` (macro, [`gui/browser_ui.c:109`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L109)) `#define UI_SCROLLBAR_MIN`
+- `UI_SCROLLBAR_PAD` (macro, [`gui/browser_ui.c:110`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L110)) `#define UI_SCROLLBAR_PAD`
+- `UI_RESIZE_MARGIN` (macro, [`gui/browser_ui.c:114`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L114)) `#define UI_RESIZE_MARGIN`
+- `UI_MENU_W` (macro, [`gui/browser_ui.c:119`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L119)) `#define UI_MENU_W`
+- `UI_MENU_ITEM_H` (macro, [`gui/browser_ui.c:120`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L120)) `#define UI_MENU_ITEM_H`
+- `UI_MENU_PAD` (macro, [`gui/browser_ui.c:121`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L121)) `#define UI_MENU_PAD`
+- `UI_CHECK_SZ` (macro, [`gui/browser_ui.c:122`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L122)) `#define UI_CHECK_SZ`
+- `UI_MENU_LABEL_H` (macro, [`gui/browser_ui.c:123`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L123)) `#define UI_MENU_LABEL_H`
+- `UI_MENU_INPUT_H` (macro, [`gui/browser_ui.c:124`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L124)) `#define UI_MENU_INPUT_H`
+- `UI_HAMBURGER_W` (macro, [`gui/browser_ui.c:125`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L125)) `#define UI_HAMBURGER_W`
+- `UI_HAMBURGER_GAP` (macro, [`gui/browser_ui.c:126`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L126)) `#define UI_HAMBURGER_GAP`
+- `UI_CURSOR_SIZE` (macro, [`gui/browser_ui.c:127`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L127)) `#define UI_CURSOR_SIZE`
 
 ## Internal vs External Edges
 
@@ -108,48 +108,48 @@ This community groups 38 file(s) rooted at `tests` with dominant language c (coh
 
 ## Risks
 
-- [layer strict] [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c) (presentation) -> [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/include/data_url.h) (data_access)
-- [layer strict] [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c) (presentation) -> [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/include/web_storage.h) (data_access)
-- [dataflow UNCHECKED_ALLOC] [`gui/browser_ui.c:1520`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L1520) `gui_subresource_fetch` `out_ctype`: Result of allocator stored in `out_ctype` is never checked against NULL.
-- [dataflow DEAD_STORE] [`gui/browser_ui.c:1685`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L1685) `first` `dg`: `dg` assigned at line 1685 but never read afterwards.
-- [dataflow DEAD_STORE] [`gui/browser_ui.c:4305`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L4305) `flow_text` `space_w`: `space_w` assigned at line 4305 but never read afterwards.
-- [dataflow DEAD_STORE] [`gui/browser_ui.c:4307`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L4307) `flow_text` `i`: `i` assigned at line 4307 but never read afterwards.
-- [dataflow DEAD_STORE] [`gui/browser_ui.c:5323`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L5323) `table` `parent`: `parent` assigned at line 5323 but never read afterwards.
-- [dataflow DEAD_STORE] [`gui/browser_ui.c:5324`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L5324) `table` `seen`: `seen` assigned at line 5324 but never read afterwards.
-- [dataflow DEAD_STORE] [`gui/browser_ui.c:5326`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L5326) `table` `j`: `j` assigned at line 5326 but never read afterwards.
-- [dataflow DEAD_STORE] [`gui/browser_ui.c:5626`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L5626) `nested_cont_basis` `total`: `total` assigned at line 5626 but never read afterwards.
-- [dataflow DEAD_STORE] [`gui/browser_ui.c:5627`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L5627) `nested_cont_basis` `n_items`: `n_items` assigned at line 5627 but never read afterwards.
-- [dataflow DEAD_STORE] [`gui/browser_ui.c:8350`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L8350) `defer_flush` `fw`: `fw` assigned at line 8350 but never read afterwards.
-- [dataflow DEAD_STORE] [`gui/browser_ui.c:8351`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L8351) `defer_flush` `ngroups`: `ngroups` assigned at line 8351 but never read afterwards.
-- [dataflow DEAD_STORE] [`gui/browser_ui.c:8647`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L8647) `layout_float_band` `base_top`: `base_top` assigned at line 8647 but never read afterwards.
-- [dataflow DEAD_STORE] [`gui/browser_ui.c:8882`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c#L8882) `layout_float_band` `sr`: `sr` assigned at line 8882 but never read afterwards.
+- [layer strict] [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c) (presentation) -> [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/include/data_url.h) (data_access)
+- [layer strict] [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c) (presentation) -> [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/include/web_storage.h) (data_access)
+- [dataflow UNCHECKED_ALLOC] [`gui/browser_ui.c:1468`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L1468) `gui_subresource_fetch` `out_ctype`: Result of allocator stored in `out_ctype` is never checked against NULL.
+- [dataflow DEAD_STORE] [`gui/browser_ui.c:1633`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L1633) `first` `dg`: `dg` assigned at line 1633 but never read afterwards.
+- [dataflow DEAD_STORE] [`gui/browser_ui.c:4253`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L4253) `flow_text` `space_w`: `space_w` assigned at line 4253 but never read afterwards.
+- [dataflow DEAD_STORE] [`gui/browser_ui.c:4255`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L4255) `flow_text` `i`: `i` assigned at line 4255 but never read afterwards.
+- [dataflow DEAD_STORE] [`gui/browser_ui.c:5271`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L5271) `table` `parent`: `parent` assigned at line 5271 but never read afterwards.
+- [dataflow DEAD_STORE] [`gui/browser_ui.c:5272`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L5272) `table` `seen`: `seen` assigned at line 5272 but never read afterwards.
+- [dataflow DEAD_STORE] [`gui/browser_ui.c:5274`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L5274) `table` `j`: `j` assigned at line 5274 but never read afterwards.
+- [dataflow DEAD_STORE] [`gui/browser_ui.c:5574`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L5574) `nested_cont_basis` `total`: `total` assigned at line 5574 but never read afterwards.
+- [dataflow DEAD_STORE] [`gui/browser_ui.c:5575`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L5575) `nested_cont_basis` `n_items`: `n_items` assigned at line 5575 but never read afterwards.
+- [dataflow DEAD_STORE] [`gui/browser_ui.c:8310`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L8310) `defer_flush` `fw`: `fw` assigned at line 8310 but never read afterwards.
+- [dataflow DEAD_STORE] [`gui/browser_ui.c:8311`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L8311) `defer_flush` `ngroups`: `ngroups` assigned at line 8311 but never read afterwards.
+- [dataflow DEAD_STORE] [`gui/browser_ui.c:8620`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L8620) `layout_float_band` `base_top`: `base_top` assigned at line 8620 but never read afterwards.
+- [dataflow DEAD_STORE] [`gui/browser_ui.c:8855`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c#L8855) `layout_float_band` `sr`: `sr` assigned at line 8855 but never read afterwards.
 
 ## Open Questions
 
-- Why do 35 file(s) lack file-level docs (e.g. [`fuzz/fuzz_download.c`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/fuzz/fuzz_download.c))? What purpose do they serve?
+- Why do 35 file(s) lack file-level docs (e.g. [`fuzz/fuzz_download.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/fuzz/fuzz_download.c))? What purpose do they serve?
 - What would break if the most connected file in include: browser_ui changed?
 - Should include: browser_ui be split, given cohesion 0.47?
 
 ## Sources
 
-- [`fuzz/fuzz_download.c`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/fuzz/fuzz_download.c)
-- [`fuzz/fuzz_image_decode.c`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/fuzz/fuzz_image_decode.c)
-- [`fuzz/fuzz_pdf_export.c`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/fuzz/fuzz_pdf_export.c)
-- [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c)
-- [`include/block_flow.h`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/include/block_flow.h)
-- [`include/box_blur.h`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/include/box_blur.h)
-- [`include/browser.h`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/include/browser.h)
-- [`include/download.h`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/include/download.h)
-- [`include/form.h`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/include/form.h)
-- [`include/frame_clock.h`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/include/frame_clock.h)
-- [`include/hostedit.h`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/include/hostedit.h)
-- [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/include/image_decode.h)
-- [`include/interp.h`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/include/interp.h)
-- [`include/pdf_export.h`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/include/pdf_export.h)
-- [`include/textfield.h`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/include/textfield.h)
-- [`src/block_flow.c`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/src/block_flow.c)
-- [`src/box_blur.c`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/src/box_blur.c)
-- [`src/browser.c`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/src/browser.c)
-- [`src/download.c`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/src/download.c)
-- [`src/form.c`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/src/form.c)
+- [`fuzz/fuzz_download.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/fuzz/fuzz_download.c)
+- [`fuzz/fuzz_image_decode.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/fuzz/fuzz_image_decode.c)
+- [`fuzz/fuzz_pdf_export.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/fuzz/fuzz_pdf_export.c)
+- [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c)
+- [`include/block_flow.h`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/include/block_flow.h)
+- [`include/box_blur.h`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/include/box_blur.h)
+- [`include/browser.h`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/include/browser.h)
+- [`include/download.h`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/include/download.h)
+- [`include/form.h`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/include/form.h)
+- [`include/frame_clock.h`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/include/frame_clock.h)
+- [`include/hostedit.h`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/include/hostedit.h)
+- [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/include/image_decode.h)
+- [`include/interp.h`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/include/interp.h)
+- [`include/pdf_export.h`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/include/pdf_export.h)
+- [`include/textfield.h`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/include/textfield.h)
+- [`src/block_flow.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/src/block_flow.c)
+- [`src/box_blur.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/src/box_blur.c)
+- [`src/browser.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/src/browser.c)
+- [`src/download.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/src/download.c)
+- [`src/form.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/src/form.c)
 - *... and 18 more*

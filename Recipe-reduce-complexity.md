@@ -1,6 +1,6 @@
 # Recipe: Reduce File Complexity
 
-Target hotspot: [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/48985282b7f06811cdf62094bade5c812ee96229/gui/browser_ui.c)
+Target hotspot: [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/0e860d50f71b1921893d9006704b662101129a0f/gui/browser_ui.c)
 (complexity 1.0, centrality 1.0)
 
 1. Read dependents: `grep -n 'gui/browser_ui.c' readmenator-agent/ARCHITECTURE*.md`
