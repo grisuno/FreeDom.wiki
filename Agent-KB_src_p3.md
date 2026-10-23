@@ -1,6 +1,59 @@
 # Subsystem: src (page 3 of 9)
 Previous: [KB_src_p2.md](Agent-KB_src_p2)
 
+## src/css_computed.c
+- Doc: ua_display: The HTML Rendering UA sheet's `display` for a tag when the cascade declared none *...
+- Layer: utility
+- Language: c
+- Symbols:
+  - `ccm_prop` (struct, line 276)
+  - `put` (function, line 9) `static size_t put(char *out, size_t cap, const char *s)`
+  - `putf` (function, line 17) `static size_t putf(char *out, size_t cap, const char *fmt, ...)`
+  - `put_rgb` (function, line 26) `static size_t put_rgb(char *out, size_t cap, int rgb, int alpha_pct)`
+  - `put_len` (function, line 37) `static size_t put_len(char *out, size_t cap, int v, const char *unset_text)`
+  - `put_enum` (function, line 42) `static size_t put_enum(char *out, size_t cap, int v, const char *const *names, size_t n,
+        ...`
+  - `ua_display` (function, line 49) `static const char *ua_display(const char *tag)`
+  - `f_display` (function, line 77) `static size_t f_display(const ccm_input *in, char *out, size_t cap)`
+  - `f_position` (function, line 95) `static size_t f_position(const ccm_input *in, char *out, size_t cap)`
+  - `f_visibility` (function, line 100) `static size_t f_visibility(const ccm_input *in, char *out, size_t cap)`
+  - `f_float` (function, line 105) `static size_t f_float(const ccm_input *in, char *out, size_t cap)`
+  - `f_clear` (function, line 110) `static size_t f_clear(const ccm_input *in, char *out, size_t cap)`
+  - `f_overflow_x` (function, line 115) `static size_t f_overflow_x(const ccm_input *in, char *out, size_t cap)`
+  - `f_overflow_y` (function, line 120) `static size_t f_overflow_y(const ccm_input *in, char *out, size_t cap)`
+  - `f_text_align` (function, line 125) `static size_t f_text_align(const ccm_input *in, char *out, size_t cap)`
+  - `f_box_sizing` (function, line 130) `static size_t f_box_sizing(const ccm_input *in, char *out, size_t cap)`
+  - `f_flex_direction` (function, line 135) `static size_t f_flex_direction(const ccm_input *in, char *out, size_t cap)`
+  - `f_flex_wrap` (function, line 140) `static size_t f_flex_wrap(const ccm_input *in, char *out, size_t cap)`
+  - `f_justify` (function, line 145) `static size_t f_justify(const ccm_input *in, char *out, size_t cap)`
+  - `f_align_items` (function, line 151) `static size_t f_align_items(const ccm_input *in, char *out, size_t cap)`
+  - `f_cursor` (function, line 157) `static size_t f_cursor(const ccm_input *in, char *out, size_t cap)`
+  - `f_white_space` (function, line 163) `static size_t f_white_space(const ccm_input *in, char *out, size_t cap)`
+  - `f_text_transform` (function, line 168) `static size_t f_text_transform(const ccm_input *in, char *out, size_t cap)`
+  - `f_font_style` (function, line 173) `static size_t f_font_style(const ccm_input *in, char *out, size_t cap)`
+  - `f_font_weight` (function, line 177) `static size_t f_font_weight(const ccm_input *in, char *out, size_t cap)`
+  - `f_font_size` (function, line 181) `static size_t f_font_size(const ccm_input *in, char *out, size_t cap)`
+  - `f_line_height` (function, line 187) `static size_t f_line_height(const ccm_input *in, char *out, size_t cap)`
+  - `f_color` (function, line 193) `static size_t f_color(const ccm_input *in, char *out, size_t cap)`
+  - `f_background_color` (function, line 198) `static size_t f_background_color(const ccm_input *in, char *out, size_t cap)`
+  - `f_opacity` (function, line 204) `static size_t f_opacity(const ccm_input *in, char *out, size_t cap)`
+  - `f_z_index` (function, line 212) `static size_t f_z_index(const ccm_input *in, char *out, size_t cap)`
+  - `f_border_style` (function, line 217) `static size_t f_border_style(int v, char *out, size_t cap)`
+  - `NAME` (function, line 224) `static size_t NAME(const ccm_input *in, char *out, size_t cap)`
+  - `f_gap` (function, line 244) `static size_t f_gap(const ccm_input *in, char *out, size_t cap)`
+  - `f_border_top_style` (function, line 256) `static size_t f_border_top_style(const ccm_input *in, char *out, size_t cap)`
+  - `f_border_right_style` (function, line 259) `static size_t f_border_right_style(const ccm_input *in, char *out, size_t cap)`
+  - `f_border_bottom_style` (function, line 262) `static size_t f_border_bottom_style(const ccm_input *in, char *out, size_t cap)`
+  - `f_border_left_style` (function, line 265) `static size_t f_border_left_style(const ccm_input *in, char *out, size_t cap)`
+  - `f_flex_grow` (function, line 269) `static size_t f_flex_grow(const ccm_input *in, char *out, size_t cap)`
+  - `f_flex_shrink` (function, line 272) `static size_t f_flex_shrink(const ccm_input *in, char *out, size_t cap)`
+  - `ccm_get` (function, line 310) `size_t ccm_get(const ccm_input *in, const char *prop, char *out, size_t cap)`
+  - `ccm_property_count` (function, line 323) `size_t ccm_property_count(void)`
+  - `ccm_property_name` (function, line 325) `const char *ccm_property_name(size_t i)`
+  - `LEN_FIELD` (macro, line 223) `#define LEN_FIELD(NAME, FIELD, UNSET)`
+  - `CCM_NPROPS` (macro, line 308) `#define CCM_NPROPS`
+- Depends on: [`include/css_computed.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/css_computed.h)
+
 ## src/css_gradient.c
 - Doc: find_gradient_call: Locates a gradient function call `fn` (e.g. "linear-gradient(") in v...
 - Layer: utility
@@ -45,7 +98,7 @@ int cg_expand_bg_imag...`
   - `CG_RAD_PX_MAX` (macro, line 598) `#define CG_RAD_PX_MAX`
   - `CG_RAD_FLOOR` (macro, line 754) `#define CG_RAD_FLOOR`
   - `CG_SQRT2` (macro, line 755) `#define CG_SQRT2`
-- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/css_color.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/css_decl.h), [`include/css_gradient.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/css_gradient.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/css_length.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/css_select.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/css_values.h)
+- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/css_color.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/css_decl.h), [`include/css_gradient.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/css_gradient.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/css_length.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/css_select.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/css_values.h)
 
 ## src/css_index.c
 - Doc: css_index -- see include/css_index.h and spec/css_index.md.
@@ -64,7 +117,7 @@ int cg_expand_bg_imag...`
                        uint32_t **buf, s...`
   - `cix_candidates` (function, line 120) `size_t cix_candidates(const cix_index *idx, const css_element *el,
                       uint32_t...`
-- Depends on: [`include/css_index.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/css_index.h)
+- Depends on: [`include/css_index.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/css_index.h)
 
 ## src/css_length.c
 - Doc: cl_unit_eq: ASCII case-insensitive compare of a possibly-unterminated unit slice against a...
@@ -91,7 +144,7 @@ int cg_expand_bg_imag...`
   - `cl_resolve_lp` (function, line 391) `cl_status cl_resolve_lp(const char *value, const cl_ctx *ctx, cl_lp *out)`
   - `cl_lp_used` (function, line 395) `double cl_lp_used(cl_lp lp, double basis)`
   - `CL_PX_PER_IN` (macro, line 21) `#define CL_PX_PER_IN`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/css.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/css_length.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/css.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/css_length.h)
 
 ## src/css_mask.c
 - Doc: split: out->kind = 1; out->nst = (meta >> 4) & 0xf; if (out->nst < 2) out->nst = 2; if (out->nst...
@@ -110,7 +163,7 @@ int cg_expand_bg_imag...`
   - `cm_expand` (function, line 181) `int cm_expand(const char *prop, const char *val, css_decl *dst, int cap, int webkit_vocab)`
   - `CM_TOK_MAX` (macro, line 8) `#define CM_TOK_MAX`
   - `CM_MAX_TOKS` (macro, line 9) `#define CM_MAX_TOKS`
-- Depends on: [`include/css_gradient.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/css_gradient.h), [`include/css_mask.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/css_mask.h)
+- Depends on: [`include/css_gradient.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/css_gradient.h), [`include/css_mask.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/css_mask.h)
 
 ## src/css_mq.c
 - Doc: read_word: static int is_space(char c) { return c == ' ' || c == '\t' || c == '\n' || c == '\r'...
@@ -151,7 +204,7 @@ int cg_expand_bg_imag...`
   - `CMQ_DPI_PER_DPPX` (macro, line 22) `#define CMQ_DPI_PER_DPPX`
   - `CMQ_CM_PER_IN` (macro, line 23) `#define CMQ_CM_PER_IN`
   - `MQ_EPS` (macro, line 203) `#define MQ_EPS`
-- Depends on: [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/css_length.h), [`include/css_mq.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/css_mq.h)
+- Depends on: [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/css_length.h), [`include/css_mq.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/css_mq.h)
 
 ## src/css_select.c
 - Doc: csel_hex_val: CSS Syntax 4.3.7 escape consumption (moved from css.c; shared by quoted content...
@@ -192,7 +245,7 @@ int cg_expand_bg_imag...`
   - `between` (function, line 382) `* between ( and ) is split on commas (not inside [] or ());`
   - `pseudo_matches` (function, line 732) `static int pseudo_matches(const css_pseudo_match *pm, const css_element *el, const css_sel *sel, const char...`
   - `HAS_MAX_DEPTH` (macro, line 845) `#define HAS_MAX_DEPTH`
-- Depends on: [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/css_select.h)
+- Depends on: [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/css_select.h)
 
 ## src/css_text.c
 - Doc: --- text-presentation extensions (Hito 23b-6) ---
@@ -216,7 +269,7 @@ int cg_expand_bg_imag...`
   - `ct_interp_liststyle` (function, line 274) `int ct_interp_liststyle(const char *v)`
   - `ct_emit_spacing` (function, line 309) `int ct_emit_spacing(css_decl *dst, int cap, int slot, const char *val)`
   - `ct_expand_shadow` (function, line 322) `int ct_expand_shadow(const char *val, css_decl *dst, int cap)`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/css.h), [`include/css_box.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/css_box.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/css_color.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/css_decl.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/css_length.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/css_select.h), [`include/css_text.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/css_text.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/css_values.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/css.h), [`include/css_box.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/css_box.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/css_color.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/css_decl.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/css_length.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/css_select.h), [`include/css_text.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/css_text.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/css_values.h)
 
 ## src/css_values.c
 - Layer: utility
@@ -231,7 +284,7 @@ int cg_expand_bg_imag...`
   - `cv_parse_color_t7` (function, line 205) `int cv_parse_color_t7(const char *v)`
   - `cv_text_color` (function, line 222) `int cv_text_color(const char *v)`
   - `cv_filter_scale` (function, line 231) `double cv_filter_scale(int pct)`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/css.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/css_color.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/css_decl.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/css_length.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/css_select.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/css_values.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/css.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/css_color.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/css_decl.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/css_length.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/css_select.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/css_values.h)
 
 ## src/css_vars.c
 - Doc: find_slot: Index into t->slot where name lives, or the empty slot where it would go. * Requires...
@@ -255,7 +308,7 @@ int cg_expand_bg_imag...`
                   ...`
   - `cvr_resolve` (function, line 230) `int cvr_resolve(const char *val, char *out, size_t outcap, const cvr_scope *sc)`
   - `cvr_lookup` (function, line 239) `const char *cvr_lookup(const cvr_scope *sc, const char *name, size_t nlen)`
-- Depends on: [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/css_select.h), [`include/css_vars.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/css_vars.h)
+- Depends on: [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/css_select.h), [`include/css_vars.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/css_vars.h)
 
 ## src/data_url.c
 - Doc: b64_val: 0-63 for a base64 alphabet character, -1 otherwise.
@@ -272,7 +325,7 @@ int cg_expand_bg_imag...`
   - `ascii_ws` (function, line 115) `static int ascii_ws(char c)`
   - `ends_ci` (function, line 120) `static int ends_ci(const char *s, size_t n, const char *suf)`
   - `du_decode` (function, line 131) `du_status du_decode(const char *url, char *mime, size_t mime_cap, uint8_t **out, size_t *out_len)`
-- Depends on: [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/data_url.h)
+- Depends on: [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/data_url.h)
 
 ## src/disk_store.c
 - Doc: fsync_dir: Best-effort fsync of the directory holding path, for crash durability of the * rename.
@@ -287,7 +340,7 @@ int cg_expand_bg_imag...`
                   uint8_t **ou...`
   - `ds_free` (function, line 136) `void ds_free(uint8_t *buf, size_t len)`
   - `_POSIX_C_SOURCE` (macro, line 11) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/disk_store.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/disk_store.h), [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/local_store.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/util.h)
+- Depends on: [`include/disk_store.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/disk_store.h), [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/local_store.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/util.h)
 
 ## src/dom.c
 - Doc: to_lower_buf: #include <stdint.h> #include <stdlib.h> #include <string.h> #include...
@@ -379,10 +432,11 @@ static dom_node_id qs_walk(const dom_inde...`
   - `dom_sibling_node` (function, line 1011) `dom_node_id dom_sibling_node(dom_index *idx, dom_node_id node, int prev)`
   - `dom_create_char_node` (function, line 1018) `dom_status dom_create_char_node(dom_index *idx, int kind, const char *text, size_t len,
          ...`
+  - `dom_native_node` (function, line 1032) `const void *dom_native_node(const dom_index *idx, dom_node_id node)`
   - `_POSIX_C_SOURCE` (macro, line 11) `#define _POSIX_C_SOURCE`
   - `DOM_QS_MAX_SELECTORS` (macro, line 380) `#define DOM_QS_MAX_SELECTORS`
   - `IH_BLOCK_SIZE` (macro, line 818) `#define IH_BLOCK_SIZE`
-- Depends on: [`include/css_chain.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/css_chain.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/css_select.h), [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/dom.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/html_parse.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/util.h)
+- Depends on: [`include/css_chain.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/css_chain.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/css_select.h), [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/dom.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/html_parse.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/util.h)
 
 ## src/dom_debug.c
 - Doc: dd_cursor: Bounded write cursor: `pos` bytes are committed to `out` (always leaving room for the...
@@ -413,7 +467,7 @@ static dom_node_id qs_walk(const dom_inde...`
   - `dd_block_line` (function, line 323) `static void dd_block_line(dd_cursor *c, size_t i, const rd_block *b)`
   - `dd_format` (function, line 399) `size_t dd_format(const rd_doc *doc, char *out, size_t cap)`
   - `dd_format_css` (function, line 431) `size_t dd_format_css(const rd_doc *doc, char *out, size_t cap)`
-- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/css.h), [`include/dom_debug.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/dom_debug.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/flex_layout.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/page_view.h)
+- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/css.h), [`include/dom_debug.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/dom_debug.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/flex_layout.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/page_view.h)
 
 ## src/download.c
 - Doc: lc: download — pure helpers for "save this resource to disk".
@@ -433,65 +487,7 @@ static dom_node_id qs_walk(const dom_inde...`
                        c...`
   - `dl_build_path` (function, line 195) `dl_status dl_build_path(const char *dir, const char *name, char *out, size_t outsz)`
   - `dl_check_size` (function, line 213) `dl_status dl_check_size(size_t len)`
-- Depends on: [`include/download.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/download.h), [`include/pdf_export.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/pdf_export.h)
-
-## src/flex_layout.c
-- Doc: nn: bounded by FX_MAX_ITEMS (no VLAs).
-- Layer: presentation
-- Language: c
-- Symbols:
-  - `nn` (function, line 19) `static double nn(double v)`
-  - `fx_flex_line` (function, line 23) `fx_status fx_flex_line(const fx_item *items, size_t n, double avail, double gap,
-                ...`
-  - `fx_grid_columns` (function, line 128) `fx_status fx_grid_columns(double avail, size_t ncols, double gap,
-                          doubl...`
-  - `fx_autofill_count` (function, line 133) `size_t fx_autofill_count(double avail, double gap, double minw)`
-  - `fx_grid_columns_weighted` (function, line 143) `fx_status fx_grid_columns_weighted(double avail, size_t ncols, double gap,
-                      ...`
-  - `fx_grid_place_span` (function, line 177) `fx_status fx_grid_place_span(size_t nitems, size_t ncols, const int *span,
-                      ...`
-  - `fx_grid_area_hash` (function, line 319) `unsigned fx_grid_area_hash(const char *name)`
-  - `area_token_is_null_cell` (function, line 343) `static int area_token_is_null_cell(const char *tok, size_t len)`
-  - `fx_grid_areas_parse` (function, line 349) `fx_status fx_grid_areas_parse(const char *tmpl, fx_area_map *out)`
-  - `fx_grid_area_rect` (function, line 424) `fx_status fx_grid_area_rect(const fx_area_map *m, unsigned name,
-                            int ...`
-  - `float_pack_impl` (function, line 466) `static fx_status float_pack_impl(const double *width, const int *side, size_t n,
-                ...`
-  - `fx_float_insets` (function, line 506) `fx_status fx_float_insets(const fx_float_rect *r, size_t n, double y, double h,
-                 ...`
-  - `fx_float_pack` (function, line 546) `fx_status fx_float_pack(const double *width, const int *side, size_t n,
-                        d...`
-  - `fx_float_pack_wrap` (function, line 551) `fx_status fx_float_pack_wrap(const double *width, const int *side, size_t n,
-                    ...`
-  - `fx_grid_cell` (function, line 593) `void fx_grid_cell(size_t index, size_t ncols, size_t *row, size_t *col)`
-  - `fx_auto_margins` (function, line 605) `fx_status fx_auto_margins(fx_result *res, size_t n, const unsigned char *auto_l,
-                ...`
-  - `fx_auto_min_size` (function, line 628) `double fx_auto_min_size(double min_content, double basis, double author_min,
-                    ...`
-  - `fx_multicol_used` (function, line 645) `fx_status fx_multicol_used(double avail_w, int column_count, double column_width,
-               ...`
-  - `fx_multicol_balance` (function, line 682) `fx_status fx_multicol_balance(const double *heights, size_t n, int ncol,
-                        ...`
-  - `fx_justify_name` (function, line 713) `const char *fx_justify_name(fx_justify j)`
-  - `fx_column_place` (function, line 725) `fx_status fx_column_place(const double *h, const double *grow, size_t n, double gap,
-            ...`
-  - `fx_column_place_m` (function, line 732) `fx_status fx_column_place_m(const double *h, const double *grow, const int *mauto,
-              ...`
-  - `fx_cross_offset` (function, line 793) `double fx_cross_offset(double avail, double w, int align, int mauto_l, int mauto_r)`
-  - `gl_ws` (function, line 805) `static int gl_ws(char c)`
-  - `gl_lower` (function, line 809) `static int gl_lower(char c)`
-  - `gl_kw` (function, line 812) `static int gl_kw(const char *p, const char *end, const char *kw)`
-  - `gl_int` (function, line 822) `static int gl_int(const char *p, const char *end, long cap, long *out)`
-  - `gl_side_range` (function, line 837) `static int gl_side_range(const char *p, const char *end, int *out)`
-  - `fx_grid_line_side` (function, line 860) `int fx_grid_line_side(const char *s, int *out)`
-  - `fx_grid_line_parse` (function, line 868) `int fx_grid_line_parse(const char *v, int *start, int *end)`
-  - `gl_is_span` (function, line 885) `static int gl_is_span(int v)`
-  - `gl_is_line` (function, line 886) `static int gl_is_line(int v)`
-  - `fx_grid_line_resolve` (function, line 888) `void fx_grid_line_resolve(int start, int end, int ntracks, int *pos0, int *span)`
-  - `fx_col_free_split` (function, line 930) `fx_status fx_col_free_split(double free_px, const int *grow, const int *mauto, size_t n,
-        ...`
-  - `FX_EPS` (macro, line 16) `#define FX_EPS`
-- Depends on: [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/ea1d6286c4ef9ae6a0353d2a5de9a7061d7c86ea/include/flex_layout.h)
+- Depends on: [`include/download.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/download.h), [`include/pdf_export.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/pdf_export.h)
 
 
 Next: [KB_src_p4.md](Agent-KB_src_p4)
