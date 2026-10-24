@@ -1,6 +1,18 @@
 # Subsystem: tests (page 8 of 8)
 Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
 
+## tests/test_wl_guard.c
+- Doc: test_guard_starts_idles_and_stops_promptly: The helper starts on a live display, tolerates an...
+- Layer: testing
+- Language: c
+- Symbols:
+  - `ms_since` (function, line 13) `static long ms_since(const struct timespec *a)`
+  - `test_guard_starts_idles_and_stops_promptly` (function, line 21) `static void test_guard_starts_idles_and_stops_promptly(void **state)`
+  - `test_guard_survives_peer_hangup` (function, line 41) `static void test_guard_survives_peer_hangup(void **state)`
+  - `main` (function, line 55) `int main(void)`
+  - `_DEFAULT_SOURCE` (macro, line 1) `#define _DEFAULT_SOURCE`
+- Depends on: [`include/wl_guard.h`](https://github.com/grisuno/FreeDom/blob/353ef26c333c5693fa46ba7e5ca3723b4c938546/include/wl_guard.h)
+
 ## tests/test_ws_hub.c
 - Doc: wait_notify: #include <string.h> #include <cmocka.h> #include "ws_hub.h" typedef struct rec {...
 - Layer: testing
@@ -19,7 +31,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_free_with_pending_open` (function, line 132) `static void test_free_with_pending_open(void **state)`
   - `main` (function, line 142) `int main(void)`
   - `_POSIX_C_SOURCE` (macro, line 7) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/ws_hub.h`](https://github.com/grisuno/FreeDom/blob/5bdb3531dba148169dd29b579a96af615e0c9f5c/include/ws_hub.h)
+- Depends on: [`include/ws_hub.h`](https://github.com/grisuno/FreeDom/blob/353ef26c333c5693fa46ba7e5ca3723b4c938546/include/ws_hub.h)
 
 ## tests/test_zoom.c
 - Layer: testing
@@ -36,5 +48,5 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_scale_factor` (function, line 91) `static void test_scale_factor(void **state)`
   - `test_apply_scales_and_floors` (function, line 100) `static void test_apply_scales_and_floors(void **state)`
   - `main` (function, line 112) `int main(void)`
-- Depends on: [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/5bdb3531dba148169dd29b579a96af615e0c9f5c/include/zoom.h)
+- Depends on: [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/353ef26c333c5693fa46ba7e5ca3723b4c938546/include/zoom.h)
 

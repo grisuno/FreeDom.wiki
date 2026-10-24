@@ -256,14 +256,14 @@ static int expand_clip(const char *val, css_de...`
   - `css_resolve_pseudo` (function, line 6128) `css_style css_resolve_pseudo(const css_sheet *sheet, const css_element *el, int which)`
   - `resolve_core` (function, line 6139) `static css_style resolve_core(const css_sheet *sheet, const css_element *el,
                     ...`
-  - `css_resolve` (function, line 6396) `css_style css_resolve(const css_sheet *sheet, const char *tag, const char *id,
+  - `css_resolve` (function, line 6398) `css_style css_resolve(const css_sheet *sheet, const char *tag, const char *id,
                   ...`
-  - `NULL` (function, line 6420) `* Sheet can be NULL (inline style, no @keyframes). */
+  - `NULL` (function, line 6422) `* Sheet can be NULL (inline style, no @keyframes). */
 void css_resolve_anim_keyframes(css_style *...`
-  - `css_font_face_count` (function, line 6452) `size_t css_font_face_count(const css_sheet *sheet)`
-  - `css_font_face_at` (function, line 6456) `int css_font_face_at(const css_sheet *sheet, size_t i,
+  - `css_font_face_count` (function, line 6454) `size_t css_font_face_count(const css_sheet *sheet)`
+  - `css_font_face_at` (function, line 6458) `int css_font_face_at(const css_sheet *sheet, size_t i,
                      char *family, size_t ...`
-  - `css_parse_inline` (function, line 6466) `css_style css_parse_inline(const char *style, size_t len)`
+  - `css_parse_inline` (function, line 6468) `css_style css_parse_inline(const char *style, size_t len)`
   - `emit` (function, line 63) `* * It must exceed the most slots ANY single declaration can emit (the widest today * is the `background` shorthand...`
   - `css_decl` (function, line 90) `* text and stores the INDEX in the css_decl (int-only, see P_BG_IMAGE_URL);`
   - `order` (function, line 1440) `* declaration order (dx, dy, optional blur >= 0);`
@@ -303,7 +303,7 @@ void css_resolve_anim_keyframes(css_style *...`
   - `CSS_ATTR_SEP` (macro, line 1686) `#define CSS_ATTR_SEP`
   - `CSS_MEDIA_MAX_DEPTH` (macro, line 4695) `#define CSS_MEDIA_MAX_DEPTH`
   - `CSS_VAR_POOL` (macro, line 6003) `#define CSS_VAR_POOL`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/5bdb3531dba148169dd29b579a96af615e0c9f5c/include/css.h), [`include/css_atrule.h`](https://github.com/grisuno/FreeDom/blob/5bdb3531dba148169dd29b579a96af615e0c9f5c/include/css_atrule.h), [`include/css_box.h`](https://github.com/grisuno/FreeDom/blob/5bdb3531dba148169dd29b579a96af615e0c9f5c/include/css_box.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/5bdb3531dba148169dd29b579a96af615e0c9f5c/include/css_color.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/5bdb3531dba148169dd29b579a96af615e0c9f5c/include/css_decl.h), [`include/css_gradient.h`](https://github.com/grisuno/FreeDom/blob/5bdb3531dba148169dd29b579a96af615e0c9f5c/include/css_gradient.h), [`include/css_index.h`](https://github.com/grisuno/FreeDom/blob/5bdb3531dba148169dd29b579a96af615e0c9f5c/include/css_index.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/5bdb3531dba148169dd29b579a96af615e0c9f5c/include/css_length.h), [`include/css_mask.h`](https://github.com/grisuno/FreeDom/blob/5bdb3531dba148169dd29b579a96af615e0c9f5c/include/css_mask.h), [`include/css_mq.h`](https://github.com/grisuno/FreeDom/blob/5bdb3531dba148169dd29b579a96af615e0c9f5c/include/css_mq.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/5bdb3531dba148169dd29b579a96af615e0c9f5c/include/css_select.h), [`include/css_text.h`](https://github.com/grisuno/FreeDom/blob/5bdb3531dba148169dd29b579a96af615e0c9f5c/include/css_text.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/5bdb3531dba148169dd29b579a96af615e0c9f5c/include/css_values.h), [`include/css_vars.h`](https://github.com/grisuno/FreeDom/blob/5bdb3531dba148169dd29b579a96af615e0c9f5c/include/css_vars.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/5bdb3531dba148169dd29b579a96af615e0c9f5c/include/flex_layout.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/5bdb3531dba148169dd29b579a96af615e0c9f5c/include/webfont.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/353ef26c333c5693fa46ba7e5ca3723b4c938546/include/css.h), [`include/css_atrule.h`](https://github.com/grisuno/FreeDom/blob/353ef26c333c5693fa46ba7e5ca3723b4c938546/include/css_atrule.h), [`include/css_box.h`](https://github.com/grisuno/FreeDom/blob/353ef26c333c5693fa46ba7e5ca3723b4c938546/include/css_box.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/353ef26c333c5693fa46ba7e5ca3723b4c938546/include/css_color.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/353ef26c333c5693fa46ba7e5ca3723b4c938546/include/css_decl.h), [`include/css_gradient.h`](https://github.com/grisuno/FreeDom/blob/353ef26c333c5693fa46ba7e5ca3723b4c938546/include/css_gradient.h), [`include/css_index.h`](https://github.com/grisuno/FreeDom/blob/353ef26c333c5693fa46ba7e5ca3723b4c938546/include/css_index.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/353ef26c333c5693fa46ba7e5ca3723b4c938546/include/css_length.h), [`include/css_mask.h`](https://github.com/grisuno/FreeDom/blob/353ef26c333c5693fa46ba7e5ca3723b4c938546/include/css_mask.h), [`include/css_mq.h`](https://github.com/grisuno/FreeDom/blob/353ef26c333c5693fa46ba7e5ca3723b4c938546/include/css_mq.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/353ef26c333c5693fa46ba7e5ca3723b4c938546/include/css_select.h), [`include/css_text.h`](https://github.com/grisuno/FreeDom/blob/353ef26c333c5693fa46ba7e5ca3723b4c938546/include/css_text.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/353ef26c333c5693fa46ba7e5ca3723b4c938546/include/css_values.h), [`include/css_vars.h`](https://github.com/grisuno/FreeDom/blob/353ef26c333c5693fa46ba7e5ca3723b4c938546/include/css_vars.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/353ef26c333c5693fa46ba7e5ca3723b4c938546/include/flex_layout.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/353ef26c333c5693fa46ba7e5ca3723b4c938546/include/webfont.h)
 
 ## src/css_atrule.c
 - Doc: keyword_at: Scratch size for one declaration or selector handed to the caller.
@@ -323,7 +323,7 @@ void css_resolve_anim_keyframes(css_style *...`
   - `car_layer_rank` (function, line 148) `int car_layer_rank(car_layers *L, const char *name, size_t len)`
   - `car_effective_spec` (function, line 171) `int car_effective_spec(int spec, int layer, int important)`
   - `CAR_TEXT_MAX` (macro, line 13) `#define CAR_TEXT_MAX`
-- Depends on: [`include/css_atrule.h`](https://github.com/grisuno/FreeDom/blob/5bdb3531dba148169dd29b579a96af615e0c9f5c/include/css_atrule.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/5bdb3531dba148169dd29b579a96af615e0c9f5c/include/css_select.h)
+- Depends on: [`include/css_atrule.h`](https://github.com/grisuno/FreeDom/blob/353ef26c333c5693fa46ba7e5ca3723b4c938546/include/css_atrule.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/353ef26c333c5693fa46ba7e5ca3723b4c938546/include/css_select.h)
 
 ## src/css_box.c
 - Doc: calc_val: `pct` is the percentage component, carried through the arithmetic exactly like `em`...
@@ -387,7 +387,7 @@ void css_resolve_anim_keyframes(css_style *...`
   - `AUTO_VALUE` (macro, line 1197) `#define AUTO_VALUE`
   - `AUTO_RESET` (macro, line 1198) `#define AUTO_RESET`
   - `AUTO_RESET_NONE` (macro, line 1202) `#define AUTO_RESET_NONE`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/5bdb3531dba148169dd29b579a96af615e0c9f5c/include/css.h), [`include/css_box.h`](https://github.com/grisuno/FreeDom/blob/5bdb3531dba148169dd29b579a96af615e0c9f5c/include/css_box.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/5bdb3531dba148169dd29b579a96af615e0c9f5c/include/css_color.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/5bdb3531dba148169dd29b579a96af615e0c9f5c/include/css_decl.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/5bdb3531dba148169dd29b579a96af615e0c9f5c/include/css_length.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/5bdb3531dba148169dd29b579a96af615e0c9f5c/include/css_select.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/5bdb3531dba148169dd29b579a96af615e0c9f5c/include/css_values.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/353ef26c333c5693fa46ba7e5ca3723b4c938546/include/css.h), [`include/css_box.h`](https://github.com/grisuno/FreeDom/blob/353ef26c333c5693fa46ba7e5ca3723b4c938546/include/css_box.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/353ef26c333c5693fa46ba7e5ca3723b4c938546/include/css_color.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/353ef26c333c5693fa46ba7e5ca3723b4c938546/include/css_decl.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/353ef26c333c5693fa46ba7e5ca3723b4c938546/include/css_length.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/353ef26c333c5693fa46ba7e5ca3723b4c938546/include/css_select.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/353ef26c333c5693fa46ba7e5ca3723b4c938546/include/css_values.h)
 
 ## src/css_chain.c
 - Doc: cch_node: One element's selector inputs (tag/id/classes) plus its css_element view, with *...
@@ -404,12 +404,12 @@ void css_resolve_anim_keyframes(css_style *...`
   - `count_children` (function, line 227) `static int count_children(lxb_dom_node_t *n)`
   - `inputs` (function, line 241) `* identical inputs (single source of truth). */
 static const css_element *build_chain(lxb_dom_ele...`
-  - `cch_element_style_vars` (function, line 299) `css_style cch_element_style_vars(lxb_dom_element_t *el, const css_sheet *sheet,
+  - `cch_element_style_vars` (function, line 310) `css_style cch_element_style_vars(lxb_dom_element_t *el, const css_sheet *sheet,
                  ...`
-  - `cch_pseudo_style` (function, line 330) `css_style cch_pseudo_style(lxb_dom_element_t *el, const css_sheet *sheet, int which,
+  - `cch_pseudo_style` (function, line 341) `css_style cch_pseudo_style(lxb_dom_element_t *el, const css_sheet *sheet, int which,
             ...`
-  - `cch_element_style` (function, line 349) `css_style cch_element_style(lxb_dom_element_t *el, const css_sheet *sheet)`
-  - `cch_element_matches` (function, line 353) `int cch_element_matches(lxb_dom_element_t *el, const css_sel *sel)`
+  - `cch_element_style` (function, line 360) `css_style cch_element_style(lxb_dom_element_t *el, const css_sheet *sheet)`
+  - `cch_element_matches` (function, line 364) `int cch_element_matches(lxb_dom_element_t *el, const css_sel *sel)`
   - `CCH_TAG_MAX` (macro, line 15) `#define CCH_TAG_MAX`
   - `CCH_ID_MAX` (macro, line 16) `#define CCH_ID_MAX`
   - `CCH_CLASS_BUF` (macro, line 17) `#define CCH_CLASS_BUF`
@@ -417,7 +417,7 @@ static const css_element *build_chain(lxb_dom_ele...`
   - `CCH_CLASS_SPILL_MAX` (macro, line 21) `#define CCH_CLASS_SPILL_MAX`
   - `CCH_MAX_ATTRS` (macro, line 22) `#define CCH_MAX_ATTRS`
   - `CCH_ATTR_BUF` (macro, line 23) `#define CCH_ATTR_BUF`
-- Depends on: [`include/css_chain.h`](https://github.com/grisuno/FreeDom/blob/5bdb3531dba148169dd29b579a96af615e0c9f5c/include/css_chain.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/5bdb3531dba148169dd29b579a96af615e0c9f5c/include/css_select.h)
+- Depends on: [`include/css_chain.h`](https://github.com/grisuno/FreeDom/blob/353ef26c333c5693fa46ba7e5ca3723b4c938546/include/css_chain.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/353ef26c333c5693fa46ba7e5ca3723b4c938546/include/css_select.h)
 
 ## src/css_color.c
 - Doc: normalize: Trims surrounding ASCII spaces and lowercases into out (CC_TOKEN_MAX bytes). *...
@@ -452,7 +452,7 @@ static const css_element *build_chain(lxb_dom_ele...`
   - `CC_NUMBER_MAX_DIGITS` (macro, line 28) `#define CC_NUMBER_MAX_DIGITS`
   - `CC_HSL_SCALE` (macro, line 31) `#define CC_HSL_SCALE`
   - `CC_PI` (macro, line 463) `#define CC_PI`
-- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/5bdb3531dba148169dd29b579a96af615e0c9f5c/include/css_color.h)
+- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/353ef26c333c5693fa46ba7e5ca3723b4c938546/include/css_color.h)
 
 
 Next: [KB_src_p3.md](Agent-KB_src_p3)
