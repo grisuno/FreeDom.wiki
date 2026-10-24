@@ -1,132 +1,133 @@
 # src: text_shape
 
-*Community 3 | 42 files | cohesion 0.56*
+*Community 3 | 39 files | cohesion 0.55*
 
 ## Definition
 
-This community groups 42 file(s) rooted at `src` with dominant language c (cohesion 0.56). Central symbols: `BLOCKED`, `CSS_DROPS_REPORT_MAX`, `DU_MAX_ENCODED_LEN`, `EXIT_ERROR`, `EXIT_OK`, `EXIT_USAGE`, `FREEDOM_DATA_URL_H`, `FREEDOM_HLS_H`. Core file: [`src/text_shape.c`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/src/text_shape.c) (61 symbols). Documented purpose: test_wl_display — CMocka suite for the pure Wayland socket picker..
+This community groups 39 file(s) rooted at `src` with dominant language c (cohesion 0.55). Central symbols: `BLOCKED`, `CSS_DROPS_REPORT_MAX`, `DU_MAX_ENCODED_LEN`, `EXIT_ERROR`, `EXIT_OK`, `EXIT_USAGE`, `FREEDOM_DATA_URL_H`, `FREEDOM_HLS_H`. Core file: [`src/text_shape.c`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/src/text_shape.c) (61 symbols). Documented purpose: test_wl_display — CMocka suite for the pure Wayland socket picker..
 
 ## Files
 
-### `src` (15 files)
+### `src` (14 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`src/data_url.c`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/src/data_url.c) | c | data_access | 10 | no |
-| [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/src/freedom.c) | c | utility | 47 | no |
-| [`src/hls.c`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/src/hls.c) | c | utility | 10 | no |
-| [`src/js_policy.c`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/src/js_policy.c) | c | business_logic | 6 | no |
-| [`src/link_nav.c`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/src/link_nav.c) | c | utility | 10 | no |
-| [`src/net_realm.c`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/src/net_realm.c) | c | utility | 10 | no |
-| [`src/perf_trace.c`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/src/perf_trace.c) | c | utility | 12 | no |
+| [`src/data_url.c`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/src/data_url.c) | c | data_access | 10 | no |
+| [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/src/freedom.c) | c | utility | 48 | no |
+| [`src/hls.c`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/src/hls.c) | c | utility | 10 | no |
+| [`src/host_conf.c`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/src/host_conf.c) | c | utility | 9 | no |
+| [`src/hostblock.c`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/src/hostblock.c) | c | utility | 18 | no |
+| [`src/net_realm.c`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/src/net_realm.c) | c | utility | 10 | no |
+| [`src/perf_trace.c`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/src/perf_trace.c) | c | utility | 12 | no |
 
-### `include` (14 files)
-
-| File | Language | Layer | Symbols | Doc |
-|------|----------|-------|---------|-----|
-| [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/data_url.h) | h | data_access | 6 | no |
-| [`include/hls.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/hls.h) | h | utility | 8 | no |
-| [`include/js_policy.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/js_policy.h) | h | business_logic | 7 | no |
-| [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/link_nav.h) | h | utility | 11 | no |
-| [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/net_realm.h) | h | utility | 10 | no |
-| [`include/perf_trace.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/perf_trace.h) | h | utility | 17 | no |
-| [`include/psl_data.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/psl_data.h) | h | data_access | 7 | no |
-
-### `tests` (13 files)
+### `include` (13 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`tests/test_data_url.c`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/tests/test_data_url.c) | c | testing | 26 | no |
-| [`tests/test_hls.c`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/tests/test_hls.c) | c | testing | 16 | no |
-| [`tests/test_js_policy.c`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/tests/test_js_policy.c) | c | testing | 5 | no |
-| [`tests/test_link_nav.c`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/tests/test_link_nav.c) | c | testing | 22 | no |
-| [`tests/test_net_realm.c`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/tests/test_net_realm.c) | c | testing | 13 | no |
-| [`tests/test_perf_trace.c`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/tests/test_perf_trace.c) | c | testing | 12 | no |
+| [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/data_url.h) | h | data_access | 6 | no |
+| [`include/hls.h`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/hls.h) | h | utility | 8 | no |
+| [`include/host_conf.h`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/host_conf.h) | h | utility | 9 | no |
+| [`include/hostblock.h`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/hostblock.h) | h | utility | 10 | no |
+| [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/net_realm.h) | h | utility | 10 | no |
+| [`include/perf_trace.h`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/perf_trace.h) | h | utility | 17 | no |
+| [`include/psl_data.h`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/psl_data.h) | h | data_access | 7 | no |
 
-*... and 22 more files in this community.*
+### `tests` (12 files)
+
+| File | Language | Layer | Symbols | Doc |
+|------|----------|-------|---------|-----|
+| [`tests/test_data_url.c`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/tests/test_data_url.c) | c | testing | 26 | no |
+| [`tests/test_hls.c`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/tests/test_hls.c) | c | testing | 16 | no |
+| [`tests/test_host_conf.c`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/tests/test_host_conf.c) | c | testing | 8 | no |
+| [`tests/test_hostblock.c`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/tests/test_hostblock.c) | c | testing | 22 | no |
+| [`tests/test_net_realm.c`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/tests/test_net_realm.c) | c | testing | 13 | no |
+| [`tests/test_perf_trace.c`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/tests/test_perf_trace.c) | c | testing | 12 | no |
+
+*... and 19 more files in this community.*
 
 
 ## Key Symbols
 
-- `FREEDOM_DATA_URL_H` (macro, [`include/data_url.h:2`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/data_url.h#L2)) `#define FREEDOM_DATA_URL_H`
-- `allocation` (function, [`include/data_url.h:21`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/data_url.h#L21)) `* * du_base64_payload does no allocation (it only slices the caller's url string`
-- `du_status` (enum, [`include/data_url.h:27`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/data_url.h#L27))
-- `DU_MAX_ENCODED_LEN` (macro, [`include/data_url.h:43`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/data_url.h#L43)) `#define DU_MAX_ENCODED_LEN`
-- `du_is_data_url` (function, [`include/data_url.h:46`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/data_url.h#L46)) `int du_is_data_url(const char *url);` - 16 MiB of encoded text (~12 MiB decoded) -- generous for any real inline icon/ logo/image, bounding
-- `closed` (function, [`include/data_url.h:59`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/data_url.h#L59)) `* 4 fails closed (DU_ERR_BAD_BASE64) -- never decodes a partial prefix. * b64/ou`
-- `FREEDOM_HLS_H` (macro, [`include/hls.h:2`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/hls.h#L2)) `#define FREEDOM_HLS_H`
-- `hls_status` (enum, [`include/hls.h:21`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/hls.h#L21))
-- `hls_segment` (struct, [`include/hls.h:29`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/hls.h#L29)) - or variant info. URLs are returned as they appear in the playlist (may be relative to the playlist's
-- `hls_variant` (struct, [`include/hls.h:36`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/hls.h#L36)) - HLS_OK = 0, HLS_ERR_NULL_ARG, HLS_ERR_PARSE,      /* not a valid m3u8 playlist HLS_ERR_OOM } hls_sta
-- `hls_playlist` (struct, [`include/hls.h:45`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/hls.h#L45)) - size_t url_len; double duration;     /* segment duration in seconds (from #EXTINF) } hls_segment; /*
-- `hls_select_variant` (function, [`include/hls.h:65`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/hls.h#L65)) `size_t hls_select_variant(const hls_playlist *pl, int max_w, int max_h);` - Selects the best variant from a multi-variant playlist. Returns the index of the chosen variant, or
-- `resolved` (function, [`include/hls.h:68`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/hls.h#L68)) `* Writes the absolute URL into resolved (bounded by resolved_sz). Returns the *`
-- `hls_playlist_free` (function, [`include/hls.h:74`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/hls.h#L74)) `void hls_playlist_free(hls_playlist *pl);` - Resolves a (possibly relative) segment URL against the playlist base URL. Writes the absolute URL in
-- `FREEDOM_JS_POLICY_H` (macro, [`include/js_policy.h:2`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/js_policy.h#L2)) `#define FREEDOM_JS_POLICY_H`
-- `membership` (function, [`include/js_policy.h:16`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/js_policy.h#L16)) `* membership (the allowlist itself is matched by the hostblock module, which * a`
-- `jsp_mode` (enum, [`include/js_policy.h:27`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/js_policy.h#L27))
-- `allowlist` (function, [`include/js_policy.h:34`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/js_policy.h#L34)) `* allowlist (e.g. hb_is_allowlisted over js.conf). Fails closed: an unknown mode`
-- `jsp_trusted` (function, [`include/js_policy.h:45`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/js_policy.h#L45)) `bool jsp_trusted(bool js_enabled, int host_allowlisted);` - Trusted-host doctrine (Hito 28): a host the user declared trustworthy TWICE -- its JS is enabled (js
-- `jsp_present_trusted` (function, [`include/js_policy.h:54`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/js_policy.h#L54)) `bool jsp_present_trusted(int host_allowlisted);` - Presentation-trust (2026-07-11): a host EXPLICITLY on allow.conf (host_allowlisted, e.g. hb_is_allow
-- `jsp_mode_str` (function, [`include/js_policy.h:64`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/js_policy.h#L64)) `const char *jsp_mode_str(jsp_mode mode);` - Stable lowercase name of a mode ("off"/"allowlist"/"on"); an unknown value * yields "off" (fail clos
-- `FREEDOM_LINK_NAV_H` (macro, [`include/link_nav.h:2`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/link_nav.h#L2)) `#define FREEDOM_LINK_NAV_H`
-- `LN_MAX_TARGET` (macro, [`include/link_nav.h:33`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/link_nav.h#L33)) `#define LN_MAX_TARGET`
-- `dropped` (function, [`include/link_nav.h:36`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/link_nav.h#L36)) `* A longer fragment is dropped (stored as "");`
-- `LN_MAX_FRAGMENT` (macro, [`include/link_nav.h:38`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/link_nav.h#L38)) `#define LN_MAX_FRAGMENT`
-- `ln_action` (enum, [`include/link_nav.h:40`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/link_nav.h#L40))
-- `ln_target_kind` (enum, [`include/link_nav.h:46`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/link_nav.h#L46))
-- `ln_block_reason` (enum, [`include/link_nav.h:54`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/link_nav.h#L54)) - Why a reference was blocked, for a precise user-facing notice and for * agent-friendly structured ou
-- `action` (type_alias, [`include/link_nav.h:61`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/link_nav.h#L61)) `typedef struct ln_result { ln_action action;`
-- `ln_result` (struct, [`include/link_nav.h:62`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/link_nav.h#L62))
+- `FREEDOM_DATA_URL_H` (macro, [`include/data_url.h:2`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/data_url.h#L2)) `#define FREEDOM_DATA_URL_H`
+- `allocation` (function, [`include/data_url.h:21`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/data_url.h#L21)) `* * du_base64_payload does no allocation (it only slices the caller's url string`
+- `du_status` (enum, [`include/data_url.h:27`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/data_url.h#L27))
+- `DU_MAX_ENCODED_LEN` (macro, [`include/data_url.h:43`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/data_url.h#L43)) `#define DU_MAX_ENCODED_LEN`
+- `du_is_data_url` (function, [`include/data_url.h:46`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/data_url.h#L46)) `int du_is_data_url(const char *url);` - 16 MiB of encoded text (~12 MiB decoded) -- generous for any real inline icon/ logo/image, bounding
+- `closed` (function, [`include/data_url.h:59`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/data_url.h#L59)) `* 4 fails closed (DU_ERR_BAD_BASE64) -- never decodes a partial prefix. * b64/ou`
+- `FREEDOM_HLS_H` (macro, [`include/hls.h:2`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/hls.h#L2)) `#define FREEDOM_HLS_H`
+- `hls_status` (enum, [`include/hls.h:21`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/hls.h#L21))
+- `hls_segment` (struct, [`include/hls.h:29`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/hls.h#L29)) - or variant info. URLs are returned as they appear in the playlist (may be relative to the playlist's
+- `hls_variant` (struct, [`include/hls.h:36`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/hls.h#L36)) - HLS_OK = 0, HLS_ERR_NULL_ARG, HLS_ERR_PARSE,      /* not a valid m3u8 playlist HLS_ERR_OOM } hls_sta
+- `hls_playlist` (struct, [`include/hls.h:45`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/hls.h#L45)) - size_t url_len; double duration;     /* segment duration in seconds (from #EXTINF) } hls_segment; /*
+- `hls_select_variant` (function, [`include/hls.h:65`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/hls.h#L65)) `size_t hls_select_variant(const hls_playlist *pl, int max_w, int max_h);` - Selects the best variant from a multi-variant playlist. Returns the index of the chosen variant, or
+- `resolved` (function, [`include/hls.h:68`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/hls.h#L68)) `* Writes the absolute URL into resolved (bounded by resolved_sz). Returns the *`
+- `hls_playlist_free` (function, [`include/hls.h:74`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/hls.h#L74)) `void hls_playlist_free(hls_playlist *pl);` - Resolves a (possibly relative) segment URL against the playlist base URL. Writes the absolute URL in
+- `FREEDOM_HOST_CONF_H` (macro, [`include/host_conf.h:2`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/host_conf.h#L2)) `#define FREEDOM_HOST_CONF_H`
+- `HCF_MAX_DIRS` (macro, [`include/host_conf.h:15`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/host_conf.h#L15)) `#define HCF_MAX_DIRS`
+- `HCF_PATH_MAX` (macro, [`include/host_conf.h:16`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/host_conf.h#L16)) `#define HCF_PATH_MAX`
+- `HCF_MAX_FILE_BYTES` (macro, [`include/host_conf.h:18`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/host_conf.h#L18)) `#define HCF_MAX_FILE_BYTES`
+- `hcf_dirs` (struct, [`include/host_conf.h:20`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/host_conf.h#L20))
+- `hcf_search_dirs` (function, [`include/host_conf.h:28`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/host_conf.h#L28)) `void hcf_search_dirs(const char *env, const char *home, hcf_dirs *out);` - Pure. Fills out with, in order: env (when non-empty), home + "/.config/freedom" (when home is non-em
+- `hcf_search_dirs_from_env` (function, [`include/host_conf.h:31`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/host_conf.h#L31)) `void hcf_search_dirs_from_env(hcf_dirs *out);` - Pure. Fills out with, in order: env (when non-empty), home + "/.config/freedom" (when home is non-em
+- `hcf_load_filter` (function, [`include/host_conf.h:35`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/host_conf.h#L35)) `hb_set *hcf_load_filter(const hcf_dirs *dirs);` - block.conf (BLOCK) + allow.conf (ALLOW) from every directory, cumulative. Missing or * unreadable fi
+- `hcf_load_allowlist` (function, [`include/host_conf.h:39`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/host_conf.h#L39)) `hb_set *hcf_load_allowlist(const hcf_dirs *dirs, const char *fname);` - One file (js.conf, allow.conf, ...) from every directory as an ALLOW list. NULL only on * OOM or a N
+- `FREEDOM_HOSTBLOCK_H` (macro, [`include/hostblock.h:2`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/hostblock.h#L2)) `#define FREEDOM_HOSTBLOCK_H`
+- `hb_set` (type_alias, [`include/hostblock.h:29`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/hostblock.h#L29)) `typedef struct hb_set hb_set;` - caller reads the list files and passes their text in; this module parses them into hash tables and d
+- `hb_list` (enum, [`include/hostblock.h:32`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/hostblock.h#L32))
+- `hb_decision` (enum, [`include/hostblock.h:37`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/hostblock.h#L37))
+- `hb_status` (enum, [`include/hostblock.h:42`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/hostblock.h#L42))
+- `hb_new` (function, [`include/hostblock.h:49`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/hostblock.h#L49)) `hb_set *hb_new(void);` - } hb_list; typedef enum hb_decision { HB_ALLOW = 0,  /* the host may be contacted HB_BLOCK       /*
+- `hb_free` (function, [`include/hostblock.h:52`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/hostblock.h#L52)) `void hb_free(hb_set *s);` - HB_ALLOW = 0,  /* the host may be contacted HB_BLOCK       /* the host is on the blocklist (and not
 
 ## Internal vs External Edges
 
-- Internal resolved imports (EXTRACTED): 50
-- Cross-boundary resolved imports (EXTRACTED): 39
+- Internal resolved imports (EXTRACTED): 47
+- Cross-boundary resolved imports (EXTRACTED): 38
 
 ## Connections
 
-- [EXTRACTED] depends_on community 0 <-> 3 (strength 0.9): Extracted import edge crosses communities: gui/browser_ui.c imports include/data_url.h.
-- [EXTRACTED] depends_on community 3 <-> 5 (strength 0.9): Extracted import edge crosses communities: include/webcaps.h imports include/render_policy.h.
-- [EXTRACTED] depends_on community 1 <-> 3 (strength 0.9): Extracted import edge crosses communities: src/css.c imports include/webfont.h.
+- [EXTRACTED] depends_on community 1 <-> 3 (strength 0.9): Extracted import edge crosses communities: gui/browser_ui.c imports include/data_url.h.
+- [EXTRACTED] depends_on community 0 <-> 3 (strength 0.9): Extracted import edge crosses communities: src/css.c imports include/webfont.h.
+- [EXTRACTED] depends_on community 3 <-> 5 (strength 0.9): Extracted import edge crosses communities: src/freedom.c imports include/dom_debug.h.
 - [EXTRACTED] depends_on community 3 <-> 2 (strength 0.9): Extracted import edge crosses communities: src/freedom.c imports include/html_parse.h.
-- [EXTRACTED] depends_on community 3 <-> 4 (strength 0.9): Extracted import edge crosses communities: src/freedom.c imports include/hostblock.h.
-- [EXTRACTED] depends_on community 3 <-> 7 (strength 0.9): Extracted import edge crosses communities: src/freedom.c imports include/prefetch.h.
-- [EXTRACTED] depends_on community 3 <-> 6 (strength 0.9): Extracted import edge crosses communities: src/freedom.c imports include/secure_fetch.h.
+- [EXTRACTED] depends_on community 3 <-> 7 (strength 0.9): Extracted import edge crosses communities: src/freedom.c imports include/identity.h.
+- [EXTRACTED] depends_on community 3 <-> 8 (strength 0.9): Extracted import edge crosses communities: src/freedom.c imports include/prefetch.h.
+- [EXTRACTED] depends_on community 3 <-> 4 (strength 0.9): Extracted import edge crosses communities: src/freedom.c imports include/media_decoder.h.
 
 ## Risks
 
-- [layer strict] [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/gui/browser_ui.c) (presentation) -> [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/data_url.h) (data_access)
-- [layer strict] [`src/render_doc.c`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/src/render_doc.c) (presentation) -> [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/data_url.h) (data_access)
-- [layer strict] [`src/render_policy.c`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/src/render_policy.c) (presentation) -> [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/data_url.h) (data_access)
-- [dataflow UNCHECKED_ALLOC] [`src/freedom.c:510`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/src/freedom.c#L510) `headless_fetch` `oct`: Result of allocator stored in `oct` is never checked against NULL.
+- [layer strict] [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/gui/browser_ui.c) (presentation) -> [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/data_url.h) (data_access)
+- [layer strict] [`src/render_doc.c`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/src/render_doc.c) (presentation) -> [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/data_url.h) (data_access)
+- [layer strict] [`src/render_policy.c`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/src/render_policy.c) (presentation) -> [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/data_url.h) (data_access)
+- [dataflow UNCHECKED_ALLOC] [`src/freedom.c:528`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/src/freedom.c#L528) `headless_fetch` `oct`: Result of allocator stored in `oct` is never checked against NULL.
+- [dataflow UNCHECKED_ALLOC] [`src/hostblock.c:145`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/src/hostblock.c#L145) `hb_new` `s`: Result of allocator stored in `s` is never checked against NULL.
 
 ## Open Questions
 
-- Why do 41 file(s) lack file-level docs (e.g. [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/data_url.h))? What purpose do they serve?
+- Why do 38 file(s) lack file-level docs (e.g. [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/data_url.h))? What purpose do they serve?
 - What would break if the most connected file in src: text_shape changed?
-- Should src: text_shape be split, given cohesion 0.56?
+- Should src: text_shape be split, given cohesion 0.55?
 
 ## Sources
 
-- [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/data_url.h)
-- [`include/hls.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/hls.h)
-- [`include/js_policy.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/js_policy.h)
-- [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/link_nav.h)
-- [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/net_realm.h)
-- [`include/perf_trace.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/perf_trace.h)
-- [`include/psl_data.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/psl_data.h)
-- [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/request_policy.h)
-- [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/text_shape.h)
-- [`include/tls_impersonate.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/tls_impersonate.h)
-- [`include/webcaps.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/webcaps.h)
-- [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/webfont.h)
-- [`include/webfont_load.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/webfont_load.h)
-- [`include/wl_display.h`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/include/wl_display.h)
-- [`src/data_url.c`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/src/data_url.c)
-- [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/src/freedom.c)
-- [`src/hls.c`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/src/hls.c)
-- [`src/js_policy.c`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/src/js_policy.c)
-- [`src/link_nav.c`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/src/link_nav.c)
-- [`src/net_realm.c`](https://github.com/grisuno/FreeDom/blob/815de7330e33dfd4b871d9997e2647d7791dc5ed/src/net_realm.c)
-- *... and 22 more*
+- [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/data_url.h)
+- [`include/hls.h`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/hls.h)
+- [`include/host_conf.h`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/host_conf.h)
+- [`include/hostblock.h`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/hostblock.h)
+- [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/net_realm.h)
+- [`include/perf_trace.h`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/perf_trace.h)
+- [`include/psl_data.h`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/psl_data.h)
+- [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/request_policy.h)
+- [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/text_shape.h)
+- [`include/tls_impersonate.h`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/tls_impersonate.h)
+- [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/webfont.h)
+- [`include/webfont_load.h`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/webfont_load.h)
+- [`include/wl_display.h`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/include/wl_display.h)
+- [`src/data_url.c`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/src/data_url.c)
+- [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/src/freedom.c)
+- [`src/hls.c`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/src/hls.c)
+- [`src/host_conf.c`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/src/host_conf.c)
+- [`src/hostblock.c`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/src/hostblock.c)
+- [`src/net_realm.c`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/src/net_realm.c)
+- [`src/perf_trace.c`](https://github.com/grisuno/FreeDom/blob/690f4b242ed4020b89d31408f1de7fee6bd989ac/src/perf_trace.c)
+- *... and 19 more*
