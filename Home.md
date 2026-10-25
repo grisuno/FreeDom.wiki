@@ -18,13 +18,13 @@ Open work clusters around documentation (14% file coverage), 0 security findings
 | Metric | Value |
 |--------|-------|
 | Files | 289 |
-| Symbols | 7431 |
+| Symbols | 7449 |
 | Resolved imports | 543 |
 | Languages | c, h, py, sh |
 | Communities | 11 |
 | Doc coverage | 14% (40/289 files) |
 | Security findings | 0 |
-| Estimated read cost | ~216932 tokens (chars/4, offline so $0) |
+| Estimated read cost | ~217465 tokens (chars/4, offline so $0) |
 | Large files (>256KB, maybe generated) | 4: `browser_ui.c`, `css.c`, `page_view.c`, `test_css.c` |
 
 ## Reading Order
@@ -56,11 +56,11 @@ readmenator query "<question>" --target freedom-0.0.3
 
 | File | Score |
 |------|-------|
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/gui/browser_ui.c) | 173.3 (large, maybe generated) |
-| [`include/css.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/css.h) | 88.0 |
-| [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/src/tab.c) | 66.5 |
-| [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/src/freedom.c) | 60.8 |
-| [`src/css.c`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/src/css.c) | 56.7 (large, maybe generated) |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/gui/browser_ui.c) | 173.3 (large, maybe generated) |
+| [`include/css.h`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/css.h) | 88.0 |
+| [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/src/tab.c) | 66.5 |
+| [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/src/freedom.c) | 60.8 |
+| [`src/css.c`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/src/css.c) | 56.7 (large, maybe generated) |
 
 ## Strongest Connections
 

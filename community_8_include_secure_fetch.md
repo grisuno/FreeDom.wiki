@@ -4,58 +4,58 @@
 
 ## Definition
 
-This community groups 13 file(s) rooted at `tests` with dominant language c (cohesion 0.58). Central symbols: `CHECK`, `EXCLUDED`, `FP_ACCEPT_HEADER_NAV`, `FP_ACCEPT_LANGUAGE`, `FP_ACCEPT_LANGUAGE_HEADER`, `FP_SEC_FETCH_DEST_NAV`, `FP_SEC_FETCH_MODE_NAV`, `FP_SEC_FETCH_SITE_NONE`. Core file: [`src/secure_fetch.c`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/src/secure_fetch.c) (79 symbols).
+This community groups 13 file(s) rooted at `tests` with dominant language c (cohesion 0.58). Central symbols: `CHECK`, `EXCLUDED`, `FP_ACCEPT_HEADER_NAV`, `FP_ACCEPT_LANGUAGE`, `FP_ACCEPT_LANGUAGE_HEADER`, `FP_SEC_FETCH_DEST_NAV`, `FP_SEC_FETCH_MODE_NAV`, `FP_SEC_FETCH_SITE_NONE`. Core file: [`src/secure_fetch.c`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/src/secure_fetch.c) (79 symbols).
 
 ## Files
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/anti_fp.h) | h | utility | 35 | no |
-| [`include/identity.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/identity.h) | h | utility | 24 | no |
-| [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/secure_fetch.h) | h | utility | 46 | no |
-| [`include/ws_hub.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/ws_hub.h) | h | utility | 15 | no |
-| [`src/anti_fp.c`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/src/anti_fp.c) | c | utility | 23 | no |
-| [`src/identity.c`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/src/identity.c) | c | utility | 25 | no |
-| [`src/secure_fetch.c`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/src/secure_fetch.c) | c | utility | 79 | no |
-| [`src/ws_hub.c`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/src/ws_hub.c) | c | utility | 27 | no |
-| [`tests/itest_secure_fetch.c`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/tests/itest_secure_fetch.c) | c | testing | 2 | no |
-| [`tests/test_anti_fp.c`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/tests/test_anti_fp.c) | c | testing | 15 | no |
-| [`tests/test_identity.c`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/tests/test_identity.c) | c | testing | 9 | no |
-| [`tests/test_secure_fetch.c`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/tests/test_secure_fetch.c) | c | testing | 57 | no |
-| [`tests/test_ws_hub.c`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/tests/test_ws_hub.c) | c | testing | 13 | no |
+| [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/anti_fp.h) | h | utility | 35 | no |
+| [`include/identity.h`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/identity.h) | h | utility | 24 | no |
+| [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/secure_fetch.h) | h | utility | 46 | no |
+| [`include/ws_hub.h`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/ws_hub.h) | h | utility | 15 | no |
+| [`src/anti_fp.c`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/src/anti_fp.c) | c | utility | 23 | no |
+| [`src/identity.c`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/src/identity.c) | c | utility | 25 | no |
+| [`src/secure_fetch.c`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/src/secure_fetch.c) | c | utility | 79 | no |
+| [`src/ws_hub.c`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/src/ws_hub.c) | c | utility | 27 | no |
+| [`tests/itest_secure_fetch.c`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/tests/itest_secure_fetch.c) | c | testing | 2 | no |
+| [`tests/test_anti_fp.c`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/tests/test_anti_fp.c) | c | testing | 15 | no |
+| [`tests/test_identity.c`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/tests/test_identity.c) | c | testing | 9 | no |
+| [`tests/test_secure_fetch.c`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/tests/test_secure_fetch.c) | c | testing | 58 | no |
+| [`tests/test_ws_hub.c`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/tests/test_ws_hub.c) | c | testing | 13 | no |
 
 ## Key Symbols
 
-- `FREEDOM_ANTI_FP_H` (macro, [`include/anti_fp.h:2`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/anti_fp.h#L2)) `#define FREEDOM_ANTI_FP_H`
-- `FP_TIMER_RESOLUTION_MS` (macro, [`include/anti_fp.h:22`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/anti_fp.h#L22)) `#define FP_TIMER_RESOLUTION_MS`
-- `FP_USER_AGENT` (macro, [`include/anti_fp.h:31`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/anti_fp.h#L31)) `#define FP_USER_AGENT`
-- `FP_ACCEPT_LANGUAGE` (macro, [`include/anti_fp.h:33`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/anti_fp.h#L33)) `#define FP_ACCEPT_LANGUAGE`
-- `FP_ACCEPT_LANGUAGE_HEADER` (macro, [`include/anti_fp.h:34`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/anti_fp.h#L34)) `#define FP_ACCEPT_LANGUAGE_HEADER`
-- `FP_ACCEPT_HEADER_NAV` (macro, [`include/anti_fp.h:40`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/anti_fp.h#L40)) `#define FP_ACCEPT_HEADER_NAV`
-- `FP_SEC_FETCH_DEST_NAV` (macro, [`include/anti_fp.h:45`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/anti_fp.h#L45)) `#define FP_SEC_FETCH_DEST_NAV`
-- `FP_SEC_FETCH_MODE_NAV` (macro, [`include/anti_fp.h:46`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/anti_fp.h#L46)) `#define FP_SEC_FETCH_MODE_NAV`
-- `FP_SEC_FETCH_SITE_NONE` (macro, [`include/anti_fp.h:47`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/anti_fp.h#L47)) `#define FP_SEC_FETCH_SITE_NONE`
-- `FP_SEC_FETCH_USER_ON` (macro, [`include/anti_fp.h:48`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/anti_fp.h#L48)) `#define FP_SEC_FETCH_USER_ON`
-- `fp_timer_resolution_ms` (function, [`include/anti_fp.h:52`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/anti_fp.h#L52)) `uint64_t fp_timer_resolution_ms(void);`
-- `fp_coarsen_time_ms` (function, [`include/anti_fp.h:53`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/anti_fp.h#L53)) `uint64_t fp_coarsen_time_ms(uint64_t raw_ms);`
-- `fp_user_agent` (function, [`include/anti_fp.h:57`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/anti_fp.h#L57)) `const char *fp_user_agent(void);`
-- `fp_accept_language` (function, [`include/anti_fp.h:58`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/anti_fp.h#L58)) `const char *fp_accept_language(void);`
-- `fp_accept_language_header` (function, [`include/anti_fp.h:59`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/anti_fp.h#L59)) `const char *fp_accept_language_header(void);` - #define FP_SEC_FETCH_DEST_NAV  "document" #define FP_SEC_FETCH_MODE_NAV  "navigate" #define FP_SEC_F
-- `fp_timezone` (function, [`include/anti_fp.h:60`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/anti_fp.h#L60)) `const char *fp_timezone(void);` - #define FP_SEC_FETCH_MODE_NAV  "navigate" #define FP_SEC_FETCH_SITE_NONE "none" #define FP_SEC_FETCH
-- `fp_platform` (function, [`include/anti_fp.h:61`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/anti_fp.h#L61)) `const char *fp_platform(void);` - #define FP_SEC_FETCH_SITE_NONE "none" #define FP_SEC_FETCH_USER_ON   "?1" /* --- clocks: coarse gran
-- `fp_vendor` (function, [`include/anti_fp.h:62`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/anti_fp.h#L62)) `const char *fp_vendor(void);` - #define FP_SEC_FETCH_USER_ON   "?1" /* --- clocks: coarse granularity against high-resolution timing
-- `fp_hardware_concurrency` (function, [`include/anti_fp.h:63`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/anti_fp.h#L63)) `int fp_hardware_concurrency(void);` - /* --- clocks: coarse granularity against high-resolution timing --- uint64_t fp_timer_resolution_ms
-- `fp_device_memory_gb` (function, [`include/anti_fp.h:64`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/anti_fp.h#L64)) `int fp_device_memory_gb(void);`
-- `properties` (function, [`include/anti_fp.h:67`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/anti_fp.h#L67)) `* Legacy navigator properties (Hito 30b): normalized Firefox values shared by *`
-- `fp_app_code_name` (function, [`include/anti_fp.h:71`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/anti_fp.h#L71)) `const char *fp_app_code_name(void);` - Legacy navigator properties (Hito 30b): normalized Firefox values shared by js_env and the network l
-- `fp_product` (function, [`include/anti_fp.h:72`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/anti_fp.h#L72)) `const char *fp_product(void);` - Legacy navigator properties (Hito 30b): normalized Firefox values shared by js_env and the network l
-- `fp_app_name` (function, [`include/anti_fp.h:73`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/anti_fp.h#L73)) `const char *fp_app_name(void);` - Legacy navigator properties (Hito 30b): normalized Firefox values shared by js_env and the network l
-- `fp_product_sub` (function, [`include/anti_fp.h:74`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/anti_fp.h#L74)) `const char *fp_product_sub(void);` - Legacy navigator properties (Hito 30b): normalized Firefox values shared by js_env and the network l
-- `fp_oscpu` (function, [`include/anti_fp.h:75`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/anti_fp.h#L75)) `const char *fp_oscpu(void);` - Legacy navigator properties (Hito 30b): normalized Firefox values shared by js_env and the network l
-- `fp_build_id` (function, [`include/anti_fp.h:76`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/anti_fp.h#L76)) `const char *fp_build_id(void);` - Legacy navigator properties (Hito 30b): normalized Firefox values shared by js_env and the network l
-- `fp_max_touch_points` (function, [`include/anti_fp.h:77`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/anti_fp.h#L77)) `int fp_max_touch_points(void);` - Legacy navigator properties (Hito 30b): normalized Firefox values shared by js_env and the network l
-- `fp_on_line` (function, [`include/anti_fp.h:78`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/anti_fp.h#L78)) `int fp_on_line(void);` - Legacy navigator properties (Hito 30b): normalized Firefox values shared by js_env and the network l
-- `fp_cookie_enabled` (function, [`include/anti_fp.h:79`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/anti_fp.h#L79)) `int fp_cookie_enabled(void);` - Legacy navigator properties (Hito 30b): normalized Firefox values shared by js_env and the network l
+- `FREEDOM_ANTI_FP_H` (macro, [`include/anti_fp.h:2`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/anti_fp.h#L2)) `#define FREEDOM_ANTI_FP_H`
+- `FP_TIMER_RESOLUTION_MS` (macro, [`include/anti_fp.h:22`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/anti_fp.h#L22)) `#define FP_TIMER_RESOLUTION_MS`
+- `FP_USER_AGENT` (macro, [`include/anti_fp.h:31`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/anti_fp.h#L31)) `#define FP_USER_AGENT`
+- `FP_ACCEPT_LANGUAGE` (macro, [`include/anti_fp.h:33`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/anti_fp.h#L33)) `#define FP_ACCEPT_LANGUAGE`
+- `FP_ACCEPT_LANGUAGE_HEADER` (macro, [`include/anti_fp.h:34`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/anti_fp.h#L34)) `#define FP_ACCEPT_LANGUAGE_HEADER`
+- `FP_ACCEPT_HEADER_NAV` (macro, [`include/anti_fp.h:40`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/anti_fp.h#L40)) `#define FP_ACCEPT_HEADER_NAV`
+- `FP_SEC_FETCH_DEST_NAV` (macro, [`include/anti_fp.h:45`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/anti_fp.h#L45)) `#define FP_SEC_FETCH_DEST_NAV`
+- `FP_SEC_FETCH_MODE_NAV` (macro, [`include/anti_fp.h:46`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/anti_fp.h#L46)) `#define FP_SEC_FETCH_MODE_NAV`
+- `FP_SEC_FETCH_SITE_NONE` (macro, [`include/anti_fp.h:47`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/anti_fp.h#L47)) `#define FP_SEC_FETCH_SITE_NONE`
+- `FP_SEC_FETCH_USER_ON` (macro, [`include/anti_fp.h:48`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/anti_fp.h#L48)) `#define FP_SEC_FETCH_USER_ON`
+- `fp_timer_resolution_ms` (function, [`include/anti_fp.h:52`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/anti_fp.h#L52)) `uint64_t fp_timer_resolution_ms(void);`
+- `fp_coarsen_time_ms` (function, [`include/anti_fp.h:53`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/anti_fp.h#L53)) `uint64_t fp_coarsen_time_ms(uint64_t raw_ms);`
+- `fp_user_agent` (function, [`include/anti_fp.h:57`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/anti_fp.h#L57)) `const char *fp_user_agent(void);`
+- `fp_accept_language` (function, [`include/anti_fp.h:58`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/anti_fp.h#L58)) `const char *fp_accept_language(void);`
+- `fp_accept_language_header` (function, [`include/anti_fp.h:59`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/anti_fp.h#L59)) `const char *fp_accept_language_header(void);` - #define FP_SEC_FETCH_DEST_NAV  "document" #define FP_SEC_FETCH_MODE_NAV  "navigate" #define FP_SEC_F
+- `fp_timezone` (function, [`include/anti_fp.h:60`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/anti_fp.h#L60)) `const char *fp_timezone(void);` - #define FP_SEC_FETCH_MODE_NAV  "navigate" #define FP_SEC_FETCH_SITE_NONE "none" #define FP_SEC_FETCH
+- `fp_platform` (function, [`include/anti_fp.h:61`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/anti_fp.h#L61)) `const char *fp_platform(void);` - #define FP_SEC_FETCH_SITE_NONE "none" #define FP_SEC_FETCH_USER_ON   "?1" /* --- clocks: coarse gran
+- `fp_vendor` (function, [`include/anti_fp.h:62`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/anti_fp.h#L62)) `const char *fp_vendor(void);` - #define FP_SEC_FETCH_USER_ON   "?1" /* --- clocks: coarse granularity against high-resolution timing
+- `fp_hardware_concurrency` (function, [`include/anti_fp.h:63`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/anti_fp.h#L63)) `int fp_hardware_concurrency(void);` - /* --- clocks: coarse granularity against high-resolution timing --- uint64_t fp_timer_resolution_ms
+- `fp_device_memory_gb` (function, [`include/anti_fp.h:64`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/anti_fp.h#L64)) `int fp_device_memory_gb(void);`
+- `properties` (function, [`include/anti_fp.h:67`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/anti_fp.h#L67)) `* Legacy navigator properties (Hito 30b): normalized Firefox values shared by *`
+- `fp_app_code_name` (function, [`include/anti_fp.h:71`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/anti_fp.h#L71)) `const char *fp_app_code_name(void);` - Legacy navigator properties (Hito 30b): normalized Firefox values shared by js_env and the network l
+- `fp_product` (function, [`include/anti_fp.h:72`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/anti_fp.h#L72)) `const char *fp_product(void);` - Legacy navigator properties (Hito 30b): normalized Firefox values shared by js_env and the network l
+- `fp_app_name` (function, [`include/anti_fp.h:73`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/anti_fp.h#L73)) `const char *fp_app_name(void);` - Legacy navigator properties (Hito 30b): normalized Firefox values shared by js_env and the network l
+- `fp_product_sub` (function, [`include/anti_fp.h:74`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/anti_fp.h#L74)) `const char *fp_product_sub(void);` - Legacy navigator properties (Hito 30b): normalized Firefox values shared by js_env and the network l
+- `fp_oscpu` (function, [`include/anti_fp.h:75`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/anti_fp.h#L75)) `const char *fp_oscpu(void);` - Legacy navigator properties (Hito 30b): normalized Firefox values shared by js_env and the network l
+- `fp_build_id` (function, [`include/anti_fp.h:76`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/anti_fp.h#L76)) `const char *fp_build_id(void);` - Legacy navigator properties (Hito 30b): normalized Firefox values shared by js_env and the network l
+- `fp_max_touch_points` (function, [`include/anti_fp.h:77`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/anti_fp.h#L77)) `int fp_max_touch_points(void);` - Legacy navigator properties (Hito 30b): normalized Firefox values shared by js_env and the network l
+- `fp_on_line` (function, [`include/anti_fp.h:78`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/anti_fp.h#L78)) `int fp_on_line(void);` - Legacy navigator properties (Hito 30b): normalized Firefox values shared by js_env and the network l
+- `fp_cookie_enabled` (function, [`include/anti_fp.h:79`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/anti_fp.h#L79)) `int fp_cookie_enabled(void);` - Legacy navigator properties (Hito 30b): normalized Firefox values shared by js_env and the network l
 
 ## Internal vs External Edges
 
@@ -73,22 +73,22 @@ This community groups 13 file(s) rooted at `tests` with dominant language c (coh
 
 ## Open Questions
 
-- Why do 13 file(s) lack file-level docs (e.g. [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/anti_fp.h))? What purpose do they serve?
+- Why do 13 file(s) lack file-level docs (e.g. [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/anti_fp.h))? What purpose do they serve?
 - What would break if the most connected file in include: secure_fetch changed?
 - Should include: secure_fetch be split, given cohesion 0.58?
 
 ## Sources
 
-- [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/anti_fp.h)
-- [`include/identity.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/identity.h)
-- [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/secure_fetch.h)
-- [`include/ws_hub.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/ws_hub.h)
-- [`src/anti_fp.c`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/src/anti_fp.c)
-- [`src/identity.c`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/src/identity.c)
-- [`src/secure_fetch.c`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/src/secure_fetch.c)
-- [`src/ws_hub.c`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/src/ws_hub.c)
-- [`tests/itest_secure_fetch.c`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/tests/itest_secure_fetch.c)
-- [`tests/test_anti_fp.c`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/tests/test_anti_fp.c)
-- [`tests/test_identity.c`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/tests/test_identity.c)
-- [`tests/test_secure_fetch.c`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/tests/test_secure_fetch.c)
-- [`tests/test_ws_hub.c`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/tests/test_ws_hub.c)
+- [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/anti_fp.h)
+- [`include/identity.h`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/identity.h)
+- [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/secure_fetch.h)
+- [`include/ws_hub.h`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/include/ws_hub.h)
+- [`src/anti_fp.c`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/src/anti_fp.c)
+- [`src/identity.c`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/src/identity.c)
+- [`src/secure_fetch.c`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/src/secure_fetch.c)
+- [`src/ws_hub.c`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/src/ws_hub.c)
+- [`tests/itest_secure_fetch.c`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/tests/itest_secure_fetch.c)
+- [`tests/test_anti_fp.c`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/tests/test_anti_fp.c)
+- [`tests/test_identity.c`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/tests/test_identity.c)
+- [`tests/test_secure_fetch.c`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/tests/test_secure_fetch.c)
+- [`tests/test_ws_hub.c`](https://github.com/grisuno/FreeDom/blob/8936453139253c85f0d19ebe41ba9baaa42e06db/tests/test_ws_hub.c)
