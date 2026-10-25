@@ -162,68 +162,70 @@ static voi...`
   - `test_before_box_before_text` (function, line 3859) `static void test_before_box_before_text(void **state)`
   - `test_pseudo_display_none_generates_nothing` (function, line 3875) `static void test_pseudo_display_none_generates_nothing(void **state)`
   - `test_inline_pseudo_registers_no_box` (function, line 3892) `static void test_inline_pseudo_registers_no_box(void **state)`
-  - `test_after_box_on_empty_element` (function, line 3904) `static void test_after_box_on_empty_element(void **state)`
-  - `test_build_select_shows_selected_option` (function, line 3921) `static void test_build_select_shows_selected_option(void **state)`
-  - `test_build_select_defaults_to_first_option` (function, line 3960) `static void test_build_select_defaults_to_first_option(void **state)`
-  - `test_build_control_without_form` (function, line 3977) `static void test_build_control_without_form(void **state)`
-  - `test_build_two_forms_distinct_groups` (function, line 3990) `static void test_build_two_forms_distinct_groups(void **state)`
-  - `test_build_pseudo_classes_and_siblings` (function, line 4049) `static void test_build_pseudo_classes_and_siblings(void **state)`
-  - `test_build_table_cell_author_styles` (function, line 4112) `static void test_build_table_cell_author_styles(void **state)`
-  - `test_build_style_cache_distinct_siblings` (function, line 4172) `static void test_build_style_cache_distinct_siblings(void **state)`
-  - `test_build_text_align_and_font_size` (function, line 4214) `static void test_build_text_align_and_font_size(void **state)`
-  - `test_build_text_decoration` (function, line 4261) `static void test_build_text_decoration(void **state)`
-  - `test_build_css_bold_and_inline_wins` (function, line 4284) `static void test_build_css_bold_and_inline_wins(void **state)`
-  - `scales` (function, line 4307) `* value the UA rule scales (tanda 19). */
+  - `test_pseudo_content_inherits_color` (function, line 3935) `static void test_pseudo_content_inherits_color(void **state)`
+  - `test_after_content_stays_in_flex_item` (function, line 3955) `static void test_after_content_stays_in_flex_item(void **state)`
+  - `test_after_box_on_empty_element` (function, line 3978) `static void test_after_box_on_empty_element(void **state)`
+  - `test_build_select_shows_selected_option` (function, line 3995) `static void test_build_select_shows_selected_option(void **state)`
+  - `test_build_select_defaults_to_first_option` (function, line 4034) `static void test_build_select_defaults_to_first_option(void **state)`
+  - `test_build_control_without_form` (function, line 4051) `static void test_build_control_without_form(void **state)`
+  - `test_build_two_forms_distinct_groups` (function, line 4064) `static void test_build_two_forms_distinct_groups(void **state)`
+  - `test_build_pseudo_classes_and_siblings` (function, line 4123) `static void test_build_pseudo_classes_and_siblings(void **state)`
+  - `test_build_table_cell_author_styles` (function, line 4186) `static void test_build_table_cell_author_styles(void **state)`
+  - `test_build_style_cache_distinct_siblings` (function, line 4246) `static void test_build_style_cache_distinct_siblings(void **state)`
+  - `test_build_text_align_and_font_size` (function, line 4288) `static void test_build_text_align_and_font_size(void **state)`
+  - `test_build_text_decoration` (function, line 4335) `static void test_build_text_decoration(void **state)`
+  - `test_build_css_bold_and_inline_wins` (function, line 4358) `static void test_build_css_bold_and_inline_wins(void **state)`
+  - `scales` (function, line 4381) `* value the UA rule scales (tanda 19). */
 static void test_build_heading_own_relative_size_replac...`
-  - `test_build_component_custom_props` (function, line 4340) `static void test_build_component_custom_props(void **state)`
-  - `test_build_display_none_hidden` (function, line 4379) `static void test_build_display_none_hidden(void **state)`
-  - `height` (function, line 4405) `* real height (jkanime's donghuas/ovas panes are display:none, yet all their
+  - `test_build_component_custom_props` (function, line 4414) `static void test_build_component_custom_props(void **state)`
+  - `test_build_display_none_hidden` (function, line 4453) `static void test_build_display_none_hidden(void **state)`
+  - `height` (function, line 4479) `* real height (jkanime's donghuas/ovas panes are display:none, yet all their
  * thumbnails flowed...`
-  - `test_build_styled_external_css` (function, line 4435) `static void test_build_styled_external_css(void **state)`
-  - `test_author_list_padding_replaces_ua_indent` (function, line 4464) `static void test_author_list_padding_replaces_ua_indent(void **state)`
-  - `test_before_rides_float_and_container` (function, line 4489) `static void test_before_rides_float_and_container(void **state)`
-  - `test_inline_level_tag_list_stays_in_line` (function, line 4520) `static void test_inline_level_tag_list_stays_in_line(void **state)`
-  - `test_marker_only_for_list_item_display` (function, line 4548) `static void test_marker_only_for_list_item_display(void **state)`
-  - `test_block_inside_inline_block_in_line` (function, line 4587) `static void test_block_inside_inline_block_in_line(void **state)`
-  - `test_pseudo_before_on_empty` (function, line 4635) `static void test_pseudo_before_on_empty(void **state)`
-  - `test_pseudo_before_on_element_with_children` (function, line 4648) `static void test_pseudo_before_on_element_with_children(void **state)`
-  - `test_pseudo_after_on_element_with_children` (function, line 4663) `static void test_pseudo_after_on_element_with_children(void **state)`
-  - `test_pseudo_both_before_and_after` (function, line 4678) `static void test_pseudo_both_before_and_after(void **state)`
-  - `test_pseudo_before_on_textless_subtree` (function, line 4712) `static void test_pseudo_before_on_textless_subtree(void **state)`
-  - `test_pseudo_before_escape_end_to_end` (function, line 4728) `static void test_pseudo_before_escape_end_to_end(void **state)`
-  - `test_pseudo_after_on_whitespace_only_no_run` (function, line 4741) `static void test_pseudo_after_on_whitespace_only_no_run(void **state)`
-  - `test_pseudo_before_fires_with_nested_text` (function, line 4755) `static void test_pseudo_before_fires_with_nested_text(void **state)`
-  - `test_pseudo_no_content_no_run` (function, line 4768) `static void test_pseudo_no_content_no_run(void **state)`
-  - `test_build_reader_skips_boilerplate` (function, line 4782) `static void test_build_reader_skips_boilerplate(void **state)`
-  - `test_set_node_id_model` (function, line 4810) `static void test_set_node_id_model(void **state)`
-  - `test_build_node_id_matches_dom_index` (function, line 4826) `static void test_build_node_id_matches_dom_index(void **state)`
-  - `test_set_text_style_model` (function, line 4865) `static void test_set_text_style_model(void **state)`
-  - `test_build_pointer_events_on_box` (function, line 4896) `static void test_build_pointer_events_on_box(void **state)`
-  - `test_build_content_visibility_hidden_folds` (function, line 4915) `static void test_build_content_visibility_hidden_folds(void **state)`
-  - `test_build_image_rendering_inherited` (function, line 4941) `static void test_build_image_rendering_inherited(void **state)`
-  - `test_build_caret_color_inherited` (function, line 4960) `static void test_build_caret_color_inherited(void **state)`
-  - `test_append_video_copies_fields` (function, line 4984) `static void test_append_video_copies_fields(void **state)`
-  - `test_append_video_no_poster` (function, line 5003) `static void test_append_video_no_poster(void **state)`
-  - `test_append_video_null_args` (function, line 5019) `static void test_append_video_null_args(void **state)`
-  - `test_build_video_with_source` (function, line 5029) `static void test_build_video_with_source(void **state)`
-  - `test_build_video_uses_source_child` (function, line 5049) `static void test_build_video_uses_source_child(void **state)`
-  - `test_build_video_source_type_preference` (function, line 5069) `static void test_build_video_source_type_preference(void **state)`
-  - `test_build_video_fallback_suppressed` (function, line 5087) `static void test_build_video_fallback_suppressed(void **state)`
-  - `test_build_video_without_src_ignored` (function, line 5102) `static void test_build_video_without_src_ignored(void **state)`
-  - `test_build_audio_as_video_kind` (function, line 5113) `static void test_build_audio_as_video_kind(void **state)`
-  - `test_build_iframe_emits_navigable_link` (function, line 5127) `static void test_build_iframe_emits_navigable_link(void **state)`
-  - `test_build_iframe_without_src_ignored` (function, line 5145) `static void test_build_iframe_without_src_ignored(void **state)`
-  - `test_build_iframe_display_none_hidden` (function, line 5158) `static void test_build_iframe_display_none_hidden(void **state)`
-  - `main` (function, line 5171) `int main(void)`
+  - `test_build_styled_external_css` (function, line 4509) `static void test_build_styled_external_css(void **state)`
+  - `test_author_list_padding_replaces_ua_indent` (function, line 4538) `static void test_author_list_padding_replaces_ua_indent(void **state)`
+  - `test_before_rides_float_and_container` (function, line 4563) `static void test_before_rides_float_and_container(void **state)`
+  - `test_inline_level_tag_list_stays_in_line` (function, line 4594) `static void test_inline_level_tag_list_stays_in_line(void **state)`
+  - `test_marker_only_for_list_item_display` (function, line 4622) `static void test_marker_only_for_list_item_display(void **state)`
+  - `test_block_inside_inline_block_in_line` (function, line 4661) `static void test_block_inside_inline_block_in_line(void **state)`
+  - `test_pseudo_before_on_empty` (function, line 4709) `static void test_pseudo_before_on_empty(void **state)`
+  - `test_pseudo_before_on_element_with_children` (function, line 4722) `static void test_pseudo_before_on_element_with_children(void **state)`
+  - `test_pseudo_after_on_element_with_children` (function, line 4737) `static void test_pseudo_after_on_element_with_children(void **state)`
+  - `test_pseudo_both_before_and_after` (function, line 4752) `static void test_pseudo_both_before_and_after(void **state)`
+  - `test_pseudo_before_on_textless_subtree` (function, line 4786) `static void test_pseudo_before_on_textless_subtree(void **state)`
+  - `test_pseudo_before_escape_end_to_end` (function, line 4802) `static void test_pseudo_before_escape_end_to_end(void **state)`
+  - `test_pseudo_after_on_whitespace_only_no_run` (function, line 4815) `static void test_pseudo_after_on_whitespace_only_no_run(void **state)`
+  - `test_pseudo_before_fires_with_nested_text` (function, line 4829) `static void test_pseudo_before_fires_with_nested_text(void **state)`
+  - `test_pseudo_no_content_no_run` (function, line 4842) `static void test_pseudo_no_content_no_run(void **state)`
+  - `test_build_reader_skips_boilerplate` (function, line 4856) `static void test_build_reader_skips_boilerplate(void **state)`
+  - `test_set_node_id_model` (function, line 4884) `static void test_set_node_id_model(void **state)`
+  - `test_build_node_id_matches_dom_index` (function, line 4900) `static void test_build_node_id_matches_dom_index(void **state)`
+  - `test_set_text_style_model` (function, line 4939) `static void test_set_text_style_model(void **state)`
+  - `test_build_pointer_events_on_box` (function, line 4970) `static void test_build_pointer_events_on_box(void **state)`
+  - `test_build_content_visibility_hidden_folds` (function, line 4989) `static void test_build_content_visibility_hidden_folds(void **state)`
+  - `test_build_image_rendering_inherited` (function, line 5015) `static void test_build_image_rendering_inherited(void **state)`
+  - `test_build_caret_color_inherited` (function, line 5034) `static void test_build_caret_color_inherited(void **state)`
+  - `test_append_video_copies_fields` (function, line 5058) `static void test_append_video_copies_fields(void **state)`
+  - `test_append_video_no_poster` (function, line 5077) `static void test_append_video_no_poster(void **state)`
+  - `test_append_video_null_args` (function, line 5093) `static void test_append_video_null_args(void **state)`
+  - `test_build_video_with_source` (function, line 5103) `static void test_build_video_with_source(void **state)`
+  - `test_build_video_uses_source_child` (function, line 5123) `static void test_build_video_uses_source_child(void **state)`
+  - `test_build_video_source_type_preference` (function, line 5143) `static void test_build_video_source_type_preference(void **state)`
+  - `test_build_video_fallback_suppressed` (function, line 5161) `static void test_build_video_fallback_suppressed(void **state)`
+  - `test_build_video_without_src_ignored` (function, line 5176) `static void test_build_video_without_src_ignored(void **state)`
+  - `test_build_audio_as_video_kind` (function, line 5187) `static void test_build_audio_as_video_kind(void **state)`
+  - `test_build_iframe_emits_navigable_link` (function, line 5201) `static void test_build_iframe_emits_navigable_link(void **state)`
+  - `test_build_iframe_without_src_ignored` (function, line 5219) `static void test_build_iframe_without_src_ignored(void **state)`
+  - `test_build_iframe_display_none_hidden` (function, line 5232) `static void test_build_iframe_display_none_hidden(void **state)`
+  - `main` (function, line 5245) `int main(void)`
   - `it` (function, line 634) `* the rest of the row share it (so an overflowing table degrades to one row per * line, not one blob). */...`
   - `break` (function, line 703) `* block break (from entering <p>);`
   - `float_id` (function, line 1557) `* A run inside a float nested in another float reports the inner element as * float_id (unchanged) plus the outer...`
   - `ordinal` (function, line 1859) `* cont_item ordinal (they are one flex/grid item and must flow together in one * cell);`
   - `form` (function, line 3283) `* invisible PV_IN_SUBMIT_BOX proxy carries the form (spec/page_view.md). */ assert_non_null(find_text(v, "Log in"));`
   - `line` (function, line 3702) `* it flows in its line (no break around it) and the text clears the margin */ const pv_run *in = find_text(v, "Inline");`
-  - `reverted` (function, line 4391) `* behavior of treating inline display:none as visible when JS is off * was reverted (commit 897f414 regression)...`
-  - `applies` (function, line 4431) `* <style>: an extern rule applies (presentation and display:none alike);`
-- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/36219af27cf90790339f619b8293677190c4b718/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/36219af27cf90790339f619b8293677190c4b718/include/css.h), [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/36219af27cf90790339f619b8293677190c4b718/include/dom.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/36219af27cf90790339f619b8293677190c4b718/include/flex_layout.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/36219af27cf90790339f619b8293677190c4b718/include/html_parse.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/36219af27cf90790339f619b8293677190c4b718/include/page_view.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/36219af27cf90790339f619b8293677190c4b718/include/webfont.h)
+  - `reverted` (function, line 4465) `* behavior of treating inline display:none as visible when JS is off * was reverted (commit 897f414 regression)...`
+  - `applies` (function, line 4505) `* <style>: an extern rule applies (presentation and display:none alike);`
+- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/css.h), [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/dom.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/flex_layout.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/html_parse.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/page_view.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/webfont.h)
 
 ## tests/test_pdf_export.c
 - Layer: testing
@@ -260,7 +262,7 @@ static void test_build_heading_own_relative_size_replac...`
   - `test_paginate_preserves_gaps` (function, line 264) `static void test_paginate_preserves_gaps(void **state)`
   - `test_paginate_invalid_args` (function, line 276) `static void test_paginate_invalid_args(void **state)`
   - `main` (function, line 290) `int main(void)`
-- Depends on: [`include/pdf_export.h`](https://github.com/grisuno/FreeDom/blob/36219af27cf90790339f619b8293677190c4b718/include/pdf_export.h)
+- Depends on: [`include/pdf_export.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/pdf_export.h)
 
 ## tests/test_perf_trace.c
 - Layer: testing
@@ -278,7 +280,7 @@ static void test_build_heading_own_relative_size_replac...`
   - `test_format_null_or_zero_cap` (function, line 152) `static void test_format_null_or_zero_cap(void **state)`
   - `test_null_safe` (function, line 163) `static void test_null_safe(void **state)`
   - `main` (function, line 174) `int main(void)`
-- Depends on: [`include/perf_trace.h`](https://github.com/grisuno/FreeDom/blob/36219af27cf90790339f619b8293677190c4b718/include/perf_trace.h)
+- Depends on: [`include/perf_trace.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/perf_trace.h)
 
 ## tests/test_pq_seal.c
 - Doc: test_requires_both_secrets_and_detects_tamper: static void test_each_seal_is_fresh(void **state)...
@@ -292,7 +294,7 @@ static void test_build_heading_own_relative_size_replac...`
   - `test_export_import_keeps_decapsulation` (function, line 77) `static void test_export_import_keeps_decapsulation(void **state)`
   - `main` (function, line 95) `int main(void)`
   - `_GNU_SOURCE` (macro, line 1) `#define _GNU_SOURCE`
-- Depends on: [`include/pq_seal.h`](https://github.com/grisuno/FreeDom/blob/36219af27cf90790339f619b8293677190c4b718/include/pq_seal.h)
+- Depends on: [`include/pq_seal.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/pq_seal.h)
 
 ## tests/test_prefetch.c
 - Doc: Tests for prefetch (Hito 29): pure lookahead scanner + parallel download pool.
@@ -320,7 +322,7 @@ static void test_build_heading_own_relative_size_replac...`
   - `test_pool_start_page_import_map` (function, line 378) `static void test_pool_start_page_import_map(void **state)`
   - `main` (function, line 395) `int main(void)`
   - `_POSIX_C_SOURCE` (macro, line 5) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/prefetch.h`](https://github.com/grisuno/FreeDom/blob/36219af27cf90790339f619b8293677190c4b718/include/prefetch.h)
+- Depends on: [`include/prefetch.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/prefetch.h)
 
 ## tests/test_prefs.c
 - Layer: testing
@@ -341,7 +343,7 @@ static void test_build_heading_own_relative_size_replac...`
   - `test_format_null_args` (function, line 412) `static void test_format_null_args(void **state)`
   - `main` (function, line 424) `int main(void)`
   - `_POSIX_C_SOURCE` (macro, line 9) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/prefs.h`](https://github.com/grisuno/FreeDom/blob/36219af27cf90790339f619b8293677190c4b718/include/prefs.h), [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/36219af27cf90790339f619b8293677190c4b718/include/zoom.h)
+- Depends on: [`include/prefs.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/prefs.h), [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/zoom.h)
 
 ## tests/test_profile.c
 - Doc: dir: include "prefs.h" include "profile.h"
@@ -365,7 +367,7 @@ static void test_build_heading_own_relative_size_replac...`
   - `test_null_and_not_ready` (function, line 261) `static void test_null_and_not_ready(void **state)`
   - `main` (function, line 278) `int main(void)`
   - `_GNU_SOURCE` (macro, line 9) `#define _GNU_SOURCE`
-- Depends on: [`include/prefs.h`](https://github.com/grisuno/FreeDom/blob/36219af27cf90790339f619b8293677190c4b718/include/prefs.h), [`include/profile.h`](https://github.com/grisuno/FreeDom/blob/36219af27cf90790339f619b8293677190c4b718/include/profile.h)
+- Depends on: [`include/prefs.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/prefs.h), [`include/profile.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/profile.h)
 
 ## tests/test_render_doc.c
 - Doc: first_kind: #include "flex_layout.h" #include "page_view.h" #include "render_doc.h" #include...
@@ -409,7 +411,7 @@ static void test_build_heading_own_relative_size_replac...`
   - `test_block_tag_total` (function, line 793) `static void test_block_tag_total(void **state)`
   - `test_node_id_carried_by_default` (function, line 829) `static void test_node_id_carried_by_default(void **state)`
   - `main` (function, line 842) `int main(void)`
-- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/36219af27cf90790339f619b8293677190c4b718/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/36219af27cf90790339f619b8293677190c4b718/include/css.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/36219af27cf90790339f619b8293677190c4b718/include/flex_layout.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/36219af27cf90790339f619b8293677190c4b718/include/page_view.h), [`include/render_doc.h`](https://github.com/grisuno/FreeDom/blob/36219af27cf90790339f619b8293677190c4b718/include/render_doc.h), [`include/render_policy.h`](https://github.com/grisuno/FreeDom/blob/36219af27cf90790339f619b8293677190c4b718/include/render_policy.h)
+- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/css.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/flex_layout.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/page_view.h), [`include/render_doc.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/render_doc.h), [`include/render_policy.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/render_policy.h)
 
 ## tests/test_render_policy.c
 - Doc: test_image_allow_data_url: A data: URI embeds its bytes inline: no socket opens, so it skips the...
@@ -437,7 +439,7 @@ static void test_build_heading_own_relative_size_replac...`
   - `test_images_warning_present` (function, line 232) `static void test_images_warning_present(void **state)`
   - `main` (function, line 241) `int main(void)`
   - `consulted` (function, line 76) `* is not even consulted (a bogus URL still yields BLOCK_DISABLED). */ assert_int_equal( rdp_image_decision(off...`
-- Depends on: [`include/render_policy.h`](https://github.com/grisuno/FreeDom/blob/36219af27cf90790339f619b8293677190c4b718/include/render_policy.h)
+- Depends on: [`include/render_policy.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/render_policy.h)
 
 ## tests/test_renderer.c
 - Doc: test_render_binary_does_not_crash_parent: (void)state; rd_result r...
@@ -452,7 +454,7 @@ static void test_build_heading_own_relative_size_replac...`
   - `test_render_multiple_independent` (function, line 74) `static void test_render_multiple_independent(void **state)`
   - `test_result_free_null_and_double` (function, line 84) `static void test_result_free_null_and_double(void **state)`
   - `main` (function, line 93) `int main(void)`
-- Depends on: [`include/renderer.h`](https://github.com/grisuno/FreeDom/blob/36219af27cf90790339f619b8293677190c4b718/include/renderer.h)
+- Depends on: [`include/renderer.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/renderer.h)
 
 ## tests/test_request_policy.c
 - Doc: test_site_of_psl: } static void test_site_of_multi_suffix(void **state) { (void)state; char...
@@ -471,7 +473,7 @@ static void test_build_heading_own_relative_size_replac...`
   - `test_evaluate_block_scheme` (function, line 120) `static void test_evaluate_block_scheme(void **state)`
   - `test_evaluate_block_invalid` (function, line 128) `static void test_evaluate_block_invalid(void **state)`
   - `main` (function, line 139) `int main(void)`
-- Depends on: [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/36219af27cf90790339f619b8293677190c4b718/include/request_policy.h)
+- Depends on: [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/request_policy.h)
 
 
 Next: [KB_tests_p7.md](Agent-KB_tests_p7)

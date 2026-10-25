@@ -1,6 +1,18 @@
 # Subsystem: tests (page 8 of 8)
 Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
 
+## tests/test_wl_display.c
+- Doc: test_wl_display — CMocka suite for the pure Wayland socket picker.
+- Layer: testing
+- Language: c
+- Symbols:
+  - `test_picks_lowest` (function, line 11) `static void test_picks_lowest(void **state)`
+  - `test_ignores_lock_and_garbage` (function, line 19) `static void test_ignores_lock_and_garbage(void **state)`
+  - `test_small_cap_fails_closed` (function, line 27) `static void test_small_cap_fails_closed(void **state)`
+  - `test_null_entry` (function, line 35) `static void test_null_entry(void **state)`
+  - `main` (function, line 43) `int main(void)`
+- Depends on: [`include/wl_display.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/wl_display.h)
+
 ## tests/test_wl_guard.c
 - Doc: test_guard_starts_idles_and_stops_promptly: The helper starts on a live display, tolerates an...
 - Layer: testing
@@ -11,7 +23,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_guard_survives_peer_hangup` (function, line 41) `static void test_guard_survives_peer_hangup(void **state)`
   - `main` (function, line 55) `int main(void)`
   - `_DEFAULT_SOURCE` (macro, line 1) `#define _DEFAULT_SOURCE`
-- Depends on: [`include/wl_guard.h`](https://github.com/grisuno/FreeDom/blob/36219af27cf90790339f619b8293677190c4b718/include/wl_guard.h)
+- Depends on: [`include/wl_guard.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/wl_guard.h)
 
 ## tests/test_ws_hub.c
 - Doc: wait_notify: #include <string.h> #include <cmocka.h> #include "ws_hub.h" typedef struct rec {...
@@ -31,7 +43,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_free_with_pending_open` (function, line 132) `static void test_free_with_pending_open(void **state)`
   - `main` (function, line 142) `int main(void)`
   - `_POSIX_C_SOURCE` (macro, line 7) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/ws_hub.h`](https://github.com/grisuno/FreeDom/blob/36219af27cf90790339f619b8293677190c4b718/include/ws_hub.h)
+- Depends on: [`include/ws_hub.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/ws_hub.h)
 
 ## tests/test_zoom.c
 - Layer: testing
@@ -48,5 +60,5 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_scale_factor` (function, line 91) `static void test_scale_factor(void **state)`
   - `test_apply_scales_and_floors` (function, line 100) `static void test_apply_scales_and_floors(void **state)`
   - `main` (function, line 112) `int main(void)`
-- Depends on: [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/36219af27cf90790339f619b8293677190c4b718/include/zoom.h)
+- Depends on: [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/0baa3c14ec0f2092e9226f579841aa80ed8d01cd/include/zoom.h)
 
