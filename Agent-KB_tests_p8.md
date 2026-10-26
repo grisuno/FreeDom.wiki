@@ -1,6 +1,30 @@
 # Subsystem: tests (page 8 of 8)
 Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
 
+## tests/test_webfont_load.c
+- Doc: test_b64: if (b == NULL) { fclose(f); return NULL; } if (fread(b, 1, (size_t)sz, f) !=...
+- Layer: testing
+- Language: c
+- Symbols:
+  - `stub` (struct, line 30)
+  - `stub_fetch` (function, line 38) `static int stub_fetch(void *ctx, const char *url,
+                      int *out_status, char **o...`
+  - `read_host_font` (function, line 64) `static unsigned char *read_host_font(size_t *out_n)`
+  - `test_b64` (function, line 92) `static char *test_b64(const unsigned char *in, size_t n)`
+  - `test_null_args` (function, line 113) `static void test_null_args(void **state)`
+  - `test_https_stub_registers` (function, line 126) `static void test_https_stub_registers(void **state)`
+  - `test_woff2_never_fetched` (function, line 152) `static void test_woff2_never_fetched(void **state)`
+  - `test_fallback_second_url` (function, line 170) `static void test_fallback_second_url(void **state)`
+  - `test_first_wins` (function, line 194) `static void test_first_wins(void **state)`
+  - `test_extern_sheet_relative_url` (function, line 217) `static void test_extern_sheet_relative_url(void **state)`
+  - `test_data_url_bad_bytes_skipped` (function, line 240) `static void test_data_url_bad_bytes_skipped(void **state)`
+  - `test_data_url_registers` (function, line 255) `static void test_data_url_registers(void **state)`
+  - `test_null_page_data_only` (function, line 288) `static void test_null_page_data_only(void **state)`
+  - `teardown` (function, line 318) `static int teardown(void **state)`
+  - `main` (function, line 325) `int main(void)`
+  - `_POSIX_C_SOURCE` (macro, line 13) `#define _POSIX_C_SOURCE`
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/cbb711c92ec9a0edb730cd766444ba056cc49a26/include/css.h), [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/cbb711c92ec9a0edb730cd766444ba056cc49a26/include/text_shape.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/cbb711c92ec9a0edb730cd766444ba056cc49a26/include/webfont.h), [`include/webfont_load.h`](https://github.com/grisuno/FreeDom/blob/cbb711c92ec9a0edb730cd766444ba056cc49a26/include/webfont_load.h)
+
 ## tests/test_wl_display.c
 - Doc: test_wl_display — CMocka suite for the pure Wayland socket picker.
 - Layer: testing
@@ -11,7 +35,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_small_cap_fails_closed` (function, line 27) `static void test_small_cap_fails_closed(void **state)`
   - `test_null_entry` (function, line 35) `static void test_null_entry(void **state)`
   - `main` (function, line 43) `int main(void)`
-- Depends on: [`include/wl_display.h`](https://github.com/grisuno/FreeDom/blob/aff636aeefc8d41ff258f9d38ffd3981102c94dd/include/wl_display.h)
+- Depends on: [`include/wl_display.h`](https://github.com/grisuno/FreeDom/blob/cbb711c92ec9a0edb730cd766444ba056cc49a26/include/wl_display.h)
 
 ## tests/test_wl_guard.c
 - Doc: test_guard_starts_idles_and_stops_promptly: The helper starts on a live display, tolerates an...
@@ -23,7 +47,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_guard_survives_peer_hangup` (function, line 41) `static void test_guard_survives_peer_hangup(void **state)`
   - `main` (function, line 55) `int main(void)`
   - `_DEFAULT_SOURCE` (macro, line 1) `#define _DEFAULT_SOURCE`
-- Depends on: [`include/wl_guard.h`](https://github.com/grisuno/FreeDom/blob/aff636aeefc8d41ff258f9d38ffd3981102c94dd/include/wl_guard.h)
+- Depends on: [`include/wl_guard.h`](https://github.com/grisuno/FreeDom/blob/cbb711c92ec9a0edb730cd766444ba056cc49a26/include/wl_guard.h)
 
 ## tests/test_ws_hub.c
 - Doc: wait_notify: #include <string.h> #include <cmocka.h> #include "ws_hub.h" typedef struct rec {...
@@ -43,7 +67,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_free_with_pending_open` (function, line 132) `static void test_free_with_pending_open(void **state)`
   - `main` (function, line 142) `int main(void)`
   - `_POSIX_C_SOURCE` (macro, line 7) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/ws_hub.h`](https://github.com/grisuno/FreeDom/blob/aff636aeefc8d41ff258f9d38ffd3981102c94dd/include/ws_hub.h)
+- Depends on: [`include/ws_hub.h`](https://github.com/grisuno/FreeDom/blob/cbb711c92ec9a0edb730cd766444ba056cc49a26/include/ws_hub.h)
 
 ## tests/test_zoom.c
 - Layer: testing
@@ -60,5 +84,5 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_scale_factor` (function, line 91) `static void test_scale_factor(void **state)`
   - `test_apply_scales_and_floors` (function, line 100) `static void test_apply_scales_and_floors(void **state)`
   - `main` (function, line 112) `int main(void)`
-- Depends on: [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/aff636aeefc8d41ff258f9d38ffd3981102c94dd/include/zoom.h)
+- Depends on: [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/cbb711c92ec9a0edb730cd766444ba056cc49a26/include/zoom.h)
 
