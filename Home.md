@@ -1,6 +1,6 @@
 # Second Brain
 
-*Last synthesized: 2026-10-25 | 290 files | 10 concept pages | offline, zero tokens*
+*Last synthesized: 2026-10-26 | 290 files | 10 concept pages | offline, zero tokens*
 
 > Raw sources -> readmenator wiki -> links (Karpathy LLM Wiki Pattern, deterministic).
 > Start here, then open one community page. Prefer grep over full reads.
@@ -18,13 +18,13 @@ Open work clusters around documentation (14% file coverage), 0 security findings
 | Metric | Value |
 |--------|-------|
 | Files | 290 |
-| Symbols | 7519 |
+| Symbols | 7532 |
 | Resolved imports | 547 |
 | Languages | c, h, py, sh |
 | Communities | 10 |
 | Doc coverage | 14% (40/290 files) |
 | Security findings | 0 |
-| Estimated read cost | ~219430 tokens (chars/4, offline so $0) |
+| Estimated read cost | ~219761 tokens (chars/4, offline so $0) |
 | Large files (>256KB, maybe generated) | 4: `browser_ui.c`, `css.c`, `page_view.c`, `test_css.c` |
 
 ## Reading Order
@@ -55,11 +55,11 @@ readmenator query "<question>" --target freedom-0.0.3
 
 | File | Score |
 |------|-------|
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/cbb711c92ec9a0edb730cd766444ba056cc49a26/gui/browser_ui.c) | 175.4 (large, maybe generated) |
-| [`include/css.h`](https://github.com/grisuno/FreeDom/blob/cbb711c92ec9a0edb730cd766444ba056cc49a26/include/css.h) | 88.0 |
-| [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/cbb711c92ec9a0edb730cd766444ba056cc49a26/src/tab.c) | 68.6 |
-| [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/cbb711c92ec9a0edb730cd766444ba056cc49a26/src/freedom.c) | 60.8 |
-| [`src/css.c`](https://github.com/grisuno/FreeDom/blob/cbb711c92ec9a0edb730cd766444ba056cc49a26/src/css.c) | 56.7 (large, maybe generated) |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/46704287d8d765b01d93d7d065a8ba5e47ea25fa/gui/browser_ui.c) | 175.4 (large, maybe generated) |
+| [`include/css.h`](https://github.com/grisuno/FreeDom/blob/46704287d8d765b01d93d7d065a8ba5e47ea25fa/include/css.h) | 88.0 |
+| [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/46704287d8d765b01d93d7d065a8ba5e47ea25fa/src/tab.c) | 68.6 |
+| [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/46704287d8d765b01d93d7d065a8ba5e47ea25fa/src/freedom.c) | 60.8 |
+| [`src/css.c`](https://github.com/grisuno/FreeDom/blob/46704287d8d765b01d93d7d065a8ba5e47ea25fa/src/css.c) | 56.7 (large, maybe generated) |
 
 ## Strongest Connections
 

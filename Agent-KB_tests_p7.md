@@ -23,7 +23,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_hdr_first_duplicate_wins` (function, line 184) `static void test_hdr_first_duplicate_wins(void **state)`
   - `test_hdr_caps_and_args` (function, line 191) `static void test_hdr_caps_and_args(void **state)`
   - `main` (function, line 212) `int main(void)`
-- Depends on: [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/cbb711c92ec9a0edb730cd766444ba056cc49a26/include/request_policy.h)
+- Depends on: [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/46704287d8d765b01d93d7d065a8ba5e47ea25fa/include/request_policy.h)
 
 ## tests/test_secure_fetch.c
 - Doc: test_default_groups_offer_p384: Some servers (justpaste.it, 2026 Let's Encrypt P-384 chain)...
@@ -88,7 +88,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_ws_url_check` (function, line 650) `static void test_ws_url_check(void **state)`
   - `test_ws_open_rejects_before_any_io` (function, line 662) `static void test_ws_open_rejects_before_any_io(void **state)`
   - `main` (function, line 678) `int main(void)`
-- Depends on: [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/cbb711c92ec9a0edb730cd766444ba056cc49a26/include/secure_fetch.h)
+- Depends on: [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/46704287d8d765b01d93d7d065a8ba5e47ea25fa/include/secure_fetch.h)
 
 ## tests/test_shm_slots.c
 - Layer: testing
@@ -98,7 +98,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_release_of_unknown_or_idle_slot_is_ignored` (function, line 23) `static void test_release_of_unknown_or_idle_slot_is_ignored(void **state)`
   - `test_repaint_before_commit_reuses_the_same_free_slot` (function, line 34) `static void test_repaint_before_commit_reuses_the_same_free_slot(void **state)`
   - `main` (function, line 42) `int main(void)`
-- Depends on: [`include/shm_slots.h`](https://github.com/grisuno/FreeDom/blob/cbb711c92ec9a0edb730cd766444ba056cc49a26/include/shm_slots.h)
+- Depends on: [`include/shm_slots.h`](https://github.com/grisuno/FreeDom/blob/46704287d8d765b01d93d7d065a8ba5e47ea25fa/include/shm_slots.h)
 
 ## tests/test_svg_render.c
 - Doc: tests/test_svg_render.c — CMocka suite for the pure inline-SVG parser (sv_).
@@ -122,7 +122,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_text_element` (function, line 304) `static void test_text_element(void **state)`
   - `test_fit_uniform_and_centered` (function, line 320) `static void test_fit_uniform_and_centered(void **state)`
   - `main` (function, line 344) `int main(void)`
-- Depends on: [`include/svg_render.h`](https://github.com/grisuno/FreeDom/blob/cbb711c92ec9a0edb730cd766444ba056cc49a26/include/svg_render.h)
+- Depends on: [`include/svg_render.h`](https://github.com/grisuno/FreeDom/blob/46704287d8d765b01d93d7d065a8ba5e47ea25fa/include/svg_render.h)
 
 ## tests/test_tab.c
 - Doc: sink_cap: Served-stylesheet sink (spec/webfont.md b3b): the parent observes each served 2xx CSS...
@@ -286,7 +286,7 @@ static void tes...`
   - `XHR_PAGE` (macro, line 1677) `#define XHR_PAGE(URL)`
   - `EXT_PAGE` (macro, line 1772) `#define EXT_PAGE(SRC)`
   - `CSS_PAGE` (macro, line 1899) `#define CSS_PAGE(HREF)`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/cbb711c92ec9a0edb730cd766444ba056cc49a26/include/css.h), [`include/js_geom.h`](https://github.com/grisuno/FreeDom/blob/cbb711c92ec9a0edb730cd766444ba056cc49a26/include/js_geom.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/cbb711c92ec9a0edb730cd766444ba056cc49a26/include/tab.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/cbb711c92ec9a0edb730cd766444ba056cc49a26/include/url.h), [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/cbb711c92ec9a0edb730cd766444ba056cc49a26/include/web_storage.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/46704287d8d765b01d93d7d065a8ba5e47ea25fa/include/css.h), [`include/js_geom.h`](https://github.com/grisuno/FreeDom/blob/46704287d8d765b01d93d7d065a8ba5e47ea25fa/include/js_geom.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/46704287d8d765b01d93d7d065a8ba5e47ea25fa/include/tab.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/46704287d8d765b01d93d7d065a8ba5e47ea25fa/include/url.h), [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/46704287d8d765b01d93d7d065a8ba5e47ea25fa/include/web_storage.h)
 
 ## tests/test_text_case.c
 - Layer: testing
@@ -296,7 +296,7 @@ static void tes...`
   - `test_transform_keeps_length` (function, line 33) `static void test_transform_keeps_length(void **state)`
   - `test_smallcaps_runs` (function, line 55) `static void test_smallcaps_runs(void **state)`
   - `main` (function, line 73) `int main(void)`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/cbb711c92ec9a0edb730cd766444ba056cc49a26/include/css.h), [`include/text_case.h`](https://github.com/grisuno/FreeDom/blob/cbb711c92ec9a0edb730cd766444ba056cc49a26/include/text_case.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/46704287d8d765b01d93d7d065a8ba5e47ea25fa/include/css.h), [`include/text_case.h`](https://github.com/grisuno/FreeDom/blob/46704287d8d765b01d93d7d065a8ba5e47ea25fa/include/text_case.h)
 
 ## tests/test_text_shape.c
 - Doc: inked_pixels: Given a Private Use Area code point that no installed face covers (an icon font...
@@ -326,7 +326,7 @@ static void tes...`
   - `test_segment_runs` (function, line 390) `static void test_segment_runs(void **state)`
   - `test_measure_uses_fallback_face` (function, line 415) `static void test_measure_uses_fallback_face(void **state)`
   - `main` (function, line 426) `int main(void)`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/cbb711c92ec9a0edb730cd766444ba056cc49a26/include/css.h), [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/cbb711c92ec9a0edb730cd766444ba056cc49a26/include/text_shape.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/cbb711c92ec9a0edb730cd766444ba056cc49a26/include/webfont.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/46704287d8d765b01d93d7d065a8ba5e47ea25fa/include/css.h), [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/46704287d8d765b01d93d7d065a8ba5e47ea25fa/include/text_shape.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/46704287d8d765b01d93d7d065a8ba5e47ea25fa/include/webfont.h)
 
 ## tests/test_textfield.c
 - Layer: testing
@@ -340,7 +340,7 @@ static void tes...`
   - `test_move_saturates` (function, line 100) `static void test_move_saturates(void **state)`
   - `test_full_fails_closed` (function, line 113) `static void test_full_fails_closed(void **state)`
   - `main` (function, line 140) `int main(void)`
-- Depends on: [`include/textfield.h`](https://github.com/grisuno/FreeDom/blob/cbb711c92ec9a0edb730cd766444ba056cc49a26/include/textfield.h)
+- Depends on: [`include/textfield.h`](https://github.com/grisuno/FreeDom/blob/46704287d8d765b01d93d7d065a8ba5e47ea25fa/include/textfield.h)
 
 ## tests/test_tls_impersonate.c
 - Layer: testing
@@ -357,7 +357,7 @@ static void tes...`
   - `test_encode_fails_when_no_room` (function, line 192) `static void test_encode_fails_when_no_room(void **state)`
   - `test_encode_rejects_oversize_url` (function, line 203) `static void test_encode_rejects_oversize_url(void **state)`
   - `main` (function, line 218) `int main(void)`
-- Depends on: [`include/tls_impersonate.h`](https://github.com/grisuno/FreeDom/blob/cbb711c92ec9a0edb730cd766444ba056cc49a26/include/tls_impersonate.h)
+- Depends on: [`include/tls_impersonate.h`](https://github.com/grisuno/FreeDom/blob/46704287d8d765b01d93d7d065a8ba5e47ea25fa/include/tls_impersonate.h)
 
 ## tests/test_ui.c
 - Doc: assert_line: Build: make test   ;   ASan: make asan  #include <stdarg.h> #include <stddef.h>...
@@ -378,7 +378,7 @@ static void tes...`
   - `test_layout_free_null_and_double` (function, line 122) `static void test_layout_free_null_and_double(void **state)`
   - `test_lazy_near_viewport` (function, line 133) `static void test_lazy_near_viewport(void **state)`
   - `main` (function, line 146) `int main(void)`
-- Depends on: [`include/lazy_load.h`](https://github.com/grisuno/FreeDom/blob/cbb711c92ec9a0edb730cd766444ba056cc49a26/include/lazy_load.h), [`include/ui.h`](https://github.com/grisuno/FreeDom/blob/cbb711c92ec9a0edb730cd766444ba056cc49a26/include/ui.h)
+- Depends on: [`include/lazy_load.h`](https://github.com/grisuno/FreeDom/blob/46704287d8d765b01d93d7d065a8ba5e47ea25fa/include/lazy_load.h), [`include/ui.h`](https://github.com/grisuno/FreeDom/blob/46704287d8d765b01d93d7d065a8ba5e47ea25fa/include/ui.h)
 
 ## tests/test_url.c
 - Doc: test_validate_long_bundle_url: Modern bundle URLs exceed 2048 bytes (google.com's xjs script URL...
@@ -434,7 +434,7 @@ static void tes...`
   - `test_history_target_file_query_fragment_only` (function, line 677) `static void test_history_target_file_query_fragment_only(void **state)`
   - `test_history_target_bad_args` (function, line 690) `static void test_history_target_bad_args(void **state)`
   - `main` (function, line 701) `int main(void)`
-- Depends on: [`include/url.h`](https://github.com/grisuno/FreeDom/blob/cbb711c92ec9a0edb730cd766444ba056cc49a26/include/url.h)
+- Depends on: [`include/url.h`](https://github.com/grisuno/FreeDom/blob/46704287d8d765b01d93d7d065a8ba5e47ea25fa/include/url.h)
 
 ## tests/test_web_storage.c
 - Layer: testing
@@ -449,7 +449,7 @@ static void tes...`
   - `count_pair` (function, line 147) `static void count_pair(void *ctx, const char *k, size_t kl, const char *v, size_t vl)`
   - `test_pack_foreach_roundtrip` (function, line 154) `static void test_pack_foreach_roundtrip(void **state)`
   - `main` (function, line 182) `int main(void)`
-- Depends on: [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/cbb711c92ec9a0edb730cd766444ba056cc49a26/include/web_storage.h)
+- Depends on: [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/46704287d8d765b01d93d7d065a8ba5e47ea25fa/include/web_storage.h)
 
 ## tests/test_webcaps.c
 - Doc: mk: projection, and the headless operator-flag path.  #include <setjmp.h> #include <stdarg.h>...
@@ -467,7 +467,7 @@ static void tes...`
   - `test_from_flags_headless` (function, line 153) `static void test_from_flags_headless(void **state)`
   - `assert_memory_equal` (function, line 176) `assert_memory_equal(&(rdp_caps)`
   - `main` (function, line 181) `int main(void)`
-- Depends on: [`include/webcaps.h`](https://github.com/grisuno/FreeDom/blob/cbb711c92ec9a0edb730cd766444ba056cc49a26/include/webcaps.h)
+- Depends on: [`include/webcaps.h`](https://github.com/grisuno/FreeDom/blob/46704287d8d765b01d93d7d065a8ba5e47ea25fa/include/webcaps.h)
 
 ## tests/test_webfont.c
 - Layer: testing
@@ -486,7 +486,7 @@ static void tes...`
   - `test_ref_move_transfers_bytes` (function, line 198) `static void test_ref_move_transfers_bytes(void **state)`
   - `test_name_hash` (function, line 218) `static void test_name_hash(void **state)`
   - `main` (function, line 229) `int main(void)`
-- Depends on: [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/cbb711c92ec9a0edb730cd766444ba056cc49a26/include/webfont.h)
+- Depends on: [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/46704287d8d765b01d93d7d065a8ba5e47ea25fa/include/webfont.h)
 
 
 Next: [KB_tests_p8.md](Agent-KB_tests_p8)
