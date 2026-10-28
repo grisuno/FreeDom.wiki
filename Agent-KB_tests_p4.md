@@ -9,7 +9,7 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `test_set_active_twice` (function, line 36) `static void test_set_active_twice(void **state)`
   - `test_null_safe` (function, line 45) `static void test_null_safe(void **state)`
   - `main` (function, line 53) `int main(void)`
-- Depends on: [`include/frame_clock.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/frame_clock.h)
+- Depends on: [`include/frame_clock.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/frame_clock.h)
 
 ## tests/test_frame_host.c
 - Doc: test_frame_view_is_exposed_for_painting: The painter asks the host for the document of the frame...
@@ -25,7 +25,7 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `test_bad_args` (function, line 153) `static void test_bad_args(void **state)`
   - `main` (function, line 162) `int main(int argc, char **argv)`
   - `_POSIX_C_SOURCE` (macro, line 1) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/frame_host.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/frame_host.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/tab.h)
+- Depends on: [`include/frame_host.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/frame_host.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/tab.h)
 
 ## tests/test_freebug.c
 - Layer: testing
@@ -44,7 +44,7 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `test_push_loc_null_file_and_negative_nums` (function, line 197) `static void test_push_loc_null_file_and_negative_nums(void **state)`
   - `test_push_loc_file_truncated` (function, line 214) `static void test_push_loc_file_truncated(void **state)`
   - `main` (function, line 228) `int main(void)`
-- Depends on: [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/freebug.h)
+- Depends on: [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/freebug.h)
 
 ## tests/test_freedom.c
 - Doc: run_freedom_raw: Runs the binary with a raw argument string (no implicit --headless), capturing...
@@ -171,7 +171,7 @@ static void tes...`
   - `OUT_FILE` (macro, line 28) `#define OUT_FILE`
   - `ERR_FILE` (macro, line 29) `#define ERR_FILE`
   - `PIXEL` (macro, line 509) `#define PIXEL(yy, xx)`
-- Depends on: [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/image_decode.h)
+- Depends on: [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/image_decode.h)
 
 ## tests/test_hls.c
 - Layer: testing
@@ -193,7 +193,7 @@ static void tes...`
   - `test_resolve_url_deep_relative` (function, line 200) `static void test_resolve_url_deep_relative(void **state)`
   - `test_handles_windows_line_endings` (function, line 209) `static void test_handles_windows_line_endings(void **state)`
   - `main` (function, line 219) `int main(void)`
-- Depends on: [`include/hls.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/hls.h)
+- Depends on: [`include/hls.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/hls.h)
 
 ## tests/test_host_conf.c
 - Layer: testing
@@ -207,7 +207,7 @@ static void tes...`
   - `test_missing_files_fail_open` (function, line 88) `static void test_missing_files_fail_open(void **state)`
   - `main` (function, line 101) `int main(void)`
   - `_DEFAULT_SOURCE` (macro, line 6) `#define _DEFAULT_SOURCE`
-- Depends on: [`include/host_conf.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/host_conf.h)
+- Depends on: [`include/host_conf.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/host_conf.h)
 
 ## tests/test_hostblock.c
 - Doc: test_tld_entry_blocks_every_host_under_it: A bare top-level label blocks the whole TLD (.cyou is...
@@ -238,7 +238,7 @@ static void tes...`
   - `test_check_fail_open_edges` (function, line 267) `static void test_check_fail_open_edges(void **state)`
   - `test_tld_entry_blocks_every_host_under_it` (function, line 283) `static void test_tld_entry_blocks_every_host_under_it(void **state)`
   - `main` (function, line 297) `int main(void)`
-- Depends on: [`include/hostblock.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/hostblock.h)
+- Depends on: [`include/hostblock.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/hostblock.h)
 
 ## tests/test_hostedit.c
 - Layer: testing
@@ -255,7 +255,7 @@ static void tes...`
   - `test_suggest_case_insensitive_and_dedup` (function, line 92) `static void test_suggest_case_insensitive_and_dedup(void **state)`
   - `test_suggest_empty_query_and_cap` (function, line 101) `static void test_suggest_empty_query_and_cap(void **state)`
   - `main` (function, line 114) `int main(void)`
-- Depends on: [`include/hostedit.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/hostedit.h)
+- Depends on: [`include/hostedit.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/hostedit.h)
 
 ## tests/test_html_parse.c
 - Doc: test_extract_script_list_external_semantics: External-script semantics (Hito 24 EXT): a <script...
@@ -286,7 +286,7 @@ static void tes...`
   - `test_extract_script_list_module_flags` (function, line 454) `static void test_extract_script_list_module_flags(void **state)`
   - `main` (function, line 507) `int main(void)`
   - `LIT` (macro, line 21) `#define LIT(s)`
-- Depends on: [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/html_parse.h)
+- Depends on: [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/html_parse.h)
 
 ## tests/test_http_cache.c
 - Layer: testing
@@ -310,7 +310,7 @@ static void tes...`
   - `main` (function, line 220) `int main(void)`
   - `_GNU_SOURCE` (macro, line 1) `#define _GNU_SOURCE`
   - `NOW` (macro, line 16) `#define NOW`
-- Depends on: [`include/http_cache.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/http_cache.h)
+- Depends on: [`include/http_cache.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/http_cache.h)
 
 ## tests/test_identity.c
 - Layer: testing
@@ -325,7 +325,7 @@ static void tes...`
   - `test_apply_query` (function, line 127) `static void test_apply_query(void **state)`
   - `test_page_escapes_user_values_and_states_unavailable_apis` (function, line 160) `static void test_page_escapes_user_values_and_states_unavailable_apis(void **state)`
   - `main` (function, line 182) `int main(void)`
-- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/anti_fp.h), [`include/identity.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/identity.h)
+- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/anti_fp.h), [`include/identity.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/identity.h)
 
 ## tests/test_image_decode.c
 - Layer: testing
@@ -368,7 +368,7 @@ static void tes...`
   - `test_decode_webp_fail_closed` (function, line 471) `static void test_decode_webp_fail_closed(void **state)`
   - `test_decode_dispatch_routes_webp` (function, line 483) `static void test_decode_dispatch_routes_webp(void **state)`
   - `main` (function, line 492) `int main(void)`
-- Depends on: [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/image_decode.h)
+- Depends on: [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/image_decode.h)
 
 ## tests/test_import_map.c
 - Doc: tres: Test URL resolver: absolute https passes, "/x" is origin-relative, "./x" and "../x" * are...
@@ -383,7 +383,7 @@ static void tes...`
   - `test_invalid_input_yields_empty_map` (function, line 102) `static void test_invalid_input_yields_empty_map(void **state)`
   - `main` (function, line 123) `int main(void)`
   - `DOC` (macro, line 36) `#define DOC`
-- Depends on: [`include/import_map.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/import_map.h)
+- Depends on: [`include/import_map.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/import_map.h)
 
 ## tests/test_interp.c
 - Doc: assert_float_equal: ip_ease_fn fns_0to0[] = { { .kind = IP_EASE_LINEAR }, { .kind = IP_EASE_EASE...
@@ -427,7 +427,7 @@ static void tes...`
   - `test_anim_negative_dt` (function, line 448) `static void test_anim_negative_dt(void **state)`
   - `test_anim_null_init` (function, line 463) `static void test_anim_null_init(void **state)`
   - `main` (function, line 474) `int main(void)`
-- Depends on: [`include/interp.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/interp.h)
+- Depends on: [`include/interp.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/interp.h)
 
 
 Next: [KB_tests_p5.md](Agent-KB_tests_p5)

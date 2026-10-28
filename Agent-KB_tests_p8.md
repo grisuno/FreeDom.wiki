@@ -14,7 +14,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `count_pair` (function, line 147) `static void count_pair(void *ctx, const char *k, size_t kl, const char *v, size_t vl)`
   - `test_pack_foreach_roundtrip` (function, line 154) `static void test_pack_foreach_roundtrip(void **state)`
   - `main` (function, line 182) `int main(void)`
-- Depends on: [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/web_storage.h)
+- Depends on: [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/web_storage.h)
 
 ## tests/test_webcaps.c
 - Doc: mk: projection, and the headless operator-flag path.  #include <setjmp.h> #include <stdarg.h>...
@@ -32,7 +32,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_from_flags_headless` (function, line 153) `static void test_from_flags_headless(void **state)`
   - `assert_memory_equal` (function, line 176) `assert_memory_equal(&(rdp_caps)`
   - `main` (function, line 181) `int main(void)`
-- Depends on: [`include/webcaps.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/webcaps.h)
+- Depends on: [`include/webcaps.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/webcaps.h)
 
 ## tests/test_webfont.c
 - Layer: testing
@@ -51,7 +51,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_ref_move_transfers_bytes` (function, line 198) `static void test_ref_move_transfers_bytes(void **state)`
   - `test_name_hash` (function, line 218) `static void test_name_hash(void **state)`
   - `main` (function, line 229) `int main(void)`
-- Depends on: [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/webfont.h)
+- Depends on: [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/webfont.h)
 
 ## tests/test_webfont_load.c
 - Doc: test_b64: if (b == NULL) { fclose(f); return NULL; } if (fread(b, 1, (size_t)sz, f) !=...
@@ -75,7 +75,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `teardown` (function, line 318) `static int teardown(void **state)`
   - `main` (function, line 325) `int main(void)`
   - `_POSIX_C_SOURCE` (macro, line 13) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/css.h), [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/text_shape.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/webfont.h), [`include/webfont_load.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/webfont_load.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/css.h), [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/text_shape.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/webfont.h), [`include/webfont_load.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/webfont_load.h)
 
 ## tests/test_wl_display.c
 - Doc: test_wl_display — CMocka suite for the pure Wayland socket picker.
@@ -87,7 +87,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_small_cap_fails_closed` (function, line 27) `static void test_small_cap_fails_closed(void **state)`
   - `test_null_entry` (function, line 35) `static void test_null_entry(void **state)`
   - `main` (function, line 43) `int main(void)`
-- Depends on: [`include/wl_display.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/wl_display.h)
+- Depends on: [`include/wl_display.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/wl_display.h)
 
 ## tests/test_wl_guard.c
 - Doc: test_guard_starts_idles_and_stops_promptly: The helper starts on a live display, tolerates an...
@@ -99,7 +99,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_guard_survives_peer_hangup` (function, line 41) `static void test_guard_survives_peer_hangup(void **state)`
   - `main` (function, line 55) `int main(void)`
   - `_DEFAULT_SOURCE` (macro, line 1) `#define _DEFAULT_SOURCE`
-- Depends on: [`include/wl_guard.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/wl_guard.h)
+- Depends on: [`include/wl_guard.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/wl_guard.h)
 
 ## tests/test_ws_hub.c
 - Doc: wait_notify: #include <string.h> #include <cmocka.h> #include "ws_hub.h" typedef struct rec {...
@@ -119,7 +119,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_free_with_pending_open` (function, line 132) `static void test_free_with_pending_open(void **state)`
   - `main` (function, line 142) `int main(void)`
   - `_POSIX_C_SOURCE` (macro, line 7) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/ws_hub.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/ws_hub.h)
+- Depends on: [`include/ws_hub.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/ws_hub.h)
 
 ## tests/test_zoom.c
 - Layer: testing
@@ -136,5 +136,5 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_scale_factor` (function, line 91) `static void test_scale_factor(void **state)`
   - `test_apply_scales_and_floors` (function, line 100) `static void test_apply_scales_and_floors(void **state)`
   - `main` (function, line 112) `int main(void)`
-- Depends on: [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/zoom.h)
+- Depends on: [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/zoom.h)
 

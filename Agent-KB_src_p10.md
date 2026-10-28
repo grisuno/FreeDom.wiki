@@ -1,6 +1,20 @@
 # Subsystem: src (page 10 of 10)
 Previous: [KB_src_p9.md](Agent-KB_src_p9)
 
+## src/wl_display.c
+- Layer: utility
+- Language: c
+- Symbols:
+  - `wd_index` (function, line 13) `static int wd_index(const char *name, unsigned long *idx)`
+  - `wd_pick` (function, line 27) `int wd_pick(const char *const *names, size_t n, char *out, size_t cap)`
+  - `wd_resolve_env` (function, line 42) `int wd_resolve_env(void)`
+  - `_POSIX_C_SOURCE` (macro, line 1) `#define _POSIX_C_SOURCE`
+  - `WD_PREFIX` (macro, line 8) `#define WD_PREFIX`
+  - `WD_PREFIX_LEN` (macro, line 9) `#define WD_PREFIX_LEN`
+  - `WD_MAX_NAMES` (macro, line 10) `#define WD_MAX_NAMES`
+  - `WD_NAME_MAX` (macro, line 11) `#define WD_NAME_MAX`
+- Depends on: [`include/wl_display.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/wl_display.h)
+
 ## src/wl_guard.c
 - Layer: utility
 - Language: c
@@ -11,7 +25,7 @@ Previous: [KB_src_p9.md](Agent-KB_src_p9)
   - `wlg_stop` (function, line 61) `void wlg_stop(wl_guard *g)`
   - `_DEFAULT_SOURCE` (macro, line 5) `#define _DEFAULT_SOURCE`
   - `WLG_POLL_MS` (macro, line 17) `#define WLG_POLL_MS`
-- Depends on: [`include/wl_guard.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/wl_guard.h)
+- Depends on: [`include/wl_guard.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/wl_guard.h)
 
 ## src/ws_hub.c
 - Doc: wh_job: One open, owned by its thread until handed over through the pipe.
@@ -45,7 +59,7 @@ Previous: [KB_src_p9.md](Agent-KB_src_p9)
   - `_POSIX_C_SOURCE` (macro, line 6) `#define _POSIX_C_SOURCE`
   - `WH_READS_PER_PUMP` (macro, line 21) `#define WH_READS_PER_PUMP`
   - `WH_RECV_CHUNK` (macro, line 22) `#define WH_RECV_CHUNK`
-- Depends on: [`include/ws_hub.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/ws_hub.h)
+- Depends on: [`include/ws_hub.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/ws_hub.h)
 
 ## src/zoom.c
 - Layer: utility
@@ -58,5 +72,5 @@ Previous: [KB_src_p9.md](Agent-KB_src_p9)
   - `zm_scale` (function, line 40) `double zm_scale(int pct)`
   - `zm_apply` (function, line 44) `double zm_apply(double base_px, int pct)`
   - `ZM_LADDER_N` (macro, line 12) `#define ZM_LADDER_N`
-- Depends on: [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/zoom.h)
+- Depends on: [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/zoom.h)
 
