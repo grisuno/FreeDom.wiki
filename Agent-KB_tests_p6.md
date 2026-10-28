@@ -19,7 +19,7 @@ Previous: [KB_tests_p5.md](Agent-KB_tests_p5)
   - `test_realm_allows_http` (function, line 118) `static void test_realm_allows_http(void **state)`
   - `test_names` (function, line 126) `static void test_names(void **state)`
   - `main` (function, line 140) `int main(void)`
-- Depends on: [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/7bf0a88f8590240670ea03513e145cbea251b770/include/net_realm.h)
+- Depends on: [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/net_realm.h)
 
 ## tests/test_os_sandbox.c
 - Doc: test_policy_denies_io_uring: io_uring is a seccomp-bypass primitive (its IORING_OP_* operations...
@@ -46,7 +46,7 @@ Previous: [KB_tests_p5.md](Agent-KB_tests_p5)
  * isolation mus...`
   - `main` (function, line 335) `int main(void)`
   - `_GNU_SOURCE` (macro, line 14) `#define _GNU_SOURCE`
-- Depends on: [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/7bf0a88f8590240670ea03513e145cbea251b770/include/os_sandbox.h)
+- Depends on: [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/os_sandbox.h)
 
 ## tests/test_page_view.c
 - Doc: parse: #include <setjmp.h> #include <stdio.h> #include <string.h> #include <cmocka.h> #include...
@@ -262,9 +262,10 @@ static void test_build_heading_own_relative_size_replac...`
   - `test_build_video_without_src_ignored` (function, line 5199) `static void test_build_video_without_src_ignored(void **state)`
   - `test_build_audio_as_video_kind` (function, line 5210) `static void test_build_audio_as_video_kind(void **state)`
   - `test_build_iframe_emits_navigable_link` (function, line 5224) `static void test_build_iframe_emits_navigable_link(void **state)`
-  - `test_build_iframe_without_src_ignored` (function, line 5242) `static void test_build_iframe_without_src_ignored(void **state)`
-  - `test_build_iframe_display_none_hidden` (function, line 5255) `static void test_build_iframe_display_none_hidden(void **state)`
-  - `main` (function, line 5268) `int main(void)`
+  - `test_build_live_iframe_is_a_sized_replaced_run` (function, line 5244) `static void test_build_live_iframe_is_a_sized_replaced_run(void **state)`
+  - `test_build_iframe_without_src_ignored` (function, line 5264) `static void test_build_iframe_without_src_ignored(void **state)`
+  - `test_build_iframe_display_none_hidden` (function, line 5277) `static void test_build_iframe_display_none_hidden(void **state)`
+  - `main` (function, line 5290) `int main(void)`
   - `it` (function, line 634) `* the rest of the row share it (so an overflowing table degrades to one row per * line, not one blob). */...`
   - `break` (function, line 703) `* block break (from entering <p>);`
   - `float_id` (function, line 1557) `* A run inside a float nested in another float reports the inner element as * float_id (unchanged) plus the outer...`
@@ -273,7 +274,7 @@ static void test_build_heading_own_relative_size_replac...`
   - `line` (function, line 3725) `* it flows in its line (no break around it) and the text clears the margin */ const pv_run *in = find_text(v, "Inline");`
   - `reverted` (function, line 4488) `* behavior of treating inline display:none as visible when JS is off * was reverted (commit 897f414 regression)...`
   - `applies` (function, line 4528) `* <style>: an extern rule applies (presentation and display:none alike);`
-- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/7bf0a88f8590240670ea03513e145cbea251b770/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/7bf0a88f8590240670ea03513e145cbea251b770/include/css.h), [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/7bf0a88f8590240670ea03513e145cbea251b770/include/dom.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/7bf0a88f8590240670ea03513e145cbea251b770/include/flex_layout.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/7bf0a88f8590240670ea03513e145cbea251b770/include/html_parse.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/7bf0a88f8590240670ea03513e145cbea251b770/include/page_view.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/7bf0a88f8590240670ea03513e145cbea251b770/include/webfont.h)
+- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/css.h), [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/dom.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/flex_layout.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/html_parse.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/page_view.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/webfont.h)
 
 ## tests/test_pdf_export.c
 - Layer: testing
@@ -310,7 +311,7 @@ static void test_build_heading_own_relative_size_replac...`
   - `test_paginate_preserves_gaps` (function, line 264) `static void test_paginate_preserves_gaps(void **state)`
   - `test_paginate_invalid_args` (function, line 276) `static void test_paginate_invalid_args(void **state)`
   - `main` (function, line 290) `int main(void)`
-- Depends on: [`include/pdf_export.h`](https://github.com/grisuno/FreeDom/blob/7bf0a88f8590240670ea03513e145cbea251b770/include/pdf_export.h)
+- Depends on: [`include/pdf_export.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/pdf_export.h)
 
 ## tests/test_perf_trace.c
 - Layer: testing
@@ -328,7 +329,7 @@ static void test_build_heading_own_relative_size_replac...`
   - `test_format_null_or_zero_cap` (function, line 152) `static void test_format_null_or_zero_cap(void **state)`
   - `test_null_safe` (function, line 163) `static void test_null_safe(void **state)`
   - `main` (function, line 174) `int main(void)`
-- Depends on: [`include/perf_trace.h`](https://github.com/grisuno/FreeDom/blob/7bf0a88f8590240670ea03513e145cbea251b770/include/perf_trace.h)
+- Depends on: [`include/perf_trace.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/perf_trace.h)
 
 ## tests/test_pq_seal.c
 - Doc: test_requires_both_secrets_and_detects_tamper: static void test_each_seal_is_fresh(void **state)...
@@ -342,7 +343,7 @@ static void test_build_heading_own_relative_size_replac...`
   - `test_export_import_keeps_decapsulation` (function, line 77) `static void test_export_import_keeps_decapsulation(void **state)`
   - `main` (function, line 95) `int main(void)`
   - `_GNU_SOURCE` (macro, line 1) `#define _GNU_SOURCE`
-- Depends on: [`include/pq_seal.h`](https://github.com/grisuno/FreeDom/blob/7bf0a88f8590240670ea03513e145cbea251b770/include/pq_seal.h)
+- Depends on: [`include/pq_seal.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/pq_seal.h)
 
 ## tests/test_prefetch.c
 - Doc: Tests for prefetch (Hito 29): pure lookahead scanner + parallel download pool.
@@ -370,7 +371,7 @@ static void test_build_heading_own_relative_size_replac...`
   - `test_pool_start_page_import_map` (function, line 378) `static void test_pool_start_page_import_map(void **state)`
   - `main` (function, line 395) `int main(void)`
   - `_POSIX_C_SOURCE` (macro, line 5) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/prefetch.h`](https://github.com/grisuno/FreeDom/blob/7bf0a88f8590240670ea03513e145cbea251b770/include/prefetch.h)
+- Depends on: [`include/prefetch.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/prefetch.h)
 
 ## tests/test_prefs.c
 - Layer: testing
@@ -391,7 +392,7 @@ static void test_build_heading_own_relative_size_replac...`
   - `test_format_null_args` (function, line 412) `static void test_format_null_args(void **state)`
   - `main` (function, line 424) `int main(void)`
   - `_POSIX_C_SOURCE` (macro, line 9) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/prefs.h`](https://github.com/grisuno/FreeDom/blob/7bf0a88f8590240670ea03513e145cbea251b770/include/prefs.h), [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/7bf0a88f8590240670ea03513e145cbea251b770/include/zoom.h)
+- Depends on: [`include/prefs.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/prefs.h), [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/zoom.h)
 
 ## tests/test_profile.c
 - Doc: dir: include "prefs.h" include "profile.h"
@@ -415,7 +416,7 @@ static void test_build_heading_own_relative_size_replac...`
   - `test_null_and_not_ready` (function, line 261) `static void test_null_and_not_ready(void **state)`
   - `main` (function, line 278) `int main(void)`
   - `_GNU_SOURCE` (macro, line 9) `#define _GNU_SOURCE`
-- Depends on: [`include/prefs.h`](https://github.com/grisuno/FreeDom/blob/7bf0a88f8590240670ea03513e145cbea251b770/include/prefs.h), [`include/profile.h`](https://github.com/grisuno/FreeDom/blob/7bf0a88f8590240670ea03513e145cbea251b770/include/profile.h)
+- Depends on: [`include/prefs.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/prefs.h), [`include/profile.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/profile.h)
 
 ## tests/test_render_doc.c
 - Doc: first_kind: #include "flex_layout.h" #include "page_view.h" #include "render_doc.h" #include...
@@ -429,37 +430,37 @@ static void test_build_heading_own_relative_size_replac...`
   - `test_heading_paragraph_link` (function, line 64) `static void test_heading_paragraph_link(void **state)`
   - `test_emphasis_propagates` (function, line 94) `static void test_emphasis_propagates(void **state)`
   - `test_image_off_emits_notice_and_blocked` (function, line 125) `static void test_image_off_emits_notice_and_blocked(void **state)`
-  - `test_no_images_no_notice` (function, line 150) `static void test_no_images_no_notice(void **state)`
-  - `test_image_on_allows_normal` (function, line 164) `static void test_image_on_allows_normal(void **state)`
-  - `test_image_on_resolves_relative_src` (function, line 182) `static void test_image_on_resolves_relative_src(void **state)`
-  - `test_image_on_resolves_doc_relative_src` (function, line 198) `static void test_image_on_resolves_doc_relative_src(void **state)`
-  - `test_image_on_blocks_tracker` (function, line 212) `static void test_image_on_blocks_tracker(void **state)`
-  - `test_image_on_blocks_non_https` (function, line 225) `static void test_image_on_blocks_non_https(void **state)`
-  - `test_image_data_url_allowed_remote_top` (function, line 260) `static void test_image_data_url_allowed_remote_top(void **state)`
-  - `test_image_data_url_allowed_no_top` (function, line 278) `static void test_image_data_url_allowed_no_top(void **state)`
-  - `test_image_data_url_disabled_by_default` (function, line 291) `static void test_image_data_url_disabled_by_default(void **state)`
-  - `test_image_data_url_percent_encoded_blocked_invalid` (function, line 306) `static void test_image_data_url_percent_encoded_blocked_invalid(void **state)`
-  - `test_href_sanitised` (function, line 322) `static void test_href_sanitised(void **state)`
-  - `test_kind_name_total` (function, line 339) `static void test_kind_name_total(void **state)`
-  - `test_image_label_total` (function, line 349) `static void test_image_label_total(void **state)`
-  - `test_free_null_and_double` (function, line 362) `static void test_free_null_and_double(void **state)`
-  - `test_author_color_gated_by_css` (function, line 372) `static void test_author_color_gated_by_css(void **state)`
-  - `test_text_overflow_word_break_gated_by_css` (function, line 402) `static void test_text_overflow_word_break_gated_by_css(void **state)`
-  - `test_text_ext_2026_07_10_batch_gated_by_css` (function, line 437) `static void test_text_ext_2026_07_10_batch_gated_by_css(void **state)`
-  - `test_image_rendering_gated_on_image` (function, line 477) `static void test_image_rendering_gated_on_image(void **state)`
-  - `test_caret_color_gated_on_input` (function, line 506) `static void test_caret_color_gated_on_input(void **state)`
-  - `test_input_passthrough` (function, line 536) `static void test_input_passthrough(void **state)`
-  - `test_input_label_total` (function, line 571) `static void test_input_label_total(void **state)`
-  - `test_container_carried_by_default` (function, line 596) `static void test_container_carried_by_default(void **state)`
-  - `test_cont_item_carried_by_default` (function, line 628) `static void test_cont_item_carried_by_default(void **state)`
-  - `test_float_carried_by_default` (function, line 661) `static void test_float_carried_by_default(void **state)`
-  - `test_flex_item_carried_by_default` (function, line 697) `static void test_flex_item_carried_by_default(void **state)`
-  - `test_flex_wrap_align_row_gap_carried_by_default` (function, line 745) `static void test_flex_wrap_align_row_gap_carried_by_default(void **state)`
-  - `test_heading_level_of_link` (function, line 777) `static void test_heading_level_of_link(void **state)`
-  - `test_block_tag_total` (function, line 793) `static void test_block_tag_total(void **state)`
-  - `test_node_id_carried_by_default` (function, line 829) `static void test_node_id_carried_by_default(void **state)`
-  - `main` (function, line 842) `int main(void)`
-- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/7bf0a88f8590240670ea03513e145cbea251b770/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/7bf0a88f8590240670ea03513e145cbea251b770/include/css.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/7bf0a88f8590240670ea03513e145cbea251b770/include/flex_layout.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/7bf0a88f8590240670ea03513e145cbea251b770/include/page_view.h), [`include/render_doc.h`](https://github.com/grisuno/FreeDom/blob/7bf0a88f8590240670ea03513e145cbea251b770/include/render_doc.h), [`include/render_policy.h`](https://github.com/grisuno/FreeDom/blob/7bf0a88f8590240670ea03513e145cbea251b770/include/render_policy.h)
+  - `test_no_images_no_notice` (function, line 174) `static void test_no_images_no_notice(void **state)`
+  - `test_image_on_allows_normal` (function, line 188) `static void test_image_on_allows_normal(void **state)`
+  - `test_image_on_resolves_relative_src` (function, line 206) `static void test_image_on_resolves_relative_src(void **state)`
+  - `test_image_on_resolves_doc_relative_src` (function, line 222) `static void test_image_on_resolves_doc_relative_src(void **state)`
+  - `test_image_on_blocks_tracker` (function, line 236) `static void test_image_on_blocks_tracker(void **state)`
+  - `test_image_on_blocks_non_https` (function, line 249) `static void test_image_on_blocks_non_https(void **state)`
+  - `test_image_data_url_allowed_remote_top` (function, line 284) `static void test_image_data_url_allowed_remote_top(void **state)`
+  - `test_image_data_url_allowed_no_top` (function, line 302) `static void test_image_data_url_allowed_no_top(void **state)`
+  - `test_image_data_url_disabled_by_default` (function, line 315) `static void test_image_data_url_disabled_by_default(void **state)`
+  - `test_image_data_url_percent_encoded_blocked_invalid` (function, line 330) `static void test_image_data_url_percent_encoded_blocked_invalid(void **state)`
+  - `test_href_sanitised` (function, line 346) `static void test_href_sanitised(void **state)`
+  - `test_kind_name_total` (function, line 363) `static void test_kind_name_total(void **state)`
+  - `test_image_label_total` (function, line 373) `static void test_image_label_total(void **state)`
+  - `test_free_null_and_double` (function, line 386) `static void test_free_null_and_double(void **state)`
+  - `test_author_color_gated_by_css` (function, line 396) `static void test_author_color_gated_by_css(void **state)`
+  - `test_text_overflow_word_break_gated_by_css` (function, line 426) `static void test_text_overflow_word_break_gated_by_css(void **state)`
+  - `test_text_ext_2026_07_10_batch_gated_by_css` (function, line 461) `static void test_text_ext_2026_07_10_batch_gated_by_css(void **state)`
+  - `test_image_rendering_gated_on_image` (function, line 501) `static void test_image_rendering_gated_on_image(void **state)`
+  - `test_caret_color_gated_on_input` (function, line 530) `static void test_caret_color_gated_on_input(void **state)`
+  - `test_input_passthrough` (function, line 560) `static void test_input_passthrough(void **state)`
+  - `test_input_label_total` (function, line 595) `static void test_input_label_total(void **state)`
+  - `test_container_carried_by_default` (function, line 620) `static void test_container_carried_by_default(void **state)`
+  - `test_cont_item_carried_by_default` (function, line 652) `static void test_cont_item_carried_by_default(void **state)`
+  - `test_float_carried_by_default` (function, line 685) `static void test_float_carried_by_default(void **state)`
+  - `test_flex_item_carried_by_default` (function, line 721) `static void test_flex_item_carried_by_default(void **state)`
+  - `test_flex_wrap_align_row_gap_carried_by_default` (function, line 769) `static void test_flex_wrap_align_row_gap_carried_by_default(void **state)`
+  - `test_heading_level_of_link` (function, line 801) `static void test_heading_level_of_link(void **state)`
+  - `test_block_tag_total` (function, line 817) `static void test_block_tag_total(void **state)`
+  - `test_node_id_carried_by_default` (function, line 853) `static void test_node_id_carried_by_default(void **state)`
+  - `main` (function, line 866) `int main(void)`
+- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/css.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/flex_layout.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/page_view.h), [`include/render_doc.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/render_doc.h), [`include/render_policy.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/render_policy.h)
 
 ## tests/test_render_policy.c
 - Doc: test_image_allow_data_url: A data: URI embeds its bytes inline: no socket opens, so it skips the...
@@ -487,7 +488,7 @@ static void test_build_heading_own_relative_size_replac...`
   - `test_images_warning_present` (function, line 232) `static void test_images_warning_present(void **state)`
   - `main` (function, line 241) `int main(void)`
   - `consulted` (function, line 76) `* is not even consulted (a bogus URL still yields BLOCK_DISABLED). */ assert_int_equal( rdp_image_decision(off...`
-- Depends on: [`include/render_policy.h`](https://github.com/grisuno/FreeDom/blob/7bf0a88f8590240670ea03513e145cbea251b770/include/render_policy.h)
+- Depends on: [`include/render_policy.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/render_policy.h)
 
 
 Next: [KB_tests_p7.md](Agent-KB_tests_p7)

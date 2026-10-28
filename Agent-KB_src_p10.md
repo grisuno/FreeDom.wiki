@@ -1,6 +1,18 @@
 # Subsystem: src (page 10 of 10)
 Previous: [KB_src_p9.md](Agent-KB_src_p9)
 
+## src/wl_guard.c
+- Layer: utility
+- Language: c
+- Symbols:
+  - `wl_guard` (struct, line 19)
+  - `guard_main` (function, line 26) `static void *guard_main(void *arg)`
+  - `wlg_start` (function, line 45) `wl_guard *wlg_start(struct wl_display *display)`
+  - `wlg_stop` (function, line 61) `void wlg_stop(wl_guard *g)`
+  - `_DEFAULT_SOURCE` (macro, line 5) `#define _DEFAULT_SOURCE`
+  - `WLG_POLL_MS` (macro, line 17) `#define WLG_POLL_MS`
+- Depends on: [`include/wl_guard.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/wl_guard.h)
+
 ## src/ws_hub.c
 - Doc: wh_job: One open, owned by its thread until handed over through the pipe.
 - Layer: utility
@@ -33,7 +45,7 @@ Previous: [KB_src_p9.md](Agent-KB_src_p9)
   - `_POSIX_C_SOURCE` (macro, line 6) `#define _POSIX_C_SOURCE`
   - `WH_READS_PER_PUMP` (macro, line 21) `#define WH_READS_PER_PUMP`
   - `WH_RECV_CHUNK` (macro, line 22) `#define WH_RECV_CHUNK`
-- Depends on: [`include/ws_hub.h`](https://github.com/grisuno/FreeDom/blob/7bf0a88f8590240670ea03513e145cbea251b770/include/ws_hub.h)
+- Depends on: [`include/ws_hub.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/ws_hub.h)
 
 ## src/zoom.c
 - Layer: utility
@@ -46,5 +58,5 @@ Previous: [KB_src_p9.md](Agent-KB_src_p9)
   - `zm_scale` (function, line 40) `double zm_scale(int pct)`
   - `zm_apply` (function, line 44) `double zm_apply(double base_px, int pct)`
   - `ZM_LADDER_N` (macro, line 12) `#define ZM_LADDER_N`
-- Depends on: [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/7bf0a88f8590240670ea03513e145cbea251b770/include/zoom.h)
+- Depends on: [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/3a6845d517f70182db1c2aa13f3f04e05ae999eb/include/zoom.h)
 
