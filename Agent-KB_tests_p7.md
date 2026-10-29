@@ -14,7 +14,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_render_multiple_independent` (function, line 74) `static void test_render_multiple_independent(void **state)`
   - `test_result_free_null_and_double` (function, line 84) `static void test_result_free_null_and_double(void **state)`
   - `main` (function, line 93) `int main(void)`
-- Depends on: [`include/renderer.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/renderer.h)
+- Depends on: [`include/renderer.h`](https://github.com/grisuno/FreeDom/blob/01ca900fba203d6f4c5c92ec0a895eb433ed7729/include/renderer.h)
 
 ## tests/test_request_policy.c
 - Doc: test_site_of_psl: } static void test_site_of_multi_suffix(void **state) { (void)state; char...
@@ -38,7 +38,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_hdr_first_duplicate_wins` (function, line 184) `static void test_hdr_first_duplicate_wins(void **state)`
   - `test_hdr_caps_and_args` (function, line 191) `static void test_hdr_caps_and_args(void **state)`
   - `main` (function, line 212) `int main(void)`
-- Depends on: [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/request_policy.h)
+- Depends on: [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/01ca900fba203d6f4c5c92ec0a895eb433ed7729/include/request_policy.h)
 
 ## tests/test_secure_fetch.c
 - Doc: test_default_groups_offer_p384: Some servers (justpaste.it, 2026 Let's Encrypt P-384 chain)...
@@ -103,7 +103,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_ws_url_check` (function, line 650) `static void test_ws_url_check(void **state)`
   - `test_ws_open_rejects_before_any_io` (function, line 662) `static void test_ws_open_rejects_before_any_io(void **state)`
   - `main` (function, line 678) `int main(void)`
-- Depends on: [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/secure_fetch.h)
+- Depends on: [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/01ca900fba203d6f4c5c92ec0a895eb433ed7729/include/secure_fetch.h)
 
 ## tests/test_sha2.c
 - Doc: test_sha2 -- CMocka suite for the pure SHA-1/256/384/512 (FIPS 180-4 vectors).
@@ -117,7 +117,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_padding_boundaries` (function, line 52) `static void test_padding_boundaries(void **state)`
   - `test_names_and_errors` (function, line 60) `static void test_names_and_errors(void **state)`
   - `main` (function, line 74) `int main(void)`
-- Depends on: [`include/sha2.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/sha2.h)
+- Depends on: [`include/sha2.h`](https://github.com/grisuno/FreeDom/blob/01ca900fba203d6f4c5c92ec0a895eb433ed7729/include/sha2.h)
 
 ## tests/test_shm_slots.c
 - Layer: testing
@@ -127,7 +127,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_release_of_unknown_or_idle_slot_is_ignored` (function, line 23) `static void test_release_of_unknown_or_idle_slot_is_ignored(void **state)`
   - `test_repaint_before_commit_reuses_the_same_free_slot` (function, line 34) `static void test_repaint_before_commit_reuses_the_same_free_slot(void **state)`
   - `main` (function, line 42) `int main(void)`
-- Depends on: [`include/shm_slots.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/shm_slots.h)
+- Depends on: [`include/shm_slots.h`](https://github.com/grisuno/FreeDom/blob/01ca900fba203d6f4c5c92ec0a895eb433ed7729/include/shm_slots.h)
 
 ## tests/test_subreq_batch.c
 - Doc: subreq_batch (spec/subreq_async.md): parallelism, issue order, refusals, reuse.
@@ -143,7 +143,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_null_args_fail_closed` (function, line 89) `static void test_null_args_fail_closed(void **st)`
   - `main` (function, line 99) `int main(void)`
   - `_GNU_SOURCE` (macro, line 2) `#define _GNU_SOURCE`
-- Depends on: [`include/subreq_batch.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/subreq_batch.h)
+- Depends on: [`include/subreq_batch.h`](https://github.com/grisuno/FreeDom/blob/01ca900fba203d6f4c5c92ec0a895eb433ed7729/include/subreq_batch.h)
 
 ## tests/test_svg_render.c
 - Doc: tests/test_svg_render.c — CMocka suite for the pure inline-SVG parser (sv_).
@@ -167,7 +167,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_text_element` (function, line 304) `static void test_text_element(void **state)`
   - `test_fit_uniform_and_centered` (function, line 320) `static void test_fit_uniform_and_centered(void **state)`
   - `main` (function, line 344) `int main(void)`
-- Depends on: [`include/svg_render.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/svg_render.h)
+- Depends on: [`include/svg_render.h`](https://github.com/grisuno/FreeDom/blob/01ca900fba203d6f4c5c92ec0a895eb433ed7729/include/svg_render.h)
 
 ## tests/test_tab.c
 - Doc: sink_cap: Served-stylesheet sink (spec/webfont.md b3b): the parent observes each served 2xx CSS...
@@ -175,8 +175,8 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
 - Language: c
 - Symbols:
   - `fixture` (struct, line 47)
-  - `sink_cap` (struct, line 2035)
-  - `n` (type_alias, line 2035) `typedef struct sink_cap { int n;`
+  - `sink_cap` (struct, line 2057)
+  - `n` (type_alias, line 2057) `typedef struct sink_cap { int n;`
   - `setup_loaded` (function, line 49) `static int setup_loaded(void **state)`
   - `teardown` (function, line 60) `static int teardown(void **state)`
   - `expect_eval` (function, line 70) `static void expect_eval(tab *t, const char *js, const char *expected)`
@@ -208,139 +208,140 @@ static void test_loa...`
   - `test_load_carries_box_tree` (function, line 924) `static void test_load_carries_box_tree(void **state)`
   - `test_load_carries_input_box_and_clip` (function, line 1011) `static void test_load_carries_input_box_and_clip(void **state)`
   - `test_load_strips_script` (function, line 1057) `static void test_load_strips_script(void **state)`
-  - `test_load_ex_noscript_hidden_with_js` (function, line 1103) `static void test_load_ex_noscript_hidden_with_js(void **state)`
-  - `test_first_visit_trusted_host_can_set_cookie` (function, line 1181) `static void test_first_visit_trusted_host_can_set_cookie(void **state)`
-  - `test_indexeddb_only_for_trusted_host` (function, line 1202) `static void test_indexeddb_only_for_trusted_host(void **state)`
-  - `test_identity_override_reaches_worker` (function, line 1221) `static void test_identity_override_reaches_worker(void **state)`
-  - `test_load_no_session_cookies_when_untrusted` (function, line 1249) `static void test_load_no_session_cookies_when_untrusted(void **state)`
-  - `test_load_ex_builds_dom_and_fires_onload` (function, line 1271) `static void test_load_ex_builds_dom_and_fires_onload(void **state)`
-  - `test_load_ex_inner_html_renders` (function, line 1299) `static void test_load_ex_inner_html_renders(void **state)`
-  - `console_find` (function, line 1350) `static const fb_entry *console_find(const fb_buffer *log, int level, const char *needle)`
-  - `test_load_captures_console_and_error` (function, line 1360) `static void test_load_captures_console_and_error(void **state)`
-  - `test_load_isolates_script_errors` (function, line 1387) `static void test_load_isolates_script_errors(void **state)`
-  - `test_load_error_carries_location` (function, line 1415) `static void test_load_error_carries_location(void **state)`
-  - `test_load_element_wrapper_idioms` (function, line 1441) `static void test_load_element_wrapper_idioms(void **state)`
-  - `test_load_document_fonts_stub` (function, line 1471) `static void test_load_document_fonts_stub(void **state)`
-  - `test_load_without_js_has_empty_console` (function, line 1491) `static void test_load_without_js_has_empty_console(void **state)`
-  - `test_eval_captures_console_output` (function, line 1507) `static void test_eval_captures_console_output(void **state)`
-  - `test_load_full_location_is_real` (function, line 1536) `static void test_load_full_location_is_real(void **state)`
-  - `test_js_navigation_relative_resolved` (function, line 1573) `static void test_js_navigation_relative_resolved(void **state)`
-  - `test_js_navigation_unsafe_is_blocked` (function, line 1592) `static void test_js_navigation_unsafe_is_blocked(void **state)`
-  - `test_no_js_no_navigation` (function, line 1614) `static void test_no_js_no_navigation(void **state)`
-  - `test_load_null_and_too_large` (function, line 1628) `static void test_load_null_and_too_large(void **state)`
-  - `test_eval_sees_dom` (function, line 1653) `static void test_eval_sees_dom(void **state)`
-  - `test_worker_deep_recursion_and_runaway` (function, line 1664) `static void test_worker_deep_recursion_and_runaway(void **state)`
-  - `expect_eval` (function, line 1666) `expect_eval(f->t, "var fr=function(n)`
-  - `expect_eval` (function, line 1667) `expect_eval(f->t, "var gr=function()`
-  - `test_eval_sees_env` (function, line 1674) `static void test_eval_sees_env(void **state)`
-  - `test_eval_no_network_or_cross_origin_api` (function, line 1691) `static void test_eval_no_network_or_cross_origin_api(void **state)`
-  - `stub_fetch` (function, line 1710) `static int stub_fetch(void *ctx, const char *method, const char *url,
+  - `test_load_ex_prescript_view_rebuilt_when_dom_shrinks` (function, line 1104) `static void test_load_ex_prescript_view_rebuilt_when_dom_shrinks(void **state)`
+  - `test_load_ex_noscript_hidden_with_js` (function, line 1125) `static void test_load_ex_noscript_hidden_with_js(void **state)`
+  - `test_first_visit_trusted_host_can_set_cookie` (function, line 1203) `static void test_first_visit_trusted_host_can_set_cookie(void **state)`
+  - `test_indexeddb_only_for_trusted_host` (function, line 1224) `static void test_indexeddb_only_for_trusted_host(void **state)`
+  - `test_identity_override_reaches_worker` (function, line 1243) `static void test_identity_override_reaches_worker(void **state)`
+  - `test_load_no_session_cookies_when_untrusted` (function, line 1271) `static void test_load_no_session_cookies_when_untrusted(void **state)`
+  - `test_load_ex_builds_dom_and_fires_onload` (function, line 1293) `static void test_load_ex_builds_dom_and_fires_onload(void **state)`
+  - `test_load_ex_inner_html_renders` (function, line 1321) `static void test_load_ex_inner_html_renders(void **state)`
+  - `console_find` (function, line 1372) `static const fb_entry *console_find(const fb_buffer *log, int level, const char *needle)`
+  - `test_load_captures_console_and_error` (function, line 1382) `static void test_load_captures_console_and_error(void **state)`
+  - `test_load_isolates_script_errors` (function, line 1409) `static void test_load_isolates_script_errors(void **state)`
+  - `test_load_error_carries_location` (function, line 1437) `static void test_load_error_carries_location(void **state)`
+  - `test_load_element_wrapper_idioms` (function, line 1463) `static void test_load_element_wrapper_idioms(void **state)`
+  - `test_load_document_fonts_stub` (function, line 1493) `static void test_load_document_fonts_stub(void **state)`
+  - `test_load_without_js_has_empty_console` (function, line 1513) `static void test_load_without_js_has_empty_console(void **state)`
+  - `test_eval_captures_console_output` (function, line 1529) `static void test_eval_captures_console_output(void **state)`
+  - `test_load_full_location_is_real` (function, line 1558) `static void test_load_full_location_is_real(void **state)`
+  - `test_js_navigation_relative_resolved` (function, line 1595) `static void test_js_navigation_relative_resolved(void **state)`
+  - `test_js_navigation_unsafe_is_blocked` (function, line 1614) `static void test_js_navigation_unsafe_is_blocked(void **state)`
+  - `test_no_js_no_navigation` (function, line 1636) `static void test_no_js_no_navigation(void **state)`
+  - `test_load_null_and_too_large` (function, line 1650) `static void test_load_null_and_too_large(void **state)`
+  - `test_eval_sees_dom` (function, line 1675) `static void test_eval_sees_dom(void **state)`
+  - `test_worker_deep_recursion_and_runaway` (function, line 1686) `static void test_worker_deep_recursion_and_runaway(void **state)`
+  - `expect_eval` (function, line 1688) `expect_eval(f->t, "var fr=function(n)`
+  - `expect_eval` (function, line 1689) `expect_eval(f->t, "var gr=function()`
+  - `test_eval_sees_env` (function, line 1696) `static void test_eval_sees_env(void **state)`
+  - `test_eval_no_network_or_cross_origin_api` (function, line 1713) `static void test_eval_no_network_or_cross_origin_api(void **state)`
+  - `stub_fetch` (function, line 1732) `static int stub_fetch(void *ctx, const char *method, const char *url,
                       const...`
-  - `slow_fetch` (function, line 1726) `static int slow_fetch(void *ctx, const char *method, const char *url,
+  - `slow_fetch` (function, line 1748) `static int slow_fetch(void *ctx, const char *method, const char *url,
                       const...`
-  - `test_async_subrequests_run_in_parallel` (function, line 1745) `static void test_async_subrequests_run_in_parallel(void **state)`
-  - `expect_eval` (function, line 1770) `expect_eval(t, "var n=net(), a=n.filter(function(e)`
-  - `test_xhr_works_when_net_allowed` (function, line 1783) `static void test_xhr_works_when_net_allowed(void **state)`
-  - `test_xhr_undefined_when_net_not_allowed` (function, line 1807) `static void test_xhr_undefined_when_net_not_allowed(void **state)`
-  - `stub_script_fetch` (function, line 1847) `static int stub_script_fetch(void *ctx, const char *method, const char *url,
+  - `test_async_subrequests_run_in_parallel` (function, line 1767) `static void test_async_subrequests_run_in_parallel(void **state)`
+  - `expect_eval` (function, line 1792) `expect_eval(t, "var n=net(), a=n.filter(function(e)`
+  - `test_xhr_works_when_net_allowed` (function, line 1805) `static void test_xhr_works_when_net_allowed(void **state)`
+  - `test_xhr_undefined_when_net_not_allowed` (function, line 1829) `static void test_xhr_undefined_when_net_not_allowed(void **state)`
+  - `stub_script_fetch` (function, line 1869) `static int stub_script_fetch(void *ctx, const char *method, const char *url,
                     ...`
-  - `test_external_script_executes_when_net_allowed` (function, line 1877) `static void test_external_script_executes_when_net_allowed(void **state)`
-  - `test_external_script_document_order` (function, line 1894) `static void test_external_script_document_order(void **state)`
-  - `test_external_script_skipped_without_net` (function, line 1917) `static void test_external_script_skipped_without_net(void **state)`
-  - `test_external_script_bad_ctype_not_executed` (function, line 1941) `static void test_external_script_bad_ctype_not_executed(void **state)`
-  - `test_external_script_blocked_host_refused` (function, line 1958) `static void test_external_script_blocked_host_refused(void **state)`
-  - `stub_css_fetch` (function, line 1981) `static int stub_css_fetch(void *ctx, const char *method, const char *url,
+  - `test_external_script_executes_when_net_allowed` (function, line 1899) `static void test_external_script_executes_when_net_allowed(void **state)`
+  - `test_external_script_document_order` (function, line 1916) `static void test_external_script_document_order(void **state)`
+  - `test_external_script_skipped_without_net` (function, line 1939) `static void test_external_script_skipped_without_net(void **state)`
+  - `test_external_script_bad_ctype_not_executed` (function, line 1963) `static void test_external_script_bad_ctype_not_executed(void **state)`
+  - `test_external_script_blocked_host_refused` (function, line 1980) `static void test_external_script_blocked_host_refused(void **state)`
+  - `stub_css_fetch` (function, line 2003) `static int stub_css_fetch(void *ctx, const char *method, const char *url,
                        ...`
-  - `view_find_text` (function, line 2003) `static const pv_run *view_find_text(const pv_view *v, const char *needle)`
-  - `test_external_css_applied_when_allowed` (function, line 2014) `static void test_external_css_applied_when_allowed(void **state)`
-  - `sink_capture` (function, line 2037) `static void sink_capture(void *ctx, const char *url,
+  - `view_find_text` (function, line 2025) `static const pv_run *view_find_text(const pv_view *v, const char *needle)`
+  - `test_external_css_applied_when_allowed` (function, line 2036) `static void test_external_css_applied_when_allowed(void **state)`
+  - `sink_capture` (function, line 2059) `static void sink_capture(void *ctx, const char *url,
                          const char *body, s...`
-  - `test_css_sink_observes_served_stylesheet` (function, line 2052) `static void test_css_sink_observes_served_stylesheet(void **state)`
-  - `test_css_sink_ignores_non_css_body` (function, line 2078) `static void test_css_sink_ignores_non_css_body(void **state)`
-  - `test_external_css_skipped_without_grant` (function, line 2098) `static void test_external_css_skipped_without_grant(void **state)`
-  - `test_external_css_bad_ctype_not_parsed` (function, line 2117) `static void test_external_css_bad_ctype_not_parsed(void **state)`
-  - `test_external_css_blocked_host_refused` (function, line 2135) `static void test_external_css_blocked_host_refused(void **state)`
-  - `test_click_bubbles_to_delegated_document_listener` (function, line 2157) `static void test_click_bubbles_to_delegated_document_listener(void **state)`
-  - `test_boxdef_node_id_crosses_codec` (function, line 2185) `static void test_boxdef_node_id_crosses_codec(void **state)`
-  - `geom_load_and_measure` (function, line 2214) `static int geom_load_and_measure(int net, char *out, size_t outsz)`
-  - `test_geometry_reaches_trusted_page` (function, line 2239) `static void test_geometry_reaches_trusted_page(void **state)`
-  - `test_geometry_never_reaches_untrusted_page` (function, line 2247) `static void test_geometry_never_reaches_untrusted_page(void **state)`
-  - `cs_eval` (function, line 2261) `static void cs_eval(tab *t, const char *js, char *out, size_t outsz)`
-  - `cs_open` (function, line 2269) `static void cs_open(tab **t, int net)`
-  - `test_computed_style_reads_the_cascade_for_trusted_host` (function, line 2277) `static void test_computed_style_reads_the_cascade_for_trusted_host(void **state)`
-  - `test_computed_style_follows_dom_mutation` (function, line 2296) `static void test_computed_style_follows_dom_mutation(void **state)`
-  - `test_computed_style_is_inline_only_for_untrusted_host` (function, line 2315) `static void test_computed_style_is_inline_only_for_untrusted_host(void **state)`
-  - `test_repl_net_lists_page_requests` (function, line 2330) `static void test_repl_net_lists_page_requests(void **state)`
-  - `test_repl_panels_tree_styles_box` (function, line 2350) `static void test_repl_panels_tree_styles_box(void **state)`
-  - `load_js_page` (function, line 2371) `static void load_js_page(tab **out_t, const char *html, tab_page *p)`
-  - `test_click_handler_navigation_reaches_parent` (function, line 2377) `static void test_click_handler_navigation_reaches_parent(void **state)`
-  - `test_timer_navigation_reaches_parent` (function, line 2398) `static void test_timer_navigation_reaches_parent(void **state)`
-  - `test_event_navigation_is_policy_gated` (function, line 2420) `static void test_event_navigation_is_policy_gated(void **state)`
-  - `test_history_ops_reach_parent_and_popstate_returns` (function, line 2448) `static void test_history_ops_reach_parent_and_popstate_returns(void **state)`
-  - `open_page` (function, line 2499) `static void open_page(int net, tab **t, tab_page *p)`
-  - `test_window_open_on_gesture_for_trusted_host` (function, line 2506) `static void test_window_open_on_gesture_for_trusted_host(void **state)`
-  - `test_window_open_absent_for_untrusted_host` (function, line 2527) `static void test_window_open_absent_for_untrusted_host(void **state)`
-  - `test_self_postmessage_and_document_domain_trusted` (function, line 2556) `static void test_self_postmessage_and_document_domain_trusted(void **state)`
-  - `test_postmessage_absent_for_untrusted_host` (function, line 2599) `static void test_postmessage_absent_for_untrusted_host(void **state)`
-  - `test_websocket_ops_and_events_cross_the_worker` (function, line 2624) `static void test_websocket_ops_and_events_cross_the_worker(void **state)`
-  - `test_websocket_absent_for_untrusted_host` (function, line 2651) `static void test_websocket_absent_for_untrusted_host(void **state)`
-  - `test_frames_cross_the_worker` (function, line 2684) `static void test_frames_cross_the_worker(void **state)`
-  - `test_frames_absent_for_untrusted_host` (function, line 2721) `static void test_frames_absent_for_untrusted_host(void **state)`
-  - `ls_load` (function, line 2747) `static void ls_load(int net, tab **t, tab_page *p)`
-  - `test_local_storage_seeded_and_collected_for_trusted` (function, line 2761) `static void test_local_storage_seeded_and_collected_for_trusted(void **state)`
-  - `test_local_storage_never_seeded_for_untrusted` (function, line 2783) `static void test_local_storage_never_seeded_for_untrusted(void **state)`
-  - `stub_module_fetch` (function, line 2795) `static int stub_module_fetch(void *ctx, const char *method, const char *url,
+  - `test_css_sink_observes_served_stylesheet` (function, line 2074) `static void test_css_sink_observes_served_stylesheet(void **state)`
+  - `test_css_sink_ignores_non_css_body` (function, line 2100) `static void test_css_sink_ignores_non_css_body(void **state)`
+  - `test_external_css_skipped_without_grant` (function, line 2120) `static void test_external_css_skipped_without_grant(void **state)`
+  - `test_external_css_bad_ctype_not_parsed` (function, line 2139) `static void test_external_css_bad_ctype_not_parsed(void **state)`
+  - `test_external_css_blocked_host_refused` (function, line 2157) `static void test_external_css_blocked_host_refused(void **state)`
+  - `test_click_bubbles_to_delegated_document_listener` (function, line 2179) `static void test_click_bubbles_to_delegated_document_listener(void **state)`
+  - `test_boxdef_node_id_crosses_codec` (function, line 2207) `static void test_boxdef_node_id_crosses_codec(void **state)`
+  - `geom_load_and_measure` (function, line 2236) `static int geom_load_and_measure(int net, char *out, size_t outsz)`
+  - `test_geometry_reaches_trusted_page` (function, line 2261) `static void test_geometry_reaches_trusted_page(void **state)`
+  - `test_geometry_never_reaches_untrusted_page` (function, line 2269) `static void test_geometry_never_reaches_untrusted_page(void **state)`
+  - `cs_eval` (function, line 2283) `static void cs_eval(tab *t, const char *js, char *out, size_t outsz)`
+  - `cs_open` (function, line 2291) `static void cs_open(tab **t, int net)`
+  - `test_computed_style_reads_the_cascade_for_trusted_host` (function, line 2299) `static void test_computed_style_reads_the_cascade_for_trusted_host(void **state)`
+  - `test_computed_style_follows_dom_mutation` (function, line 2318) `static void test_computed_style_follows_dom_mutation(void **state)`
+  - `test_computed_style_is_inline_only_for_untrusted_host` (function, line 2337) `static void test_computed_style_is_inline_only_for_untrusted_host(void **state)`
+  - `test_repl_net_lists_page_requests` (function, line 2352) `static void test_repl_net_lists_page_requests(void **state)`
+  - `test_repl_panels_tree_styles_box` (function, line 2372) `static void test_repl_panels_tree_styles_box(void **state)`
+  - `load_js_page` (function, line 2393) `static void load_js_page(tab **out_t, const char *html, tab_page *p)`
+  - `test_click_handler_navigation_reaches_parent` (function, line 2399) `static void test_click_handler_navigation_reaches_parent(void **state)`
+  - `test_timer_navigation_reaches_parent` (function, line 2420) `static void test_timer_navigation_reaches_parent(void **state)`
+  - `test_event_navigation_is_policy_gated` (function, line 2442) `static void test_event_navigation_is_policy_gated(void **state)`
+  - `test_history_ops_reach_parent_and_popstate_returns` (function, line 2470) `static void test_history_ops_reach_parent_and_popstate_returns(void **state)`
+  - `open_page` (function, line 2521) `static void open_page(int net, tab **t, tab_page *p)`
+  - `test_window_open_on_gesture_for_trusted_host` (function, line 2528) `static void test_window_open_on_gesture_for_trusted_host(void **state)`
+  - `test_window_open_absent_for_untrusted_host` (function, line 2549) `static void test_window_open_absent_for_untrusted_host(void **state)`
+  - `test_self_postmessage_and_document_domain_trusted` (function, line 2578) `static void test_self_postmessage_and_document_domain_trusted(void **state)`
+  - `test_postmessage_absent_for_untrusted_host` (function, line 2621) `static void test_postmessage_absent_for_untrusted_host(void **state)`
+  - `test_websocket_ops_and_events_cross_the_worker` (function, line 2646) `static void test_websocket_ops_and_events_cross_the_worker(void **state)`
+  - `test_websocket_absent_for_untrusted_host` (function, line 2673) `static void test_websocket_absent_for_untrusted_host(void **state)`
+  - `test_frames_cross_the_worker` (function, line 2706) `static void test_frames_cross_the_worker(void **state)`
+  - `test_frames_absent_for_untrusted_host` (function, line 2743) `static void test_frames_absent_for_untrusted_host(void **state)`
+  - `ls_load` (function, line 2769) `static void ls_load(int net, tab **t, tab_page *p)`
+  - `test_local_storage_seeded_and_collected_for_trusted` (function, line 2783) `static void test_local_storage_seeded_and_collected_for_trusted(void **state)`
+  - `test_local_storage_never_seeded_for_untrusted` (function, line 2805) `static void test_local_storage_never_seeded_for_untrusted(void **state)`
+  - `stub_module_fetch` (function, line 2817) `static int stub_module_fetch(void *ctx, const char *method, const char *url,
                     ...`
-  - `module_page` (function, line 2833) `static const pv_run *module_page(int net, tab **t, tab_page *p, const char *needle)`
-  - `test_module_scripts_run_for_trusted_host` (function, line 2842) `static void test_module_scripts_run_for_trusted_host(void **state)`
-  - `test_nomodule_fallback_for_untrusted_host` (function, line 2851) `static void test_nomodule_fallback_for_untrusted_host(void **state)`
-  - `test_dynamic_import_from_classic_script_uses_document_base` (function, line 2864) `static void test_dynamic_import_from_classic_script_uses_document_base(void **state)`
-  - `tick_page` (function, line 2884) `static const pv_run *tick_page(const char *html, size_t len, tab **t, tab_page *p2,
+  - `module_page` (function, line 2855) `static const pv_run *module_page(int net, tab **t, tab_page *p, const char *needle)`
+  - `test_module_scripts_run_for_trusted_host` (function, line 2864) `static void test_module_scripts_run_for_trusted_host(void **state)`
+  - `test_nomodule_fallback_for_untrusted_host` (function, line 2873) `static void test_nomodule_fallback_for_untrusted_host(void **state)`
+  - `test_dynamic_import_from_classic_script_uses_document_base` (function, line 2886) `static void test_dynamic_import_from_classic_script_uses_document_base(void **state)`
+  - `tick_page` (function, line 2906) `static const pv_run *tick_page(const char *html, size_t len, tab **t, tab_page *p2,
              ...`
-  - `test_ajax_after_load_reaches_the_gated_fetcher` (function, line 2896) `static void test_ajax_after_load_reaches_the_gated_fetcher(void **state)`
-  - `test_lazy_script_src_and_import_after_load` (function, line 2907) `static void test_lazy_script_src_and_import_after_load(void **state)`
-  - `stub_slow_fetch` (function, line 2927) `static int stub_slow_fetch(void *ctx, const char *method, const char *url, const char *body,
+  - `test_ajax_after_load_reaches_the_gated_fetcher` (function, line 2918) `static void test_ajax_after_load_reaches_the_gated_fetcher(void **state)`
+  - `test_lazy_script_src_and_import_after_load` (function, line 2929) `static void test_lazy_script_src_and_import_after_load(void **state)`
+  - `stub_slow_fetch` (function, line 2949) `static int stub_slow_fetch(void *ctx, const char *method, const char *url, const char *body,
     ...`
-  - `test_post_load_network_time_is_bounded_per_operation` (function, line 2936) `static void test_post_load_network_time_is_bounded_per_operation(void **state)`
-  - `slow_tab` (function, line 2969) `static tab *slow_tab(void)`
-  - `ms_since` (function, line 2980) `static long ms_since(const struct timespec *a)`
-  - `test_async_tick_returns_at_once_and_delivers_through_eventfd` (function, line 2986) `static void test_async_tick_returns_at_once_and_delivers_through_eventfd(void **state)`
-  - `test_other_worker_calls_wait_for_the_job_and_discard_its_view` (function, line 3011) `static void test_other_worker_calls_wait_for_the_job_and_discard_its_view(void **state)`
-  - `test_import_map_resolves_bare_specifier` (function, line 3028) `static void test_import_map_resolves_bare_specifier(void **state)`
-  - `test_data_url_classic_script_runs_without_network` (function, line 3049) `static void test_data_url_classic_script_runs_without_network(void **state)`
-  - `test_long_data_module_runs_whole` (function, line 3069) `static void test_long_data_module_runs_whole(void **state)`
-  - `test_module_src_is_a_url_and_data_modules_run` (function, line 3094) `static void test_module_src_is_a_url_and_data_modules_run(void **state)`
-  - `test_data_module_imports_absolute_https` (function, line 3119) `static void test_data_module_imports_absolute_https(void **state)`
-  - `test_external_css_survives_click_rederive` (function, line 3140) `static void test_external_css_survives_click_rederive(void **state)`
-  - `test_subreq_permitted_pure` (function, line 3168) `static void test_subreq_permitted_pure(void **state)`
-  - `read` (function, line 3189) `* vector no page may read (Zero Knowledge). Google's real JS hit exactly this. */
+  - `test_post_load_network_time_is_bounded_per_operation` (function, line 2958) `static void test_post_load_network_time_is_bounded_per_operation(void **state)`
+  - `slow_tab` (function, line 2991) `static tab *slow_tab(void)`
+  - `ms_since` (function, line 3002) `static long ms_since(const struct timespec *a)`
+  - `test_async_tick_returns_at_once_and_delivers_through_eventfd` (function, line 3008) `static void test_async_tick_returns_at_once_and_delivers_through_eventfd(void **state)`
+  - `test_other_worker_calls_wait_for_the_job_and_discard_its_view` (function, line 3033) `static void test_other_worker_calls_wait_for_the_job_and_discard_its_view(void **state)`
+  - `test_import_map_resolves_bare_specifier` (function, line 3050) `static void test_import_map_resolves_bare_specifier(void **state)`
+  - `test_data_url_classic_script_runs_without_network` (function, line 3071) `static void test_data_url_classic_script_runs_without_network(void **state)`
+  - `test_long_data_module_runs_whole` (function, line 3091) `static void test_long_data_module_runs_whole(void **state)`
+  - `test_module_src_is_a_url_and_data_modules_run` (function, line 3116) `static void test_module_src_is_a_url_and_data_modules_run(void **state)`
+  - `test_data_module_imports_absolute_https` (function, line 3141) `static void test_data_module_imports_absolute_https(void **state)`
+  - `test_external_css_survives_click_rederive` (function, line 3162) `static void test_external_css_survives_click_rederive(void **state)`
+  - `test_subreq_permitted_pure` (function, line 3190) `static void test_subreq_permitted_pure(void **state)`
+  - `read` (function, line 3211) `* vector no page may read (Zero Knowledge). Google's real JS hit exactly this. */
 static void tes...`
-  - `test_eval_exception` (function, line 3210) `static void test_eval_exception(void **state)`
-  - `test_eval_persistent_state` (function, line 3222) `static void test_eval_persistent_state(void **state)`
-  - `test_reload_replaces_page` (function, line 3231) `static void test_reload_replaces_page(void **state)`
-  - `test_eval_without_load` (function, line 3255) `static void test_eval_without_load(void **state)`
-  - `test_binary_does_not_crash_parent` (function, line 3267) `static void test_binary_does_not_crash_parent(void **state)`
-  - `test_child_death_survived` (function, line 3282) `static void test_child_death_survived(void **state)`
-  - `test_free_null_and_double` (function, line 3308) `static void test_free_null_and_double(void **state)`
-  - `test_decode_image_in_sandbox` (function, line 3342) `static void test_decode_image_in_sandbox(void **state)`
-  - `test_decode_image_rejects_junk` (function, line 3364) `static void test_decode_image_rejects_junk(void **state)`
-  - `test_decode_image_null_args` (function, line 3379) `static void test_decode_image_null_args(void **state)`
-  - `test_decode_image_data_url_in_sandbox` (function, line 3398) `static void test_decode_image_data_url_in_sandbox(void **state)`
-  - `test_decode_image_data_url_null_args` (function, line 3440) `static void test_decode_image_data_url_null_args(void **state)`
-  - `test_worker_args_valid` (function, line 3453) `static void test_worker_args_valid(void **state)`
-  - `test_worker_args_not_worker` (function, line 3462) `static void test_worker_args_not_worker(void **state)`
-  - `test_worker_args_malformed` (function, line 3469) `static void test_worker_args_malformed(void **state)`
-  - `test_worker_args_null_safe` (function, line 3484) `static void test_worker_args_null_safe(void **state)`
-  - `test_load_view_codec_full_roundtrip` (function, line 3500) `static void test_load_view_codec_full_roundtrip(void **state)`
-  - `main` (function, line 3650) `int main(int argc, char **argv)`
-  - `document` (function, line 2154) `* listener is on document (the React/jQuery-delegation shape);`
-  - `load` (function, line 2204) `* table only for a trusted load (net granted: allow.conf AND js.conf);`
+  - `test_eval_exception` (function, line 3232) `static void test_eval_exception(void **state)`
+  - `test_eval_persistent_state` (function, line 3244) `static void test_eval_persistent_state(void **state)`
+  - `test_reload_replaces_page` (function, line 3253) `static void test_reload_replaces_page(void **state)`
+  - `test_eval_without_load` (function, line 3277) `static void test_eval_without_load(void **state)`
+  - `test_binary_does_not_crash_parent` (function, line 3289) `static void test_binary_does_not_crash_parent(void **state)`
+  - `test_child_death_survived` (function, line 3304) `static void test_child_death_survived(void **state)`
+  - `test_free_null_and_double` (function, line 3330) `static void test_free_null_and_double(void **state)`
+  - `test_decode_image_in_sandbox` (function, line 3364) `static void test_decode_image_in_sandbox(void **state)`
+  - `test_decode_image_rejects_junk` (function, line 3386) `static void test_decode_image_rejects_junk(void **state)`
+  - `test_decode_image_null_args` (function, line 3401) `static void test_decode_image_null_args(void **state)`
+  - `test_decode_image_data_url_in_sandbox` (function, line 3420) `static void test_decode_image_data_url_in_sandbox(void **state)`
+  - `test_decode_image_data_url_null_args` (function, line 3462) `static void test_decode_image_data_url_null_args(void **state)`
+  - `test_worker_args_valid` (function, line 3475) `static void test_worker_args_valid(void **state)`
+  - `test_worker_args_not_worker` (function, line 3484) `static void test_worker_args_not_worker(void **state)`
+  - `test_worker_args_malformed` (function, line 3491) `static void test_worker_args_malformed(void **state)`
+  - `test_worker_args_null_safe` (function, line 3506) `static void test_worker_args_null_safe(void **state)`
+  - `test_load_view_codec_full_roundtrip` (function, line 3522) `static void test_load_view_codec_full_roundtrip(void **state)`
+  - `main` (function, line 3672) `int main(int argc, char **argv)`
+  - `document` (function, line 2176) `* listener is on document (the React/jQuery-delegation shape);`
+  - `load` (function, line 2226) `* table only for a trusted load (net granted: allow.conf AND js.conf);`
   - `_DEFAULT_SOURCE` (macro, line 1) `#define _DEFAULT_SOURCE`
   - `_POSIX_C_SOURCE` (macro, line 15) `#define _POSIX_C_SOURCE`
-  - `XHR_PAGE` (macro, line 1776) `#define XHR_PAGE(URL)`
-  - `EXT_PAGE` (macro, line 1871) `#define EXT_PAGE(SRC)`
-  - `CSS_PAGE` (macro, line 1998) `#define CSS_PAGE(HREF)`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/css.h), [`include/js_geom.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/js_geom.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/tab.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/url.h), [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/web_storage.h)
+  - `XHR_PAGE` (macro, line 1798) `#define XHR_PAGE(URL)`
+  - `EXT_PAGE` (macro, line 1893) `#define EXT_PAGE(SRC)`
+  - `CSS_PAGE` (macro, line 2020) `#define CSS_PAGE(HREF)`
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/01ca900fba203d6f4c5c92ec0a895eb433ed7729/include/css.h), [`include/js_geom.h`](https://github.com/grisuno/FreeDom/blob/01ca900fba203d6f4c5c92ec0a895eb433ed7729/include/js_geom.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/01ca900fba203d6f4c5c92ec0a895eb433ed7729/include/tab.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/01ca900fba203d6f4c5c92ec0a895eb433ed7729/include/url.h), [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/01ca900fba203d6f4c5c92ec0a895eb433ed7729/include/web_storage.h)
 
 ## tests/test_text_case.c
 - Layer: testing
@@ -350,7 +351,7 @@ static void tes...`
   - `test_transform_keeps_length` (function, line 33) `static void test_transform_keeps_length(void **state)`
   - `test_smallcaps_runs` (function, line 55) `static void test_smallcaps_runs(void **state)`
   - `main` (function, line 73) `int main(void)`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/css.h), [`include/text_case.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/text_case.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/01ca900fba203d6f4c5c92ec0a895eb433ed7729/include/css.h), [`include/text_case.h`](https://github.com/grisuno/FreeDom/blob/01ca900fba203d6f4c5c92ec0a895eb433ed7729/include/text_case.h)
 
 ## tests/test_text_shape.c
 - Doc: inked_pixels: Given a Private Use Area code point that no installed face covers (an icon font...
@@ -380,7 +381,7 @@ static void tes...`
   - `test_segment_runs` (function, line 390) `static void test_segment_runs(void **state)`
   - `test_measure_uses_fallback_face` (function, line 415) `static void test_measure_uses_fallback_face(void **state)`
   - `main` (function, line 426) `int main(void)`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/css.h), [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/text_shape.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/webfont.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/01ca900fba203d6f4c5c92ec0a895eb433ed7729/include/css.h), [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/01ca900fba203d6f4c5c92ec0a895eb433ed7729/include/text_shape.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/01ca900fba203d6f4c5c92ec0a895eb433ed7729/include/webfont.h)
 
 ## tests/test_textfield.c
 - Layer: testing
@@ -394,7 +395,7 @@ static void tes...`
   - `test_move_saturates` (function, line 100) `static void test_move_saturates(void **state)`
   - `test_full_fails_closed` (function, line 113) `static void test_full_fails_closed(void **state)`
   - `main` (function, line 140) `int main(void)`
-- Depends on: [`include/textfield.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/textfield.h)
+- Depends on: [`include/textfield.h`](https://github.com/grisuno/FreeDom/blob/01ca900fba203d6f4c5c92ec0a895eb433ed7729/include/textfield.h)
 
 ## tests/test_tls_impersonate.c
 - Layer: testing
@@ -411,7 +412,7 @@ static void tes...`
   - `test_encode_fails_when_no_room` (function, line 192) `static void test_encode_fails_when_no_room(void **state)`
   - `test_encode_rejects_oversize_url` (function, line 203) `static void test_encode_rejects_oversize_url(void **state)`
   - `main` (function, line 218) `int main(void)`
-- Depends on: [`include/tls_impersonate.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/tls_impersonate.h)
+- Depends on: [`include/tls_impersonate.h`](https://github.com/grisuno/FreeDom/blob/01ca900fba203d6f4c5c92ec0a895eb433ed7729/include/tls_impersonate.h)
 
 ## tests/test_ui.c
 - Doc: assert_line: Build: make test   ;   ASan: make asan  #include <stdarg.h> #include <stddef.h>...
@@ -432,7 +433,7 @@ static void tes...`
   - `test_layout_free_null_and_double` (function, line 122) `static void test_layout_free_null_and_double(void **state)`
   - `test_lazy_near_viewport` (function, line 133) `static void test_lazy_near_viewport(void **state)`
   - `main` (function, line 146) `int main(void)`
-- Depends on: [`include/lazy_load.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/lazy_load.h), [`include/ui.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/ui.h)
+- Depends on: [`include/lazy_load.h`](https://github.com/grisuno/FreeDom/blob/01ca900fba203d6f4c5c92ec0a895eb433ed7729/include/lazy_load.h), [`include/ui.h`](https://github.com/grisuno/FreeDom/blob/01ca900fba203d6f4c5c92ec0a895eb433ed7729/include/ui.h)
 
 ## tests/test_url.c
 - Doc: test_validate_long_bundle_url: Modern bundle URLs exceed 2048 bytes (google.com's xjs script URL...
@@ -488,7 +489,7 @@ static void tes...`
   - `test_history_target_file_query_fragment_only` (function, line 677) `static void test_history_target_file_query_fragment_only(void **state)`
   - `test_history_target_bad_args` (function, line 690) `static void test_history_target_bad_args(void **state)`
   - `main` (function, line 701) `int main(void)`
-- Depends on: [`include/url.h`](https://github.com/grisuno/FreeDom/blob/5d498d9a3176801e2dc038903f8aed6ecfdd99d4/include/url.h)
+- Depends on: [`include/url.h`](https://github.com/grisuno/FreeDom/blob/01ca900fba203d6f4c5c92ec0a895eb433ed7729/include/url.h)
 
 
 Next: [KB_tests_p8.md](Agent-KB_tests_p8)
