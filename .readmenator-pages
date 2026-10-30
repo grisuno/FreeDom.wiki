@@ -75,11 +75,11 @@ community_10_include_sha2.md
 community_11_include_subreq_batch.md
 community_12_orphans.md
 community_1_src_tab.md
-community_2_src_text_shape.md
-community_3_include_page_view.md
+community_2_include_page_view.md
+community_3_src_text_shape.md
 community_4_include_css.md
 community_5_include_browser.md
-community_6_src_local_store.md
+community_6_src_http_cache.md
 community_7_include_secure_fetch.md
 community_8_include_tab.md
 community_9_include_prefetch.md
