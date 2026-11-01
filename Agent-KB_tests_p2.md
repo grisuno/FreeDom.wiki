@@ -381,12 +381,15 @@ static void test_vendor_prefixes(v...`
   - `test_fontface_local_then_url_keeps_url` (function, line 5818) `static void test_fontface_local_then_url_keeps_url(void **state)`
   - `test_box_shadow_layers_and_alpha` (function, line 5836) `static void test_box_shadow_layers_and_alpha(void **state)`
   - `test_grid_template_rows_tracks` (function, line 5861) `static void test_grid_template_rows_tracks(void **state)`
-  - `main` (function, line 5877) `int main(void)`
+  - `test_inline_line_height_calc` (function, line 5880) `static void test_inline_line_height_calc(void **state)`
+  - `test_inline_outline_auto` (function, line 5895) `static void test_inline_outline_auto(void **state)`
+  - `test_anim_iterations_huge_is_infinite` (function, line 5909) `static void test_anim_iterations_huge_is_infinite(void **state)`
+  - `main` (function, line 5916) `int main(void)`
   - `box` (function, line 234) `* box (CSS 2.1 section 10.8.1). With one line box per line and no separate * parent content edge, they land on the...`
   - `downstream` (function, line 663) `* and deciding whether to fetch happens downstream (render_doc.c) */ assert_string_equal(css_parse_inline(...`
   - `invalid` (function, line 765) `* invalid (fail closed), not silently coerced into some default. */ css_style s = css_parse_inline("color...`
   - `terminator` (function, line 2014) `* terminator (consumed, not painted);`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/a8188815ee23598d74b01d525f702d525a48cd91/include/css.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/a8188815ee23598d74b01d525f702d525a48cd91/include/css_select.h), [`include/css_vars.h`](https://github.com/grisuno/FreeDom/blob/a8188815ee23598d74b01d525f702d525a48cd91/include/css_vars.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/a8188815ee23598d74b01d525f702d525a48cd91/include/flex_layout.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/a8188815ee23598d74b01d525f702d525a48cd91/include/webfont.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/3d332b15982256c6608944093e39d3250f7768a0/include/css.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/3d332b15982256c6608944093e39d3250f7768a0/include/css_select.h), [`include/css_vars.h`](https://github.com/grisuno/FreeDom/blob/3d332b15982256c6608944093e39d3250f7768a0/include/css_vars.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/3d332b15982256c6608944093e39d3250f7768a0/include/flex_layout.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/3d332b15982256c6608944093e39d3250f7768a0/include/webfont.h)
 
 ## tests/test_css_atrule.c
 - Doc: test_css_atrule -- @supports evaluation and @layer ranks (spec/css_atrule.md).
@@ -403,7 +406,7 @@ static void test_vendor_prefixes(v...`
   - `test_layer_ranks_first_appearance` (function, line 73) `static void test_layer_ranks_first_appearance(void **state)`
   - `test_effective_spec_orders` (function, line 87) `static void test_effective_spec_orders(void **state)`
   - `main` (function, line 102) `int main(void)`
-- Depends on: [`include/css_atrule.h`](https://github.com/grisuno/FreeDom/blob/a8188815ee23598d74b01d525f702d525a48cd91/include/css_atrule.h)
+- Depends on: [`include/css_atrule.h`](https://github.com/grisuno/FreeDom/blob/3d332b15982256c6608944093e39d3250f7768a0/include/css_atrule.h)
 
 ## tests/test_css_box.c
 - Doc: test_lineheight_abs_vs_scale: line-height (CSS 2.1 10.8.1): a number, a percentage and an em...
@@ -423,7 +426,7 @@ static void test_vendor_prefixes(v...`
   - `test_clip_inset_rejects` (function, line 127) `static void test_clip_inset_rejects(void **state)`
   - `test_grid_rows_many_strings_fail_closed` (function, line 141) `static void test_grid_rows_many_strings_fail_closed(void **state)`
   - `main` (function, line 152) `int main(void)`
-- Depends on: [`include/css_box.h`](https://github.com/grisuno/FreeDom/blob/a8188815ee23598d74b01d525f702d525a48cd91/include/css_box.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/a8188815ee23598d74b01d525f702d525a48cd91/include/css_decl.h)
+- Depends on: [`include/css_box.h`](https://github.com/grisuno/FreeDom/blob/3d332b15982256c6608944093e39d3250f7768a0/include/css_box.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/3d332b15982256c6608944093e39d3250f7768a0/include/css_decl.h)
 
 ## tests/test_css_color.c
 - Doc: test_hsl_fractional_hue: A fractional hue is a <number> too (and hsl() takes an <angle>, whose...
@@ -466,10 +469,11 @@ static void test_vendor_prefixes(v...`
   - `test_space_separated_still_fails_closed` (function, line 323) `static void test_space_separated_still_fails_closed(void **state)`
   - `result` (function, line 342) `* result (`border:1px solid rgba(0,0,0,0)`). A non-zero alpha stays a colour. */
 static void test...`
-  - `main` (function, line 358) `int main(void)`
+  - `test_system_colors` (function, line 361) `static void test_system_colors(void **state)`
+  - `main` (function, line 381) `int main(void)`
   - `oklch` (function, line 176) `* Tailwind v4 writes its whole palette in oklch();`
   - `rgba` (function, line 340) `* rgba(0,0,0,0)). Minifiers and frameworks write it as #0000, rgba(0,0,0,0) or * hsla(...,0);`
-- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/a8188815ee23598d74b01d525f702d525a48cd91/include/css_color.h)
+- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/3d332b15982256c6608944093e39d3250f7768a0/include/css_color.h)
 
 ## tests/test_css_computed.c
 - Layer: testing
@@ -484,7 +488,7 @@ static void test...`
   - `test_unknown_property_is_empty` (function, line 94) `static void test_unknown_property_is_empty(void **state)`
   - `test_enumeration` (function, line 106) `static void test_enumeration(void **state)`
   - `main` (function, line 120) `int main(void)`
-- Depends on: [`include/css_computed.h`](https://github.com/grisuno/FreeDom/blob/a8188815ee23598d74b01d525f702d525a48cd91/include/css_computed.h)
+- Depends on: [`include/css_computed.h`](https://github.com/grisuno/FreeDom/blob/3d332b15982256c6608944093e39d3250f7768a0/include/css_computed.h)
 
 
 Next: [KB_tests_p3.md](Agent-KB_tests_p3)
