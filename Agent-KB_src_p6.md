@@ -28,7 +28,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `jg_hash` (function, line 221) `uint64_t jg_hash(const jg_table *t)`
   - `JG_INDEX_SLOTS` (macro, line 14) `#define JG_INDEX_SLOTS`
   - `JG_SLOT_EMPTY` (macro, line 15) `#define JG_SLOT_EMPTY`
-- Depends on: [`include/js_geom.h`](https://github.com/grisuno/FreeDom/blob/3d332b15982256c6608944093e39d3250f7768a0/include/js_geom.h)
+- Depends on: [`include/js_geom.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/js_geom.h)
 
 ## src/js_location.c
 - Doc: jd_lp_set: Defines a string property on the __locParts data object from a (ptr,len) span. * The...
@@ -42,7 +42,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `jd_take_nav_request` (function, line 173) `int jd_take_nav_request(js_context *ctx, char *buf, size_t bufsz, int *replace)`
   - `jd_take_history` (function, line 219) `char *jd_take_history(js_context *ctx, int *go)`
   - `jd_pop_state` (function, line 250) `int jd_pop_state(js_context *ctx, int index)`
-- Depends on: [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/3d332b15982256c6608944093e39d3250f7768a0/include/js_dom.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/3d332b15982256c6608944093e39d3250f7768a0/include/url.h), [`src/js_location_internal.h`](https://github.com/grisuno/FreeDom/blob/3d332b15982256c6608944093e39d3250f7768a0/src/js_location_internal.h)
+- Depends on: [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/js_dom.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/url.h), [`src/js_location_internal.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/src/js_location_internal.h)
 
 ## src/js_location_internal.h
 - Doc: Private to js_dom.c / js_location.c: the dom.histTarget native lives with the
@@ -51,7 +51,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
 - Symbols:
   - `header` (function, line 6) `* stay out of every public header (include/ never sees quickjs.h). */ #include "quickjs.h" JSValue...`
   - `FREEDOM_JS_LOCATION_INTERNAL_H` (macro, line 2) `#define FREEDOM_JS_LOCATION_INTERNAL_H`
-- Imported by: [`src/js_dom.c`](https://github.com/grisuno/FreeDom/blob/3d332b15982256c6608944093e39d3250f7768a0/src/js_dom.c), [`src/js_location.c`](https://github.com/grisuno/FreeDom/blob/3d332b15982256c6608944093e39d3250f7768a0/src/js_location.c)
+- Imported by: [`src/js_dom.c`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/src/js_dom.c), [`src/js_location.c`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/src/js_location.c)
 
 ## src/js_policy.c
 - Doc: eq_ci: js_policy — implementation: pure per-host JavaScript policy decision.
@@ -64,7 +64,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `jsp_present_trusted` (function, line 35) `bool jsp_present_trusted(int host_allowlisted)`
   - `jsp_mode_from_str` (function, line 39) `jsp_mode jsp_mode_from_str(const char *s)`
   - `jsp_mode_str` (function, line 51) `const char *jsp_mode_str(jsp_mode mode)`
-- Depends on: [`include/js_policy.h`](https://github.com/grisuno/FreeDom/blob/3d332b15982256c6608944093e39d3250f7768a0/include/js_policy.h)
+- Depends on: [`include/js_policy.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/js_policy.h)
 
 ## src/js_sandbox.c
 - Doc: js_mem_state: We enforce the heap cap ourselves (not via JS_SetMemoryLimit, whose check runs...
@@ -141,7 +141,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `JS_PROFILE_SLOTS` (macro, line 35) `#define JS_PROFILE_SLOTS`
   - `JS_PROFILE_KEY_MAX` (macro, line 36) `#define JS_PROFILE_KEY_MAX`
   - `JS_MODULE_URL_MAX` (macro, line 848) `#define JS_MODULE_URL_MAX`
-- Depends on: [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/3d332b15982256c6608944093e39d3250f7768a0/include/js_sandbox.h)
+- Depends on: [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/js_sandbox.h)
 
 ## src/js_trusted.c
 - Doc: ws_payload: } void jt_ws_ops_free(jt_ws_op *ops, size_t n) { if (ops == NULL) return; for...
@@ -167,7 +167,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
 static const char JT_W...`
   - `jt_enable_worker` (function, line 638) `jd_status jt_enable_worker(js_context *ctx)`
   - `JT_IO_MAX_STR` (macro, line 62) `#define JT_IO_MAX_STR`
-- Depends on: [`include/js_trusted.h`](https://github.com/grisuno/FreeDom/blob/3d332b15982256c6608944093e39d3250f7768a0/include/js_trusted.h), [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/3d332b15982256c6608944093e39d3250f7768a0/include/web_storage.h)
+- Depends on: [`include/js_trusted.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/js_trusted.h), [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/web_storage.h)
 
 ## src/link_nav.c
 - Doc: clean_href: Removes tab/newline/CR anywhere and trims leading/trailing spaces, in place * into out.
@@ -185,7 +185,7 @@ static const char JT_W...`
   - `resolve_file` (function, line 149) `static int resolve_file(const char *base, const char *ref, char *out, size_t outsz)`
   - `ln_resolve` (function, line 172) `ln_status ln_resolve(const char *base, const char *href, ln_result *out)`
   - `ln_block_reason_text` (function, line 241) `const char *ln_block_reason_text(ln_block_reason reason)`
-- Depends on: [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/3d332b15982256c6608944093e39d3250f7768a0/include/link_nav.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/3d332b15982256c6608944093e39d3250f7768a0/include/url.h)
+- Depends on: [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/link_nav.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/url.h)
 
 ## src/local_store.c
 - Layer: data_access
@@ -232,7 +232,7 @@ static const char JT_W...`
   - `OFF_KDF` (macro, line 61) `#define OFF_KDF`
   - `OFF_SALT` (macro, line 62) `#define OFF_SALT`
   - `OFF_NONCE` (macro, line 63) `#define OFF_NONCE`
-- Depends on: [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/3d332b15982256c6608944093e39d3250f7768a0/include/local_store.h)
+- Depends on: [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/local_store.h)
 
 ## src/media_decoder.c
 - Doc: decoder_close: AVFrame         *frame;  /* decoded frame (YUV) AVFrame         *rgb;    /*...
@@ -256,7 +256,28 @@ static const char JT_W...`
   - `dropped` (function, line 369) `* the codec in permanent EOF state: every segment after the first decoded * one was silently dropped ("plays a...`
   - `fd` (function, line 469) `* prevent the Wayland display fd (inherited from the parent) from * surviving the exec. An inherited Wayland fd...`
   - `_POSIX_C_SOURCE` (macro, line 23) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/3d332b15982256c6608944093e39d3250f7768a0/include/media_decoder.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/3d332b15982256c6608944093e39d3250f7768a0/include/util.h)
+- Depends on: [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/media_decoder.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/util.h)
+
+## src/net_guard.c
+- Doc: net_guard -- see include/net_guard.h and spec/net_guard.md.
+- Layer: utility
+- Language: c
+- Symbols:
+  - `ng_v4_is_private` (function, line 12) `static int ng_v4_is_private(const unsigned char o[NG_V4_LEN])`
+  - `ng_seg` (function, line 29) `static unsigned ng_seg(const unsigned char a[NG_V6_LEN], int i)`
+  - `ng_v6_is_private` (function, line 33) `static int ng_v6_is_private(const unsigned char a[NG_V6_LEN])`
+  - `ng_addr_is_private` (function, line 63) `int ng_addr_is_private(int family, const unsigned char *addr, size_t len)`
+  - `ng_parse` (function, line 71) `static int ng_parse(const char *text, int *family, unsigned char out[NG_V6_LEN])`
+  - `ng_text_is_private` (function, line 84) `int ng_text_is_private(const char *ip_text)`
+  - `ng_host_is_ip` (function, line 91) `int ng_host_is_ip(const char *host)`
+  - `ng_ci_eq` (function, line 97) `static int ng_ci_eq(const char *a, const char *b, size_t n)`
+  - `ng_host_is_local` (function, line 107) `int ng_host_is_local(const char *host)`
+  - `ng_decide` (function, line 121) `ng_verdict ng_decide(const ng_request *r, int peer_private)`
+  - `decides` (function, line 40) `* IPv4 decides (:: and ::1 embed 0.0.0.0 and 0.0.0.1, both in 0/8). */ if (head_zero && (s[5] == 0 || s[5] ==...`
+  - `NG_V4_LEN` (macro, line 8) `#define NG_V4_LEN`
+  - `NG_V6_LEN` (macro, line 9) `#define NG_V6_LEN`
+  - `NG_TEXT_MAX` (macro, line 10) `#define NG_TEXT_MAX`
+- Depends on: [`include/net_guard.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/net_guard.h)
 
 ## src/net_realm.c
 - Doc: ends_with_realm: True if the lowercased host (length n) ends with ".suffix" AND has at least one...
@@ -273,7 +294,7 @@ static const char JT_W...`
   - `nr_realm_name` (function, line 94) `const char *nr_realm_name(nr_realm r)`
   - `nr_route_name` (function, line 103) `const char *nr_route_name(nr_route r)`
   - `NR_MAX_HOST` (macro, line 15) `#define NR_MAX_HOST`
-- Depends on: [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/3d332b15982256c6608944093e39d3250f7768a0/include/net_realm.h)
+- Depends on: [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/net_realm.h)
 
 ## src/os_sandbox.c
 - Doc: os_prot_allowed: W^X mirror: mmap/mprotect keep their membership but lose any request that asks...
@@ -314,7 +335,7 @@ int os_namespac...`
   - `OS_SECCOMP_ARCH` (macro, line 140) `#  define OS_SECCOMP_ARCH`
   - `OS_SECCOMP_ARCH` (macro, line 142) `#  define OS_SECCOMP_ARCH`
   - `LL_FS_BASE` (macro, line 254) `#define LL_FS_BASE`
-- Depends on: [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/3d332b15982256c6608944093e39d3250f7768a0/include/os_sandbox.h)
+- Depends on: [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/os_sandbox.h)
 
 
 Next: [KB_src_p7.md](Agent-KB_src_p7)
