@@ -17,7 +17,7 @@ Previous: [KB_src_p7.md](Agent-KB_src_p7)
   - `profile_close` (function, line 149) `void profile_close(profile_ctx *ctx)`
   - `_POSIX_C_SOURCE` (macro, line 11) `#define _POSIX_C_SOURCE`
   - `PROFILE_KEYFILE_LEN` (macro, line 27) `#define PROFILE_KEYFILE_LEN`
-- Depends on: [`include/disk_store.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/disk_store.h), [`include/profile.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/profile.h)
+- Depends on: [`include/disk_store.h`](https://github.com/grisuno/FreeDom/blob/f993ef5f32992093ee35d17a34399151b7cda012/include/disk_store.h), [`include/profile.h`](https://github.com/grisuno/FreeDom/blob/f993ef5f32992093ee35d17a34399151b7cda012/include/profile.h)
 
 ## src/render_doc.c
 - Doc: rd_push: Appends one block, taking owned copies of text (required) and href (optional). *...
@@ -50,7 +50,7 @@ static void gate_box_image_...`
   - `rd_image_fail_label` (function, line 879) `const char *rd_image_fail_label(img_fail_reason reason)`
   - `place` (function, line 240) `* judges it under the exact same policy an <img> already goes through: a data: * URI is judged in place (never...`
   - `unset` (function, line 706) `* background paints as if unset (no border/box-shadow-style * "broken image" placeholder) -- it is decoration, not...`
-- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/css.h), [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/data_url.h), [`include/render_doc.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/render_doc.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/url.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/util.h)
+- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/f993ef5f32992093ee35d17a34399151b7cda012/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/f993ef5f32992093ee35d17a34399151b7cda012/include/css.h), [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/f993ef5f32992093ee35d17a34399151b7cda012/include/data_url.h), [`include/render_doc.h`](https://github.com/grisuno/FreeDom/blob/f993ef5f32992093ee35d17a34399151b7cda012/include/render_doc.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/f993ef5f32992093ee35d17a34399151b7cda012/include/url.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/f993ef5f32992093ee35d17a34399151b7cda012/include/util.h)
 
 ## src/render_policy.c
 - Layer: presentation
@@ -62,7 +62,7 @@ static void gate_box_image_...`
                                     const char...`
   - `rdp_img_reason` (function, line 60) `const char *rdp_img_reason(rdp_img_decision d)`
   - `rdp_images_warning` (function, line 71) `const char *rdp_images_warning(void)`
-- Depends on: [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/data_url.h), [`include/render_policy.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/render_policy.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/request_policy.h)
+- Depends on: [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/f993ef5f32992093ee35d17a34399151b7cda012/include/data_url.h), [`include/render_policy.h`](https://github.com/grisuno/FreeDom/blob/f993ef5f32992093ee35d17a34399151b7cda012/include/render_policy.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/f993ef5f32992093ee35d17a34399151b7cda012/include/request_policy.h)
 
 ## src/renderer.c
 - Layer: presentation
@@ -74,7 +74,7 @@ static void gate_box_image_...`
   - `rd_result_free` (function, line 120) `void rd_result_free(rd_result *out)`
   - `write_full` (function, line 40) `&& write_full(wfd, &tl, sizeof tl) == 0 && (tl == 0 || write_full(wfd, title, tl) == 0) && write_full(wfd, &xl...`
   - `_POSIX_C_SOURCE` (macro, line 7) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/html_parse.h), [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/os_sandbox.h), [`include/renderer.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/renderer.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/util.h)
+- Depends on: [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/f993ef5f32992093ee35d17a34399151b7cda012/include/html_parse.h), [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/f993ef5f32992093ee35d17a34399151b7cda012/include/os_sandbox.h), [`include/renderer.h`](https://github.com/grisuno/FreeDom/blob/f993ef5f32992093ee35d17a34399151b7cda012/include/renderer.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/f993ef5f32992093ee35d17a34399151b7cda012/include/util.h)
 
 ## src/request_policy.c
 - Doc: public_suffix_labels: Number of labels of the public suffix (eTLD) of a lowercased host...
@@ -98,7 +98,7 @@ static void gate_box_image_...`
   - `rp_sanitize_request_headers` (function, line 197) `int rp_sanitize_request_headers(const char *raw, char *out, size_t cap)`
   - `RP_MAX_HOST` (macro, line 17) `#define RP_MAX_HOST`
   - `RP_MAX_LABELS` (macro, line 18) `#define RP_MAX_LABELS`
-- Depends on: [`include/psl_data.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/psl_data.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/request_policy.h)
+- Depends on: [`include/psl_data.h`](https://github.com/grisuno/FreeDom/blob/f993ef5f32992093ee35d17a34399151b7cda012/include/psl_data.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/f993ef5f32992093ee35d17a34399151b7cda012/include/request_policy.h)
 
 ## src/secure_fetch.c
 - Doc: tls_capture: Snapshot of the negotiated TLS state. curl exposes the live SSL* only while a...
@@ -206,7 +206,7 @@ static void sf_guard_init(fetch_ctx *ctx, cons...`
   - `SF_GUARD_HOST_MAX` (macro, line 520) `#define SF_GUARD_HOST_MAX`
   - `SF_RCACHE_SLOTS` (macro, line 1255) `#define SF_RCACHE_SLOTS`
   - `SF_RCACHE_TTL_S` (macro, line 1256) `#define SF_RCACHE_TTL_S`
-- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/anti_fp.h), [`include/net_guard.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/net_guard.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/request_policy.h), [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/secure_fetch.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/url.h)
+- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/f993ef5f32992093ee35d17a34399151b7cda012/include/anti_fp.h), [`include/net_guard.h`](https://github.com/grisuno/FreeDom/blob/f993ef5f32992093ee35d17a34399151b7cda012/include/net_guard.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/f993ef5f32992093ee35d17a34399151b7cda012/include/request_policy.h), [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/f993ef5f32992093ee35d17a34399151b7cda012/include/secure_fetch.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/f993ef5f32992093ee35d17a34399151b7cda012/include/url.h)
 
 ## src/sha2.c
 - Doc: pad_tail: Pads the tail of a message into at most two blocks of `bs` bytes with a...
@@ -229,7 +229,7 @@ static void sf_guard_init(fetch_ctx *ctx, cons...`
   - `ROR32` (macro, line 8) `#define ROR32(x, n)`
   - `ROL32` (macro, line 9) `#define ROL32(x, n)`
   - `ROR64` (macro, line 10) `#define ROR64(x, n)`
-- Depends on: [`include/sha2.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/sha2.h)
+- Depends on: [`include/sha2.h`](https://github.com/grisuno/FreeDom/blob/f993ef5f32992093ee35d17a34399151b7cda012/include/sha2.h)
 
 ## src/sheet_cache.c
 - Doc: sheet_cache -- see include/sheet_cache.h and spec/sheet_cache.md.
@@ -252,7 +252,7 @@ static void sf_guard_init(fetch_ctx *ctx, cons...`
   - `shc_key_matches` (function, line 117) `static int shc_key_matches(const shc_sheet *s, const shc_key *k)`
   - `shc_key_store` (function, line 136) `static int shc_key_store(shc_sheet *s, const shc_key *k)`
   - `shc_acquire` (function, line 155) `shc_sheet *shc_acquire(shc_cache *cache, const shc_key *key)`
-- Depends on: [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/css_select.h), [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/freedom_config.h), [`include/sheet_cache.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/sheet_cache.h)
+- Depends on: [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/f993ef5f32992093ee35d17a34399151b7cda012/include/css_select.h), [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/f993ef5f32992093ee35d17a34399151b7cda012/include/freedom_config.h), [`include/sheet_cache.h`](https://github.com/grisuno/FreeDom/blob/f993ef5f32992093ee35d17a34399151b7cda012/include/sheet_cache.h)
 
 ## src/subreq_batch.c
 - Doc: subreq_batch -- see include/subreq_batch.h and spec/subreq_async.md.
@@ -273,7 +273,7 @@ static void sf_guard_init(fetch_ctx *ctx, cons...`
   - `sqb_reset` (function, line 126) `void sqb_reset(sqb *b)`
   - `sqb_free` (function, line 133) `void sqb_free(sqb *b)`
   - `_GNU_SOURCE` (macro, line 2) `#define _GNU_SOURCE`
-- Depends on: [`include/subreq_batch.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/subreq_batch.h)
+- Depends on: [`include/subreq_batch.h`](https://github.com/grisuno/FreeDom/blob/f993ef5f32992093ee35d17a34399151b7cda012/include/subreq_batch.h)
 
 ## src/svg_paint.c
 - Doc: svg_paint — Cairo back end for the shapes svg_render extracted.
@@ -288,7 +288,7 @@ static void sf_guard_init(fetch_ctx *ctx, cons...`
               double x, double y, double w, doubl...`
   - `svp_draw_ex` (function, line 144) `void svp_draw_ex(cairo_t *cr, const sv_image *img,
                  double x, double y, double w,...`
-- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/css_color.h), [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/freedom_config.h), [`include/svg_paint.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/svg_paint.h)
+- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/f993ef5f32992093ee35d17a34399151b7cda012/include/css_color.h), [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/f993ef5f32992093ee35d17a34399151b7cda012/include/freedom_config.h), [`include/svg_paint.h`](https://github.com/grisuno/FreeDom/blob/f993ef5f32992093ee35d17a34399151b7cda012/include/svg_paint.h)
 
 ## src/svg_raster.c
 - Doc: svg_raster -- SVG served as an image, rasterized inside the confined worker. spec/svg_raster.md.
@@ -299,7 +299,7 @@ static void sf_guard_init(fetch_ctx *ctx, cons...`
   - `sr_skip_past` (function, line 18) `static size_t sr_skip_past(const uint8_t *b, size_t i, size_t n, const char *end)`
   - `sr_sniff` (function, line 25) `int sr_sniff(const uint8_t *bytes, size_t len)`
   - `sr_rasterize` (function, line 50) `img_status sr_rasterize(const uint8_t *bytes, size_t len, img_pixels *out)`
-- Depends on: [`include/svg_paint.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/svg_paint.h), [`include/svg_raster.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/svg_raster.h), [`include/svg_render.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/svg_render.h)
+- Depends on: [`include/svg_paint.h`](https://github.com/grisuno/FreeDom/blob/f993ef5f32992093ee35d17a34399151b7cda012/include/svg_paint.h), [`include/svg_raster.h`](https://github.com/grisuno/FreeDom/blob/f993ef5f32992093ee35d17a34399151b7cda012/include/svg_raster.h), [`include/svg_render.h`](https://github.com/grisuno/FreeDom/blob/f993ef5f32992093ee35d17a34399151b7cda012/include/svg_render.h)
 
 ## src/svg_render.c
 - Doc: svg_render — inline <svg> markup -> a bounded list of geometric shapes.
@@ -346,7 +346,7 @@ static void sf_guard_init(fetch_ctx *ctx, cons...`
   - `sv_parse_ex` (function, line 778) `sv_status sv_parse_ex(const char *markup, size_t len, sv_image *out, int root_fill)`
   - `point` (function, line 567) `* current point (SVG 8.3.6). */ int had = (prev == 'C' || prev == 'c' || prev == 'S' || prev == 's');`
   - `SV_MAX_ATTRS` (macro, line 96) `#define SV_MAX_ATTRS`
-- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/css_color.h), [`include/svg_render.h`](https://github.com/grisuno/FreeDom/blob/cf98fc087f62c551cdc2b82a7e2437a8095d04af/include/svg_render.h)
+- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/f993ef5f32992093ee35d17a34399151b7cda012/include/css_color.h), [`include/svg_render.h`](https://github.com/grisuno/FreeDom/blob/f993ef5f32992093ee35d17a34399151b7cda012/include/svg_render.h)
 
 
 Next: [KB_src_p9.md](Agent-KB_src_p9)
