@@ -19,7 +19,7 @@ Previous: [KB_src_p9.md](Agent-KB_src_p9)
   - `here` (function, line 22) `* filtered here (a "" hint may still name one);`
   - `ref` (function, line 167) `* their ref (the register call copies what it keeps). */ if (!is_data) free(fbytes);`
   - `WF_DATA_URL_MAX` (macro, line 91) `#define WF_DATA_URL_MAX`
-- Depends on: [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/010cb95077d5fc03602851461fb989b25b8de61a/include/data_url.h), [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/010cb95077d5fc03602851461fb989b25b8de61a/include/text_shape.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/010cb95077d5fc03602851461fb989b25b8de61a/include/url.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/010cb95077d5fc03602851461fb989b25b8de61a/include/webfont.h), [`include/webfont_load.h`](https://github.com/grisuno/FreeDom/blob/010cb95077d5fc03602851461fb989b25b8de61a/include/webfont_load.h)
+- Depends on: [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/include/data_url.h), [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/include/text_shape.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/include/url.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/include/webfont.h), [`include/webfont_load.h`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/include/webfont_load.h)
 
 ## src/wl_display.c
 - Layer: utility
@@ -33,7 +33,7 @@ Previous: [KB_src_p9.md](Agent-KB_src_p9)
   - `WD_PREFIX_LEN` (macro, line 9) `#define WD_PREFIX_LEN`
   - `WD_MAX_NAMES` (macro, line 10) `#define WD_MAX_NAMES`
   - `WD_NAME_MAX` (macro, line 11) `#define WD_NAME_MAX`
-- Depends on: [`include/wl_display.h`](https://github.com/grisuno/FreeDom/blob/010cb95077d5fc03602851461fb989b25b8de61a/include/wl_display.h)
+- Depends on: [`include/wl_display.h`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/include/wl_display.h)
 
 ## src/wl_guard.c
 - Layer: utility
@@ -45,7 +45,7 @@ Previous: [KB_src_p9.md](Agent-KB_src_p9)
   - `wlg_stop` (function, line 61) `void wlg_stop(wl_guard *g)`
   - `_DEFAULT_SOURCE` (macro, line 5) `#define _DEFAULT_SOURCE`
   - `WLG_POLL_MS` (macro, line 17) `#define WLG_POLL_MS`
-- Depends on: [`include/wl_guard.h`](https://github.com/grisuno/FreeDom/blob/010cb95077d5fc03602851461fb989b25b8de61a/include/wl_guard.h)
+- Depends on: [`include/wl_guard.h`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/include/wl_guard.h)
 
 ## src/ws_hub.c
 - Doc: wh_job: One open, owned by its thread until handed over through the pipe.
@@ -79,7 +79,7 @@ Previous: [KB_src_p9.md](Agent-KB_src_p9)
   - `_POSIX_C_SOURCE` (macro, line 6) `#define _POSIX_C_SOURCE`
   - `WH_READS_PER_PUMP` (macro, line 21) `#define WH_READS_PER_PUMP`
   - `WH_RECV_CHUNK` (macro, line 22) `#define WH_RECV_CHUNK`
-- Depends on: [`include/ws_hub.h`](https://github.com/grisuno/FreeDom/blob/010cb95077d5fc03602851461fb989b25b8de61a/include/ws_hub.h)
+- Depends on: [`include/ws_hub.h`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/include/ws_hub.h)
 
 ## src/zoom.c
 - Layer: utility
@@ -92,5 +92,5 @@ Previous: [KB_src_p9.md](Agent-KB_src_p9)
   - `zm_scale` (function, line 40) `double zm_scale(int pct)`
   - `zm_apply` (function, line 44) `double zm_apply(double base_px, int pct)`
   - `ZM_LADDER_N` (macro, line 12) `#define ZM_LADDER_N`
-- Depends on: [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/010cb95077d5fc03602851461fb989b25b8de61a/include/zoom.h)
+- Depends on: [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/include/zoom.h)
 
