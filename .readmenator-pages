@@ -71,7 +71,7 @@ Recipe-fix-security.md
 Recipe-reduce-complexity.md
 _Footer.md
 _Sidebar.md
-community_0_src_css.md
+community_0_include_css.md
 community_10_include_prefetch.md
 community_11_include_sha2.md
 community_12_include_subreq_batch.md

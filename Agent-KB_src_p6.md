@@ -28,14 +28,14 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `jg_hash` (function, line 221) `uint64_t jg_hash(const jg_table *t)`
   - `JG_INDEX_SLOTS` (macro, line 14) `#define JG_INDEX_SLOTS`
   - `JG_SLOT_EMPTY` (macro, line 15) `#define JG_SLOT_EMPTY`
-- Depends on: [`include/js_geom.h`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/include/js_geom.h)
+- Depends on: [`include/js_geom.h`](https://github.com/grisuno/FreeDom/blob/f25b706c24745b7a820f19bdec96291fed8b5580/include/js_geom.h)
 
 ## src/js_intl.c
 - Layer: utility
 - Language: c
 - Symbols:
   - `ji_install` (function, line 423) `int ji_install(js_context *ctx)`
-- Depends on: [`include/js_intl.h`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/include/js_intl.h)
+- Depends on: [`include/js_intl.h`](https://github.com/grisuno/FreeDom/blob/f25b706c24745b7a820f19bdec96291fed8b5580/include/js_intl.h)
 
 ## src/js_location.c
 - Doc: jd_lp_set: Defines a string property on the __locParts data object from a (ptr,len) span. * The...
@@ -49,7 +49,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `jd_take_nav_request` (function, line 174) `int jd_take_nav_request(js_context *ctx, char *buf, size_t bufsz, int *replace)`
   - `jd_take_history` (function, line 220) `char *jd_take_history(js_context *ctx, int *go)`
   - `jd_pop_state` (function, line 251) `int jd_pop_state(js_context *ctx, int index)`
-- Depends on: [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/include/js_dom.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/include/url.h), [`src/js_location_internal.h`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/src/js_location_internal.h), [`src/js_native_internal.h`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/src/js_native_internal.h)
+- Depends on: [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/f25b706c24745b7a820f19bdec96291fed8b5580/include/js_dom.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/f25b706c24745b7a820f19bdec96291fed8b5580/include/url.h), [`src/js_location_internal.h`](https://github.com/grisuno/FreeDom/blob/f25b706c24745b7a820f19bdec96291fed8b5580/src/js_location_internal.h), [`src/js_native_internal.h`](https://github.com/grisuno/FreeDom/blob/f25b706c24745b7a820f19bdec96291fed8b5580/src/js_native_internal.h)
 
 ## src/js_location_internal.h
 - Doc: Private to js_dom.c / js_location.c: the dom.histTarget native lives with the
@@ -58,7 +58,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
 - Symbols:
   - `header` (function, line 6) `* stay out of every public header (include/ never sees quickjs.h). */ #include "quickjs.h" JSValue...`
   - `FREEDOM_JS_LOCATION_INTERNAL_H` (macro, line 2) `#define FREEDOM_JS_LOCATION_INTERNAL_H`
-- Imported by: [`src/js_dom.c`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/src/js_dom.c), [`src/js_location.c`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/src/js_location.c)
+- Imported by: [`src/js_dom.c`](https://github.com/grisuno/FreeDom/blob/f25b706c24745b7a820f19bdec96291fed8b5580/src/js_dom.c), [`src/js_location.c`](https://github.com/grisuno/FreeDom/blob/f25b706c24745b7a820f19bdec96291fed8b5580/src/js_location.c)
 
 ## src/js_native.c
 - Doc: jn_css_ok: __cssOk(decl): 1 when the cascade keeps `decl` ("prop: value") whole.
@@ -69,7 +69,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `jn_css_ok` (function, line 25) `static JSValue jn_css_ok(JSContext *c, JSValueConst this_val, int argc, JSValueConst *argv)`
   - `jn_seal` (function, line 144) `int jn_seal(js_context *ctx)`
   - `JN_SUPPORTS_MAX` (macro, line 13) `#define JN_SUPPORTS_MAX`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/include/css.h), [`include/js_native.h`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/include/js_native.h), [`src/js_native_internal.h`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/src/js_native_internal.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/f25b706c24745b7a820f19bdec96291fed8b5580/include/css.h), [`include/js_native.h`](https://github.com/grisuno/FreeDom/blob/f25b706c24745b7a820f19bdec96291fed8b5580/include/js_native.h), [`src/js_native_internal.h`](https://github.com/grisuno/FreeDom/blob/f25b706c24745b7a820f19bdec96291fed8b5580/src/js_native_internal.h)
 
 ## src/js_native_internal.h
 - Doc: js_context: One engine value the host keeps for the lifetime of a context, out of the page's...
@@ -79,7 +79,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `js_context` (struct, line 20)
   - `js_host_slot` (function, line 21) `JSValue *js_host_slot(struct js_context *ctx);`
   - `FREEDOM_JS_NATIVE_INTERNAL_H` (macro, line 6) `#define FREEDOM_JS_NATIVE_INTERNAL_H`
-- Imported by: [`src/js_custom_elements.c`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/src/js_custom_elements.c), [`src/js_dom.c`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/src/js_dom.c), [`src/js_dom_ext.c`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/src/js_dom_ext.c), [`src/js_embed.c`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/src/js_embed.c), [`src/js_env.c`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/src/js_env.c), [`src/js_events.c`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/src/js_events.c), [`src/js_fetch.c`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/src/js_fetch.c), [`src/js_location.c`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/src/js_location.c), [`src/js_native.c`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/src/js_native.c), [`src/js_trusted.c`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/src/js_trusted.c)
+- Imported by: [`src/js_custom_elements.c`](https://github.com/grisuno/FreeDom/blob/f25b706c24745b7a820f19bdec96291fed8b5580/src/js_custom_elements.c), [`src/js_dom.c`](https://github.com/grisuno/FreeDom/blob/f25b706c24745b7a820f19bdec96291fed8b5580/src/js_dom.c), [`src/js_dom_ext.c`](https://github.com/grisuno/FreeDom/blob/f25b706c24745b7a820f19bdec96291fed8b5580/src/js_dom_ext.c), [`src/js_embed.c`](https://github.com/grisuno/FreeDom/blob/f25b706c24745b7a820f19bdec96291fed8b5580/src/js_embed.c), [`src/js_env.c`](https://github.com/grisuno/FreeDom/blob/f25b706c24745b7a820f19bdec96291fed8b5580/src/js_env.c), [`src/js_events.c`](https://github.com/grisuno/FreeDom/blob/f25b706c24745b7a820f19bdec96291fed8b5580/src/js_events.c), [`src/js_fetch.c`](https://github.com/grisuno/FreeDom/blob/f25b706c24745b7a820f19bdec96291fed8b5580/src/js_fetch.c), [`src/js_location.c`](https://github.com/grisuno/FreeDom/blob/f25b706c24745b7a820f19bdec96291fed8b5580/src/js_location.c), [`src/js_native.c`](https://github.com/grisuno/FreeDom/blob/f25b706c24745b7a820f19bdec96291fed8b5580/src/js_native.c), [`src/js_trusted.c`](https://github.com/grisuno/FreeDom/blob/f25b706c24745b7a820f19bdec96291fed8b5580/src/js_trusted.c)
 
 ## src/js_policy.c
 - Doc: eq_ci: js_policy — implementation: pure per-host JavaScript policy decision.
@@ -92,7 +92,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `jsp_present_trusted` (function, line 35) `bool jsp_present_trusted(int host_allowlisted)`
   - `jsp_mode_from_str` (function, line 39) `jsp_mode jsp_mode_from_str(const char *s)`
   - `jsp_mode_str` (function, line 51) `const char *jsp_mode_str(jsp_mode mode)`
-- Depends on: [`include/js_policy.h`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/include/js_policy.h)
+- Depends on: [`include/js_policy.h`](https://github.com/grisuno/FreeDom/blob/f25b706c24745b7a820f19bdec96291fed8b5580/include/js_policy.h)
 
 ## src/js_sandbox.c
 - Doc: js_mem_state: We enforce the heap cap ourselves (not via JS_SetMemoryLimit, whose check runs...
@@ -170,7 +170,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `JS_PROFILE_SLOTS` (macro, line 35) `#define JS_PROFILE_SLOTS`
   - `JS_PROFILE_KEY_MAX` (macro, line 36) `#define JS_PROFILE_KEY_MAX`
   - `JS_MODULE_URL_MAX` (macro, line 860) `#define JS_MODULE_URL_MAX`
-- Depends on: [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/include/js_sandbox.h)
+- Depends on: [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/f25b706c24745b7a820f19bdec96291fed8b5580/include/js_sandbox.h)
 
 ## src/js_trusted.c
 - Doc: ws_payload: } void jt_ws_ops_free(jt_ws_op *ops, size_t n) { if (ops == NULL) return; for...
@@ -196,7 +196,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
 static const char JT_W...`
   - `jt_enable_worker` (function, line 633) `jd_status jt_enable_worker(js_context *ctx)`
   - `JT_IO_MAX_STR` (macro, line 62) `#define JT_IO_MAX_STR`
-- Depends on: [`include/js_trusted.h`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/include/js_trusted.h), [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/include/web_storage.h), [`src/js_native_internal.h`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/src/js_native_internal.h)
+- Depends on: [`include/js_trusted.h`](https://github.com/grisuno/FreeDom/blob/f25b706c24745b7a820f19bdec96291fed8b5580/include/js_trusted.h), [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/f25b706c24745b7a820f19bdec96291fed8b5580/include/web_storage.h), [`src/js_native_internal.h`](https://github.com/grisuno/FreeDom/blob/f25b706c24745b7a820f19bdec96291fed8b5580/src/js_native_internal.h)
 
 ## src/link_nav.c
 - Doc: clean_href: Removes tab/newline/CR anywhere and trims leading/trailing spaces, in place * into out.
@@ -214,7 +214,7 @@ static const char JT_W...`
   - `resolve_file` (function, line 149) `static int resolve_file(const char *base, const char *ref, char *out, size_t outsz)`
   - `ln_resolve` (function, line 172) `ln_status ln_resolve(const char *base, const char *href, ln_result *out)`
   - `ln_block_reason_text` (function, line 241) `const char *ln_block_reason_text(ln_block_reason reason)`
-- Depends on: [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/include/link_nav.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/include/url.h)
+- Depends on: [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/f25b706c24745b7a820f19bdec96291fed8b5580/include/link_nav.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/f25b706c24745b7a820f19bdec96291fed8b5580/include/url.h)
 
 ## src/local_store.c
 - Layer: data_access
@@ -261,7 +261,7 @@ static const char JT_W...`
   - `OFF_KDF` (macro, line 61) `#define OFF_KDF`
   - `OFF_SALT` (macro, line 62) `#define OFF_SALT`
   - `OFF_NONCE` (macro, line 63) `#define OFF_NONCE`
-- Depends on: [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/include/local_store.h)
+- Depends on: [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/f25b706c24745b7a820f19bdec96291fed8b5580/include/local_store.h)
 
 ## src/media_decoder.c
 - Doc: decoder_close: AVFrame         *frame;  /* decoded frame (YUV) AVFrame         *rgb;    /*...
@@ -285,7 +285,7 @@ static const char JT_W...`
   - `dropped` (function, line 369) `* the codec in permanent EOF state: every segment after the first decoded * one was silently dropped ("plays a...`
   - `fd` (function, line 469) `* prevent the Wayland display fd (inherited from the parent) from * surviving the exec. An inherited Wayland fd...`
   - `_POSIX_C_SOURCE` (macro, line 23) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/include/media_decoder.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/include/util.h)
+- Depends on: [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/f25b706c24745b7a820f19bdec96291fed8b5580/include/media_decoder.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/f25b706c24745b7a820f19bdec96291fed8b5580/include/util.h)
 
 ## src/net_guard.c
 - Doc: net_guard -- see include/net_guard.h and spec/net_guard.md.
@@ -306,7 +306,7 @@ static const char JT_W...`
   - `NG_V4_LEN` (macro, line 8) `#define NG_V4_LEN`
   - `NG_V6_LEN` (macro, line 9) `#define NG_V6_LEN`
   - `NG_TEXT_MAX` (macro, line 10) `#define NG_TEXT_MAX`
-- Depends on: [`include/net_guard.h`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/include/net_guard.h)
+- Depends on: [`include/net_guard.h`](https://github.com/grisuno/FreeDom/blob/f25b706c24745b7a820f19bdec96291fed8b5580/include/net_guard.h)
 
 ## src/net_realm.c
 - Doc: ends_with_realm: True if the lowercased host (length n) ends with ".suffix" AND has at least one...
@@ -323,7 +323,7 @@ static const char JT_W...`
   - `nr_realm_name` (function, line 94) `const char *nr_realm_name(nr_realm r)`
   - `nr_route_name` (function, line 103) `const char *nr_route_name(nr_route r)`
   - `NR_MAX_HOST` (macro, line 15) `#define NR_MAX_HOST`
-- Depends on: [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/include/net_realm.h)
+- Depends on: [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/f25b706c24745b7a820f19bdec96291fed8b5580/include/net_realm.h)
 
 ## src/os_sandbox.c
 - Doc: os_prot_allowed: W^X mirror: mmap/mprotect keep their membership but lose any request that asks...
@@ -364,7 +364,7 @@ int os_namespac...`
   - `OS_SECCOMP_ARCH` (macro, line 140) `#  define OS_SECCOMP_ARCH`
   - `OS_SECCOMP_ARCH` (macro, line 142) `#  define OS_SECCOMP_ARCH`
   - `LL_FS_BASE` (macro, line 254) `#define LL_FS_BASE`
-- Depends on: [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/6709d9c71f6db816096a796879b048cb3f51ea68/include/os_sandbox.h)
+- Depends on: [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/f25b706c24745b7a820f19bdec96291fed8b5580/include/os_sandbox.h)
 
 
 Next: [KB_src_p7.md](Agent-KB_src_p7)
