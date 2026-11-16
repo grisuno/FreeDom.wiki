@@ -228,7 +228,23 @@ static void child_fetch_stylesheets(child_state *cs)`
   - `TAB_MAX_JS_JOBS` (macro, line 220) `#define TAB_MAX_JS_JOBS`
   - `TAB_CQ_REDERIVE_MAX` (macro, line 293) `#define TAB_CQ_REDERIVE_MAX`
   - `TAB_MAX_EXTERN_CSS` (macro, line 1294) `#define TAB_MAX_EXTERN_CSS`
-- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/anti_fp.h), [`include/box_tree.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/box_tree.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/css.h), [`include/css_computed.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/css_computed.h), [`include/css_gradient.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/css_gradient.h), [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/data_url.h), [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/dom.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/flex_layout.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/freebug.h), [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/freedom_config.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/html_parse.h), [`include/identity.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/identity.h), [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/image_decode.h), [`include/import_map.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/import_map.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/js_dom.h), [`include/js_env.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/js_env.h), [`include/js_native.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/js_native.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/js_sandbox.h), [`include/js_trusted.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/js_trusted.h), [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/link_nav.h), [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/os_sandbox.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/page_view.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/request_policy.h), [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/secure_fetch.h), [`include/sheet_cache.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/sheet_cache.h), [`include/subreq_batch.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/subreq_batch.h), [`include/svg_raster.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/svg_raster.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/tab.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/url.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/util.h), [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/web_storage.h)
+- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/anti_fp.h), [`include/box_tree.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/box_tree.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/css.h), [`include/css_computed.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/css_computed.h), [`include/css_gradient.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/css_gradient.h), [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/data_url.h), [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/dom.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/flex_layout.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/freebug.h), [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/freedom_config.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/html_parse.h), [`include/identity.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/identity.h), [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/image_decode.h), [`include/import_map.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/import_map.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/js_dom.h), [`include/js_env.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/js_env.h), [`include/js_native.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/js_native.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/js_sandbox.h), [`include/js_trusted.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/js_trusted.h), [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/link_nav.h), [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/os_sandbox.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/page_view.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/request_policy.h), [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/secure_fetch.h), [`include/sheet_cache.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/sheet_cache.h), [`include/subreq_batch.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/subreq_batch.h), [`include/svg_raster.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/svg_raster.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/tab.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/url.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/util.h), [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/web_storage.h)
+
+## src/table_layout.c
+- Doc: table_layout (tl_) -- see include/table_layout.h and spec/table_layout.md.
+- Layer: presentation
+- Language: c
+- Symbols:
+  - `tl_spread` (function, line 14) `static void tl_spread(double *w, const double *weight, size_t c0, size_t c1, double extra)`
+  - `tl_measure` (function, line 23) `static void tl_measure(const tl_cell *cells, size_t n, size_t ncols, double gap,
+                ...`
+  - `tl_intrinsic` (function, line 78) `void tl_intrinsic(const tl_cell *cells, size_t n, size_t ncols, double gap,
+                  dou...`
+  - `tl_distribute` (function, line 98) `static void tl_distribute(const double *minw, const double *maxw, const int *sized,
+             ...`
+  - `tl_columns` (function, line 134) `double tl_columns(const tl_cell *cells, size_t n, size_t ncols, double gap,
+                  dou...`
+- Depends on: [`include/table_layout.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/table_layout.h)
 
 ## src/text_case.c
 - Doc: Latin Extended-A and the Cyrillic historic block pair letters on adjacent code
@@ -245,7 +261,7 @@ static void child_fetch_stylesheets(child_state *cs)`
   - `tc_transform` (function, line 95) `size_t tc_transform(const char *s, size_t n, int transform, int word_start,
                     c...`
   - `tc_smallcaps_runs` (function, line 117) `size_t tc_smallcaps_runs(const char *s, size_t n, tc_run *out, size_t cap)`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/css.h), [`include/text_case.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/text_case.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/css.h), [`include/text_case.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/text_case.h)
 
 ## src/text_shape.c
 - Doc: tsh_fb_cp: Per-code-point verdicts of fb_entry.
@@ -335,7 +351,7 @@ static void child_fetch_stylesheets(child_state *cs)`
   - `TSH_MAX_RUNS` (macro, line 988) `#define TSH_MAX_RUNS`
   - `TSH_MEASURE_SLOTS` (macro, line 1061) `#define TSH_MEASURE_SLOTS`
   - `TSH_MEASURE_TEXT_MAX` (macro, line 1062) `#define TSH_MEASURE_TEXT_MAX`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/css.h), [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/text_shape.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/webfont.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/css.h), [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/text_shape.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/webfont.h)
 
 ## src/textfield.c
 - Layer: utility
@@ -356,7 +372,7 @@ static void child_fetch_stylesheets(child_state *cs)`
   - `tf_text` (function, line 83) `const char *tf_text(const tf_field *f)`
   - `tf_len` (function, line 87) `size_t tf_len(const tf_field *f)`
   - `tf_cursor` (function, line 91) `size_t tf_cursor(const tf_field *f)`
-- Depends on: [`include/textfield.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/textfield.h)
+- Depends on: [`include/textfield.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/textfield.h)
 
 ## src/tls_impersonate.c
 - Doc: get_bytes: | ((uint32_t)r->p[r->off + 3] << 24); r->off += 4; return v; } static uint64_t...
@@ -384,7 +400,7 @@ static void child_fetch_stylesheets(child_state *cs)`
   - `ti_encode_resp` (function, line 177) `size_t ti_encode_resp(const ti_resp *r, uint8_t *out, size_t out_cap)`
   - `ti_decode_resp` (function, line 196) `int ti_decode_resp(const uint8_t *in, size_t len, ti_resp *out)`
   - `ti_resp_free` (function, line 230) `void ti_resp_free(ti_resp *r)`
-- Depends on: [`include/tls_impersonate.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/tls_impersonate.h)
+- Depends on: [`include/tls_impersonate.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/tls_impersonate.h)
 
 ## src/ui_layout.c
 - Layer: presentation
@@ -394,7 +410,7 @@ static void child_fetch_stylesheets(child_state *cs)`
   - `ui_wrap_text` (function, line 27) `ui_status ui_wrap_text(const char *text, size_t len, size_t max_cols, ui_layout *out)`
   - `ui_layout_free` (function, line 91) `void ui_layout_free(ui_layout *lay)`
   - `ui_clamp_scroll` (function, line 99) `size_t ui_clamp_scroll(size_t desired, size_t total_lines, size_t viewport_lines)`
-- Depends on: [`include/ui.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/ui.h)
+- Depends on: [`include/ui.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/ui.h)
 
 ## src/url.c
 - Doc: ci_prefix: produced; every assembly is bounded and reports overflow rather than truncate....
@@ -434,7 +450,7 @@ static int looks_like_host(const c...`
              ...`
   - `url_history_target` (function, line 654) `url_status url_history_target(const char *base, const char *ref, char *out, size_t outsz)`
   - `_POSIX_C_SOURCE` (macro, line 9) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/url.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/url.h)
+- Depends on: [`include/url.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/url.h)
 
 ## src/web_storage.c
 - Doc: utf8_ok: Well-formed UTF-8, allowing encoded surrogates (WTF-8): a JS string may hold a lone...
@@ -460,7 +476,7 @@ static int looks_like_host(const c...`
   - `put_u32` (function, line 201) `static void put_u32(char *b, uint32_t v)`
   - `wst_pack` (function, line 206) `int wst_pack(const char *const *keys, const size_t *klens,
              const char *const *vals, ...`
-- Depends on: [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/web_storage.h)
+- Depends on: [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/web_storage.h)
 
 ## src/webcaps.c
 - Layer: utility
@@ -470,7 +486,7 @@ static int looks_like_host(const c...`
   - `wc_derive` (function, line 15) `wc_caps wc_derive(wc_input in)`
   - `wc_from_flags` (function, line 35) `wc_caps wc_from_flags(bool js, bool css, bool images)`
   - `wc_render_caps` (function, line 46) `rdp_caps wc_render_caps(wc_caps c)`
-- Depends on: [`include/webcaps.h`](https://github.com/grisuno/FreeDom/blob/d2bc267119909323d96b3d6c2432915baad7fa64/include/webcaps.h)
+- Depends on: [`include/webcaps.h`](https://github.com/grisuno/FreeDom/blob/bd6d9b7c381a74787f6ffa4c7b9a06e0cc3e74bc/include/webcaps.h)
 
 
 Next: [KB_src_p10.md](Agent-KB_src_p10)
