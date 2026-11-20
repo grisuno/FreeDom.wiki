@@ -70,6 +70,7 @@
 - [KB_tests_p6](Agent-KB_tests_p6)
 - [KB_tests_p7](Agent-KB_tests_p7)
 - [KB_tests_p8](Agent-KB_tests_p8)
+- [KB_tests_p9](Agent-KB_tests_p9)
 - [KB_tools](Agent-KB_tools)
 - [MEMORY](Agent-MEMORY)
 - [SECURITY](Agent-SECURITY)
