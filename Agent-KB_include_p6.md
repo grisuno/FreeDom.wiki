@@ -11,7 +11,7 @@ Previous: [KB_include_p5.md](Agent-KB_include_p5)
   - `wlg_start` (function, line 25) `wl_guard *wlg_start(struct wl_display *display);`
   - `wlg_stop` (function, line 28) `void wlg_stop(wl_guard *g);`
   - `FREEDOM_WL_GUARD_H` (macro, line 2) `#define FREEDOM_WL_GUARD_H`
-- Imported by: [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/gui/browser_ui.c), [`src/wl_guard.c`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/src/wl_guard.c), [`tests/test_wl_guard.c`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/tests/test_wl_guard.c)
+- Imported by: [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/gui/browser_ui.c), [`src/wl_guard.c`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/src/wl_guard.c), [`tests/test_wl_guard.c`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/tests/test_wl_guard.c)
 
 ## include/ws_hub.h
 - Doc: wh_new: #define WH_MAX 8   /* == JD_WS_MAX: sockets per page /* Event kinds delivered to the...
@@ -33,8 +33,8 @@ Previous: [KB_include_p5.md](Agent-KB_include_p5)
   - `FREEDOM_WS_HUB_H` (macro, line 2) `#define FREEDOM_WS_HUB_H`
   - `WH_MAX` (macro, line 21) `#define WH_MAX`
   - `WH_CLOSE_ABNORMAL` (macro, line 27) `#define WH_CLOSE_ABNORMAL`
-- Depends on: [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/include/secure_fetch.h)
-- Imported by: [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/gui/browser_ui.c), [`src/ws_hub.c`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/src/ws_hub.c), [`tests/test_ws_hub.c`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/tests/test_ws_hub.c)
+- Depends on: [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/secure_fetch.h)
+- Imported by: [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/gui/browser_ui.c), [`src/ws_hub.c`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/src/ws_hub.c), [`tests/test_ws_hub.c`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/tests/test_ws_hub.c)
 
 ## include/zoom.h
 - Doc: zm_clamp: stops (50..300) so Ctrl + / Ctrl - land on predictable values, like a mainstream browser.
@@ -51,5 +51,5 @@ Previous: [KB_include_p5.md](Agent-KB_include_p5)
   - `ZM_MIN_PCT` (macro, line 21) `#define ZM_MIN_PCT`
   - `ZM_MAX_PCT` (macro, line 22) `#define ZM_MAX_PCT`
   - `ZM_DEFAULT_PCT` (macro, line 23) `#define ZM_DEFAULT_PCT`
-- Imported by: [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/gui/browser_ui.c), [`src/prefs.c`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/src/prefs.c), [`src/zoom.c`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/src/zoom.c), [`tests/test_prefs.c`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/tests/test_prefs.c), [`tests/test_zoom.c`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/tests/test_zoom.c)
+- Imported by: [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/gui/browser_ui.c), [`src/prefs.c`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/src/prefs.c), [`src/zoom.c`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/src/zoom.c), [`tests/test_prefs.c`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/tests/test_prefs.c), [`tests/test_zoom.c`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/tests/test_zoom.c)
 

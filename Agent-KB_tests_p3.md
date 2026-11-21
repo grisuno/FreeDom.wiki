@@ -18,7 +18,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `test_reset_by_sibling_replaces_not_nests` (function, line 131) `static void test_reset_by_sibling_replaces_not_nests(void **state)`
   - `test_state_is_bounded` (function, line 146) `static void test_state_is_bounded(void **state)`
   - `main` (function, line 160) `int main(void)`
-- Depends on: [`include/css_counter.h`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/include/css_counter.h)
+- Depends on: [`include/css_counter.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/css_counter.h)
 
 ## tests/test_css_drops.c
 - Doc: Suite for the parser drop log (spec/css_drops.md).
@@ -56,7 +56,7 @@ static void test_leading_b...`
   - `test_vendor_prefixed_value_keyword` (function, line 463) `static void test_vendor_prefixed_value_keyword(void **state)`
   - `test_font_shorthand_with_line_height` (function, line 473) `static void test_font_shorthand_with_line_height(void **state)`
   - `main` (function, line 483) `int main(void)`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/include/css.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/css.h)
 
 ## tests/test_css_gradient.c
 - Layer: testing
@@ -75,13 +75,14 @@ static void test_leading_b...`
   - `near_d` (function, line 157) `static int near_d(double a, double b)`
   - `test_radial_geometry_keywords` (function, line 159) `static void test_radial_geometry_keywords(void **state)`
   - `main` (function, line 196) `int main(void)`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/include/css.h), [`include/css_gradient.h`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/include/css_gradient.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/css.h), [`include/css_gradient.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/css_gradient.h)
 
 ## tests/test_css_import.c
 - Doc: test_css_import -- @import prelude reader (spec/css_import.md).
 - Layer: testing
 - Language: c
 - Symbols:
+  - `rb_out` (struct, line 147)
   - `scan` (function, line 14) `static size_t scan(const char *s)`
   - `test_plain_url` (function, line 16) `static void test_plain_url(void **state)`
   - `test_url_forms` (function, line 29) `static void test_url_forms(void **state)`
@@ -95,7 +96,14 @@ static void test_leading_b...`
   - `test_oversize` (function, line 106) `static void test_oversize(void **state)`
   - `test_cap_and_null` (function, line 121) `static void test_cap_and_null(void **state)`
   - `test_balanced` (function, line 133) `static void test_balanced(void **state)`
-- Depends on: [`include/css_import.h`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/include/css_import.h)
+  - `rb_emit` (function, line 148) `static int rb_emit(void *ctx, const char *s, size_t n)`
+  - `rb_resolve` (function, line 158) `static int rb_resolve(void *ctx, const char *base, const char *ref, char *out, size_t outsz)`
+  - `rebase` (function, line 175) `static const char *rebase(const char *css, int fail)`
+  - `test_rebase_relative` (function, line 184) `static void test_rebase_relative(void **state)`
+  - `test_rebase_left_alone` (function, line 194) `static void test_rebase_left_alone(void **state)`
+  - `test_rebase_args` (function, line 206) `static void test_rebase_args(void **state)`
+  - `main` (function, line 215) `int main(void)`
+- Depends on: [`include/css_import.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/css_import.h)
 
 ## tests/test_css_index.c
 - Doc: test_css_index -- cascade rule index (spec/css_index.md).
@@ -117,7 +125,7 @@ static void test_leading_b...`
   - `test_anc_filter_never_rejects_a_matching_selector` (function, line 217) `static void test_anc_filter_never_rejects_a_matching_selector(void **state)`
   - `test_anc_filter_also_checks_the_subjects_own_tag_id_and_classes` (function, line 234) `static void test_anc_filter_also_checks_the_subjects_own_tag_id_and_classes(void **state)`
   - `main` (function, line 252) `int main(void)`
-- Depends on: [`include/css_index.h`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/include/css_index.h)
+- Depends on: [`include/css_index.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/css_index.h)
 
 ## tests/test_css_length.c
 - Doc: test_unitless: static double px_of(const char *value, const cl_ctx *ctx) { double px = -12345.0...
@@ -149,7 +157,7 @@ static void test_leading_b...`
   - `test_em_refit` (function, line 425) `static void test_em_refit(void **state)`
   - `main` (function, line 450) `int main(void)`
   - `EPS` (macro, line 19) `#define EPS`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/include/css.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/include/css_length.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/css.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/css_length.h)
 
 ## tests/test_css_mask.c
 - Doc: Finds the value a decl list assigns to prop, or def when absent.
@@ -168,7 +176,7 @@ static void test_leading_b...`
   - `test_encode_decode_roundtrip` (function, line 164) `static void test_encode_decode_roundtrip(void **state)`
   - `test_split_never_overruns` (function, line 187) `static void test_split_never_overruns(void **state)`
   - `main` (function, line 202) `int main(void)`
-- Depends on: [`include/css_mask.h`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/include/css_mask.h)
+- Depends on: [`include/css_mask.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/css_mask.h)
 
 ## tests/test_css_mq.c
 - Doc: test_math_function_values: assert_true(m("(width>=48rem)")); assert_false(m("(width>=64rem)"))...
@@ -187,7 +195,7 @@ static void test_leading_b...`
   - `holds` (function, line 135) `static int holds(const char *q, const cmq_container *sc)`
   - `test_container_holds` (function, line 139) `static void test_container_holds(void **state)`
   - `main` (function, line 167) `int main(void)`
-- Depends on: [`include/css_mq.h`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/include/css_mq.h)
+- Depends on: [`include/css_mq.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/css_mq.h)
 
 ## tests/test_css_text.c
 - Doc: test_aspect_ratio_large_keeps_shape: A large ratio (video sizes, `1206/684`) must keep its...
@@ -201,7 +209,7 @@ static void test_leading_b...`
   - `test_aspect_ratio` (function, line 44) `static void test_aspect_ratio(void **state)`
   - `test_aspect_ratio_large_keeps_shape` (function, line 59) `static void test_aspect_ratio_large_keeps_shape(void **state)`
   - `main` (function, line 73) `int main(void)`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/include/css.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/include/css_decl.h), [`include/css_text.h`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/include/css_text.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/css.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/css_decl.h), [`include/css_text.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/css_text.h)
 
 ## tests/test_css_values.c
 - Layer: testing
@@ -215,7 +223,7 @@ static void test_leading_b...`
   - `test_filter_scale_neutral_when_undeclared` (function, line 72) `static void test_filter_scale_neutral_when_undeclared(void **state)`
   - `main` (function, line 85) `int main(void)`
   - `digit` (function, line 43) `* digit(s) -- the minifier writes `transparent` as #0000. */ assert_int_equal(cv_bg_alpha_of("#0000"), 0);`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/include/css.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/include/css_values.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/css.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/css_values.h)
 
 ## tests/test_css_vars.c
 - Doc: test_css_vars -- the custom-property table and var() substitution (spec/css_vars.md).
@@ -236,7 +244,7 @@ static void test_leading_b...`
   - `test_fallback_fanout_is_budgeted` (function, line 162) `static void test_fallback_fanout_is_budgeted(void **state)`
   - `test_resolve_overflow_fails` (function, line 174) `static void test_resolve_overflow_fails(void **state)`
   - `main` (function, line 185) `int main(void)`
-- Depends on: [`include/css_vars.h`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/include/css_vars.h)
+- Depends on: [`include/css_vars.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/css_vars.h)
 
 ## tests/test_data_url.c
 - Layer: testing
@@ -268,7 +276,7 @@ static void test_leading_b...`
   - `test_decode_base64_forgiving_and_mime` (function, line 284) `static void test_decode_base64_forgiving_and_mime(void **state)`
   - `test_decode_rejects` (function, line 302) `static void test_decode_rejects(void **state)`
   - `main` (function, line 317) `int main(void)`
-- Depends on: [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/include/data_url.h)
+- Depends on: [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/data_url.h)
 
 ## tests/test_disk_store.c
 - Layer: testing
@@ -290,7 +298,7 @@ static void test_leading_b...`
   - `test_missing_and_null` (function, line 168) `static void test_missing_and_null(void **state)`
   - `main` (function, line 181) `int main(void)`
   - `_POSIX_C_SOURCE` (macro, line 8) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/disk_store.h`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/include/disk_store.h), [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/include/local_store.h)
+- Depends on: [`include/disk_store.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/disk_store.h), [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/local_store.h)
 
 ## tests/test_dom.c
 - Doc: setup_doc: #include "dom.h" #include "html_parse.h" static const char HTML[] = "<!DOCTYPE...
@@ -343,7 +351,7 @@ static void test_leading_b...`
   - `_POSIX_C_SOURCE` (macro, line 1) `#define _POSIX_C_SOURCE`
   - `DOC` (macro, line 58) `#define DOC(state)`
   - `IDX` (macro, line 59) `#define IDX(state)`
-- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/include/dom.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/include/html_parse.h)
+- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/dom.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/html_parse.h)
 
 ## tests/test_dom_debug.c
 - Doc: build: #include "dom_debug.h" #include "page_view.h" #include "render_doc.h" #include...
@@ -361,7 +369,7 @@ static void test_leading_b...`
   - `test_truncation_no_overflow` (function, line 217) `static void test_truncation_no_overflow(void **state)`
   - `test_control_bytes_kept_on_one_line` (function, line 245) `static void test_control_bytes_kept_on_one_line(void **state)`
   - `main` (function, line 269) `int main(void)`
-- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/include/css.h), [`include/dom_debug.h`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/include/dom_debug.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/include/flex_layout.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/include/page_view.h), [`include/render_doc.h`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/include/render_doc.h), [`include/render_policy.h`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/include/render_policy.h)
+- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/css.h), [`include/dom_debug.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/dom_debug.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/flex_layout.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/page_view.h), [`include/render_doc.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/render_doc.h), [`include/render_policy.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/render_policy.h)
 
 ## tests/test_download.c
 - Layer: testing
@@ -391,7 +399,7 @@ static void test_leading_b...`
   - `test_build_path_null_args` (function, line 186) `static void test_build_path_null_args(void **state)`
   - `test_check_size` (function, line 197) `static void test_check_size(void **state)`
   - `main` (function, line 204) `int main(void)`
-- Depends on: [`include/download.h`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/include/download.h)
+- Depends on: [`include/download.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/download.h)
 
 ## tests/test_fb_cmdline.c
 - Layer: testing
@@ -404,7 +412,7 @@ static void test_leading_b...`
   - `test_pick_common_prefix_and_list` (function, line 79) `static void test_pick_common_prefix_and_list(void **state)`
   - `test_filter` (function, line 98) `static void test_filter(void **state)`
   - `main` (function, line 117) `int main(void)`
-- Depends on: [`include/fb_cmdline.h`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/include/fb_cmdline.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/include/freebug.h)
+- Depends on: [`include/fb_cmdline.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/fb_cmdline.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/freebug.h)
 
 ## tests/test_fb_panes.c
 - Doc: test_net_pane_shows_timing_and_headers: assert_int_equal(fbp_expr(FBP_CONSOLE, "", 0, out...
@@ -422,7 +430,7 @@ static void test_leading_b...`
   - `test_dom_and_storage_tabs` (function, line 127) `static void test_dom_and_storage_tabs(void **state)`
   - `test_expr_selector_cannot_escape_the_literal` (function, line 144) `static void test_expr_selector_cannot_escape_the_literal(void **state)`
   - `main` (function, line 167) `int main(void)`
-- Depends on: [`include/fb_panes.h`](https://github.com/grisuno/FreeDom/blob/123bfb2f8eb9d2929ec409ad05c0ebcd6e1d7b3d/include/fb_panes.h)
+- Depends on: [`include/fb_panes.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/fb_panes.h)
 
 
 Next: [KB_tests_p4.md](Agent-KB_tests_p4)
