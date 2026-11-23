@@ -1,6 +1,69 @@
 # Subsystem: src (page 10 of 10)
 Previous: [KB_src_p9.md](Agent-KB_src_p9)
 
+## src/video_controls.c
+- Layer: utility
+- Language: c
+- Symbols:
+  - `finite4` (function, line 7) `static int finite4(double a, double b, double c, double d)`
+  - `in_rect` (function, line 11) `static int in_rect(const vcl_rect *r, double px, double py)`
+  - `vcl_layout` (function, line 15) `int vcl_layout(double x, double y, double w, double h, vcl_geom *g)`
+  - `vcl_clamp_frac` (function, line 34) `double vcl_clamp_frac(double f)`
+  - `vcl_hit` (function, line 39) `vcl_hit_kind vcl_hit(const vcl_geom *g, const vcl_rect *video, double px, double py,
+            ...`
+  - `vcl_seg_duration` (function, line 54) `double vcl_seg_duration(double d)`
+  - `vcl_total` (function, line 59) `double vcl_total(const hls_playlist *pl)`
+  - `vcl_segment_at` (function, line 66) `size_t vcl_segment_at(const hls_playlist *pl, double t, double *start)`
+  - `vcl_segment_start` (function, line 82) `double vcl_segment_start(const hls_playlist *pl, size_t idx)`
+  - `vcl_position` (function, line 90) `double vcl_position(double base_s, int64_t pts0_us, int64_t pts_us, double total)`
+  - `vcl_format_time` (function, line 99) `size_t vcl_format_time(double seconds, char *buf, size_t cap)`
+- Depends on: [`include/video_controls.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/video_controls.h)
+
+## src/video_pick.c
+- Doc: Only an absolute http(s) URL names a stream the decoder can fetch; anything else a script stored...
+- Layer: utility
+- Language: c
+- Symbols:
+  - `vpk_first_video` (function, line 15) `const char *vpk_first_video(const pv_view *v)`
+  - `vpk_for_frame` (function, line 26) `const char *vpk_for_frame(const pv_view *frame_view, const char *top_video)`
+- Depends on: [`include/video_pick.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/video_pick.h)
+
+## src/web_storage.c
+- Doc: utf8_ok: Well-formed UTF-8, allowing encoded surrogates (WTF-8): a JS string may hold a lone...
+- Layer: data_access
+- Language: c
+- Symbols:
+  - `wst_origin` (struct, line 12)
+  - `wst_db` (struct, line 20)
+  - `key_ref` (struct, line 54)
+  - `get_u32` (function, line 25) `static uint32_t get_u32(const unsigned char *p)`
+  - `utf8_ok` (function, line 32) `static int utf8_ok(const unsigned char *s, size_t n)`
+  - `key_cmp` (function, line 56) `static int key_cmp(const void *a, const void *b)`
+  - `check` (function, line 65) `static int check(const char *blob, size_t len, size_t *bytes_out)`
+  - `wst_decode_check` (function, line 101) `int wst_decode_check(const char *blob, size_t len)`
+  - `wst_new` (function, line 105) `wst_db *wst_new(void)`
+  - `wst_free` (function, line 109) `void wst_free(wst_db *db)`
+  - `find` (function, line 118) `static wst_origin *find(const wst_db *db, const char *origin)`
+  - `wst_encode` (function, line 125) `int wst_encode(const wst_db *db, const char *origin, char **out, size_t *len)`
+  - `wst_replace` (function, line 140) `int wst_replace(wst_db *db, const char *origin, const char *blob, size_t len)`
+  - `wst_origin_bytes` (function, line 175) `size_t wst_origin_bytes(const wst_db *db, const char *origin)`
+  - `wst_foreach` (function, line 181) `int wst_foreach(const char *blob, size_t len,
+                void (*fn)(void *ctx, const char *k...`
+  - `put_u32` (function, line 201) `static void put_u32(char *b, uint32_t v)`
+  - `wst_pack` (function, line 206) `int wst_pack(const char *const *keys, const size_t *klens,
+             const char *const *vals, ...`
+- Depends on: [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/web_storage.h)
+
+## src/webcaps.c
+- Layer: utility
+- Language: c
+- Symbols:
+  - `wc_safe` (function, line 10) `wc_caps wc_safe(void)`
+  - `wc_derive` (function, line 15) `wc_caps wc_derive(wc_input in)`
+  - `wc_from_flags` (function, line 35) `wc_caps wc_from_flags(bool js, bool css, bool images)`
+  - `wc_render_caps` (function, line 46) `rdp_caps wc_render_caps(wc_caps c)`
+- Depends on: [`include/webcaps.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/webcaps.h)
+
 ## src/webfont.c
 - Doc: ci_eq_span: #include <stdint.h> #include <stdlib.h> #include <string.h> static int is_ws(char c)...
 - Layer: utility
@@ -25,7 +88,7 @@ Previous: [KB_src_p9.md](Agent-KB_src_p9)
                 && lower_ch(s[k + 1]) == 'r' && lower_ch...`
   - `wf_scan` (function, line 429) `int wf_scan(const char *css, size_t len, wf_list *out)`
   - `candidates` (function, line 7) `* understanding just far enough to find candidates (family + first url() per * src entry + weight/style descriptors);`
-- Depends on: [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/data_url.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/webfont.h)
+- Depends on: [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/data_url.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/webfont.h)
 
 ## src/webfont_load.c
 - Doc: wf_key: size_t k = 0; while (PREF[i][k] != '\0') ++k; size_t j = 0; for (; j < k; ++j) { char a...
@@ -45,7 +108,7 @@ Previous: [KB_src_p9.md](Agent-KB_src_p9)
   - `here` (function, line 22) `* filtered here (a "" hint may still name one);`
   - `ref` (function, line 167) `* their ref (the register call copies what it keeps). */ if (!is_data) free(fbytes);`
   - `WF_DATA_URL_MAX` (macro, line 91) `#define WF_DATA_URL_MAX`
-- Depends on: [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/data_url.h), [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/text_shape.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/url.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/webfont.h), [`include/webfont_load.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/webfont_load.h)
+- Depends on: [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/data_url.h), [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/text_shape.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/url.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/webfont.h), [`include/webfont_load.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/webfont_load.h)
 
 ## src/wl_display.c
 - Layer: utility
@@ -59,7 +122,7 @@ Previous: [KB_src_p9.md](Agent-KB_src_p9)
   - `WD_PREFIX_LEN` (macro, line 9) `#define WD_PREFIX_LEN`
   - `WD_MAX_NAMES` (macro, line 10) `#define WD_MAX_NAMES`
   - `WD_NAME_MAX` (macro, line 11) `#define WD_NAME_MAX`
-- Depends on: [`include/wl_display.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/wl_display.h)
+- Depends on: [`include/wl_display.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/wl_display.h)
 
 ## src/wl_guard.c
 - Layer: utility
@@ -71,7 +134,7 @@ Previous: [KB_src_p9.md](Agent-KB_src_p9)
   - `wlg_stop` (function, line 61) `void wlg_stop(wl_guard *g)`
   - `_DEFAULT_SOURCE` (macro, line 5) `#define _DEFAULT_SOURCE`
   - `WLG_POLL_MS` (macro, line 17) `#define WLG_POLL_MS`
-- Depends on: [`include/wl_guard.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/wl_guard.h)
+- Depends on: [`include/wl_guard.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/wl_guard.h)
 
 ## src/ws_hub.c
 - Doc: wh_job: One open, owned by its thread until handed over through the pipe.
@@ -105,7 +168,7 @@ Previous: [KB_src_p9.md](Agent-KB_src_p9)
   - `_POSIX_C_SOURCE` (macro, line 6) `#define _POSIX_C_SOURCE`
   - `WH_READS_PER_PUMP` (macro, line 21) `#define WH_READS_PER_PUMP`
   - `WH_RECV_CHUNK` (macro, line 22) `#define WH_RECV_CHUNK`
-- Depends on: [`include/ws_hub.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/ws_hub.h)
+- Depends on: [`include/ws_hub.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/ws_hub.h)
 
 ## src/zoom.c
 - Layer: utility
@@ -118,5 +181,5 @@ Previous: [KB_src_p9.md](Agent-KB_src_p9)
   - `zm_scale` (function, line 40) `double zm_scale(int pct)`
   - `zm_apply` (function, line 44) `double zm_apply(double base_px, int pct)`
   - `ZM_LADDER_N` (macro, line 12) `#define ZM_LADDER_N`
-- Depends on: [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/bba54a0396c629d6439b76d98490367d12a4be1e/include/zoom.h)
+- Depends on: [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/zoom.h)
 
