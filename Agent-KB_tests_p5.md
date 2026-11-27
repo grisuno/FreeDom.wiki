@@ -42,7 +42,7 @@ Previous: [KB_tests_p4.md](Agent-KB_tests_p4)
   - `test_decode_webp_fail_closed` (function, line 471) `static void test_decode_webp_fail_closed(void **state)`
   - `test_decode_dispatch_routes_webp` (function, line 483) `static void test_decode_dispatch_routes_webp(void **state)`
   - `main` (function, line 492) `int main(void)`
-- Depends on: [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/image_decode.h)
+- Depends on: [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/image_decode.h)
 
 ## tests/test_import_map.c
 - Doc: tres: Test URL resolver: absolute https passes, "/x" is origin-relative, "./x" and "../x" * are...
@@ -57,7 +57,7 @@ Previous: [KB_tests_p4.md](Agent-KB_tests_p4)
   - `test_invalid_input_yields_empty_map` (function, line 102) `static void test_invalid_input_yields_empty_map(void **state)`
   - `main` (function, line 123) `int main(void)`
   - `DOC` (macro, line 36) `#define DOC`
-- Depends on: [`include/import_map.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/import_map.h)
+- Depends on: [`include/import_map.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/import_map.h)
 
 ## tests/test_interp.c
 - Doc: assert_float_equal: ip_ease_fn fns_0to0[] = { { .kind = IP_EASE_LINEAR }, { .kind = IP_EASE_EASE...
@@ -101,7 +101,7 @@ Previous: [KB_tests_p4.md](Agent-KB_tests_p4)
   - `test_anim_negative_dt` (function, line 448) `static void test_anim_negative_dt(void **state)`
   - `test_anim_null_init` (function, line 463) `static void test_anim_null_init(void **state)`
   - `main` (function, line 474) `int main(void)`
-- Depends on: [`include/interp.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/interp.h)
+- Depends on: [`include/interp.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/interp.h)
 
 ## tests/test_js_dom.c
 - Doc: fake_net: HTMLAnchorElement URL decomposition (HTML 4.6.3): YouTube routes on a.pathname and...
@@ -399,7 +399,7 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
   - `identity` (function, line 795) `* identity (the same one innerWidth and the CSS viewport units use);`
   - `it` (function, line 982) `* itself no longer finds it (getElementById only answers with attached elements). */ assert_string_equal(r.value...`
   - `EXPECT` (macro, line 80) `#define EXPECT(f, src, expected)`
-- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/dom.h), [`include/fb_cmdline.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/fb_cmdline.h), [`include/fb_panes.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/fb_panes.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/html_parse.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/js_dom.h), [`include/js_geom.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/js_geom.h), [`include/js_native.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/js_native.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/js_sandbox.h), [`include/js_trusted.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/js_trusted.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/url.h), [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/web_storage.h)
+- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/dom.h), [`include/fb_cmdline.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/fb_cmdline.h), [`include/fb_panes.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/fb_panes.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/html_parse.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/js_dom.h), [`include/js_geom.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/js_geom.h), [`include/js_native.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/js_native.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/js_sandbox.h), [`include/js_trusted.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/js_trusted.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/url.h), [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/web_storage.h)
 
 ## tests/test_js_env.c
 - Doc: test_install_identity_override: /* --- install --- static void test_install_null_args(void...
@@ -438,7 +438,7 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
   - `test_coexists_with_dom` (function, line 442) `static void test_coexists_with_dom(void **state)`
   - `main` (function, line 471) `int main(void)`
   - `EXPECT` (macro, line 51) `#define EXPECT(f, src, expected)`
-- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/dom.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/html_parse.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/js_dom.h), [`include/js_env.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/js_env.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/js_sandbox.h)
+- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/dom.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/html_parse.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/js_dom.h), [`include/js_env.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/js_env.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/js_sandbox.h)
 
 ## tests/test_js_geom.c
 - Doc: test_same_node_unions: assert_int_equal(jg_add(&t, 2, 0, 0, 5, 5), 0)...
@@ -456,7 +456,7 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
   - `test_wire_roundtrip` (function, line 149) `static void test_wire_roundtrip(void **state)`
   - `test_decode_fails_closed` (function, line 179) `static void test_decode_fails_closed(void **state)`
   - `main` (function, line 213) `int main(void)`
-- Depends on: [`include/js_geom.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/js_geom.h)
+- Depends on: [`include/js_geom.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/js_geom.h)
 
 ## tests/test_js_intl.c
 - Layer: testing
@@ -477,7 +477,7 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
   - `test_collator_and_rest` (function, line 189) `static void test_collator_and_rest(void **state)`
   - `main` (function, line 202) `int main(void)`
   - `EXPECT` (macro, line 30) `#define EXPECT(src, expected)`
-- Depends on: [`include/js_intl.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/js_intl.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/a55d43120e2fc4609c0a65b755aad4fee40825a8/include/js_sandbox.h)
+- Depends on: [`include/js_intl.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/js_intl.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/js_sandbox.h)
 
 
 Next: [KB_tests_p6.md](Agent-KB_tests_p6)
