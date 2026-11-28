@@ -2,20 +2,20 @@
 
 > Cross-session context for agents. Sections 1-6 are regenerated from the source tree with zero LLM tokens: declared rules are quoted verbatim with `file:line`, measured baselines come from the scan. Section 7 is written by agents and humans and is preserved across rebuilds.
 
-Generated from 427 files at commit `f8606f527d45`. Read this first, then [`readmenator-wiki/index.md`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/readmenator-wiki/index.md), then `readmenator . ask "<question>"` for anything specific.
+Generated from 432 files at commit `eddb3f0862e7`. Read this first, then [`readmenator-wiki/index.md`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/readmenator-wiki/index.md), then `readmenator . ask "<question>"` for anything specific.
 
 ## 1. Purpose and domain
 
-- What it is: badge (green shield = TLS 1.3 with hybrid post-quantum key exchange), host highlighted in the ([`README.md:6`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/README.md#L6))
-- Domain vocabulary (term, files): `one` (202), `null` (200), `max` (168), `include` (159), `out` (157), `spec` (157), `not` (156), `size` (152), `freedom` (145), `char` (138), `const` (134), `free` (131), `its` (129), `css` (119), `text` (119)
-- Subsystem `src: tab`: 72 files, core [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/tab.c): tab_iobuf: Batched pipe I/O for the view codec. write_view/read_view move one int32 block and...
-- Subsystem `include: browser_ui`: 69 files, core [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/gui/browser_ui.c): ui_input_state: Live editable state for one form text control, aliasing a block of the current...
-- Subsystem `include: css`: 58 files, core [`src/css.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/css.c): css_cq: @container conditions (spec/css_mq.md): a rule inside one is kept and gated per element....
-- Subsystem `src: text_shape`: 55 files, core [`src/text_shape.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/text_shape.c): tsh_fb_cp: Per-code-point verdicts of fb_entry.
-- Subsystem `include: page_view`: 30 files, core [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/page_view.c): pv_ptrmap: A small open-addressed map pointer -> int: the per-element verdict on a generated box...
-- Subsystem `include: http_cache`: 28 files, core [`src/http_cache.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/http_cache.c): days_from_civil: #define HC_MAGIC      "FHC1\n" #define HC_NAME_HEX   64u #define HC_EVICT_EVERY...
-- Subsystem `include: secure_fetch`: 24 files, core [`src/secure_fetch.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/secure_fetch.c): tls_capture: Snapshot of the negotiated TLS state. curl exposes the live SSL* only while a...
-- Subsystem `include: bui_chrome`: 20 files, core [`gui/bui_chrome.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/gui/bui_chrome.c): tab_path: void bui_round_rect(cairo_t *cr, double x, double y, double w, double h, double r) {...
+- What it is: badge (green shield = TLS 1.3 with hybrid post-quantum key exchange), host highlighted in the ([`README.md:6`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/README.md#L6))
+- Domain vocabulary (term, files): `one` (206), `null` (202), `max` (171), `spec` (161), `out` (160), `include` (160), `not` (159), `size` (153), `freedom` (146), `char` (137), `const` (135), `free` (133), `its` (132), `css` (123), `text` (121)
+- Subsystem `include: browser_ui`: 72 files, core [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/gui/browser_ui.c): ui_input_state: Live editable state for one form text control, aliasing a block of the current...
+- Subsystem `src: tab`: 63 files, core [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/tab.c): tab_iobuf: Batched pipe I/O for the view codec. write_view/read_view move one int32 block and...
+- Subsystem `src: css`: 59 files, core [`src/css.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/css.c): css_cq: @container conditions (spec/css_mq.md): a rule inside one is kept and gated per element....
+- Subsystem `include: page_view`: 43 files, core [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/page_view.c): pv_ptrmap: A small open-addressed map pointer -> int: the per-element verdict on a generated box...
+- Subsystem `include: bui_chrome`: 30 files, core [`gui/bui_chrome.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/gui/bui_chrome.c): tab_path: void bui_round_rect(cairo_t *cr, double x, double y, double w, double h, double r) {...
+- Subsystem `include: http_cache`: 28 files, core [`src/http_cache.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/http_cache.c): days_from_civil: #define HC_MAGIC      "FHC1\n" #define HC_NAME_HEX   64u #define HC_EVICT_EVERY...
+- Subsystem `include: secure_fetch`: 24 files, core [`src/secure_fetch.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/secure_fetch.c): tls_capture: Snapshot of the negotiated TLS state. curl exposes the live SSL* only while a...
+- Subsystem `include: browser`: 20 files, core [`src/browser.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/browser.c): clear_status: #include <stdlib.h> #include <math.h> #include <string.h> static void...
 - Business rules that the code cannot show live in section 7: record them there.
 
 ## 2. Workflow
@@ -36,7 +36,7 @@ Detected commands:
 
 Session protocol:
 1. Start: read this file, then `readmenator . fresh` (exit 1 means run `readmenator . --rebuild`).
-2. Orient: [`readmenator-wiki/index.md`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/readmenator-wiki/index.md); for a question use `readmenator . ask "<question>"` (local = entities + sources, `--global` = community reports).
+2. Orient: [`readmenator-wiki/index.md`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/readmenator-wiki/index.md); for a question use `readmenator . ask "<question>"` (local = entities + sources, `--global` = community reports).
 3. Before editing a file: `grep -n '<file>' readmenator-agent/GOTCHAS.md readmenator-agent/SECURITY.md`.
 4. After the change: run the tests above, then `readmenator . --rebuild` so the maps, wiki, and this file stay true.
 5. End: record decisions, business rules, and gotchas with `readmenator . remember "<note>" --kind decision`.
@@ -44,23 +44,23 @@ Session protocol:
 ## 3. Rules and constraints
 
 Declared:
-- Pure C11 only. Headers reject C++ via `#error`. ([`AGENTS.md:17`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/AGENTS.md#L17))
-- Fail closed. Doubt means reject. No convenience downgrade. ([`AGENTS.md:18`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/AGENTS.md#L18))
-- No new deps without attack-surface reduction argument. Never liboqs/oqsprovider. OpenSSL 3.5+ native only. ([`AGENTS.md:19`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/AGENTS.md#L19))
-- No `io_uring` inside confined worker (`tab`/renderer). Blocked pipes only. Bypass seccomp otherwise. ([`AGENTS.md:20`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/AGENTS.md#L20))
-- Every new `pv_run`/`pv_box_def`/`rd_block` field crosses `write_view`/`read_view` in [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/tab.c). Check `TAB_WIRE_*` constants. Run `make drift`. ([`AGENTS.md:21`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/AGENTS.md#L21))
-- Shared struct growth requires `make clean` rebuild. Makefile tracks no header deps. ([`AGENTS.md:22`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/AGENTS.md#L22))
-- `-fvisibility=hidden` invariant. Never remove. HarfBuzz allocator guard. ([`AGENTS.md:23`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/AGENTS.md#L23))
-- No magic numbers. Policy tunables live in [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/freedom_config.h) as `FC_*` with why-comment. Contract bounds live in module header. ([`AGENTS.md:24`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/AGENTS.md#L24))
-- No absolute paths. No emojis in code. English identifiers. ([`AGENTS.md:25`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/AGENTS.md#L25))
-- V-001 malloc(len+1) SIZE_MAX guard. V-002 calloc for arrays + zero-init stack views. V-003 chained fixed blocks for unbounded accumulators. V-004 snprintf truncation check. ([`AGENTS.md:26`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/AGENTS.md#L26))
-- `make drift` green before `make test`. Drops gate `make drops` green. New bad-value fails build. ([`AGENTS.md:27`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/AGENTS.md#L27))
-- Plans are hypotheses. Verify every file path and symbol against source before acting. ([`AGENTS.md:28`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/AGENTS.md#L28))
-- Log mechanism not incident in fix notes. State generalized error category. ([`AGENTS.md:29`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/AGENTS.md#L29))
+- Pure C11 only. Headers reject C++ via `#error`. ([`AGENTS.md:17`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/AGENTS.md#L17))
+- Fail closed. Doubt means reject. No convenience downgrade. ([`AGENTS.md:18`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/AGENTS.md#L18))
+- No new deps without attack-surface reduction argument. Never liboqs/oqsprovider. OpenSSL 3.5+ native only. ([`AGENTS.md:19`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/AGENTS.md#L19))
+- No `io_uring` inside confined worker (`tab`/renderer). Blocked pipes only. Bypass seccomp otherwise. ([`AGENTS.md:20`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/AGENTS.md#L20))
+- Every new `pv_run`/`pv_box_def`/`rd_block` field crosses `write_view`/`read_view` in [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/tab.c). Check `TAB_WIRE_*` constants. Run `make drift`. ([`AGENTS.md:21`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/AGENTS.md#L21))
+- Shared struct growth requires `make clean` rebuild. Makefile tracks no header deps. ([`AGENTS.md:22`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/AGENTS.md#L22))
+- `-fvisibility=hidden` invariant. Never remove. HarfBuzz allocator guard. ([`AGENTS.md:23`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/AGENTS.md#L23))
+- No magic numbers. Policy tunables live in [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/freedom_config.h) as `FC_*` with why-comment. Contract bounds live in module header. ([`AGENTS.md:24`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/AGENTS.md#L24))
+- No absolute paths. No emojis in code. English identifiers. ([`AGENTS.md:25`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/AGENTS.md#L25))
+- V-001 malloc(len+1) SIZE_MAX guard. V-002 calloc for arrays + zero-init stack views. V-003 chained fixed blocks for unbounded accumulators. V-004 snprintf truncation check. ([`AGENTS.md:26`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/AGENTS.md#L26))
+- `make drift` green before `make test`. Drops gate `make drops` green. New bad-value fails build. ([`AGENTS.md:27`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/AGENTS.md#L27))
+- Plans are hypotheses. Verify every file path and symbol against source before acting. ([`AGENTS.md:28`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/AGENTS.md#L28))
+- Log mechanism not incident in fix notes. State generalized error category. ([`AGENTS.md:29`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/AGENTS.md#L29))
 
 Measured baseline:
-- Security findings at medium or above: 0 (see [`readmenator-agent/SECURITY.md`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/readmenator-agent/SECURITY.md)); do not add new ones.
-- Dependency cycles: 1; layer violations: 26 (see [`readmenator-agent/GOTCHAS.md`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/readmenator-agent/GOTCHAS.md)).
+- Security findings at medium or above: 0 (see [`readmenator-agent/SECURITY.md`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/readmenator-agent/SECURITY.md)); do not add new ones.
+- Dependency cycles: 1; layer violations: 26 (see [`readmenator-agent/GOTCHAS.md`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/readmenator-agent/GOTCHAS.md)).
 
 ## 4. Style norms
 
@@ -68,11 +68,11 @@ Declared:
 - none declared in instruction files (add them to AGENTS.md or record them in section 7)
 
 Measured baseline:
-- c: 285 files, 7051 symbols; docstrings on 28% of symbols; functions snake_case (98%); types PascalCase (1%); median file 190 lines, max 22629.
-- h: 123 files, 1966 symbols; docstrings on 38% of symbols; functions snake_case (98%); types PascalCase (0%); median file 69 lines, max 1350.
+- c: 289 files, 7120 symbols; docstrings on 29% of symbols; functions snake_case (98%); types PascalCase (1%); median file 192 lines, max 22638.
+- h: 124 files, 1981 symbols; docstrings on 38% of symbols; functions snake_case (98%); types PascalCase (0%); median file 69 lines, max 1351.
 - py: 14 files, 56 symbols; docstrings on 21% of symbols; functions snake_case (100%); median file 123 lines, max 345.
 - sh: 5 files, 0 symbols; median file 11 lines, max 90.
-- Tests: 111 files under tests; follow the existing naming (e.g. `itest_secure_fetch.c`).
+- Tests: 112 files under tests; follow the existing naming (e.g. `itest_secure_fetch.c`).
 
 ## 5. Minimum deliverables
 
@@ -81,7 +81,7 @@ Declared:
 
 Measured baseline:
 - Tests pass: `python -m pytest -q`.
-- Docstring coverage stays at or above 30%.
+- Docstring coverage stays at or above 31%.
 - No new security findings at medium or above (current: 0).
 - No new dependency cycles (current: 1).
 - Files stay under 300 lines where possible (`readmenator . lint`).
@@ -89,10 +89,10 @@ Measured baseline:
 
 ## 6. Risks to respect
 
-- God nodes (changes ripple widely): [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/gui/browser_ui.c), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/css.h), [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/tab.c), [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/page_view.c), [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/freedom.c)
-- Hotspots (complex and central): [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/gui/browser_ui.c), [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/tab.c), [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/page_view.c), [`src/css.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/css.c), [`tests/test_css.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/tests/test_css.c)
-- Cycle: [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/js_dom.h) -> [`include/js_location.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/js_location.h) -> [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/js_dom.h)
-- Full blast radius: [`readmenator-agent/GOTCHAS.md`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/readmenator-agent/GOTCHAS.md); findings: [`readmenator-agent/SECURITY.md`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/readmenator-agent/SECURITY.md).
+- God nodes (changes ripple widely): [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/gui/browser_ui.c), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/css.h), [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/tab.c), [`src/css.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/css.c), [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/page_view.c)
+- Hotspots (complex and central): [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/gui/browser_ui.c), [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/tab.c), [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/page_view.c), [`src/css.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/css.c), [`tests/test_css.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tests/test_css.c)
+- Cycle: [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/js_dom.h) -> [`include/js_location.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/js_location.h) -> [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/js_dom.h)
+- Full blast radius: [`readmenator-agent/GOTCHAS.md`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/readmenator-agent/GOTCHAS.md); findings: [`readmenator-agent/SECURITY.md`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/readmenator-agent/SECURITY.md).
 
 ## 7. Session log (preserved across rebuilds)
 

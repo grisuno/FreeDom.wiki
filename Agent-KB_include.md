@@ -15,8 +15,8 @@ Pages: [KB_include.md](Agent-KB_include), [KB_include_p2.md](Agent-KB_include_p2
   - `FREEDOM_ANCHOR_H` (macro, line 2) `#define FREEDOM_ANCHOR_H`
   - `ANC_MAX_FRAGMENT` (macro, line 23) `#define ANC_MAX_FRAGMENT`
   - `ANC_MAX_HANDLES` (macro, line 24) `#define ANC_MAX_HANDLES`
-- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/dom.h), [`include/js_geom.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/js_geom.h)
-- Imported by: [`fuzz/fuzz_anchor.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/fuzz/fuzz_anchor.c), [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/gui/browser_ui.c), [`src/anchor.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/anchor.c), [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/tab.c), [`tests/test_anchor.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/tests/test_anchor.c), [`tests/test_tab.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/tests/test_tab.c)
+- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/dom.h), [`include/js_geom.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/js_geom.h)
+- Imported by: [`fuzz/fuzz_anchor.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/fuzz/fuzz_anchor.c), [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/gui/browser_ui.c), [`src/anchor.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/anchor.c), [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/tab.c), [`tests/test_anchor.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tests/test_anchor.c), [`tests/test_tab.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tests/test_tab.c)
 
 ## include/anti_fp.h
 - Doc: fp_accept_language_header: #define FP_SEC_FETCH_DEST_NAV  "document" #define...
@@ -58,7 +58,7 @@ Pages: [KB_include.md](Agent-KB_include), [KB_include_p2.md](Agent-KB_include_p2
   - `FP_SEC_FETCH_MODE_NAV` (macro, line 46) `#define FP_SEC_FETCH_MODE_NAV`
   - `FP_SEC_FETCH_SITE_NONE` (macro, line 47) `#define FP_SEC_FETCH_SITE_NONE`
   - `FP_SEC_FETCH_USER_ON` (macro, line 48) `#define FP_SEC_FETCH_USER_ON`
-- Imported by: [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/secure_fetch.h), [`src/anti_fp.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/anti_fp.c), [`src/identity.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/identity.c), [`src/js_env.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/js_env.c), [`src/secure_fetch.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/secure_fetch.c), [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/tab.c), [`tests/test_anti_fp.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/tests/test_anti_fp.c), [`tests/test_identity.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/tests/test_identity.c)
+- Imported by: [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/secure_fetch.h), [`src/anti_fp.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/anti_fp.c), [`src/identity.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/identity.c), [`src/js_env.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/js_env.c), [`src/secure_fetch.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/secure_fetch.c), [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/tab.c), [`tests/test_anti_fp.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tests/test_anti_fp.c), [`tests/test_identity.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tests/test_identity.c)
 
 ## include/block_flow.h
 - Doc: block_flow (bf_) -- vertical margin collapsing for block-level boxes.
@@ -69,7 +69,7 @@ Pages: [KB_include.md](Agent-KB_include), [KB_include_p2.md](Agent-KB_include_p2
   - `ABSENT` (function, line 26) `* as ABSENT (0) rather than propagated: a poisoned length must not spread into * the geometry of the rest of the...`
   - `bf_margins_adjoin` (function, line 43) `int bf_margins_adjoin(double border_px, double padding_px);`
   - `FREEDOM_BLOCK_FLOW_H` (macro, line 11) `#define FREEDOM_BLOCK_FLOW_H`
-- Imported by: [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/gui/browser_ui.c), [`src/block_flow.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/block_flow.c), [`tests/test_block_flow.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/tests/test_block_flow.c)
+- Imported by: [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/gui/browser_ui.c), [`src/block_flow.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/block_flow.c), [`tests/test_block_flow.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tests/test_block_flow.c)
 
 ## include/box_blur.h
 - Doc: Gaussian blur of an 8-bit alpha mask by three box passes per axis (spec/box_blur.md).
@@ -81,7 +81,7 @@ Pages: [KB_include.md](Agent-KB_include), [KB_include_p2.md](Agent-KB_include_p2
   - `alpha` (function, line 27) `* no pixel has alpha (nothing to blur), 1 otherwise. Everything outside rect stays 0 after the blur, * so blurring...`
   - `FREEDOM_BOX_BLUR_H` (macro, line 2) `#define FREEDOM_BOX_BLUR_H`
   - `BB_MAX_PIXELS` (macro, line 12) `#define BB_MAX_PIXELS`
-- Imported by: [`fuzz/fuzz_box_blur.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/fuzz/fuzz_box_blur.c), [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/gui/browser_ui.c), [`src/box_blur.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/box_blur.c), [`tests/test_box_blur.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/tests/test_box_blur.c)
+- Imported by: [`fuzz/fuzz_box_blur.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/fuzz/fuzz_box_blur.c), [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/gui/browser_ui.c), [`src/box_blur.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/box_blur.c), [`tests/test_box_blur.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tests/test_box_blur.c)
 
 ## include/box_style.h
 - Doc: bx_edges: anything longer fails closed instead of truncating into a wrong match. #define...
@@ -119,8 +119,8 @@ Pages: [KB_include.md](Agent-KB_include), [KB_include_p2.md](Agent-KB_include_p2
   - `bx_background_layer` (function, line 331) `int bx_background_layer(const bx_bg_layer *in, double *out_w, double *out_h, double *out_x, double *out_y);`
   - `FREEDOM_BOX_STYLE_H` (macro, line 2) `#define FREEDOM_BOX_STYLE_H`
   - `BX_TAG_NAME_MAX` (macro, line 33) `#define BX_TAG_NAME_MAX`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/css.h)
-- Imported by: [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/gui/browser_ui.c), [`gui/bui_mask_img.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/gui/bui_mask_img.c), [`include/box_tree.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/box_tree.h), [`src/box_style.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/box_style.c), [`src/box_tree.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/box_tree.c), [`src/dom_debug.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/dom_debug.c), [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/page_view.c), [`src/render_doc.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/render_doc.c), [`tests/test_box_style.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/tests/test_box_style.c), [`tests/test_dom_debug.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/tests/test_dom_debug.c), [`tests/test_page_view.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/tests/test_page_view.c), [`tests/test_render_doc.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/tests/test_render_doc.c)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/css.h)
+- Imported by: [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/gui/browser_ui.c), [`gui/bui_mask_img.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/gui/bui_mask_img.c), [`include/box_tree.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/box_tree.h), [`src/box_style.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/box_style.c), [`src/box_tree.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/box_tree.c), [`src/dom_debug.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/dom_debug.c), [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/page_view.c), [`src/render_doc.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/render_doc.c), [`tests/test_box_style.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tests/test_box_style.c), [`tests/test_dom_debug.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tests/test_dom_debug.c), [`tests/test_page_view.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tests/test_page_view.c), [`tests/test_render_doc.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tests/test_render_doc.c)
 
 ## include/box_tree.h
 - Doc: bt_positioned: Stage 2: one positioned box in the final paint order.
@@ -128,25 +128,25 @@ Pages: [KB_include.md](Agent-KB_include), [KB_include_p2.md](Agent-KB_include_p2
 - Language: h
 - Symbols:
   - `bt_node` (struct, line 67)
-  - `bt_positioned` (struct, line 146)
-  - `bt_status` (enum, line 153)
+  - `bt_positioned` (struct, line 148)
+  - `bt_status` (enum, line 155)
   - `display` (type_alias, line 66) `typedef struct bt_node { bx_display display;`
-  - `box_index` (type_alias, line 146) `typedef struct bt_positioned { size_t box_index;`
+  - `box_index` (type_alias, line 148) `typedef struct bt_positioned { size_t box_index;`
   - `closed` (function, line 34) `* fails closed (BT_ERR_RANGE) instead of overflowing the stack. */ #define BT_MAX_DEPTH 64u #define BT_MAX_CHILDREN...`
-  - `one` (function, line 99) `* of forcing them all onto one (flex-wrap);`
-  - `line` (function, line 115) `* its line (already resolved from align-self / the * container's align-items by the caller). */ /* this node as a...`
-  - `node` (function, line 162) `* node (x/y parent-relative, w/h border-box). display:none nodes get a zero rect and * take no space. The caller...`
-  - `flow` (function, line 201) `* position is where the box would have started in flow (CSS 2.2 §10.3.7/§10.6.4);`
-  - `bottom` (function, line 208) `* bottom with auto top still anchors bottom (R8). * `placed` (may be NULL) marks which boxes have an in-flow rect in...`
-  - `placed` (function, line 215) `* box counts as placed (legacy behaviour). * bt_resolve_positioning delegates with NULL arrays (legacy behaviour)....`
-  - `bt_box_hidden` (function, line 233) `int bt_box_hidden(const pv_box_def *boxes, size_t nbox, size_t bid);`
-  - `bt_in_subtree` (function, line 239) `int bt_in_subtree(const pv_box_def *boxes, size_t nbox, size_t root, size_t bid);`
-  - `bt_oof_anchor` (function, line 253) `int bt_oof_anchor(const pv_box_def *boxes, size_t nbox, int bid);`
-  - `bt_oof_root` (function, line 254) `int bt_oof_root(const pv_box_def *boxes, size_t nbox, int bid);`
-  - `bt_fixed_pinned` (function, line 266) `int bt_fixed_pinned(const pv_box_def *boxes, size_t nbox, int bid);`
-  - `insets` (function, line 270) `* minus the two insets (px half + per-mille half of cb), an auto/unset inset * counting 0, never below 0. *both (may...`
-  - `bt_containing_block` (function, line 280) `void bt_containing_block(const pv_box_def *boxes, size_t nbox, size_t i, const double *box_x, const double *box_y...`
-  - `bt_defer_roots` (function, line 303) `size_t bt_defer_roots(const pv_box_def *boxes, size_t nbox, const bt_positioned *pos, size_t npos, const char...`
+  - `one` (function, line 101) `* of forcing them all onto one (flex-wrap);`
+  - `line` (function, line 117) `* its line (already resolved from align-self / the * container's align-items by the caller). */ /* this node as a...`
+  - `node` (function, line 164) `* node (x/y parent-relative, w/h border-box). display:none nodes get a zero rect and * take no space. The caller...`
+  - `flow` (function, line 203) `* position is where the box would have started in flow (CSS 2.2 §10.3.7/§10.6.4);`
+  - `bottom` (function, line 210) `* bottom with auto top still anchors bottom (R8). * `placed` (may be NULL) marks which boxes have an in-flow rect in...`
+  - `placed` (function, line 217) `* box counts as placed (legacy behaviour). * bt_resolve_positioning delegates with NULL arrays (legacy behaviour)....`
+  - `bt_box_hidden` (function, line 235) `int bt_box_hidden(const pv_box_def *boxes, size_t nbox, size_t bid);`
+  - `bt_in_subtree` (function, line 241) `int bt_in_subtree(const pv_box_def *boxes, size_t nbox, size_t root, size_t bid);`
+  - `bt_oof_anchor` (function, line 255) `int bt_oof_anchor(const pv_box_def *boxes, size_t nbox, int bid);`
+  - `bt_oof_root` (function, line 256) `int bt_oof_root(const pv_box_def *boxes, size_t nbox, int bid);`
+  - `bt_fixed_pinned` (function, line 268) `int bt_fixed_pinned(const pv_box_def *boxes, size_t nbox, int bid);`
+  - `insets` (function, line 272) `* minus the two insets (px half + per-mille half of cb), an auto/unset inset * counting 0, never below 0. *both (may...`
+  - `bt_containing_block` (function, line 282) `void bt_containing_block(const pv_box_def *boxes, size_t nbox, size_t i, const double *box_x, const double *box_y...`
+  - `bt_defer_roots` (function, line 305) `size_t bt_defer_roots(const pv_box_def *boxes, size_t nbox, const bt_positioned *pos, size_t npos, const char...`
   - `FREEDOM_BOX_TREE_H` (macro, line 2) `#define FREEDOM_BOX_TREE_H`
   - `BT_MAX_DEPTH` (macro, line 35) `#define BT_MAX_DEPTH`
   - `BT_MAX_CHILDREN` (macro, line 36) `#define BT_MAX_CHILDREN`
@@ -162,8 +162,8 @@ Pages: [KB_include.md](Agent-KB_include), [KB_include_p2.md](Agent-KB_include_p2
   - `BT_ALIGN_STRETCH` (macro, line 61) `#define BT_ALIGN_STRETCH`
   - `BT_MAUTO_LEFT` (macro, line 64) `#define BT_MAUTO_LEFT`
   - `BT_MAUTO_RIGHT` (macro, line 65) `#define BT_MAUTO_RIGHT`
-- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/box_style.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/flex_layout.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/page_view.h)
-- Imported by: [`fuzz/fuzz_box_tree.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/fuzz/fuzz_box_tree.c), [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/gui/browser_ui.c), [`src/box_tree.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/box_tree.c), [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/page_view.c), [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/tab.c), [`tests/test_box_tree.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/tests/test_box_tree.c)
+- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/box_style.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/flex_layout.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/page_view.h)
+- Imported by: [`fuzz/fuzz_box_tree.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/fuzz/fuzz_box_tree.c), [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/gui/browser_ui.c), [`src/box_tree.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/box_tree.c), [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/page_view.c), [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/tab.c), [`tests/test_box_tree.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tests/test_box_tree.c)
 
 ## include/browser.h
 - Doc: browser_closed: Transient status line (a toast, e.g. "blocked: insecure http link"). msg is...
@@ -198,7 +198,7 @@ Pages: [KB_include.md](Agent-KB_include), [KB_include_p2.md](Agent-KB_include_p2
   - `BROWSER_STATUS_MAX` (macro, line 24) `#define BROWSER_STATUS_MAX`
   - `BROWSER_STATUS_DURATION_MS` (macro, line 25) `#define BROWSER_STATUS_DURATION_MS`
   - `BROWSER_CLOSED_MAX` (macro, line 185) `#define BROWSER_CLOSED_MAX`
-- Imported by: [`fuzz/fuzz_browser.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/fuzz/fuzz_browser.c), [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/gui/browser_ui.c), [`src/browser.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/browser.c), [`tests/test_browser.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/tests/test_browser.c)
+- Imported by: [`fuzz/fuzz_browser.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/fuzz/fuzz_browser.c), [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/gui/browser_ui.c), [`src/browser.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/browser.c), [`tests/test_browser.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tests/test_browser.c)
 
 ## include/cached_fetch.h
 - Doc: cf_set_store: Cache-aware GET.
@@ -209,8 +209,8 @@ Pages: [KB_include.md](Agent-KB_include), [KB_include_p2.md](Agent-KB_include_p2
   - `cf_store` (function, line 31) `hc_store *cf_store(void);`
   - `cf_attach_redirect_memory` (function, line 38) `void cf_attach_redirect_memory(hc_store *store);`
   - `FREEDOM_CACHED_FETCH_H` (macro, line 2) `#define FREEDOM_CACHED_FETCH_H`
-- Depends on: [`include/http_cache.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/http_cache.h), [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/secure_fetch.h)
-- Imported by: [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/gui/browser_ui.c), [`src/cached_fetch.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/cached_fetch.c), [`tests/test_cached_fetch.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/tests/test_cached_fetch.c)
+- Depends on: [`include/http_cache.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/http_cache.h), [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/secure_fetch.h)
+- Imported by: [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/gui/browser_ui.c), [`src/cached_fetch.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/cached_fetch.c), [`tests/test_cached_fetch.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tests/test_cached_fetch.c)
 
 ## include/chrome_layout.h
 - Doc: chl_tab_rect: Computes the layout. tab_count >= 1 and 0 <= active < tab_count, else CHL_EINVAL *...
@@ -261,7 +261,7 @@ Pages: [KB_include.md](Agent-KB_include), [KB_include_p2.md](Agent-KB_include_p2
   - `CHL_FIND_FIELD_H` (macro, line 117) `#define CHL_FIND_FIELD_H`
   - `CHL_FIND_BTN` (macro, line 118) `#define CHL_FIND_BTN`
   - `CHL_FIND_COUNT_W` (macro, line 119) `#define CHL_FIND_COUNT_W`
-- Imported by: [`fuzz/fuzz_chrome_layout.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/fuzz/fuzz_chrome_layout.c), [`gui/browser_ui_internal.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/gui/browser_ui_internal.h), [`src/chrome_layout.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/chrome_layout.c), [`tests/test_chrome_layout.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/tests/test_chrome_layout.c)
+- Imported by: [`fuzz/fuzz_chrome_layout.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/fuzz/fuzz_chrome_layout.c), [`gui/browser_ui_internal.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/gui/browser_ui_internal.h), [`src/chrome_layout.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/chrome_layout.c), [`tests/test_chrome_layout.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tests/test_chrome_layout.c)
 
 ## include/compositor.h
 - Doc: cx_style: A box's resolved style, in the SAME value-spaces as css.h: position uses css_position...
@@ -279,163 +279,163 @@ Pages: [KB_include.md](Agent-KB_include), [KB_include_p2.md](Agent-KB_include_p2
   - `cx_ink_reach` (function, line 91) `double cx_ink_reach(const int (*layers)[6], int n, int outline_w, int outline_offset);`
   - `cx_span_visible` (function, line 95) `int cx_span_visible(double top, double h, double reach, double view_top, double view_h);`
   - `FREEDOM_COMPOSITOR_H` (macro, line 2) `#define FREEDOM_COMPOSITOR_H`
-- Imported by: [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/gui/browser_ui.c), [`src/box_tree.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/box_tree.c), [`src/compositor.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/compositor.c), [`tests/test_compositor.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/tests/test_compositor.c)
+- Imported by: [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/gui/browser_ui.c), [`src/box_tree.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/box_tree.c), [`src/compositor.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/compositor.c), [`tests/test_compositor.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tests/test_compositor.c)
 
 ## include/css.h
 - Doc: css_style: A resolved presentation.
 - Layer: utility
 - Language: h
 - Symbols:
-  - `css_style` (struct, line 606)
-  - `css_sel` (struct, line 1029)
-  - `css_media` (struct, line 1031)
-  - `css_drop` (struct, line 1103)
-  - `css_drop_log` (struct, line 1115)
-  - `css_attr` (struct, line 1144)
-  - `css_element` (struct, line 1154)
-  - `cvr_table` (struct, line 1226)
+  - `css_style` (struct, line 614)
+  - `css_sel` (struct, line 1040)
+  - `css_media` (struct, line 1042)
+  - `css_drop` (struct, line 1114)
+  - `css_drop_log` (struct, line 1126)
+  - `css_attr` (struct, line 1155)
+  - `css_element` (struct, line 1165)
+  - `cvr_table` (struct, line 1237)
   - `css_status` (enum, line 30)
   - `css_align` (enum, line 36)
   - `css_display` (enum, line 44)
-  - `css_justify` (enum, line 77)
-  - `css_font_family` (enum, line 126)
-  - `css_text_transform` (enum, line 132)
-  - `css_valign` (enum, line 137)
-  - `css_white_space` (enum, line 143)
-  - `css_list_style` (enum, line 149)
-  - `css_position` (enum, line 161)
-  - `css_box_sizing` (enum, line 168)
-  - `css_border_style` (enum, line 175)
-  - `css_flex_direction` (enum, line 182)
-  - `css_flex_wrap` (enum, line 188)
-  - `css_align_kw` (enum, line 194)
-  - `css_grid_flow` (enum, line 201)
-  - `css_float` (enum, line 207)
-  - `css_clear` (enum, line 213)
-  - `css_visibility` (enum, line 221)
-  - `css_overflow` (enum, line 230)
-  - `css_cursor` (enum, line 240)
-  - `css_text_overflow` (enum, line 253)
-  - `css_word_break` (enum, line 267)
-  - `css_text_decoration_style` (enum, line 274)
-  - `css_direction` (enum, line 281)
-  - `css_border_collapse` (enum, line 287)
-  - `css_empty_cells` (enum, line 293)
-  - `css_caption_side` (enum, line 299)
-  - `css_table_layout` (enum, line 305)
-  - `css_font_variant` (enum, line 311)
-  - `css_hyphens` (enum, line 317)
-  - `css_user_select` (enum, line 323)
-  - `css_appearance` (enum, line 329)
-  - `css_pointer_events` (enum, line 335)
-  - `css_bg_repeat` (enum, line 340)
-  - `css_bg_size` (enum, line 345)
-  - `css_bg_clip` (enum, line 349)
-  - `css_bg_origin` (enum, line 354)
-  - `css_bg_attachment` (enum, line 358)
-  - `css_isolation` (enum, line 362)
-  - `css_content_visibility` (enum, line 371)
-  - `css_image_rendering` (enum, line 375)
-  - `css_color_scheme` (enum, line 379)
-  - `css_print_color_adjust` (enum, line 383)
-  - `css_forced_color_adjust` (enum, line 387)
-  - `css_mix_blend` (enum, line 392)
-  - `css_object_fit` (enum, line 400)
-  - `css_list_pos` (enum, line 412)
-  - `css_font_kerning` (enum, line 416)
-  - `css_text_rendering` (enum, line 420)
-  - `css_font_stretch` (enum, line 425)
-  - `css_resize` (enum, line 431)
-  - `css_scroll_behavior` (enum, line 435)
-  - `css_touch_action` (enum, line 439)
-  - `css_overscroll` (enum, line 443)
-  - `css_column_fill` (enum, line 448)
-  - `css_column_span` (enum, line 453)
-  - `css_backface` (enum, line 457)
-  - `css_pct_slot` (enum, line 534)
-  - `css_drop_cause` (enum, line 1090)
-  - `color` (type_alias, line 606) `typedef struct css_style { int color;`
-  - `css_sheet` (type_alias, line 1023) `typedef struct css_sheet css_sheet;`
-  - `prefers_dark` (type_alias, line 1030) `typedef struct css_media { int prefers_dark;`
-  - `prop` (type_alias, line 1103) `typedef struct css_drop { char prop[CSS_DROP_PROP_MAX];`
-  - `verbatim` (function, line 92) `* the quoted row strings verbatim (flex_layout parses them);`
-  - `POINTER` (function, line 235) `* POINTER (shows the hand cursor already used for links) from every other value * (shows the default arrow);`
-  - `container` (function, line 678) `* container (Display 3 section 2);`
-  - `family` (function, line 723) `* LOCAL family (spec/text_shape.md section 7);`
-  - `translate` (function, line 897) `* translate()/translateX()/translateY();`
-  - `scaleY` (function, line 898) `* scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);`
-  - `declared` (function, line 902) `* function was not declared (identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not...`
-  - `element` (function, line 907) `* so two different rules matching the same element (e.g. one setting * translate, a more specific one setting...`
-  - `slots` (function, line 914) `* parse time into ALL seven slots (singular matrices fail closed);`
-  - `css_sheet_uses_counters` (function, line 1059) `int css_sheet_uses_counters(const css_sheet *sheet);`
-  - `css_sheet_uses_containers` (function, line 1063) `int css_sheet_uses_containers(const css_sheet *sheet);`
-  - `palette` (function, line 1080) `* so an inactive theme * palette (a dark palette in a light render) can never clobber the active one. *...`
-  - `css_free` (function, line 1130) `void css_free(css_sheet *s);`
-  - `order` (function, line 1133) `* cascade order (specificity, then document order), then the element's own * inline_style (which wins)....`
-  - `inherited_px` (function, line 1250) `* whose PARENT computes to inherited_px (<= 0 = unknown -> the CSS initial). * * Exported because the caller that...`
-  - `css_ua_heading_em` (function, line 1262) `double css_ua_heading_em(int level);`
-  - `name` (function, line 1267) `* name (NULL = not a heading). */ double css_computed_font_size_for_tag(const css_style *o, double inherited_px...`
-  - `css_font_face_count` (function, line 1277) `size_t css_font_face_count(const css_sheet *sheet);`
-  - `css_font_face_at` (function, line 1278) `int css_font_face_at(const css_sheet *sheet, size_t i, char *family, size_t fam_cap, char *src_url, size_t url_cap);`
-  - `css_resolve_anim_keyframes` (function, line 1286) `void css_resolve_anim_keyframes(css_style *s, const css_sheet *sheet);`
+  - `css_justify` (enum, line 85)
+  - `css_font_family` (enum, line 134)
+  - `css_text_transform` (enum, line 140)
+  - `css_valign` (enum, line 145)
+  - `css_white_space` (enum, line 151)
+  - `css_list_style` (enum, line 157)
+  - `css_position` (enum, line 169)
+  - `css_box_sizing` (enum, line 176)
+  - `css_border_style` (enum, line 183)
+  - `css_flex_direction` (enum, line 190)
+  - `css_flex_wrap` (enum, line 196)
+  - `css_align_kw` (enum, line 202)
+  - `css_grid_flow` (enum, line 209)
+  - `css_float` (enum, line 215)
+  - `css_clear` (enum, line 221)
+  - `css_visibility` (enum, line 229)
+  - `css_overflow` (enum, line 238)
+  - `css_cursor` (enum, line 248)
+  - `css_text_overflow` (enum, line 261)
+  - `css_word_break` (enum, line 275)
+  - `css_text_decoration_style` (enum, line 282)
+  - `css_direction` (enum, line 289)
+  - `css_border_collapse` (enum, line 295)
+  - `css_empty_cells` (enum, line 301)
+  - `css_caption_side` (enum, line 307)
+  - `css_table_layout` (enum, line 313)
+  - `css_font_variant` (enum, line 319)
+  - `css_hyphens` (enum, line 325)
+  - `css_user_select` (enum, line 331)
+  - `css_appearance` (enum, line 337)
+  - `css_pointer_events` (enum, line 343)
+  - `css_bg_repeat` (enum, line 348)
+  - `css_bg_size` (enum, line 353)
+  - `css_bg_clip` (enum, line 357)
+  - `css_bg_origin` (enum, line 362)
+  - `css_bg_attachment` (enum, line 366)
+  - `css_isolation` (enum, line 370)
+  - `css_content_visibility` (enum, line 379)
+  - `css_image_rendering` (enum, line 383)
+  - `css_color_scheme` (enum, line 387)
+  - `css_print_color_adjust` (enum, line 391)
+  - `css_forced_color_adjust` (enum, line 395)
+  - `css_mix_blend` (enum, line 400)
+  - `css_object_fit` (enum, line 408)
+  - `css_list_pos` (enum, line 420)
+  - `css_font_kerning` (enum, line 424)
+  - `css_text_rendering` (enum, line 428)
+  - `css_font_stretch` (enum, line 433)
+  - `css_resize` (enum, line 439)
+  - `css_scroll_behavior` (enum, line 443)
+  - `css_touch_action` (enum, line 447)
+  - `css_overscroll` (enum, line 451)
+  - `css_column_fill` (enum, line 456)
+  - `css_column_span` (enum, line 461)
+  - `css_backface` (enum, line 465)
+  - `css_pct_slot` (enum, line 542)
+  - `css_drop_cause` (enum, line 1101)
+  - `color` (type_alias, line 614) `typedef struct css_style { int color;`
+  - `css_sheet` (type_alias, line 1034) `typedef struct css_sheet css_sheet;`
+  - `prefers_dark` (type_alias, line 1041) `typedef struct css_media { int prefers_dark;`
+  - `prop` (type_alias, line 1114) `typedef struct css_drop { char prop[CSS_DROP_PROP_MAX];`
+  - `verbatim` (function, line 100) `* the quoted row strings verbatim (flex_layout parses them);`
+  - `POINTER` (function, line 243) `* POINTER (shows the hand cursor already used for links) from every other value * (shows the default arrow);`
+  - `container` (function, line 686) `* container (Display 3 section 2);`
+  - `family` (function, line 734) `* LOCAL family (spec/text_shape.md section 7);`
+  - `translate` (function, line 908) `* translate()/translateX()/translateY();`
+  - `scaleY` (function, line 909) `* scaleY() as a PERCENT of identity (100 = scale(1), matching font_scale's * convention);`
+  - `declared` (function, line 913) `* function was not declared (identity: 0 offset / 100% scale / 0deg). * Percentage translate arguments are not...`
+  - `element` (function, line 918) `* so two different rules matching the same element (e.g. one setting * translate, a more specific one setting...`
+  - `slots` (function, line 925) `* parse time into ALL seven slots (singular matrices fail closed);`
+  - `css_sheet_uses_counters` (function, line 1070) `int css_sheet_uses_counters(const css_sheet *sheet);`
+  - `css_sheet_uses_containers` (function, line 1074) `int css_sheet_uses_containers(const css_sheet *sheet);`
+  - `palette` (function, line 1091) `* so an inactive theme * palette (a dark palette in a light render) can never clobber the active one. *...`
+  - `css_free` (function, line 1141) `void css_free(css_sheet *s);`
+  - `order` (function, line 1144) `* cascade order (specificity, then document order), then the element's own * inline_style (which wins)....`
+  - `inherited_px` (function, line 1261) `* whose PARENT computes to inherited_px (<= 0 = unknown -> the CSS initial). * * Exported because the caller that...`
+  - `css_ua_heading_em` (function, line 1273) `double css_ua_heading_em(int level);`
+  - `name` (function, line 1278) `* name (NULL = not a heading). */ double css_computed_font_size_for_tag(const css_style *o, double inherited_px...`
+  - `css_font_face_count` (function, line 1288) `size_t css_font_face_count(const css_sheet *sheet);`
+  - `css_font_face_at` (function, line 1289) `int css_font_face_at(const css_sheet *sheet, size_t i, char *family, size_t fam_cap, char *src_url, size_t url_cap);`
+  - `css_resolve_anim_keyframes` (function, line 1297) `void css_resolve_anim_keyframes(css_style *s, const css_sheet *sheet);`
   - `FREEDOM_CSS_H` (macro, line 2) `#define FREEDOM_CSS_H`
-  - `CSS_DISP_INLINE_OUTER` (macro, line 74) `#define CSS_DISP_INLINE_OUTER`
-  - `CSS_DISP_INNER_MASK` (macro, line 75) `#define CSS_DISP_INNER_MASK`
-  - `CSS_GAP_MAX` (macro, line 88) `#define CSS_GAP_MAX`
-  - `CSS_GRID_COLS_MAX` (macro, line 89) `#define CSS_GRID_COLS_MAX`
-  - `CSS_GRID_TRACKS_MAX` (macro, line 90) `#define CSS_GRID_TRACKS_MAX`
-  - `CSS_GRID_AREAS_MAX` (macro, line 96) `#define CSS_GRID_AREAS_MAX`
-  - `CSS_GRAD_STOPS_MAX` (macro, line 97) `#define CSS_GRAD_STOPS_MAX`
-  - `CSS_LINE_MIN` (macro, line 98) `#define CSS_LINE_MIN`
-  - `CSS_LINE_MAX` (macro, line 99) `#define CSS_LINE_MAX`
-  - `CSS_LINE_ABS_BASE` (macro, line 104) `#define CSS_LINE_ABS_BASE`
-  - `CSS_LINE_ABS_MAX_PX` (macro, line 105) `#define CSS_LINE_ABS_MAX_PX`
-  - `CSS_SVG_PAINT_NONE` (macro, line 106) `#define CSS_SVG_PAINT_NONE`
-  - `CSS_FONT_LIST_MAX` (macro, line 107) `#define CSS_FONT_LIST_MAX`
-  - `CSS_URL_MAX` (macro, line 108) `#define CSS_URL_MAX`
-  - `CSS_DECO_UNDERLINE` (macro, line 120) `#define CSS_DECO_UNDERLINE`
-  - `CSS_DECO_LINE_THROUGH` (macro, line 121) `#define CSS_DECO_LINE_THROUGH`
-  - `CSS_DECO_OVERLINE` (macro, line 122) `#define CSS_DECO_OVERLINE`
-  - `CSS_CONTAIN_SIZE` (macro, line 366) `#define CSS_CONTAIN_SIZE`
-  - `CSS_CONTAIN_LAYOUT` (macro, line 367) `#define CSS_CONTAIN_LAYOUT`
-  - `CSS_CONTAIN_STYLE` (macro, line 368) `#define CSS_CONTAIN_STYLE`
-  - `CSS_CONTAIN_PAINT` (macro, line 369) `#define CSS_CONTAIN_PAINT`
-  - `CSS_OBJPOS_PACK` (macro, line 408) `#define CSS_OBJPOS_PACK(x_pm, y_pm)`
-  - `CSS_OBJPOS_X` (macro, line 409) `#define CSS_OBJPOS_X(p)`
-  - `CSS_OBJPOS_Y` (macro, line 410) `#define CSS_OBJPOS_Y(p)`
-  - `CSS_BORDER_W_MAX` (macro, line 464) `#define CSS_BORDER_W_MAX`
-  - `CSS_BORDER_SPACING_MAX` (macro, line 465) `#define CSS_BORDER_SPACING_MAX`
-  - `CSS_FLEX_FACTOR_MAX` (macro, line 466) `#define CSS_FLEX_FACTOR_MAX`
-  - `CSS_GRID_SPAN_MAX` (macro, line 467) `#define CSS_GRID_SPAN_MAX`
-  - `CSS_SPACING_MAX` (macro, line 471) `#define CSS_SPACING_MAX`
-  - `CSS_SHADOW_MAX` (macro, line 472) `#define CSS_SHADOW_MAX`
-  - `CSS_BSHADOW_LAYERS` (macro, line 473) `#define CSS_BSHADOW_LAYERS`
-  - `CSS_LEN_MAX` (macro, line 478) `#define CSS_LEN_MAX`
-  - `CSS_LEN_UNSET` (macro, line 479) `#define CSS_LEN_UNSET`
-  - `CSS_LEN_AUTO` (macro, line 480) `#define CSS_LEN_AUTO`
-  - `CSS_LEN_END` (macro, line 481) `#define CSS_LEN_END`
-  - `CSS_LEN_MIN_CONTENT` (macro, line 488) `#define CSS_LEN_MIN_CONTENT`
-  - `CSS_LEN_MAX_CONTENT` (macro, line 489) `#define CSS_LEN_MAX_CONTENT`
-  - `CSS_LEN_FIT_CONTENT` (macro, line 490) `#define CSS_LEN_FIT_CONTENT`
-  - `CSS_LEN_IS_INTRINSIC` (macro, line 493) `#define CSS_LEN_IS_INTRINSIC(v)`
-  - `CSS_PCT_MAX` (macro, line 516) `#define CSS_PCT_MAX`
-  - `CSS_EM_MILLI_MAX` (macro, line 522) `#define CSS_EM_MILLI_MAX`
-  - `CSS_FONT_SIZE_MAX` (macro, line 528) `#define CSS_FONT_SIZE_MAX`
-  - `CSS_COLUMN_COUNT_MAX` (macro, line 532) `#define CSS_COLUMN_COUNT_MAX`
-  - `CSS_MAX_COMPOUNDS` (macro, line 587) `#define CSS_MAX_COMPOUNDS`
-  - `CSS_MAX_ATTR_SEL` (macro, line 591) `#define CSS_MAX_ATTR_SEL`
-  - `CSS_MAX_PSEUDO_SEL` (macro, line 595) `#define CSS_MAX_PSEUDO_SEL`
-  - `CSS_NTH_MAX` (macro, line 599) `#define CSS_NTH_MAX`
-  - `CSS_MAX_KF_STOPS` (macro, line 937) `#define CSS_MAX_KF_STOPS`
-  - `CSS_MEDIA_DEFAULT_WIDTH` (macro, line 1043) `#define CSS_MEDIA_DEFAULT_WIDTH`
-  - `CSS_MEDIA_DEFAULT_HEIGHT` (macro, line 1048) `#define CSS_MEDIA_DEFAULT_HEIGHT`
-  - `CSS_DROP_PROP_MAX` (macro, line 1095) `#define CSS_DROP_PROP_MAX`
-  - `CSS_DROP_VAL_MAX` (macro, line 1096) `#define CSS_DROP_VAL_MAX`
-  - `CSS_PSEUDO_BEFORE` (macro, line 1236) `#define CSS_PSEUDO_BEFORE`
-  - `CSS_PSEUDO_AFTER` (macro, line 1237) `#define CSS_PSEUDO_AFTER`
-  - `CSS_PSEUDO_PLACEHOLDER` (macro, line 1238) `#define CSS_PSEUDO_PLACEHOLDER`
-- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/css_color.h), [`include/css_counter.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/css_counter.h), [`include/css_mq.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/css_mq.h)
-- Imported by: [`fuzz/fuzz_css.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/fuzz/fuzz_css.c), [`fuzz/fuzz_text_case.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/fuzz/fuzz_text_case.c), [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/gui/browser_ui.c), [`gui/bui_mask_img.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/gui/bui_mask_img.c), [`gui/bui_theme.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/gui/bui_theme.c), [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/box_style.h), [`include/css_chain.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/css_chain.h), [`include/css_computed.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/css_computed.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/css_decl.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/css_select.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/page_view.h), [`include/pres_hints.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/pres_hints.h), [`include/sheet_cache.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/sheet_cache.h), [`src/box_tree.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/box_tree.c), [`src/compositor.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/compositor.c), [`src/css.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/css.c), [`src/css_box.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/css_box.c), [`src/css_length.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/css_length.c), [`src/css_text.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/css_text.c), [`src/css_values.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/css_values.c), [`src/dom_debug.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/dom_debug.c), [`src/js_native.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/js_native.c), [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/page_view.c), [`src/render_doc.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/render_doc.c), [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/tab.c), [`src/text_case.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/text_case.c), [`src/text_shape.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/text_shape.c), [`tests/test_box_tree.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/tests/test_box_tree.c), [`tests/test_compositor.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/tests/test_compositor.c), [`tests/test_css.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/tests/test_css.c), [`tests/test_css_drops.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/tests/test_css_drops.c), [`tests/test_css_gradient.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/tests/test_css_gradient.c), [`tests/test_css_length.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/tests/test_css_length.c), [`tests/test_css_text.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/tests/test_css_text.c), [`tests/test_css_values.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/tests/test_css_values.c), [`tests/test_dom_debug.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/tests/test_dom_debug.c), [`tests/test_page_view.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/tests/test_page_view.c), [`tests/test_render_doc.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/tests/test_render_doc.c), [`tests/test_tab.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/tests/test_tab.c), [`tests/test_text_case.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/tests/test_text_case.c), [`tests/test_text_shape.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/tests/test_text_shape.c), [`tests/test_webfont_load.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/tests/test_webfont_load.c)
+  - `CSS_DISP_INLINE_OUTER` (macro, line 82) `#define CSS_DISP_INLINE_OUTER`
+  - `CSS_DISP_INNER_MASK` (macro, line 83) `#define CSS_DISP_INNER_MASK`
+  - `CSS_GAP_MAX` (macro, line 96) `#define CSS_GAP_MAX`
+  - `CSS_GRID_COLS_MAX` (macro, line 97) `#define CSS_GRID_COLS_MAX`
+  - `CSS_GRID_TRACKS_MAX` (macro, line 98) `#define CSS_GRID_TRACKS_MAX`
+  - `CSS_GRID_AREAS_MAX` (macro, line 104) `#define CSS_GRID_AREAS_MAX`
+  - `CSS_GRAD_STOPS_MAX` (macro, line 105) `#define CSS_GRAD_STOPS_MAX`
+  - `CSS_LINE_MIN` (macro, line 106) `#define CSS_LINE_MIN`
+  - `CSS_LINE_MAX` (macro, line 107) `#define CSS_LINE_MAX`
+  - `CSS_LINE_ABS_BASE` (macro, line 112) `#define CSS_LINE_ABS_BASE`
+  - `CSS_LINE_ABS_MAX_PX` (macro, line 113) `#define CSS_LINE_ABS_MAX_PX`
+  - `CSS_SVG_PAINT_NONE` (macro, line 114) `#define CSS_SVG_PAINT_NONE`
+  - `CSS_FONT_LIST_MAX` (macro, line 115) `#define CSS_FONT_LIST_MAX`
+  - `CSS_URL_MAX` (macro, line 116) `#define CSS_URL_MAX`
+  - `CSS_DECO_UNDERLINE` (macro, line 128) `#define CSS_DECO_UNDERLINE`
+  - `CSS_DECO_LINE_THROUGH` (macro, line 129) `#define CSS_DECO_LINE_THROUGH`
+  - `CSS_DECO_OVERLINE` (macro, line 130) `#define CSS_DECO_OVERLINE`
+  - `CSS_CONTAIN_SIZE` (macro, line 374) `#define CSS_CONTAIN_SIZE`
+  - `CSS_CONTAIN_LAYOUT` (macro, line 375) `#define CSS_CONTAIN_LAYOUT`
+  - `CSS_CONTAIN_STYLE` (macro, line 376) `#define CSS_CONTAIN_STYLE`
+  - `CSS_CONTAIN_PAINT` (macro, line 377) `#define CSS_CONTAIN_PAINT`
+  - `CSS_OBJPOS_PACK` (macro, line 416) `#define CSS_OBJPOS_PACK(x_pm, y_pm)`
+  - `CSS_OBJPOS_X` (macro, line 417) `#define CSS_OBJPOS_X(p)`
+  - `CSS_OBJPOS_Y` (macro, line 418) `#define CSS_OBJPOS_Y(p)`
+  - `CSS_BORDER_W_MAX` (macro, line 472) `#define CSS_BORDER_W_MAX`
+  - `CSS_BORDER_SPACING_MAX` (macro, line 473) `#define CSS_BORDER_SPACING_MAX`
+  - `CSS_FLEX_FACTOR_MAX` (macro, line 474) `#define CSS_FLEX_FACTOR_MAX`
+  - `CSS_GRID_SPAN_MAX` (macro, line 475) `#define CSS_GRID_SPAN_MAX`
+  - `CSS_SPACING_MAX` (macro, line 479) `#define CSS_SPACING_MAX`
+  - `CSS_SHADOW_MAX` (macro, line 480) `#define CSS_SHADOW_MAX`
+  - `CSS_BSHADOW_LAYERS` (macro, line 481) `#define CSS_BSHADOW_LAYERS`
+  - `CSS_LEN_MAX` (macro, line 486) `#define CSS_LEN_MAX`
+  - `CSS_LEN_UNSET` (macro, line 487) `#define CSS_LEN_UNSET`
+  - `CSS_LEN_AUTO` (macro, line 488) `#define CSS_LEN_AUTO`
+  - `CSS_LEN_END` (macro, line 489) `#define CSS_LEN_END`
+  - `CSS_LEN_MIN_CONTENT` (macro, line 496) `#define CSS_LEN_MIN_CONTENT`
+  - `CSS_LEN_MAX_CONTENT` (macro, line 497) `#define CSS_LEN_MAX_CONTENT`
+  - `CSS_LEN_FIT_CONTENT` (macro, line 498) `#define CSS_LEN_FIT_CONTENT`
+  - `CSS_LEN_IS_INTRINSIC` (macro, line 501) `#define CSS_LEN_IS_INTRINSIC(v)`
+  - `CSS_PCT_MAX` (macro, line 524) `#define CSS_PCT_MAX`
+  - `CSS_EM_MILLI_MAX` (macro, line 530) `#define CSS_EM_MILLI_MAX`
+  - `CSS_FONT_SIZE_MAX` (macro, line 536) `#define CSS_FONT_SIZE_MAX`
+  - `CSS_COLUMN_COUNT_MAX` (macro, line 540) `#define CSS_COLUMN_COUNT_MAX`
+  - `CSS_MAX_COMPOUNDS` (macro, line 595) `#define CSS_MAX_COMPOUNDS`
+  - `CSS_MAX_ATTR_SEL` (macro, line 599) `#define CSS_MAX_ATTR_SEL`
+  - `CSS_MAX_PSEUDO_SEL` (macro, line 603) `#define CSS_MAX_PSEUDO_SEL`
+  - `CSS_NTH_MAX` (macro, line 607) `#define CSS_NTH_MAX`
+  - `CSS_MAX_KF_STOPS` (macro, line 948) `#define CSS_MAX_KF_STOPS`
+  - `CSS_MEDIA_DEFAULT_WIDTH` (macro, line 1054) `#define CSS_MEDIA_DEFAULT_WIDTH`
+  - `CSS_MEDIA_DEFAULT_HEIGHT` (macro, line 1059) `#define CSS_MEDIA_DEFAULT_HEIGHT`
+  - `CSS_DROP_PROP_MAX` (macro, line 1106) `#define CSS_DROP_PROP_MAX`
+  - `CSS_DROP_VAL_MAX` (macro, line 1107) `#define CSS_DROP_VAL_MAX`
+  - `CSS_PSEUDO_BEFORE` (macro, line 1247) `#define CSS_PSEUDO_BEFORE`
+  - `CSS_PSEUDO_AFTER` (macro, line 1248) `#define CSS_PSEUDO_AFTER`
+  - `CSS_PSEUDO_PLACEHOLDER` (macro, line 1249) `#define CSS_PSEUDO_PLACEHOLDER`
+- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/css_color.h), [`include/css_counter.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/css_counter.h), [`include/css_mq.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/css_mq.h)
+- Imported by: [`fuzz/fuzz_css.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/fuzz/fuzz_css.c), [`fuzz/fuzz_text_case.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/fuzz/fuzz_text_case.c), [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/gui/browser_ui.c), [`gui/bui_mask_img.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/gui/bui_mask_img.c), [`gui/bui_theme.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/gui/bui_theme.c), [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/box_style.h), [`include/css_chain.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/css_chain.h), [`include/css_computed.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/css_computed.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/css_decl.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/css_select.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/page_view.h), [`include/pres_hints.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/pres_hints.h), [`include/sheet_cache.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/sheet_cache.h), [`src/box_tree.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/box_tree.c), [`src/compositor.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/compositor.c), [`src/css.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/css.c), [`src/css_box.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/css_box.c), [`src/css_length.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/css_length.c), [`src/css_text.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/css_text.c), [`src/css_values.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/css_values.c), [`src/dom_debug.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/dom_debug.c), [`src/js_native.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/js_native.c), [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/page_view.c), [`src/render_doc.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/render_doc.c), [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/tab.c), [`src/text_case.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/text_case.c), [`src/text_shape.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/text_shape.c), [`tests/test_box_tree.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tests/test_box_tree.c), [`tests/test_compositor.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tests/test_compositor.c), [`tests/test_css.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tests/test_css.c), [`tests/test_css_drops.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tests/test_css_drops.c), [`tests/test_css_gradient.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tests/test_css_gradient.c), [`tests/test_css_length.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tests/test_css_length.c), [`tests/test_css_text.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tests/test_css_text.c), [`tests/test_css_values.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tests/test_css_values.c), [`tests/test_dom_debug.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tests/test_dom_debug.c), [`tests/test_page_view.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tests/test_page_view.c), [`tests/test_render_doc.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tests/test_render_doc.c), [`tests/test_tab.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tests/test_tab.c), [`tests/test_text_case.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tests/test_text_case.c), [`tests/test_text_shape.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tests/test_text_shape.c), [`tests/test_webfont_load.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tests/test_webfont_load.c)
 
 ## include/css_atrule.h
 - Doc: car_ops: The questions @supports asks the caller's own engine. prop is lowercased and * both...
@@ -452,7 +452,7 @@ Pages: [KB_include.md](Agent-KB_include), [KB_include_p2.md](Agent-KB_include_p2
   - `CAR_MAX_LAYERS` (macro, line 16) `#define CAR_MAX_LAYERS`
   - `CAR_LAYER_NAME_MAX` (macro, line 17) `#define CAR_LAYER_NAME_MAX`
   - `CAR_INLINE_SPEC` (macro, line 18) `#define CAR_INLINE_SPEC`
-- Imported by: [`src/css.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/css.c), [`src/css_atrule.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/css_atrule.c), [`tests/test_css_atrule.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/tests/test_css_atrule.c)
+- Imported by: [`src/css.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/css.c), [`src/css_atrule.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/css_atrule.c), [`tests/test_css_atrule.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tests/test_css_atrule.c)
 
 ## include/css_box.h
 - Layer: utility
@@ -486,8 +486,8 @@ Pages: [KB_include.md](Agent-KB_include), [KB_include_p2.md](Agent-KB_include_p2
   - `CB_AUTO_VALUE` (macro, line 11) `#define CB_AUTO_VALUE`
   - `CB_AUTO_RESET` (macro, line 12) `#define CB_AUTO_RESET`
   - `CB_AUTO_RESET_NONE` (macro, line 13) `#define CB_AUTO_RESET_NONE`
-- Depends on: [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/css_decl.h)
-- Imported by: [`src/css.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/css.c), [`src/css_box.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/css_box.c), [`src/css_mq.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/css_mq.c), [`src/css_text.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/src/css_text.c), [`tests/test_css_box.c`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/tests/test_css_box.c)
+- Depends on: [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/css_decl.h)
+- Imported by: [`src/css.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/css.c), [`src/css_box.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/css_box.c), [`src/css_mq.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/css_mq.c), [`src/css_text.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/src/css_text.c), [`tests/test_css_box.c`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tests/test_css_box.c)
 
 
 Next: [KB_include_p2.md](Agent-KB_include_p2)

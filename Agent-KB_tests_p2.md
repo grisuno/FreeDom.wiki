@@ -394,7 +394,7 @@ static void test_vendor_prefixes(v...`
   - `downstream` (function, line 663) `* and deciding whether to fetch happens downstream (render_doc.c) */ assert_string_equal(css_parse_inline(...`
   - `invalid` (function, line 765) `* invalid (fail closed), not silently coerced into some default. */ css_style s = css_parse_inline("color...`
   - `terminator` (function, line 2014) `* terminator (consumed, not painted);`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/css.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/css_select.h), [`include/css_vars.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/css_vars.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/flex_layout.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/webfont.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/css.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/css_select.h), [`include/css_vars.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/css_vars.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/flex_layout.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/webfont.h)
 
 ## tests/test_css_atrule.c
 - Doc: test_css_atrule -- @supports evaluation and @layer ranks (spec/css_atrule.md).
@@ -411,7 +411,7 @@ static void test_vendor_prefixes(v...`
   - `test_layer_ranks_first_appearance` (function, line 73) `static void test_layer_ranks_first_appearance(void **state)`
   - `test_effective_spec_orders` (function, line 87) `static void test_effective_spec_orders(void **state)`
   - `main` (function, line 102) `int main(void)`
-- Depends on: [`include/css_atrule.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/css_atrule.h)
+- Depends on: [`include/css_atrule.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/css_atrule.h)
 
 ## tests/test_css_box.c
 - Doc: test_lineheight_abs_vs_scale: line-height (CSS 2.1 10.8.1): a number, a percentage and an em...
@@ -424,14 +424,16 @@ static void test_vendor_prefixes(v...`
   - `test_emit_len_claims_both_halves` (function, line 34) `static void test_emit_len_claims_both_halves(void **state)`
   - `test_box4_partial_fails_closed` (function, line 44) `static void test_box4_partial_fails_closed(void **state)`
   - `test_align_display_gap` (function, line 52) `static void test_align_display_gap(void **state)`
-  - `test_grid_repeat_autofill_dropped` (function, line 71) `static void test_grid_repeat_autofill_dropped(void **state)`
-  - `test_fit_content_trim` (function, line 78) `static void test_fit_content_trim(void **state)`
-  - `test_lineheight_abs_vs_scale` (function, line 94) `static void test_lineheight_abs_vs_scale(void **state)`
-  - `test_clip_inset_edges` (function, line 110) `static void test_clip_inset_edges(void **state)`
-  - `test_clip_inset_rejects` (function, line 135) `static void test_clip_inset_rejects(void **state)`
-  - `test_grid_rows_many_strings_fail_closed` (function, line 149) `static void test_grid_rows_many_strings_fail_closed(void **state)`
-  - `main` (function, line 160) `int main(void)`
-- Depends on: [`include/css_box.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/css_box.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/css_decl.h)
+  - `test_grid_repeat_autofill_dropped` (function, line 72) `static void test_grid_repeat_autofill_dropped(void **state)`
+  - `test_fit_content_trim` (function, line 79) `static void test_fit_content_trim(void **state)`
+  - `test_lineheight_abs_vs_scale` (function, line 95) `static void test_lineheight_abs_vs_scale(void **state)`
+  - `test_clip_inset_edges` (function, line 111) `static void test_clip_inset_edges(void **state)`
+  - `test_clip_inset_rejects` (function, line 136) `static void test_clip_inset_rejects(void **state)`
+  - `test_grid_rows_many_strings_fail_closed` (function, line 150) `static void test_grid_rows_many_strings_fail_closed(void **state)`
+  - `test_grid_line_names` (function, line 163) `static void test_grid_line_names(void **state)`
+  - `test_grid_minmax_mins` (function, line 178) `static void test_grid_minmax_mins(void **state)`
+  - `main` (function, line 200) `int main(void)`
+- Depends on: [`include/css_box.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/css_box.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/css_decl.h)
 
 ## tests/test_css_color.c
 - Doc: test_hsl_fractional_hue: A fractional hue is a <number> too (and hsl() takes an <angle>, whose...
@@ -478,22 +480,7 @@ static void test...`
   - `main` (function, line 381) `int main(void)`
   - `oklch` (function, line 176) `* Tailwind v4 writes its whole palette in oklch();`
   - `rgba` (function, line 340) `* rgba(0,0,0,0)). Minifiers and frameworks write it as #0000, rgba(0,0,0,0) or * hsla(...,0);`
-- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/css_color.h)
-
-## tests/test_css_computed.c
-- Layer: testing
-- Language: c
-- Symbols:
-  - `get` (function, line 11) `static const char *get(const css_style *st, double fpx, int icol, const char *p)`
-  - `blank` (function, line 18) `static css_style blank(void)`
-  - `test_initial_values` (function, line 29) `static void test_initial_values(void **state)`
-  - `test_declared_values` (function, line 48) `static void test_declared_values(void **state)`
-  - `test_ua_display_by_tag` (function, line 73) `static void test_ua_display_by_tag(void **state)`
-  - `test_color_inherits` (function, line 91) `static void test_color_inherits(void **state)`
-  - `test_unknown_property_is_empty` (function, line 99) `static void test_unknown_property_is_empty(void **state)`
-  - `test_enumeration` (function, line 111) `static void test_enumeration(void **state)`
-  - `main` (function, line 125) `int main(void)`
-- Depends on: [`include/css_computed.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/css_computed.h)
+- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/css_color.h)
 
 
 Next: [KB_tests_p3.md](Agent-KB_tests_p3)

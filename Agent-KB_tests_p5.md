@@ -1,6 +1,49 @@
 # Subsystem: tests (page 5 of 9)
 Previous: [KB_tests_p4.md](Agent-KB_tests_p4)
 
+## tests/test_http_cache.c
+- Layer: testing
+- Language: c
+- Symbols:
+  - `meta_of` (function, line 18) `static hc_meta meta_of(const char *cc, const char *etag, const char *lm, const char *date,
+      ...`
+  - `test_http_date_parses_imf_fixdate` (function, line 35) `static void test_http_date_parses_imf_fixdate(void **state)`
+  - `test_lifetime_rules_in_order` (function, line 44) `static void test_lifetime_rules_in_order(void **state)`
+  - `test_classify_fresh_revalidate_unusable` (function, line 63) `static void test_classify_fresh_revalidate_unusable(void **state)`
+  - `test_storable_rules` (function, line 76) `static void test_storable_rules(void **state)`
+  - `setup` (function, line 93) `static int setup(void **state)`
+  - `teardown` (function, line 98) `static int teardown(void **state)`
+  - `count_files` (function, line 105) `static size_t count_files(const char *skip)`
+  - `test_put_get_roundtrip_and_no_plaintext_on_disk` (function, line 115) `static void test_put_get_roundtrip_and_no_plaintext_on_disk(void **state)`
+  - `test_partitions_do_not_share_entries` (function, line 138) `static void test_partitions_do_not_share_entries(void **state)`
+  - `test_tampered_entry_is_removed_and_misses` (function, line 151) `static void test_tampered_entry_is_removed_and_misses(void **state)`
+  - `test_foreign_profile_key_empties_the_cache` (function, line 175) `static void test_foreign_profile_key_empties_the_cache(void **state)`
+  - `test_redirect_memory_persists_and_expires` (function, line 189) `static void test_redirect_memory_persists_and_expires(void **state)`
+  - `test_clear_removes_every_entry` (function, line 207) `static void test_clear_removes_every_entry(void **state)`
+  - `main` (function, line 220) `int main(void)`
+  - `_GNU_SOURCE` (macro, line 1) `#define _GNU_SOURCE`
+  - `NOW` (macro, line 16) `#define NOW`
+- Depends on: [`include/http_cache.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/http_cache.h)
+
+## tests/test_identity.c
+- Doc: test_auto_allow_defaults_off_and_counts_as_a_change: assert_non_null(strstr(page...
+- Layer: testing
+- Language: c
+- Symbols:
+  - `test_defaults_are_the_anti_fp_identity` (function, line 16) `static void test_defaults_are_the_anti_fp_identity(void **state)`
+  - `test_user_agent_validation_is_fail_closed` (function, line 31) `static void test_user_agent_validation_is_fail_closed(void **state)`
+  - `test_languages_build_header_and_primary` (function, line 52) `static void test_languages_build_header_and_primary(void **state)`
+  - `test_geo_validation` (function, line 74) `static void test_geo_validation(void **state)`
+  - `test_serialize_roundtrip_and_escaping` (function, line 92) `static void test_serialize_roundtrip_and_escaping(void **state)`
+  - `test_parse_keeps_valid_fields_and_defaults_the_bad` (function, line 113) `static void test_parse_keeps_valid_fields_and_defaults_the_bad(void **state)`
+  - `test_apply_query` (function, line 127) `static void test_apply_query(void **state)`
+  - `test_page_escapes_user_values_and_states_unavailable_apis` (function, line 160) `static void test_page_escapes_user_values_and_states_unavailable_apis(void **state)`
+  - `test_auto_allow_defaults_off_and_counts_as_a_change` (function, line 183) `static void test_auto_allow_defaults_off_and_counts_as_a_change(void **state)`
+  - `test_auto_allow_query_needs_the_marker` (function, line 194) `static void test_auto_allow_query_needs_the_marker(void **state)`
+  - `test_auto_allow_roundtrips_and_is_rendered` (function, line 211) `static void test_auto_allow_roundtrips_and_is_rendered(void **state)`
+  - `main` (function, line 230) `int main(void)`
+- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/anti_fp.h), [`include/identity.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/identity.h)
+
 ## tests/test_image_decode.c
 - Layer: testing
 - Language: c
@@ -42,7 +85,7 @@ Previous: [KB_tests_p4.md](Agent-KB_tests_p4)
   - `test_decode_webp_fail_closed` (function, line 471) `static void test_decode_webp_fail_closed(void **state)`
   - `test_decode_dispatch_routes_webp` (function, line 483) `static void test_decode_dispatch_routes_webp(void **state)`
   - `main` (function, line 492) `int main(void)`
-- Depends on: [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/image_decode.h)
+- Depends on: [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/image_decode.h)
 
 ## tests/test_import_map.c
 - Doc: tres: Test URL resolver: absolute https passes, "/x" is origin-relative, "./x" and "../x" * are...
@@ -57,7 +100,7 @@ Previous: [KB_tests_p4.md](Agent-KB_tests_p4)
   - `test_invalid_input_yields_empty_map` (function, line 102) `static void test_invalid_input_yields_empty_map(void **state)`
   - `main` (function, line 123) `int main(void)`
   - `DOC` (macro, line 36) `#define DOC`
-- Depends on: [`include/import_map.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/import_map.h)
+- Depends on: [`include/import_map.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/import_map.h)
 
 ## tests/test_interp.c
 - Doc: assert_float_equal: ip_ease_fn fns_0to0[] = { { .kind = IP_EASE_LINEAR }, { .kind = IP_EASE_EASE...
@@ -101,7 +144,7 @@ Previous: [KB_tests_p4.md](Agent-KB_tests_p4)
   - `test_anim_negative_dt` (function, line 448) `static void test_anim_negative_dt(void **state)`
   - `test_anim_null_init` (function, line 463) `static void test_anim_null_init(void **state)`
   - `main` (function, line 474) `int main(void)`
-- Depends on: [`include/interp.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/interp.h)
+- Depends on: [`include/interp.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/interp.h)
 
 ## tests/test_js_dom.c
 - Doc: fake_net: HTMLAnchorElement URL decomposition (HTML 4.6.3): YouTube routes on a.pathname and...
@@ -399,7 +442,7 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
   - `identity` (function, line 795) `* identity (the same one innerWidth and the CSS viewport units use);`
   - `it` (function, line 982) `* itself no longer finds it (getElementById only answers with attached elements). */ assert_string_equal(r.value...`
   - `EXPECT` (macro, line 80) `#define EXPECT(f, src, expected)`
-- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/dom.h), [`include/fb_cmdline.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/fb_cmdline.h), [`include/fb_panes.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/fb_panes.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/html_parse.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/js_dom.h), [`include/js_geom.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/js_geom.h), [`include/js_native.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/js_native.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/js_sandbox.h), [`include/js_trusted.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/js_trusted.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/url.h), [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/web_storage.h)
+- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/dom.h), [`include/fb_cmdline.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/fb_cmdline.h), [`include/fb_panes.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/fb_panes.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/html_parse.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/js_dom.h), [`include/js_geom.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/js_geom.h), [`include/js_native.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/js_native.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/js_sandbox.h), [`include/js_trusted.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/js_trusted.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/url.h), [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/web_storage.h)
 
 ## tests/test_js_env.c
 - Doc: test_install_identity_override: /* --- install --- static void test_install_null_args(void...
@@ -438,46 +481,7 @@ static void test_cookie_jar_enabled_for_trusted_hos...`
   - `test_coexists_with_dom` (function, line 442) `static void test_coexists_with_dom(void **state)`
   - `main` (function, line 471) `int main(void)`
   - `EXPECT` (macro, line 51) `#define EXPECT(f, src, expected)`
-- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/dom.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/html_parse.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/js_dom.h), [`include/js_env.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/js_env.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/js_sandbox.h)
-
-## tests/test_js_geom.c
-- Doc: test_same_node_unions: assert_int_equal(jg_add(&t, 2, 0, 0, 5, 5), 0)...
-- Layer: testing
-- Language: c
-- Symbols:
-  - `test_add_and_find` (function, line 29) `static void test_add_and_find(void **state)`
-  - `test_same_node_unions` (function, line 48) `static void test_same_node_unions(void **state)`
-  - `test_add_rejects_and_clamps` (function, line 65) `static void test_add_rejects_and_clamps(void **state)`
-  - `test_capacity_bound` (function, line 85) `static void test_capacity_bound(void **state)`
-  - `chain_parent` (function, line 97) `static dom_node_id chain_parent(void *ctx, dom_node_id n)`
-  - `test_aggregate_unions_into_ancestors` (function, line 108) `static void test_aggregate_unions_into_ancestors(void **state)`
-  - `cyclic_parent` (function, line 132) `static dom_node_id cyclic_parent(void *ctx, dom_node_id n)`
-  - `test_aggregate_cycle_terminates` (function, line 137) `static void test_aggregate_cycle_terminates(void **state)`
-  - `test_wire_roundtrip` (function, line 149) `static void test_wire_roundtrip(void **state)`
-  - `test_decode_fails_closed` (function, line 179) `static void test_decode_fails_closed(void **state)`
-  - `main` (function, line 213) `int main(void)`
-- Depends on: [`include/js_geom.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/js_geom.h)
-
-## tests/test_js_intl.c
-- Layer: testing
-- Language: c
-- Symbols:
-  - `teardown` (function, line 25) `static int teardown(void **state)`
-  - `test_install_null` (function, line 39) `static void test_install_null(void **state)`
-  - `test_number_decimal` (function, line 44) `static void test_number_decimal(void **state)`
-  - `test_number_styles` (function, line 71) `static void test_number_styles(void **state)`
-  - `test_number_compact` (function, line 90) `static void test_number_compact(void **state)`
-  - `test_number_parts_and_options` (function, line 99) `static void test_number_parts_and_options(void **state)`
-  - `test_to_locale_string` (function, line 110) `static void test_to_locale_string(void **state)`
-  - `test_date_components` (function, line 126) `static void test_date_components(void **state)`
-  - `test_date_styles_parts` (function, line 150) `static void test_date_styles_parts(void **state)`
-  - `EXPECT` (function, line 152) `EXPECT("['full','long','medium','short'].map(function(s)`
-  - `EXPECT` (function, line 154) `EXPECT("['medium','short'].map(function(s)`
-  - `test_relative_plural_list` (function, line 167) `static void test_relative_plural_list(void **state)`
-  - `test_collator_and_rest` (function, line 189) `static void test_collator_and_rest(void **state)`
-  - `main` (function, line 202) `int main(void)`
-  - `EXPECT` (macro, line 30) `#define EXPECT(src, expected)`
-- Depends on: [`include/js_intl.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/js_intl.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/f8606f527d45a089db66b928199011da31ada307/include/js_sandbox.h)
+- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/dom.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/html_parse.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/js_dom.h), [`include/js_env.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/js_env.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/js_sandbox.h)
 
 
 Next: [KB_tests_p6.md](Agent-KB_tests_p6)
