@@ -4,27 +4,27 @@
 
 ## Definition
 
-This community groups 3 file(s) rooted at `tools` with dominant language py (cohesion 1.00). Central symbols: `main`, `one_page`, `one_run`, `phase_ms`, `procs_display`, `start_display`, `xdo`. Core file: [`tools/guiscroll.py`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tools/guiscroll.py) (4 symbols). Documented purpose: guiscroll -- what one frame costs in the REAL Freedom window while the user scrolls.  guitime measures "navigate -> painted and idle"; this measures the frames .
+This community groups 3 file(s) rooted at `tools` with dominant language py (cohesion 1.00). Central symbols: `main`, `one_page`, `one_run`, `phase_ms`, `procs_display`, `start_display`, `xdo`. Core file: [`tools/guiscroll.py`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/tools/guiscroll.py) (4 symbols). Documented purpose: guiscroll -- what one frame costs in the REAL Freedom window while the user scrolls.  guitime measures "navigate -> painted and idle"; this measures the frames .
 
 ## Files
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`tools/guiscroll.py`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tools/guiscroll.py) | py | utility | 4 | yes |
-| [`tools/guishot.py`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tools/guishot.py) | py | utility | 2 | yes |
-| [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tools/guitime.py) | py | utility | 3 | yes |
+| [`tools/guiscroll.py`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/tools/guiscroll.py) | py | utility | 4 | yes |
+| [`tools/guishot.py`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/tools/guishot.py) | py | utility | 2 | yes |
+| [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/tools/guitime.py) | py | utility | 3 | yes |
 
 ## Key Symbols
 
-- `phase_ms` (function, [`tools/guiscroll.py:38`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tools/guiscroll.py#L38)) `def phase_ms(line, phase)`
-- `one_page` (function, [`tools/guiscroll.py:48`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tools/guiscroll.py#L48)) `def one_page(binary, page, env, prof, tmp, notches, hover)`
-- `main` (function, [`tools/guiscroll.py:95`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tools/guiscroll.py#L95)) `def main()`
-- `procs_display` (function, [`tools/guiscroll.py:149`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tools/guiscroll.py#L149)) `def procs_display(procs)` - The X display guitime.start_display put Xvfb on (it is the second process's argv).
-- `xdo` (function, [`tools/guishot.py:38`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tools/guishot.py#L38)) `def xdo(env)`
-- `main` (function, [`tools/guishot.py:43`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tools/guishot.py#L43)) `def main()`
-- `start_display` (function, [`tools/guitime.py:34`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tools/guitime.py#L34)) `def start_display(workdir)` - Starts Xvfb and a nested weston; returns (env, processes) or None when unavailable.
-- `one_run` (function, [`tools/guitime.py:67`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tools/guitime.py#L67)) `def one_run(binary, page, env, hosts_dir, tmp)`
-- `main` (function, [`tools/guitime.py:96`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tools/guitime.py#L96)) `def main()`
+- `phase_ms` (function, [`tools/guiscroll.py:38`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/tools/guiscroll.py#L38)) `def phase_ms(line, phase)`
+- `one_page` (function, [`tools/guiscroll.py:48`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/tools/guiscroll.py#L48)) `def one_page(binary, page, env, prof, tmp, notches, hover)`
+- `main` (function, [`tools/guiscroll.py:95`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/tools/guiscroll.py#L95)) `def main()`
+- `procs_display` (function, [`tools/guiscroll.py:149`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/tools/guiscroll.py#L149)) `def procs_display(procs)` - The X display guitime.start_display put Xvfb on (it is the second process's argv).
+- `xdo` (function, [`tools/guishot.py:38`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/tools/guishot.py#L38)) `def xdo(env)`
+- `main` (function, [`tools/guishot.py:43`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/tools/guishot.py#L43)) `def main()`
+- `start_display` (function, [`tools/guitime.py:34`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/tools/guitime.py#L34)) `def start_display(workdir)` - Starts Xvfb and a nested weston; returns (env, processes) or None when unavailable.
+- `one_run` (function, [`tools/guitime.py:67`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/tools/guitime.py#L67)) `def one_run(binary, page, env, hosts_dir, tmp)`
+- `main` (function, [`tools/guitime.py:96`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/tools/guitime.py#L96)) `def main()`
 
 ## Internal vs External Edges
 
@@ -37,20 +37,20 @@ This community groups 3 file(s) rooted at `tools` with dominant language py (coh
 
 ## Risks
 
-- [taint high] [`tools/guiscroll.py`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tools/guiscroll.py) -> [`tools/guiscroll.py`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tools/guiscroll.py) via `subprocess` (0 hops)
-- [taint high] [`tools/guiscroll.py`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tools/guiscroll.py) -> [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tools/guitime.py) via `subprocess` (1 hops)
-- [taint high] [`tools/guishot.py`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tools/guishot.py) -> [`tools/guishot.py`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tools/guishot.py) via `subprocess` (0 hops)
-- [taint high] [`tools/guishot.py`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tools/guishot.py) -> [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tools/guitime.py) via `subprocess` (1 hops)
-- [taint high] [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tools/guitime.py) -> [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tools/guitime.py) via `subprocess` (0 hops)
+- [taint high] [`tools/guiscroll.py`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/tools/guiscroll.py) -> [`tools/guiscroll.py`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/tools/guiscroll.py) via `subprocess` (0 hops)
+- [taint high] [`tools/guiscroll.py`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/tools/guiscroll.py) -> [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/tools/guitime.py) via `subprocess` (1 hops)
+- [taint high] [`tools/guishot.py`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/tools/guishot.py) -> [`tools/guishot.py`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/tools/guishot.py) via `subprocess` (0 hops)
+- [taint high] [`tools/guishot.py`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/tools/guishot.py) -> [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/tools/guitime.py) via `subprocess` (1 hops)
+- [taint high] [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/tools/guitime.py) -> [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/tools/guitime.py) via `subprocess` (0 hops)
 
 ## Open Questions
 
-- Is the dangerous import `subprocess` in [`tools/guiscroll.py`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tools/guiscroll.py) still required, or can it be isolated?
+- Is the dangerous import `subprocess` in [`tools/guiscroll.py`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/tools/guiscroll.py) still required, or can it be isolated?
 - What would break if the most connected file in tools changed?
 - Should tools be split, given cohesion 1.00?
 
 ## Sources
 
-- [`tools/guiscroll.py`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tools/guiscroll.py)
-- [`tools/guishot.py`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tools/guishot.py)
-- [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/tools/guitime.py)
+- [`tools/guiscroll.py`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/tools/guiscroll.py)
+- [`tools/guishot.py`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/tools/guishot.py)
+- [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/tools/guitime.py)

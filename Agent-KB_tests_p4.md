@@ -17,7 +17,7 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `test_dom_and_storage_tabs` (function, line 127) `static void test_dom_and_storage_tabs(void **state)`
   - `test_expr_selector_cannot_escape_the_literal` (function, line 144) `static void test_expr_selector_cannot_escape_the_literal(void **state)`
   - `main` (function, line 167) `int main(void)`
-- Depends on: [`include/fb_panes.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/fb_panes.h)
+- Depends on: [`include/fb_panes.h`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/include/fb_panes.h)
 
 ## tests/test_find_text.c
 - Doc: Suite for find_text (spec/find_text.md).
@@ -37,7 +37,7 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `test_step` (function, line 120) `static void test_step(void **state)`
   - `test_rejects_bad_input` (function, line 130) `static void test_rejects_bad_input(void **state)`
   - `main` (function, line 144) `int main(void)`
-- Depends on: [`include/find_text.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/find_text.h)
+- Depends on: [`include/find_text.h`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/include/find_text.h)
 
 ## tests/test_flex_layout.c
 - Doc: test_grid_column_count_for_column_flow: Given `grid-auto-flow: column` with no explicit rows...
@@ -123,7 +123,7 @@ static void test_floa...`
   - `test_column_place_auto_margins` (function, line 1236) `static void test_column_place_auto_margins(void **state)`
   - `main` (function, line 1277) `int main(void)`
   - `to` (function, line 296) `* jumps to (1,0);`
-- Depends on: [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/flex_layout.h)
+- Depends on: [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/include/flex_layout.h)
 
 ## tests/test_form.c
 - Layer: testing
@@ -149,7 +149,7 @@ static void test_floa...`
   - `test_build_null_args` (function, line 192) `static void test_build_null_args(void **state)`
   - `test_get_no_fields_still_navigates` (function, line 199) `static void test_get_no_fields_still_navigates(void **state)`
   - `main` (function, line 207) `int main(void)`
-- Depends on: [`include/form.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/form.h)
+- Depends on: [`include/form.h`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/include/form.h)
 
 ## tests/test_frame_broker.c
 - Doc: test_frame_broker -- CMocka suite for the pure iframe tree + postMessage router.
@@ -166,7 +166,7 @@ static void test_floa...`
   - `test_limits_fail_closed` (function, line 90) `static void test_limits_fail_closed(void **state)`
   - `test_remove_subtree_and_top` (function, line 102) `static void test_remove_subtree_and_top(void **state)`
   - `main` (function, line 116) `int main(void)`
-- Depends on: [`include/frame_broker.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/frame_broker.h)
+- Depends on: [`include/frame_broker.h`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/include/frame_broker.h)
 
 ## tests/test_frame_clock.c
 - Layer: testing
@@ -176,7 +176,7 @@ static void test_floa...`
   - `test_set_active_twice` (function, line 36) `static void test_set_active_twice(void **state)`
   - `test_null_safe` (function, line 45) `static void test_null_safe(void **state)`
   - `main` (function, line 53) `int main(void)`
-- Depends on: [`include/frame_clock.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/frame_clock.h)
+- Depends on: [`include/frame_clock.h`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/include/frame_clock.h)
 
 ## tests/test_frame_host.c
 - Doc: test_frame_view_is_exposed_for_painting: The painter asks the host for the document of the frame...
@@ -196,7 +196,7 @@ static void test_floa...`
   - `test_bad_args` (function, line 214) `static void test_bad_args(void **state)`
   - `main` (function, line 223) `int main(int argc, char **argv)`
   - `_POSIX_C_SOURCE` (macro, line 1) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/frame_host.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/frame_host.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/tab.h)
+- Depends on: [`include/frame_host.h`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/include/frame_host.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/include/tab.h)
 
 ## tests/test_freebug.c
 - Layer: testing
@@ -215,7 +215,7 @@ static void test_floa...`
   - `test_push_loc_null_file_and_negative_nums` (function, line 197) `static void test_push_loc_null_file_and_negative_nums(void **state)`
   - `test_push_loc_file_truncated` (function, line 214) `static void test_push_loc_file_truncated(void **state)`
   - `main` (function, line 228) `int main(void)`
-- Depends on: [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/freebug.h)
+- Depends on: [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/include/freebug.h)
 
 ## tests/test_freedom.c
 - Doc: run_freedom_raw: Runs the binary with a raw argument string (no implicit --headless), capturing...
@@ -352,7 +352,7 @@ static void tes...`
   - `ERR_FILE` (macro, line 29) `#define ERR_FILE`
   - `PIXEL` (macro, line 509) `#define PIXEL(yy, xx)`
   - `NAV_CSS` (macro, line 2758) `#define NAV_CSS`
-- Depends on: [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/image_decode.h)
+- Depends on: [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/include/image_decode.h)
 
 ## tests/test_group_index.c
 - Doc: Tests for group_index (spec/group_index.md).
@@ -364,7 +364,7 @@ static void tes...`
   - `test_no_keys` (function, line 31) `static void test_no_keys(void **state)`
   - `test_invalid_arguments` (function, line 40) `static void test_invalid_arguments(void **state)`
   - `main` (function, line 50) `int main(void)`
-- Depends on: [`include/group_index.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/group_index.h)
+- Depends on: [`include/group_index.h`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/include/group_index.h)
 
 ## tests/test_hls.c
 - Doc: test_unterminated_tag_stays_in_bounds: static void test_segment_single_packet_and_bmff(void...
@@ -396,7 +396,7 @@ static void tes...`
   - `test_mirror_uses_declared_sibling_hosts` (function, line 307) `static void test_mirror_uses_declared_sibling_hosts(void **state)`
   - `test_mirror_rejects_bad_inputs` (function, line 321) `static void test_mirror_rejects_bad_inputs(void **state)`
   - `main` (function, line 337) `int main(void)`
-- Depends on: [`include/hls.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/hls.h)
+- Depends on: [`include/hls.h`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/include/hls.h)
 
 ## tests/test_host_conf.c
 - Layer: testing
@@ -410,7 +410,7 @@ static void tes...`
   - `test_missing_files_fail_open` (function, line 88) `static void test_missing_files_fail_open(void **state)`
   - `main` (function, line 101) `int main(void)`
   - `_DEFAULT_SOURCE` (macro, line 6) `#define _DEFAULT_SOURCE`
-- Depends on: [`include/host_conf.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/host_conf.h)
+- Depends on: [`include/host_conf.h`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/include/host_conf.h)
 
 ## tests/test_hostblock.c
 - Doc: test_tld_entry_blocks_every_host_under_it: A bare top-level label blocks the whole TLD (.cyou is...
@@ -441,7 +441,7 @@ static void tes...`
   - `test_check_fail_open_edges` (function, line 267) `static void test_check_fail_open_edges(void **state)`
   - `test_tld_entry_blocks_every_host_under_it` (function, line 283) `static void test_tld_entry_blocks_every_host_under_it(void **state)`
   - `main` (function, line 297) `int main(void)`
-- Depends on: [`include/hostblock.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/hostblock.h)
+- Depends on: [`include/hostblock.h`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/include/hostblock.h)
 
 ## tests/test_hostedit.c
 - Doc: test_cdn_kind_from_url_path: Which auto-allow switch a subresource falls under, from its URL...
@@ -460,7 +460,7 @@ static void tes...`
   - `test_suggest_empty_query_and_cap` (function, line 101) `static void test_suggest_empty_query_and_cap(void **state)`
   - `test_cdn_kind_from_url_path` (function, line 116) `static void test_cdn_kind_from_url_path(void **state)`
   - `main` (function, line 130) `int main(void)`
-- Depends on: [`include/hostedit.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/hostedit.h)
+- Depends on: [`include/hostedit.h`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/include/hostedit.h)
 
 ## tests/test_html_parse.c
 - Doc: test_extract_script_list_external_semantics: External-script semantics (Hito 24 EXT): a <script...
@@ -492,7 +492,7 @@ static void tes...`
   - `test_extract_script_list_module_flags` (function, line 461) `static void test_extract_script_list_module_flags(void **state)`
   - `main` (function, line 514) `int main(void)`
   - `LIT` (macro, line 21) `#define LIT(s)`
-- Depends on: [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/eddb3f0862e7080c8b11ee5c61434e020a45886d/include/html_parse.h)
+- Depends on: [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/include/html_parse.h)
 
 
 Next: [KB_tests_p5.md](Agent-KB_tests_p5)
