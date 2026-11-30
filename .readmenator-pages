@@ -4,6 +4,7 @@ Agent-API_p11.md
 Agent-API_p12.md
 Agent-API_p13.md
 Agent-API_p14.md
+Agent-API_p15.md
 Agent-API_p2.md
 Agent-API_p3.md
 Agent-API_p4.md
@@ -28,6 +29,7 @@ Agent-KB_include_p3.md
 Agent-KB_include_p4.md
 Agent-KB_include_p5.md
 Agent-KB_include_p6.md
+Agent-KB_include_p7.md
 Agent-KB_root.md
 Agent-KB_src.md
 Agent-KB_src_p10.md
@@ -41,6 +43,7 @@ Agent-KB_src_p7.md
 Agent-KB_src_p8.md
 Agent-KB_src_p9.md
 Agent-KB_tests.md
+Agent-KB_tests_p10.md
 Agent-KB_tests_p2.md
 Agent-KB_tests_p3.md
 Agent-KB_tests_p4.md
@@ -96,8 +99,8 @@ community_2_src_css.md
 community_3_include_page_view.md
 community_4_include_bui_chrome.md
 community_5_include_http_cache.md
-community_6_include_secure_fetch.md
-community_7_include_browser.md
+community_6_include_browser.md
+community_7_include_secure_fetch.md
 community_8_include_text_shape.md
 community_9_include_svg_render.md
 concepts.md

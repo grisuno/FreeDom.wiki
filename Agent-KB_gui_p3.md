@@ -10,6 +10,7 @@ Previous: [KB_gui_p2.md](Agent-KB_gui_p2)
   - `ui_theme` (struct, line 43)
   - `bui_chrome_view` (struct, line 132)
   - `bui_find_view` (struct, line 151)
+  - `bui_menu_view` (struct, line 202)
   - `ui_theme_mode` (enum, line 107)
   - `b` (type_alias, line 40) `typedef struct ui_rgb { double r, g, b;`
   - `body_font` (type_alias, line 42) `typedef struct ui_theme { double body_font;`
@@ -24,7 +25,8 @@ Previous: [KB_gui_p2.md](Agent-KB_gui_p2)
   - `bui_paint_site_panel` (function, line 184) `void bui_paint_site_panel(cairo_t *cr, const ui_theme *th, const sp_panel *p, const sp_geom *g, int hot_action);`
   - `bui_paint_link_status` (function, line 191) `double bui_paint_link_status(cairo_t *cr, const ui_theme *th, const lp_preview *p, double left, double right, double...`
   - `bui_link_status_flips` (function, line 196) `int bui_link_status_flips(const double zone[3], double ptr_x, double ptr_y);`
-  - `area` (function, line 201) `* tiled over the mask area (ax, ay, aw, ah) by the layer geometry `geo` (css.h CSS_MG_*, * resolved by...`
+  - `bui_paint_menu` (function, line 211) `void bui_paint_menu(cairo_t *cr, const ui_theme *th, const bui_menu_view *v);`
+  - `area` (function, line 216) `* tiled over the mask area (ax, ay, aw, ah) by the layer geometry `geo` (css.h CSS_MG_*, * resolved by...`
   - `FREEDOM_BROWSER_UI_INTERNAL_H` (macro, line 2) `#define FREEDOM_BROWSER_UI_INTERNAL_H`
   - `UI_FONT_SIZE` (macro, line 30) `#define UI_FONT_SIZE`
   - `UI_TEXT_MARGIN` (macro, line 31) `#define UI_TEXT_MARGIN`
@@ -32,8 +34,8 @@ Previous: [KB_gui_p2.md](Agent-KB_gui_p2)
   - `BUI_CHROME_FONT` (macro, line 127) `#define BUI_CHROME_FONT`
   - `BUI_CHROME_FONT_SIZE` (macro, line 128) `#define BUI_CHROME_FONT_SIZE`
   - `BUI_URL_FONT_SIZE` (macro, line 129) `#define BUI_URL_FONT_SIZE`
-- Depends on: [`include/chrome_layout.h`](https://github.com/grisuno/FreeDom/blob/6bf8d015165f6a099767b2cf3742f8ccd8283855/include/chrome_layout.h), [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/6bf8d015165f6a099767b2cf3742f8ccd8283855/include/freedom_config.h), [`include/link_preview.h`](https://github.com/grisuno/FreeDom/blob/6bf8d015165f6a099767b2cf3742f8ccd8283855/include/link_preview.h), [`include/video_controls.h`](https://github.com/grisuno/FreeDom/blob/6bf8d015165f6a099767b2cf3742f8ccd8283855/include/video_controls.h)
-- Imported by: [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/6bf8d015165f6a099767b2cf3742f8ccd8283855/gui/browser_ui.c), [`gui/bui_chrome.c`](https://github.com/grisuno/FreeDom/blob/6bf8d015165f6a099767b2cf3742f8ccd8283855/gui/bui_chrome.c), [`gui/bui_mask_img.c`](https://github.com/grisuno/FreeDom/blob/6bf8d015165f6a099767b2cf3742f8ccd8283855/gui/bui_mask_img.c), [`gui/bui_theme.c`](https://github.com/grisuno/FreeDom/blob/6bf8d015165f6a099767b2cf3742f8ccd8283855/gui/bui_theme.c)
+- Depends on: [`include/app_menu.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/app_menu.h), [`include/chrome_layout.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/chrome_layout.h), [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/freedom_config.h), [`include/link_preview.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/link_preview.h), [`include/video_controls.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/video_controls.h)
+- Imported by: [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/gui/browser_ui.c), [`gui/bui_chrome.c`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/gui/bui_chrome.c), [`gui/bui_mask_img.c`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/gui/bui_mask_img.c), [`gui/bui_menu.c`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/gui/bui_menu.c), [`gui/bui_theme.c`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/gui/bui_theme.c)
 
 ## gui/bui_chrome.c
 - Doc: tab_path: void bui_round_rect(cairo_t *cr, double x, double y, double w, double h, double r) {...
@@ -117,7 +119,7 @@ Previous: [KB_gui_p2.md](Agent-KB_gui_p2)
   - `BUI_LS_RADIUS` (macro, line 960) `#define BUI_LS_RADIUS`
   - `BUI_LS_MAX_FRAC` (macro, line 961) `#define BUI_LS_MAX_FRAC`
   - `BUI_LS_FONT` (macro, line 962) `#define BUI_LS_FONT`
-- Depends on: [`gui/browser_ui_internal.h`](https://github.com/grisuno/FreeDom/blob/6bf8d015165f6a099767b2cf3742f8ccd8283855/gui/browser_ui_internal.h)
+- Depends on: [`gui/browser_ui_internal.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/gui/browser_ui_internal.h)
 
 ## gui/bui_mask_img.c
 - Doc: bui_mask_img -- paints a mask-image: url() layer into a mask surface.
@@ -126,7 +128,25 @@ Previous: [KB_gui_p2.md](Agent-KB_gui_p2)
 - Symbols:
   - `bui_paint_mask_image` (function, line 17) `int bui_paint_mask_image(cairo_t *c, cairo_surface_t *img, int nat_w, int nat_h,
                 ...`
-- Depends on: [`gui/browser_ui_internal.h`](https://github.com/grisuno/FreeDom/blob/6bf8d015165f6a099767b2cf3742f8ccd8283855/gui/browser_ui_internal.h), [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/6bf8d015165f6a099767b2cf3742f8ccd8283855/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/6bf8d015165f6a099767b2cf3742f8ccd8283855/include/css.h)
+- Depends on: [`gui/browser_ui_internal.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/gui/browser_ui_internal.h), [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/css.h)
+
+## gui/bui_menu.c
+- Layer: utility
+- Language: c
+- Symbols:
+  - `text_baseline` (function, line 31) `static void text_baseline(cairo_t *cr, const am_rect *r, double *base)`
+  - `zoom_button` (function, line 37) `static void zoom_button(cairo_t *cr, const ui_theme *th, const am_rect *b, int hot)`
+  - `paint_zoom_row` (function, line 43) `static void paint_zoom_row(cairo_t *cr, const ui_theme *th, const bui_menu_view *v, const am_rect...`
+  - `bui_paint_menu` (function, line 79) `void bui_paint_menu(cairo_t *cr, const ui_theme *th, const bui_menu_view *v)`
+  - `BUI_MENU_RADIUS` (macro, line 12) `#define BUI_MENU_RADIUS`
+  - `BUI_MENU_ROW_RADIUS` (macro, line 13) `#define BUI_MENU_ROW_RADIUS`
+  - `BUI_MENU_CHECK_W` (macro, line 14) `#define BUI_MENU_CHECK_W`
+  - `BUI_MENU_TEXT_PAD` (macro, line 15) `#define BUI_MENU_TEXT_PAD`
+  - `BUI_MENU_SHADOW` (macro, line 16) `#define BUI_MENU_SHADOW`
+  - `BUI_MENU_SHADOW_A` (macro, line 17) `#define BUI_MENU_SHADOW_A`
+  - `BUI_MENU_DIM` (macro, line 18) `#define BUI_MENU_DIM`
+  - `BUI_MENU_GLYPH` (macro, line 19) `#define BUI_MENU_GLYPH`
+- Depends on: [`gui/browser_ui_internal.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/gui/browser_ui_internal.h)
 
 ## gui/bui_theme.c
 - Doc: ui_theme_default: bui_theme — presentation palettes for the Wayland/Cairo GUI.
@@ -139,7 +159,7 @@ Previous: [KB_gui_p2.md](Agent-KB_gui_p2)
   - `ui_theme_for` (function, line 189) `ui_theme ui_theme_for(int mode)`
   - `rgb_from_packed` (function, line 198) `ui_rgb rgb_from_packed(int packed)`
   - `set_rgb` (function, line 203) `void set_rgb(cairo_t *cr, ui_rgb c)`
-- Depends on: [`gui/browser_ui_internal.h`](https://github.com/grisuno/FreeDom/blob/6bf8d015165f6a099767b2cf3742f8ccd8283855/gui/browser_ui_internal.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/6bf8d015165f6a099767b2cf3742f8ccd8283855/include/css.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/6bf8d015165f6a099767b2cf3742f8ccd8283855/include/css_color.h)
+- Depends on: [`gui/browser_ui_internal.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/gui/browser_ui_internal.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/css.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/css_color.h)
 
 ## gui/freedom_view.c
 - Layer: presentation
@@ -147,7 +167,7 @@ Previous: [KB_gui_p2.md](Agent-KB_gui_p2)
 - Symbols:
   - `main` (function, line 37) `int main(int argc, char **argv)`
   - `_POSIX_C_SOURCE` (macro, line 10) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/6bf8d015165f6a099767b2cf3742f8ccd8283855/include/html_parse.h), [`include/ui.h`](https://github.com/grisuno/FreeDom/blob/6bf8d015165f6a099767b2cf3742f8ccd8283855/include/ui.h)
+- Depends on: [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/html_parse.h), [`include/ui.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/ui.h)
 
 ## gui/ui_render.c
 - Doc: sanitize_utf8_inplace: Rewrites s in place to well-formed UTF-8, replacing any byte that is not...
@@ -188,5 +208,5 @@ Previous: [KB_gui_p2.md](Agent-KB_gui_p2)
   - `UI_TITLEBAR_H` (macro, line 30) `#define UI_TITLEBAR_H`
   - `UI_BTN_W` (macro, line 31) `#define UI_BTN_W`
   - `UI_BTN_LEFT` (macro, line 32) `#define UI_BTN_LEFT`
-- Depends on: [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/6bf8d015165f6a099767b2cf3742f8ccd8283855/include/freedom_config.h), [`include/ui.h`](https://github.com/grisuno/FreeDom/blob/6bf8d015165f6a099767b2cf3742f8ccd8283855/include/ui.h)
+- Depends on: [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/freedom_config.h), [`include/ui.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/ui.h)
 
