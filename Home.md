@@ -18,13 +18,13 @@ Open work clusters around documentation (27% file coverage), 0 security findings
 | Metric | Value |
 |--------|-------|
 | Files | 432 |
-| Symbols | 9188 |
+| Symbols | 9192 |
 | Resolved imports | 779 |
 | Languages | c, h, py, sh |
 | Communities | 19 |
 | Doc coverage | 27% (115/432 files) |
 | Security findings | 0 |
-| Estimated read cost | ~274878 tokens (chars/4, offline so $0) |
+| Estimated read cost | ~274933 tokens (chars/4, offline so $0) |
 | Large files (>256KB, maybe generated) | 6: `browser_ui.c`, `css.c`, `page_view.c`, `tab.c`, `test_css.c` (+1 more) |
 
 ## Reading Order
@@ -64,11 +64,11 @@ readmenator query "<question>" --target freedom-0.0.3
 
 | File | Score |
 |------|-------|
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/gui/browser_ui.c) | 218.4 (large, maybe generated) |
-| [`include/css.h`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/include/css.h) | 104.8 |
-| [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/src/tab.c) | 92.0 (large, maybe generated) |
-| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/src/page_view.c) | 63.7 (large, maybe generated) |
-| [`src/css.c`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/src/css.c) | 63.6 (large, maybe generated) |
+| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/6bf8d015165f6a099767b2cf3742f8ccd8283855/gui/browser_ui.c) | 218.4 (large, maybe generated) |
+| [`include/css.h`](https://github.com/grisuno/FreeDom/blob/6bf8d015165f6a099767b2cf3742f8ccd8283855/include/css.h) | 104.8 |
+| [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/6bf8d015165f6a099767b2cf3742f8ccd8283855/src/tab.c) | 92.0 (large, maybe generated) |
+| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/6bf8d015165f6a099767b2cf3742f8ccd8283855/src/page_view.c) | 63.7 (large, maybe generated) |
+| [`src/css.c`](https://github.com/grisuno/FreeDom/blob/6bf8d015165f6a099767b2cf3742f8ccd8283855/src/css.c) | 63.6 (large, maybe generated) |
 
 ## Strongest Connections
 

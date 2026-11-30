@@ -79,7 +79,7 @@
   - `one_page` (function, line 48) `def one_page(binary, page, env, prof, tmp, notches, hover)`
   - `main` (function, line 95) `def main()`
   - `procs_display` (function, line 149) `def procs_display(procs)`
-- Depends on: [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/tools/guitime.py)
+- Depends on: [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/6bf8d015165f6a099767b2cf3742f8ccd8283855/tools/guitime.py)
 
 ## tools/guishot.py
 - Doc: guishot -- a picture of the REAL Freedom window for the README.
@@ -88,7 +88,7 @@
 - Symbols:
   - `xdo` (function, line 38) `def xdo(env)`
   - `main` (function, line 43) `def main()`
-- Depends on: [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/tools/guitime.py)
+- Depends on: [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/6bf8d015165f6a099767b2cf3742f8ccd8283855/tools/guitime.py)
 
 ## tools/guitime.py
 - Doc: guitime -- how long the REAL Freedom window takes from "navigate" to "painted and idle".
@@ -98,7 +98,7 @@
   - `start_display` (function, line 34) `def start_display(workdir)`
   - `one_run` (function, line 67) `def one_run(binary, page, env, hosts_dir, tmp)`
   - `main` (function, line 96) `def main()`
-- Imported by: [`tools/guiscroll.py`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/tools/guiscroll.py), [`tools/guishot.py`](https://github.com/grisuno/FreeDom/blob/5479fe045df74d1f03233275b0005a9800061d53/tools/guishot.py)
+- Imported by: [`tools/guiscroll.py`](https://github.com/grisuno/FreeDom/blob/6bf8d015165f6a099767b2cf3742f8ccd8283855/tools/guiscroll.py), [`tools/guishot.py`](https://github.com/grisuno/FreeDom/blob/6bf8d015165f6a099767b2cf3742f8ccd8283855/tools/guishot.py)
 
 ## tools/mutate.py
 - Doc: mutate -- compile-time mutation testing for the CMocka suites.
