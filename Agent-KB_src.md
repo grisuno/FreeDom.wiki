@@ -12,7 +12,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `ab_classify` (function, line 37) `ab_page ab_classify(const char *url, const char **query)`
   - `ab_query_len` (function, line 54) `unsigned long ab_query_len(const char *query)`
   - `ab_canonical` (function, line 61) `const char *ab_canonical(ab_page p)`
-- Depends on: [`include/about_page.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/about_page.h)
+- Depends on: [`include/about_page.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/about_page.h)
 
 ## src/anchor.c
 - Doc: — the indicated part of a document and where it sits (spec/anchor.md).
@@ -34,7 +34,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `anc_target_top` (function, line 134) `int anc_target_top(const jg_table *g, const dom_node_id *h, size_t n, size_t nsub,
               ...`
   - `anc_scroll_for` (function, line 142) `double anc_scroll_for(double top, double max_scroll)`
-- Depends on: [`include/anchor.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/anchor.h)
+- Depends on: [`include/anchor.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/anchor.h)
 
 ## src/anti_fp.c
 - Layer: utility
@@ -63,7 +63,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `splitmix64` (function, line 121) `static uint64_t splitmix64(uint64_t *state)`
   - `fp_perturb` (function, line 128) `void fp_perturb(uint8_t *buf, size_t len, uint64_t session_key)`
   - `fp_origin_key` (function, line 139) `uint64_t fp_origin_key(uint64_t session_key, const char *registrable_domain)`
-- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/anti_fp.h)
+- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/anti_fp.h)
 
 ## src/app_menu.c
 - Layer: utility
@@ -79,7 +79,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `am_hit` (function, line 110) `int am_hit(const am_layout *l, double x, double y, am_part *part)`
   - `am_step` (function, line 131) `int am_step(int row, int dir)`
   - `AM_N` (macro, line 32) `#define AM_N`
-- Depends on: [`include/app_menu.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/app_menu.h)
+- Depends on: [`include/app_menu.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/app_menu.h)
 
 ## src/block_flow.c
 - Doc: block_flow (bf_) -- vertical margin collapsing.
@@ -90,7 +90,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `bf_collapse_n` (function, line 15) `double bf_collapse_n(const double *m, size_t n)`
   - `bf_collapse` (function, line 30) `double bf_collapse(double a, double b)`
   - `bf_margins_adjoin` (function, line 35) `int bf_margins_adjoin(double border_px, double padding_px)`
-- Depends on: [`include/block_flow.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/block_flow.h)
+- Depends on: [`include/block_flow.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/block_flow.h)
 
 ## src/box_blur.c
 - Doc: box_recip: floor((sum + bw/2) / bw) without a division: m = floor(2^32 / bw) + 1 makes (n * m)...
@@ -107,7 +107,14 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `bb_ink_rect` (function, line 102) `int bb_ink_rect(const unsigned char *argb, int w, int h, int stride, double sigma, int rect[4])`
   - `variance` (function, line 11) `* width w has variance (w^2 - 1) / 12): the ideal common width, rounded down * to an odd wl and up to wu = wl + 2...`
   - `BB_BOX_MAX` (macro, line 31) `#define BB_BOX_MAX`
-- Depends on: [`include/box_blur.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/box_blur.h)
+- Depends on: [`include/box_blur.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/box_blur.h)
+
+## src/box_hit.c
+- Layer: utility
+- Language: c
+- Symbols:
+  - `bh_pick` (function, line 8) `dom_node_id bh_pick(const bh_rect *r, size_t n, double px, double py)`
+- Depends on: [`include/box_hit.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/box_hit.h)
 
 ## src/box_style.c
 - Doc: tag_row: One row of the user-agent sheet.
@@ -172,7 +179,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `T_COL` (macro, line 81) `#define T_COL`
   - `TAG_N` (macro, line 161) `#define TAG_N`
   - `DISP_N` (macro, line 259) `#define DISP_N`
-- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/box_style.h)
+- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/box_style.h)
 
 ## src/box_tree.c
 - Doc: layout_block: Block container: stack non-none children vertically, collapsing each child's top *...
@@ -226,7 +233,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `BT_LEN_AUTO` (macro, line 34) `#define BT_LEN_AUTO`
   - `BT_WRAP_EPS` (macro, line 65) `#define BT_WRAP_EPS`
   - `BT_SC_DEPTH` (macro, line 609) `#define BT_SC_DEPTH`
-- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/box_style.h), [`include/box_tree.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/box_tree.h), [`include/compositor.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/compositor.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/css.h)
+- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/box_style.h), [`include/box_tree.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/box_tree.h), [`include/compositor.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/compositor.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/css.h)
 
 ## src/browser.c
 - Doc: clear_status: #include <stdlib.h> #include <math.h> #include <string.h> static void...
@@ -285,7 +292,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `browser_abort_pending` (function, line 621) `int browser_abort_pending(browser_state *bs)`
   - `browser_has_pending` (function, line 651) `int browser_has_pending(const browser_state *bs)`
   - `_POSIX_C_SOURCE` (macro, line 7) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/about_page.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/about_page.h), [`include/browser.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/browser.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/util.h)
+- Depends on: [`include/about_page.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/about_page.h), [`include/browser.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/browser.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/util.h)
 
 ## src/cached_fetch.c
 - Doc: trace: fetcher, and so the same policy, as an uncached request.  #define _POSIX_C_SOURCE 200809L...
@@ -308,7 +315,99 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `redirect_save` (function, line 144) `static void redirect_save(void *ctx, const char *from, const char *to, time_t now)`
   - `cf_attach_redirect_memory` (function, line 148) `void cf_attach_redirect_memory(hc_store *store)`
   - `_POSIX_C_SOURCE` (macro, line 7) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/cached_fetch.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/cached_fetch.h)
+- Depends on: [`include/cached_fetch.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/cached_fetch.h)
+
+## src/canvas2d.c
+- Doc: singular: Degenerate (draws nothing): not invertible, or scaling past C2D_MAX_SCALE, where one...
+- Layer: utility
+- Language: c
+- Symbols:
+  - `c2d_style` (struct, line 21)
+  - `c2d_state` (struct, line 27)
+  - `c2d_canvas` (struct, line 44)
+  - `kind` (type_alias, line 20) `typedef struct c2d_style { int kind;`
+  - `m` (type_alias, line 26) `typedef struct c2d_state { cairo_matrix_t m;`
+  - `fin` (function, line 72) `static int fin(double v)`
+  - `clampc` (function, line 73) `static double clampc(double v)`
+  - `cur` (function, line 76) `static c2d_state *cur(c2d_canvas *c)`
+  - `ccur` (function, line 77) `static const c2d_state *ccur(const c2d_canvas *c)`
+  - `style_drop` (function, line 79) `static void style_drop(c2d_style *s)`
+  - `style_ref` (function, line 84) `static void style_ref(c2d_style *s)`
+  - `state_init` (function, line 88) `static void state_init(c2d_state *s)`
+  - `singular` (function, line 100) `static int singular(const cairo_matrix_t *m)`
+  - `sync_matrix` (function, line 108) `static void sync_matrix(c2d_canvas *c)`
+  - `destroy_cr` (function, line 114) `static void destroy_cr(c2d_canvas *c)`
+  - `heal` (function, line 123) `static void heal(c2d_canvas *c)`
+  - `reset_state` (function, line 131) `static void reset_state(c2d_canvas *c)`
+  - `alloc_surface` (function, line 138) `static c2d_status alloc_surface(c2d_canvas *c, uint32_t w, uint32_t h)`
+  - `c2d_new` (function, line 155) `c2d_status c2d_new(uint32_t w, uint32_t h, c2d_canvas **out)`
+  - `c2d_free` (function, line 169) `void c2d_free(c2d_canvas *c)`
+  - `c2d_resize` (function, line 177) `c2d_status c2d_resize(c2d_canvas *c, uint32_t w, uint32_t h)`
+  - `c2d_width` (function, line 187) `uint32_t c2d_width(const c2d_canvas *c)`
+  - `c2d_height` (function, line 188) `uint32_t c2d_height(const c2d_canvas *c)`
+  - `c2d_save` (function, line 192) `void c2d_save(c2d_canvas *c)`
+  - `c2d_restore` (function, line 202) `void c2d_restore(c2d_canvas *c)`
+  - `c2d_set_transform` (function, line 212) `void c2d_set_transform(c2d_canvas *c, double a, double b, double cc, double d, double e, double f)`
+  - `c2d_transform` (function, line 218) `void c2d_transform(c2d_canvas *c, double a, double b, double cc, double d, double e, double f)`
+  - `c2d_get_transform` (function, line 229) `void c2d_get_transform(const c2d_canvas *c, double m[6])`
+  - `c2d_set_global_alpha` (function, line 236) `void c2d_set_global_alpha(c2d_canvas *c, double a)`
+  - `c2d_global_alpha` (function, line 240) `double c2d_global_alpha(const c2d_canvas *c)`
+  - `c2d_set_composite` (function, line 242) `c2d_status c2d_set_composite(c2d_canvas *c, const char *op)`
+  - `c2d_composite` (function, line 248) `const char *c2d_composite(const c2d_canvas *c)`
+  - `c2d_set_line_width` (function, line 250) `void c2d_set_line_width(c2d_canvas *c, double w)`
+  - `c2d_set_line_cap` (function, line 254) `void c2d_set_line_cap(c2d_canvas *c, c2d_cap cap)`
+  - `c2d_set_line_join` (function, line 257) `void c2d_set_line_join(c2d_canvas *c, c2d_join join)`
+  - `c2d_set_miter_limit` (function, line 260) `void c2d_set_miter_limit(c2d_canvas *c, double m)`
+  - `c2d_set_dash` (function, line 265) `c2d_status c2d_set_dash(c2d_canvas *c, const double *seg, size_t n, double offset)`
+  - `c2d_set_smoothing` (function, line 278) `void c2d_set_smoothing(c2d_canvas *c, int on)`
+  - `c2d_set_color` (function, line 280) `void c2d_set_color(c2d_canvas *c, int which, const double rgba[4])`
+  - `c2d_set_gradient` (function, line 289) `c2d_status c2d_set_gradient(c2d_canvas *c, int which, int kind, const double geo[6],
+            ...`
+  - `c2d_set_none` (function, line 314) `void c2d_set_none(c2d_canvas *c, int which)`
+  - `path_ok` (function, line 322) `static int path_ok(c2d_canvas *c)`
+  - `c2d_begin_path` (function, line 324) `void c2d_begin_path(c2d_canvas *c)`
+  - `c2d_move_to` (function, line 326) `void c2d_move_to(c2d_canvas *c, double x, double y)`
+  - `ensure_sub` (function, line 333) `static void ensure_sub(c2d_canvas *c, double x, double y)`
+  - `c2d_line_to` (function, line 337) `void c2d_line_to(c2d_canvas *c, double x, double y)`
+  - `c2d_close_path` (function, line 345) `void c2d_close_path(c2d_canvas *c)`
+  - `c2d_quad_to` (function, line 350) `void c2d_quad_to(c2d_canvas *c, double cx, double cy, double x, double y)`
+  - `c2d_bezier_to` (function, line 361) `void c2d_bezier_to(c2d_canvas *c, double c1x, double c1y, double c2x, double c2y, double x, doubl...`
+  - `norm_sweep` (function, line 370) `static void norm_sweep(double *a0, double *a1, int ccw)`
+  - `c2d_arc` (function, line 381) `c2d_status c2d_arc(c2d_canvas *c, double x, double y, double r, double a0, double a1, int ccw)`
+  - `c2d_arc_to` (function, line 393) `c2d_status c2d_arc_to(c2d_canvas *c, double x1, double y1, double x2, double y2, double r)`
+  - `c2d_ellipse` (function, line 426) `c2d_status c2d_ellipse(c2d_canvas *c, double x, double y, double rx, double ry, double rot,
+     ...`
+  - `c2d_rect` (function, line 445) `void c2d_rect(c2d_canvas *c, double x, double y, double w, double h)`
+  - `path_length` (function, line 454) `static double path_length(cairo_t *cr, double cap)`
+  - `apply_line` (function, line 475) `static void apply_line(c2d_canvas *c)`
+  - `set_source` (function, line 498) `static double set_source(c2d_canvas *c, int which)`
+  - `paint_path` (function, line 511) `static void paint_path(c2d_canvas *c, int which, int evenodd)`
+  - `c2d_fill` (function, line 540) `void c2d_fill(c2d_canvas *c, int evenodd)`
+  - `c2d_stroke` (function, line 545) `void c2d_stroke(c2d_canvas *c)`
+  - `c2d_clip` (function, line 550) `void c2d_clip(c2d_canvas *c, int evenodd)`
+  - `c2d_is_point_in_path` (function, line 583) `int c2d_is_point_in_path(c2d_canvas *c, double x, double y, int evenodd)`
+  - `c2d_path_stash` (function, line 594) `void c2d_path_stash(c2d_canvas *c)`
+  - `c2d_path_unstash` (function, line 601) `void c2d_path_unstash(c2d_canvas *c)`
+  - `rect_op` (function, line 613) `static void rect_op(c2d_canvas *c, double x, double y, double w, double h, int mode)`
+  - `c2d_fill_rect` (function, line 636) `void c2d_fill_rect(c2d_canvas *c, double x, double y, double w, double h)`
+  - `c2d_stroke_rect` (function, line 637) `void c2d_stroke_rect(c2d_canvas *c, double x, double y, double w, double h)`
+  - `c2d_clear_rect` (function, line 638) `void c2d_clear_rect(c2d_canvas *c, double x, double y, double w, double h)`
+  - `c2d_draw_image` (function, line 642) `c2d_status c2d_draw_image(c2d_canvas *c, const uint8_t *argb, uint32_t w, uint32_t h,
+           ...`
+  - `c2d_get_image_data` (function, line 735) `c2d_status c2d_get_image_data(const c2d_canvas *c, int32_t x, int32_t y, uint32_t w, uint32_t h,
+...`
+  - `c2d_put_image_data` (function, line 765) `c2d_status c2d_put_image_data(c2d_canvas *c, const uint8_t *rgba, uint32_t w, uint32_t h,
+       ...`
+  - `c2d_pixels` (function, line 802) `const uint8_t *c2d_pixels(c2d_canvas *c, uint32_t *w, uint32_t *h, uint32_t *stride)`
+  - `c2d_take_dirty` (function, line 814) `int c2d_take_dirty(c2d_canvas *c)`
+  - `token_alpha` (function, line 825) `static double token_alpha(const char *s)`
+  - `c2d_parse_color` (function, line 863) `int c2d_parse_color(const char *s, double rgba[4])`
+  - `c2d_serialize_color` (function, line 885) `size_t c2d_serialize_color(const double rgba[4], char *out, size_t cap)`
+  - `minutes` (function, line 559) `* of clips of huge curves ran the tessellator for minutes (fuzz-c2d). Past the bound the clip * becomes empty (fail...`
+  - `_GNU_SOURCE` (macro, line 4) `#define _GNU_SOURCE`
+  - `C2D_COORD_LIMIT` (macro, line 19) `#define C2D_COORD_LIMIT`
+  - `NOPS` (macro, line 70) `#define NOPS`
+- Depends on: [`include/canvas2d.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/canvas2d.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/css_color.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/css_values.h)
 
 ## src/chrome_layout.c
 - Doc: chrome_layout -- browser chrome geometry + identity badge. spec/chrome_layout.md
@@ -338,7 +437,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `CHL_URL_GAP` (macro, line 11) `#define CHL_URL_GAP`
   - `CHL_ID_INSET` (macro, line 13) `#define CHL_ID_INSET`
   - `CHL_WIDTH_MAX` (macro, line 15) `#define CHL_WIDTH_MAX`
-- Depends on: [`include/chrome_layout.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/chrome_layout.h)
+- Depends on: [`include/chrome_layout.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/chrome_layout.h)
 
 ## src/compositor.c
 - Doc: eff_z: Not a stacking context: a positioned box with z:auto still paints in the *...
@@ -352,7 +451,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `cx_sort` (function, line 72) `void cx_sort(cx_item *items, size_t n)`
   - `cx_ink_reach` (function, line 87) `double cx_ink_reach(const int (*layers)[6], int n, int outline_w, int outline_offset)`
   - `cx_span_visible` (function, line 104) `int cx_span_visible(double top, double h, double reach, double view_top, double view_h)`
-- Depends on: [`include/compositor.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/compositor.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/css.h)
+- Depends on: [`include/compositor.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/compositor.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/css.h)
 
 
 Next: [KB_src_p2.md](Agent-KB_src_p2)

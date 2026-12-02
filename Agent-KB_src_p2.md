@@ -338,7 +338,7 @@ void css_resolve_anim_keyframes(css_style *...`
   - `CSS_CQ_TEXT_MAX` (macro, line 5381) `#define CSS_CQ_TEXT_MAX`
   - `CSS_MEDIA_MAX_DEPTH` (macro, line 5455) `#define CSS_MEDIA_MAX_DEPTH`
   - `CSS_VAR_POOL` (macro, line 6850) `#define CSS_VAR_POOL`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/css.h), [`include/css_atrule.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/css_atrule.h), [`include/css_box.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/css_box.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/css_color.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/css_decl.h), [`include/css_gradient.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/css_gradient.h), [`include/css_index.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/css_index.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/css_length.h), [`include/css_mask.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/css_mask.h), [`include/css_mq.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/css_mq.h), [`include/css_nest.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/css_nest.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/css_select.h), [`include/css_text.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/css_text.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/css_values.h), [`include/css_vars.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/css_vars.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/flex_layout.h), [`include/interp.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/interp.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/webfont.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/css.h), [`include/css_atrule.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/css_atrule.h), [`include/css_box.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/css_box.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/css_color.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/css_decl.h), [`include/css_gradient.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/css_gradient.h), [`include/css_index.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/css_index.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/css_length.h), [`include/css_mask.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/css_mask.h), [`include/css_mq.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/css_mq.h), [`include/css_nest.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/css_nest.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/css_select.h), [`include/css_text.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/css_text.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/css_values.h), [`include/css_vars.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/css_vars.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/flex_layout.h), [`include/interp.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/interp.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/webfont.h)
 
 ## src/css_atrule.c
 - Doc: keyword_at: Scratch size for one declaration or selector handed to the caller.
@@ -358,7 +358,7 @@ void css_resolve_anim_keyframes(css_style *...`
   - `car_layer_rank` (function, line 148) `int car_layer_rank(car_layers *L, const char *name, size_t len)`
   - `car_effective_spec` (function, line 171) `int car_effective_spec(int spec, int layer, int important)`
   - `CAR_TEXT_MAX` (macro, line 13) `#define CAR_TEXT_MAX`
-- Depends on: [`include/css_atrule.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/css_atrule.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/css_select.h)
+- Depends on: [`include/css_atrule.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/css_atrule.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/css_select.h)
 
 ## src/css_box.c
 - Doc: calc_val: bare0: the token was a unitless 0.
@@ -423,7 +423,7 @@ void css_resolve_anim_keyframes(css_style *...`
   - `AUTO_VALUE` (macro, line 1286) `#define AUTO_VALUE`
   - `AUTO_RESET` (macro, line 1287) `#define AUTO_RESET`
   - `AUTO_RESET_NONE` (macro, line 1291) `#define AUTO_RESET_NONE`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/css.h), [`include/css_box.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/css_box.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/css_color.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/css_decl.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/css_length.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/css_select.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/css_values.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/css.h), [`include/css_box.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/css_box.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/css_color.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/css_decl.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/css_length.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/css_select.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/css_values.h)
 
 ## src/css_chain.c
 - Doc: cch_node: One element's selector inputs (tag/id/classes) plus its css_element view, with *...
@@ -431,29 +431,32 @@ void css_resolve_anim_keyframes(css_style *...`
 - Language: c
 - Symbols:
   - `cch_node` (struct, line 27)
-  - `cch_path` (struct, line 349)
+  - `cch_path` (struct, line 351)
   - `tag` (type_alias, line 27) `typedef struct cch_node { char tag[CCH_TAG_MAX];`
   - `cls_space` (function, line 42) `static int cls_space(char c)`
   - `release_nodes` (function, line 90) `static void release_nodes(cch_node *nodes, int n)`
   - `fill_css_node` (function, line 99) `static void fill_css_node(lxb_dom_element_t *e, cch_node *node)`
-  - `sibling_position` (function, line 183) `static void sibling_position(lxb_dom_node_t *n, int *nth, int *nsib)`
-  - `sibling_type_position` (function, line 201) `static void sibling_type_position(lxb_dom_node_t *n, int *nth, int *nsib)`
-  - `count_children` (function, line 229) `static int count_children(lxb_dom_node_t *n)`
-  - `inputs` (function, line 243) `* identical inputs (single source of truth). */
+  - `sibling_position` (function, line 185) `static void sibling_position(lxb_dom_node_t *n, int *nth, int *nsib)`
+  - `sibling_type_position` (function, line 203) `static void sibling_type_position(lxb_dom_node_t *n, int *nth, int *nsib)`
+  - `count_children` (function, line 231) `static int count_children(lxb_dom_node_t *n)`
+  - `inputs` (function, line 245) `* identical inputs (single source of truth). */
 static const css_element *build_chain(lxb_dom_ele...`
-  - `cch_element_style_vars` (function, line 312) `css_style cch_element_style_vars(lxb_dom_element_t *el, const css_sheet *sheet,
+  - `cch_element_style_vars` (function, line 314) `css_style cch_element_style_vars(lxb_dom_element_t *el, const css_sheet *sheet,
                  ...`
-  - `cch_path_new` (function, line 355) `cch_path *cch_path_new(void)`
-  - `path_truncate` (function, line 359) `static void path_truncate(cch_path *pa, int keep)`
-  - `cch_path_free` (function, line 367) `void cch_path_free(cch_path *pa)`
-  - `cch_element_style_path` (function, line 374) `css_style cch_element_style_path(cch_path *pa, lxb_dom_element_t *el, const css_sheet *sheet,
+  - `cch_path_new` (function, line 357) `cch_path *cch_path_new(void)`
+  - `path_truncate` (function, line 361) `static void path_truncate(cch_path *pa, int keep)`
+  - `cch_path_free` (function, line 369) `void cch_path_free(cch_path *pa)`
+  - `cch_element_style_path` (function, line 376) `css_style cch_element_style_path(cch_path *pa, lxb_dom_element_t *el, const css_sheet *sheet,
    ...`
-  - `cch_pseudo_style` (function, line 444) `css_style cch_pseudo_style(lxb_dom_element_t *el, const css_sheet *sheet, int which,
+  - `cch_pseudo_style` (function, line 446) `css_style cch_pseudo_style(lxb_dom_element_t *el, const css_sheet *sheet, int which,
             ...`
-  - `cch_element_style` (function, line 463) `css_style cch_element_style(lxb_dom_element_t *el, const css_sheet *sheet)`
-  - `cch_element_matches` (function, line 467) `int cch_element_matches(lxb_dom_element_t *el, const css_sel *sel)`
-  - `cch_element_matches_any` (function, line 481) `int cch_element_matches_any(lxb_dom_element_t *el, const css_sel *sels, size_t n)`
-  - `cch_set_target` (function, line 494) `int cch_set_target(lxb_dom_node_t *doc_node, lxb_dom_element_t *el)`
+  - `cch_element_style` (function, line 465) `css_style cch_element_style(lxb_dom_element_t *el, const css_sheet *sheet)`
+  - `matches_in` (function, line 470) `static int matches_in(lxb_dom_element_t *el, const css_sel *sel, lxb_dom_element_t *scope)`
+  - `cch_element_matches` (function, line 489) `int cch_element_matches(lxb_dom_element_t *el, const css_sel *sel)`
+  - `cch_element_matches_any` (function, line 493) `int cch_element_matches_any(lxb_dom_element_t *el, const css_sel *sels, size_t n)`
+  - `cch_element_matches_any_in` (function, line 497) `int cch_element_matches_any_in(lxb_dom_element_t *el, const css_sel *sels, size_t n,
+            ...`
+  - `cch_set_target` (function, line 511) `int cch_set_target(lxb_dom_node_t *doc_node, lxb_dom_element_t *el)`
   - `CCH_TAG_MAX` (macro, line 15) `#define CCH_TAG_MAX`
   - `CCH_ID_MAX` (macro, line 16) `#define CCH_ID_MAX`
   - `CCH_CLASS_BUF` (macro, line 17) `#define CCH_CLASS_BUF`
@@ -461,7 +464,7 @@ static const css_element *build_chain(lxb_dom_ele...`
   - `CCH_CLASS_SPILL_MAX` (macro, line 21) `#define CCH_CLASS_SPILL_MAX`
   - `CCH_MAX_ATTRS` (macro, line 22) `#define CCH_MAX_ATTRS`
   - `CCH_ATTR_BUF` (macro, line 23) `#define CCH_ATTR_BUF`
-- Depends on: [`include/css_chain.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/css_chain.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/4f132633d92971ff049a9ce6c9585eef5e9379a0/include/css_select.h)
+- Depends on: [`include/css_chain.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/css_chain.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/css_select.h)
 
 
 Next: [KB_src_p3.md](Agent-KB_src_p3)
