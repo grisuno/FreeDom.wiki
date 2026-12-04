@@ -1,6 +1,6 @@
 # Recipe: Fix a Dependency Cycle
 
-Target cycle: [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/js_dom.h) -> [`include/js_location.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/js_location.h) -> [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/js_dom.h)
+Target cycle: [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/bd62ae6a9a22c3a208fe44f1d0734ad026dd2e29/include/js_dom.h) -> [`include/js_location.h`](https://github.com/grisuno/FreeDom/blob/bd62ae6a9a22c3a208fe44f1d0734ad026dd2e29/include/js_location.h) -> [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/bd62ae6a9a22c3a208fe44f1d0734ad026dd2e29/include/js_dom.h)
 
 1. Read the imports between these files: `grep -n '^import\|^from\|#include' include/js_dom.h`, `grep -n '^import\|^from\|#include' include/js_location.h`
 2. Move the shared symbols into a new leaf module both sides import

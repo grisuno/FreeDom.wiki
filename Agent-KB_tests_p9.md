@@ -27,7 +27,7 @@ Previous: [KB_tests_p8.md](Agent-KB_tests_p8)
   - `test_images_warning_present` (function, line 234) `static void test_images_warning_present(void **state)`
   - `main` (function, line 243) `int main(void)`
   - `consulted` (function, line 76) `* is not even consulted (a bogus URL still yields BLOCK_DISABLED). */ assert_int_equal( rdp_image_decision(off...`
-- Depends on: [`include/render_policy.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/render_policy.h)
+- Depends on: [`include/render_policy.h`](https://github.com/grisuno/FreeDom/blob/bd62ae6a9a22c3a208fe44f1d0734ad026dd2e29/include/render_policy.h)
 
 ## tests/test_renderer.c
 - Doc: test_render_binary_does_not_crash_parent: (void)state; rd_result r...
@@ -42,7 +42,7 @@ Previous: [KB_tests_p8.md](Agent-KB_tests_p8)
   - `test_render_multiple_independent` (function, line 74) `static void test_render_multiple_independent(void **state)`
   - `test_result_free_null_and_double` (function, line 84) `static void test_result_free_null_and_double(void **state)`
   - `main` (function, line 93) `int main(void)`
-- Depends on: [`include/renderer.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/renderer.h)
+- Depends on: [`include/renderer.h`](https://github.com/grisuno/FreeDom/blob/bd62ae6a9a22c3a208fe44f1d0734ad026dd2e29/include/renderer.h)
 
 ## tests/test_request_policy.c
 - Doc: test_site_of_psl: } static void test_site_of_multi_suffix(void **state) { (void)state; char...
@@ -66,7 +66,7 @@ Previous: [KB_tests_p8.md](Agent-KB_tests_p8)
   - `test_hdr_first_duplicate_wins` (function, line 184) `static void test_hdr_first_duplicate_wins(void **state)`
   - `test_hdr_caps_and_args` (function, line 191) `static void test_hdr_caps_and_args(void **state)`
   - `main` (function, line 212) `int main(void)`
-- Depends on: [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/request_policy.h)
+- Depends on: [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/bd62ae6a9a22c3a208fe44f1d0734ad026dd2e29/include/request_policy.h)
 
 ## tests/test_scroll_req.c
 - Doc: test_scroll_req -- spec/scroll_req.md (tanda 104).
@@ -83,7 +83,7 @@ Previous: [KB_tests_p8.md](Agent-KB_tests_p8)
   - `test_decode_rejects` (function, line 152) `static void test_decode_rejects(void **state)`
   - `test_smooth` (function, line 176) `static void test_smooth(void **state)`
   - `main` (function, line 188) `int main(void)`
-- Depends on: [`include/scroll_req.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/scroll_req.h)
+- Depends on: [`include/scroll_req.h`](https://github.com/grisuno/FreeDom/blob/bd62ae6a9a22c3a208fe44f1d0734ad026dd2e29/include/scroll_req.h)
 
 ## tests/test_secure_fetch.c
 - Doc: test_default_groups_offer_p384: Some servers (justpaste.it, 2026 Let's Encrypt P-384 chain)...
@@ -131,25 +131,26 @@ Previous: [KB_tests_p8.md](Agent-KB_tests_p8)
   - `test_location_is_case_insensitive_and_trims` (function, line 441) `static void test_location_is_case_insensitive_and_trims(void **state)`
   - `test_location_rejects_non_location_and_empty` (function, line 451) `static void test_location_rejects_non_location_and_empty(void **state)`
   - `test_location_rejects_overflow` (function, line 463) `static void test_location_rejects_overflow(void **state)`
-  - `test_resolve_absolute_https` (function, line 472) `static void test_resolve_absolute_https(void **state)`
-  - `test_resolve_refuses_http_downgrade` (function, line 480) `static void test_resolve_refuses_http_downgrade(void **state)`
-  - `test_resolve_refuses_dangerous_schemes` (function, line 487) `static void test_resolve_refuses_dangerous_schemes(void **state)`
-  - `test_resolve_scheme_relative` (function, line 498) `static void test_resolve_scheme_relative(void **state)`
-  - `test_resolve_absolute_path` (function, line 506) `static void test_resolve_absolute_path(void **state)`
-  - `test_resolve_relative_path` (function, line 518) `static void test_resolve_relative_path(void **state)`
-  - `test_resolve_null_args` (function, line 530) `static void test_resolve_null_args(void **state)`
-  - `test_response_free_on_zeroed` (function, line 541) `static void test_response_free_on_zeroed(void **state)`
-  - `test_response_free_releases_location` (function, line 550) `static void test_response_free_releases_location(void **state)`
-  - `test_get_follow_null_args` (function, line 564) `static void test_get_follow_null_args(void **state)`
-  - `test_get_null_args` (function, line 573) `static void test_get_null_args(void **state)`
-  - `test_post_null_args` (function, line 582) `static void test_post_null_args(void **state)`
-  - `test_cookie_line_matches_pure` (function, line 608) `static void test_cookie_line_matches_pure(void **state)`
-  - `test_cookie_jar_put_and_header` (function, line 644) `static void test_cookie_jar_put_and_header(void **state)`
-  - `test_ws_url_check` (function, line 662) `static void test_ws_url_check(void **state)`
-  - `test_ws_open_rejects_before_any_io` (function, line 674) `static void test_ws_open_rejects_before_any_io(void **state)`
-  - `main` (function, line 748) `int main(void)`
+  - `test_document_url_after_redirect` (function, line 472) `static void test_document_url_after_redirect(void **state)`
+  - `test_resolve_absolute_https` (function, line 493) `static void test_resolve_absolute_https(void **state)`
+  - `test_resolve_refuses_http_downgrade` (function, line 501) `static void test_resolve_refuses_http_downgrade(void **state)`
+  - `test_resolve_refuses_dangerous_schemes` (function, line 508) `static void test_resolve_refuses_dangerous_schemes(void **state)`
+  - `test_resolve_scheme_relative` (function, line 519) `static void test_resolve_scheme_relative(void **state)`
+  - `test_resolve_absolute_path` (function, line 527) `static void test_resolve_absolute_path(void **state)`
+  - `test_resolve_relative_path` (function, line 539) `static void test_resolve_relative_path(void **state)`
+  - `test_resolve_null_args` (function, line 551) `static void test_resolve_null_args(void **state)`
+  - `test_response_free_on_zeroed` (function, line 562) `static void test_response_free_on_zeroed(void **state)`
+  - `test_response_free_releases_location` (function, line 571) `static void test_response_free_releases_location(void **state)`
+  - `test_get_follow_null_args` (function, line 585) `static void test_get_follow_null_args(void **state)`
+  - `test_get_null_args` (function, line 594) `static void test_get_null_args(void **state)`
+  - `test_post_null_args` (function, line 603) `static void test_post_null_args(void **state)`
+  - `test_cookie_line_matches_pure` (function, line 629) `static void test_cookie_line_matches_pure(void **state)`
+  - `test_cookie_jar_put_and_header` (function, line 665) `static void test_cookie_jar_put_and_header(void **state)`
+  - `test_ws_url_check` (function, line 683) `static void test_ws_url_check(void **state)`
+  - `test_ws_open_rejects_before_any_io` (function, line 695) `static void test_ws_open_rejects_before_any_io(void **state)`
+  - `main` (function, line 769) `int main(void)`
   - `allowlist` (function, line 324) `* allowlist (spec/browser.md 3c). */ assert_int_equal(sf_fallback_policy(SF_ERR_CANCELLED, SF_POLICY_PQ_HYBRID_KE...`
-- Depends on: [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/secure_fetch.h)
+- Depends on: [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/bd62ae6a9a22c3a208fe44f1d0734ad026dd2e29/include/secure_fetch.h)
 
 ## tests/test_settings_page.c
 - Doc: Suite for settings_page (spec/settings_page.md).
@@ -168,7 +169,7 @@ Previous: [KB_tests_p8.md](Agent-KB_tests_p8)
   - `test_parse_rejects_unknown_values` (function, line 170) `static void test_parse_rejects_unknown_values(void **state)`
   - `test_token_helpers` (function, line 211) `static void test_token_helpers(void **state)`
   - `main` (function, line 231) `int main(void)`
-- Depends on: [`include/settings_page.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/settings_page.h)
+- Depends on: [`include/settings_page.h`](https://github.com/grisuno/FreeDom/blob/bd62ae6a9a22c3a208fe44f1d0734ad026dd2e29/include/settings_page.h)
 
 ## tests/test_sha2.c
 - Doc: test_sha2 -- CMocka suite for the pure SHA-1/256/384/512 (FIPS 180-4 vectors).
@@ -182,7 +183,7 @@ Previous: [KB_tests_p8.md](Agent-KB_tests_p8)
   - `test_padding_boundaries` (function, line 52) `static void test_padding_boundaries(void **state)`
   - `test_names_and_errors` (function, line 60) `static void test_names_and_errors(void **state)`
   - `main` (function, line 74) `int main(void)`
-- Depends on: [`include/sha2.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/sha2.h)
+- Depends on: [`include/sha2.h`](https://github.com/grisuno/FreeDom/blob/bd62ae6a9a22c3a208fe44f1d0734ad026dd2e29/include/sha2.h)
 
 ## tests/test_sheet_cache.c
 - Doc: Suite for sheet_cache (spec/sheet_cache.md).
@@ -209,7 +210,7 @@ Previous: [KB_tests_p8.md](Agent-KB_tests_p8)
   - `test_no_cache_parses_without_retaining` (function, line 267) `static void test_no_cache_parses_without_retaining(void **state)`
   - `test_fails_closed_on_bad_arguments` (function, line 279) `static void test_fails_closed_on_bad_arguments(void **state)`
   - `main` (function, line 303) `int main(void)`
-- Depends on: [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/freedom_config.h), [`include/sheet_cache.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/sheet_cache.h)
+- Depends on: [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/bd62ae6a9a22c3a208fe44f1d0734ad026dd2e29/include/freedom_config.h), [`include/sheet_cache.h`](https://github.com/grisuno/FreeDom/blob/bd62ae6a9a22c3a208fe44f1d0734ad026dd2e29/include/sheet_cache.h)
 
 ## tests/test_shm_slots.c
 - Layer: testing
@@ -219,7 +220,7 @@ Previous: [KB_tests_p8.md](Agent-KB_tests_p8)
   - `test_release_of_unknown_or_idle_slot_is_ignored` (function, line 23) `static void test_release_of_unknown_or_idle_slot_is_ignored(void **state)`
   - `test_repaint_before_commit_reuses_the_same_free_slot` (function, line 34) `static void test_repaint_before_commit_reuses_the_same_free_slot(void **state)`
   - `main` (function, line 42) `int main(void)`
-- Depends on: [`include/shm_slots.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/shm_slots.h)
+- Depends on: [`include/shm_slots.h`](https://github.com/grisuno/FreeDom/blob/bd62ae6a9a22c3a208fe44f1d0734ad026dd2e29/include/shm_slots.h)
 
 ## tests/test_site_panel.c
 - Doc: Suite for site_panel (spec/site_panel.md).
@@ -252,7 +253,7 @@ Previous: [KB_tests_p8.md](Agent-KB_tests_p8)
   - `test_clock_backwards_and_jump` (function, line 67) `static void test_clock_backwards_and_jump(void **state)`
   - `test_non_finite_inputs_ignored` (function, line 79) `static void test_non_finite_inputs_ignored(void **state)`
   - `main` (function, line 99) `int main(void)`
-- Depends on: [`include/smooth_scroll.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/smooth_scroll.h)
+- Depends on: [`include/smooth_scroll.h`](https://github.com/grisuno/FreeDom/blob/bd62ae6a9a22c3a208fe44f1d0734ad026dd2e29/include/smooth_scroll.h)
 
 ## tests/test_subreq_batch.c
 - Doc: subreq_batch (spec/subreq_async.md): parallelism, issue order, refusals, reuse.
@@ -272,7 +273,7 @@ Previous: [KB_tests_p8.md](Agent-KB_tests_p8)
   - `test_abandon_and_free_never_wait` (function, line 151) `static void test_abandon_and_free_never_wait(void **st)`
   - `main` (function, line 178) `int main(void)`
   - `_GNU_SOURCE` (macro, line 2) `#define _GNU_SOURCE`
-- Depends on: [`include/subreq_batch.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/subreq_batch.h)
+- Depends on: [`include/subreq_batch.h`](https://github.com/grisuno/FreeDom/blob/bd62ae6a9a22c3a208fe44f1d0734ad026dd2e29/include/subreq_batch.h)
 
 ## tests/test_svg_raster.c
 - Doc: tests/test_svg_raster.c -- CMocka suite for SVG-as-image rasterization (sr_). spec/svg_raster.md...
@@ -289,7 +290,7 @@ Previous: [KB_tests_p8.md](Agent-KB_tests_p8)
   - `test_garbage_fails_closed` (function, line 89) `static void test_garbage_fails_closed(void **state)`
   - `test_text_is_skipped_not_fatal` (function, line 101) `static void test_text_is_skipped_not_fatal(void **state)`
   - `main` (function, line 111) `int main(void)`
-- Depends on: [`include/svg_raster.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/svg_raster.h)
+- Depends on: [`include/svg_raster.h`](https://github.com/grisuno/FreeDom/blob/bd62ae6a9a22c3a208fe44f1d0734ad026dd2e29/include/svg_raster.h)
 
 ## tests/test_svg_render.c
 - Doc: tests/test_svg_render.c — CMocka suite for the pure inline-SVG parser (sv_).
@@ -313,7 +314,7 @@ Previous: [KB_tests_p8.md](Agent-KB_tests_p8)
   - `test_text_element` (function, line 304) `static void test_text_element(void **state)`
   - `test_fit_uniform_and_centered` (function, line 320) `static void test_fit_uniform_and_centered(void **state)`
   - `main` (function, line 344) `int main(void)`
-- Depends on: [`include/svg_render.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/svg_render.h)
+- Depends on: [`include/svg_render.h`](https://github.com/grisuno/FreeDom/blob/bd62ae6a9a22c3a208fe44f1d0734ad026dd2e29/include/svg_render.h)
 
 
 Next: [KB_tests_p10.md](Agent-KB_tests_p10)

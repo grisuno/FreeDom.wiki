@@ -31,7 +31,7 @@ Previous: [KB_tests_p4.md](Agent-KB_tests_p4)
   - `test_extract_script_list_module_flags` (function, line 461) `static void test_extract_script_list_module_flags(void **state)`
   - `main` (function, line 514) `int main(void)`
   - `LIT` (macro, line 21) `#define LIT(s)`
-- Depends on: [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/html_parse.h)
+- Depends on: [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/bd62ae6a9a22c3a208fe44f1d0734ad026dd2e29/include/html_parse.h)
 
 ## tests/test_http_cache.c
 - Layer: testing
@@ -55,7 +55,7 @@ Previous: [KB_tests_p4.md](Agent-KB_tests_p4)
   - `main` (function, line 220) `int main(void)`
   - `_GNU_SOURCE` (macro, line 1) `#define _GNU_SOURCE`
   - `NOW` (macro, line 16) `#define NOW`
-- Depends on: [`include/http_cache.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/http_cache.h)
+- Depends on: [`include/http_cache.h`](https://github.com/grisuno/FreeDom/blob/bd62ae6a9a22c3a208fe44f1d0734ad026dd2e29/include/http_cache.h)
 
 ## tests/test_identity.c
 - Doc: test_auto_allow_defaults_off_and_counts_as_a_change: assert_int_equal(idn_apply_query(&c...
@@ -73,9 +73,10 @@ Previous: [KB_tests_p4.md](Agent-KB_tests_p4)
   - `test_auto_allow_query_needs_the_marker` (function, line 172) `static void test_auto_allow_query_needs_the_marker(void **state)`
   - `test_auto_allow_roundtrips` (function, line 189) `static void test_auto_allow_roundtrips(void **state)`
   - `main` (function, line 202) `int main(void)`
-- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/anti_fp.h), [`include/identity.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/identity.h)
+- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/bd62ae6a9a22c3a208fe44f1d0734ad026dd2e29/include/anti_fp.h), [`include/identity.h`](https://github.com/grisuno/FreeDom/blob/bd62ae6a9a22c3a208fe44f1d0734ad026dd2e29/include/identity.h)
 
 ## tests/test_image_decode.c
+- Doc: test_png_16bit_is_srgb: A 16-bit PNG with no gamma chunk is sRGB like any other (PNG 13.13)...
 - Layer: testing
 - Language: c
 - Symbols:
@@ -115,8 +116,9 @@ Previous: [KB_tests_p4.md](Agent-KB_tests_p4)
   - `test_decode_webp_dimensions_and_pixels` (function, line 454) `static void test_decode_webp_dimensions_and_pixels(void **state)`
   - `test_decode_webp_fail_closed` (function, line 471) `static void test_decode_webp_fail_closed(void **state)`
   - `test_decode_dispatch_routes_webp` (function, line 483) `static void test_decode_dispatch_routes_webp(void **state)`
-  - `main` (function, line 492) `int main(void)`
-- Depends on: [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/image_decode.h)
+  - `test_png_16bit_is_srgb` (function, line 494) `static void test_png_16bit_is_srgb(void **state)`
+  - `main` (function, line 510) `int main(void)`
+- Depends on: [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/bd62ae6a9a22c3a208fe44f1d0734ad026dd2e29/include/image_decode.h)
 
 ## tests/test_img_memo.c
 - Layer: testing
@@ -128,7 +130,7 @@ Previous: [KB_tests_p4.md](Agent-KB_tests_p4)
   - `test_lru_entries` (function, line 42) `static void test_lru_entries(void **state)`
   - `test_byte_bound` (function, line 58) `static void test_byte_bound(void **state)`
   - `main` (function, line 84) `int main(void)`
-- Depends on: [`include/img_memo.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/img_memo.h)
+- Depends on: [`include/img_memo.h`](https://github.com/grisuno/FreeDom/blob/bd62ae6a9a22c3a208fe44f1d0734ad026dd2e29/include/img_memo.h)
 
 ## tests/test_import_map.c
 - Doc: tres: Test URL resolver: absolute https passes, "/x" is origin-relative, "./x" and "../x" * are...
@@ -143,7 +145,7 @@ Previous: [KB_tests_p4.md](Agent-KB_tests_p4)
   - `test_invalid_input_yields_empty_map` (function, line 102) `static void test_invalid_input_yields_empty_map(void **state)`
   - `main` (function, line 123) `int main(void)`
   - `DOC` (macro, line 36) `#define DOC`
-- Depends on: [`include/import_map.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/import_map.h)
+- Depends on: [`include/import_map.h`](https://github.com/grisuno/FreeDom/blob/bd62ae6a9a22c3a208fe44f1d0734ad026dd2e29/include/import_map.h)
 
 ## tests/test_input_queue.c
 - Doc: test_input_queue -- spec/input_queue.md
@@ -161,7 +163,7 @@ Previous: [KB_tests_p4.md](Agent-KB_tests_p4)
   - `test_key_action_is_taken_once` (function, line 115) `static void test_key_action_is_taken_once(void **state)`
   - `main` (function, line 131) `int main(void)`
   - `_GNU_SOURCE` (macro, line 2) `#define _GNU_SOURCE`
-- Depends on: [`include/input_queue.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/input_queue.h)
+- Depends on: [`include/input_queue.h`](https://github.com/grisuno/FreeDom/blob/bd62ae6a9a22c3a208fe44f1d0734ad026dd2e29/include/input_queue.h)
 
 ## tests/test_interp.c
 - Doc: assert_float_equal: ip_ease_fn fns_0to0[] = { { .kind = IP_EASE_LINEAR }, { .kind = IP_EASE_EASE...
@@ -205,7 +207,7 @@ Previous: [KB_tests_p4.md](Agent-KB_tests_p4)
   - `test_anim_negative_dt` (function, line 448) `static void test_anim_negative_dt(void **state)`
   - `test_anim_null_init` (function, line 463) `static void test_anim_null_init(void **state)`
   - `main` (function, line 474) `int main(void)`
-- Depends on: [`include/interp.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/interp.h)
+- Depends on: [`include/interp.h`](https://github.com/grisuno/FreeDom/blob/bd62ae6a9a22c3a208fe44f1d0734ad026dd2e29/include/interp.h)
 
 
 Next: [KB_tests_p6.md](Agent-KB_tests_p6)
