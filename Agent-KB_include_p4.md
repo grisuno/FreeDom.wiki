@@ -10,45 +10,50 @@ Previous: [KB_include_p3.md](Agent-KB_include_p3)
   - `FC_MONO_DEFAULT_PX` (macro, line 26) `#define FC_MONO_DEFAULT_PX`
   - `FC_SMOOTH_SCROLL_MS` (macro, line 31) `#define FC_SMOOTH_SCROLL_MS`
   - `FC_SMOOTH_SCROLL_FRAME_MS` (macro, line 32) `#define FC_SMOOTH_SCROLL_FRAME_MS`
-  - `FC_SMOOTH_SCROLL_ANCHOR_MS` (macro, line 35) `#define FC_SMOOTH_SCROLL_ANCHOR_MS`
-  - `FC_ANCHOR_HOLD_MS` (macro, line 38) `#define FC_ANCHOR_HOLD_MS`
-  - `FC_JS_FRAGMENT_DEPTH` (macro, line 41) `#define FC_JS_FRAGMENT_DEPTH`
-  - `FC_HEADLESS_VIEW_H` (macro, line 45) `#define FC_HEADLESS_VIEW_H`
-  - `FC_TRUSTED_JS_BUDGET_MS` (macro, line 51) `#define FC_TRUSTED_JS_BUDGET_MS`
-  - `FC_TRUSTED_TASK_BUDGET_MS` (macro, line 57) `#define FC_TRUSTED_TASK_BUDGET_MS`
-  - `FC_PNG_MARGIN` (macro, line 61) `#define FC_PNG_MARGIN`
-  - `FC_PNG_MAX_H` (macro, line 66) `#define FC_PNG_MAX_H`
-  - `FC_FLEX_MEASURE_W` (macro, line 72) `#define FC_FLEX_MEASURE_W`
-  - `FC_FLEX_MIN_MEASURE_W` (macro, line 78) `#define FC_FLEX_MIN_MEASURE_W`
-  - `FC_FONT_CHAIN_MAX` (macro, line 83) `#define FC_FONT_CHAIN_MAX`
-  - `FC_MAX_BOXES` (macro, line 88) `#define FC_MAX_BOXES`
-  - `FC_FONT_FALLBACK_PX` (macro, line 93) `#define FC_FONT_FALLBACK_PX`
-  - `FC_UI_FONT_SIZE` (macro, line 97) `#define FC_UI_FONT_SIZE`
-  - `FC_MAX_AUTHOR_CSS_BYTES` (macro, line 105) `#define FC_MAX_AUTHOR_CSS_BYTES`
-  - `FC_SHC_MAX_TEXT_BYTES` (macro, line 111) `#define FC_SHC_MAX_TEXT_BYTES`
-  - `FC_SHC_MAX_QUERIES` (macro, line 117) `#define FC_SHC_MAX_QUERIES`
-  - `FC_MASK_CACHE_BYTES` (macro, line 122) `#define FC_MASK_CACHE_BYTES`
-  - `FC_MASK_CACHE_ENTRIES` (macro, line 123) `#define FC_MASK_CACHE_ENTRIES`
-  - `FC_LAZY_IMAGE_MARGIN_PX` (macro, line 126) `#define FC_LAZY_IMAGE_MARGIN_PX`
-  - `FC_TAB_OP_NET_BUDGET_MS` (macro, line 132) `#define FC_TAB_OP_NET_BUDGET_MS`
-  - `FC_NET_LOAD_SETTLE_MS` (macro, line 139) `#define FC_NET_LOAD_SETTLE_MS`
-  - `FC_NET_POLL_MS` (macro, line 140) `#define FC_NET_POLL_MS`
-  - `FC_NET_TICK_SETTLE_MS` (macro, line 143) `#define FC_NET_TICK_SETTLE_MS`
-  - `FC_TABLE_TRACK_MAX_PX` (macro, line 147) `#define FC_TABLE_TRACK_MAX_PX`
-  - `FC_WASM_MAX_MODULE_BYTES` (macro, line 150) `#define FC_WASM_MAX_MODULE_BYTES`
-  - `FC_WASM_MAX_PAGES` (macro, line 151) `#define FC_WASM_MAX_PAGES`
-  - `FC_WASM_STACK_BYTES` (macro, line 152) `#define FC_WASM_STACK_BYTES`
-  - `FC_WASM_INSN_PER_CALL` (macro, line 153) `#define FC_WASM_INSN_PER_CALL`
-  - `FC_WASM_MAX_IMPORTS` (macro, line 154) `#define FC_WASM_MAX_IMPORTS`
-  - `FC_WASM_HEAP_BYTES` (macro, line 155) `#define FC_WASM_HEAP_BYTES`
-  - `FC_CANVAS_MAX_PIXELS` (macro, line 158) `#define FC_CANVAS_MAX_PIXELS`
-  - `FC_CANVAS_TOTAL_BYTES` (macro, line 159) `#define FC_CANVAS_TOTAL_BYTES`
-  - `FC_CANVAS_MAX_LIVE` (macro, line 160) `#define FC_CANVAS_MAX_LIVE`
-  - `FC_CANVAS_VIEW_BYTES` (macro, line 161) `#define FC_CANVAS_VIEW_BYTES`
-  - `FC_FRAME_IMG_MEMO_ENTRIES` (macro, line 162) `#define FC_FRAME_IMG_MEMO_ENTRIES`
-  - `FC_FRAME_IMG_MEMO_BYTES` (macro, line 163) `#define FC_FRAME_IMG_MEMO_BYTES`
-  - `FC_JS_IMAGE_BYTES` (macro, line 164) `#define FC_JS_IMAGE_BYTES`
-- Imported by: [`fuzz/fuzz_page_view.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/fuzz/fuzz_page_view.c), [`fuzz/fuzz_wasm.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/fuzz/fuzz_wasm.c), [`gui/browser_ui_internal.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/gui/browser_ui_internal.h), [`gui/ui_render.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/gui/ui_render.c), [`include/canvas2d.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/canvas2d.h), [`src/js_canvas.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/js_canvas.c), [`src/js_wasm.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/js_wasm.c), [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/page_view.c), [`src/pv_canvas.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/pv_canvas.c), [`src/sheet_cache.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/sheet_cache.c), [`src/svg_paint.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/svg_paint.c), [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/tab.c), [`tests/test_sheet_cache.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_sheet_cache.c), [`tests/test_tab.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_tab.c)
+  - `FC_GUI_STALL_LOG_MS` (macro, line 35) `#define FC_GUI_STALL_LOG_MS`
+  - `FC_IMG_THREADS` (macro, line 37) `#define FC_IMG_THREADS`
+  - `FC_KEY_RESPONSE_MS` (macro, line 40) `#define FC_KEY_RESPONSE_MS`
+  - `FC_PREVIEW_SCRIPT_BYTES` (macro, line 43) `#define FC_PREVIEW_SCRIPT_BYTES`
+  - `FC_PREVIEW_HOLD_MS` (macro, line 44) `#define FC_PREVIEW_HOLD_MS`
+  - `FC_SMOOTH_SCROLL_ANCHOR_MS` (macro, line 47) `#define FC_SMOOTH_SCROLL_ANCHOR_MS`
+  - `FC_ANCHOR_HOLD_MS` (macro, line 50) `#define FC_ANCHOR_HOLD_MS`
+  - `FC_JS_FRAGMENT_DEPTH` (macro, line 53) `#define FC_JS_FRAGMENT_DEPTH`
+  - `FC_HEADLESS_VIEW_H` (macro, line 57) `#define FC_HEADLESS_VIEW_H`
+  - `FC_TRUSTED_JS_BUDGET_MS` (macro, line 63) `#define FC_TRUSTED_JS_BUDGET_MS`
+  - `FC_TRUSTED_TASK_BUDGET_MS` (macro, line 69) `#define FC_TRUSTED_TASK_BUDGET_MS`
+  - `FC_PNG_MARGIN` (macro, line 73) `#define FC_PNG_MARGIN`
+  - `FC_PNG_MAX_H` (macro, line 78) `#define FC_PNG_MAX_H`
+  - `FC_FLEX_MEASURE_W` (macro, line 84) `#define FC_FLEX_MEASURE_W`
+  - `FC_FLEX_MIN_MEASURE_W` (macro, line 90) `#define FC_FLEX_MIN_MEASURE_W`
+  - `FC_FONT_CHAIN_MAX` (macro, line 95) `#define FC_FONT_CHAIN_MAX`
+  - `FC_MAX_BOXES` (macro, line 100) `#define FC_MAX_BOXES`
+  - `FC_FONT_FALLBACK_PX` (macro, line 105) `#define FC_FONT_FALLBACK_PX`
+  - `FC_UI_FONT_SIZE` (macro, line 109) `#define FC_UI_FONT_SIZE`
+  - `FC_MAX_AUTHOR_CSS_BYTES` (macro, line 117) `#define FC_MAX_AUTHOR_CSS_BYTES`
+  - `FC_SHC_MAX_TEXT_BYTES` (macro, line 123) `#define FC_SHC_MAX_TEXT_BYTES`
+  - `FC_SHC_MAX_QUERIES` (macro, line 129) `#define FC_SHC_MAX_QUERIES`
+  - `FC_MASK_CACHE_BYTES` (macro, line 134) `#define FC_MASK_CACHE_BYTES`
+  - `FC_MASK_CACHE_ENTRIES` (macro, line 135) `#define FC_MASK_CACHE_ENTRIES`
+  - `FC_LAZY_IMAGE_MARGIN_PX` (macro, line 138) `#define FC_LAZY_IMAGE_MARGIN_PX`
+  - `FC_TAB_OP_NET_BUDGET_MS` (macro, line 144) `#define FC_TAB_OP_NET_BUDGET_MS`
+  - `FC_NET_LOAD_SETTLE_MS` (macro, line 151) `#define FC_NET_LOAD_SETTLE_MS`
+  - `FC_NET_POLL_MS` (macro, line 152) `#define FC_NET_POLL_MS`
+  - `FC_NET_TICK_SETTLE_MS` (macro, line 155) `#define FC_NET_TICK_SETTLE_MS`
+  - `FC_TABLE_TRACK_MAX_PX` (macro, line 159) `#define FC_TABLE_TRACK_MAX_PX`
+  - `FC_WASM_MAX_MODULE_BYTES` (macro, line 162) `#define FC_WASM_MAX_MODULE_BYTES`
+  - `FC_WASM_MAX_PAGES` (macro, line 163) `#define FC_WASM_MAX_PAGES`
+  - `FC_WASM_STACK_BYTES` (macro, line 164) `#define FC_WASM_STACK_BYTES`
+  - `FC_WASM_INSN_PER_CALL` (macro, line 165) `#define FC_WASM_INSN_PER_CALL`
+  - `FC_WASM_MAX_IMPORTS` (macro, line 166) `#define FC_WASM_MAX_IMPORTS`
+  - `FC_WASM_HEAP_BYTES` (macro, line 167) `#define FC_WASM_HEAP_BYTES`
+  - `FC_CANVAS_MAX_PIXELS` (macro, line 170) `#define FC_CANVAS_MAX_PIXELS`
+  - `FC_CANVAS_TOTAL_BYTES` (macro, line 171) `#define FC_CANVAS_TOTAL_BYTES`
+  - `FC_CANVAS_MAX_LIVE` (macro, line 172) `#define FC_CANVAS_MAX_LIVE`
+  - `FC_CANVAS_VIEW_BYTES` (macro, line 173) `#define FC_CANVAS_VIEW_BYTES`
+  - `FC_FRAME_IMG_MEMO_ENTRIES` (macro, line 174) `#define FC_FRAME_IMG_MEMO_ENTRIES`
+  - `FC_FRAME_IMG_MEMO_BYTES` (macro, line 175) `#define FC_FRAME_IMG_MEMO_BYTES`
+  - `FC_JS_IMAGE_BYTES` (macro, line 176) `#define FC_JS_IMAGE_BYTES`
+- Imported by: [`fuzz/fuzz_page_view.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/fuzz/fuzz_page_view.c), [`fuzz/fuzz_wasm.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/fuzz/fuzz_wasm.c), [`gui/browser_ui_internal.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/gui/browser_ui_internal.h), [`gui/ui_render.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/gui/ui_render.c), [`include/canvas2d.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/canvas2d.h), [`src/image_loader.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/image_loader.c), [`src/js_canvas.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/js_canvas.c), [`src/js_wasm.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/js_wasm.c), [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/page_view.c), [`src/pv_canvas.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/pv_canvas.c), [`src/sheet_cache.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/sheet_cache.c), [`src/svg_paint.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/svg_paint.c), [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/tab.c), [`tests/test_sheet_cache.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_sheet_cache.c), [`tests/test_tab.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_tab.c)
 
 ## include/group_index.h
 - Doc: gi_build: Groups item i under keys[i] when 0 <= keys[i] < nkeys (other keys are left out).
@@ -58,7 +63,7 @@ Previous: [KB_include_p3.md](Agent-KB_include_p3)
   - `group_index` (function, line 9) `* group_index (gi_) -- stable group-by of n items by an integer key, in CSR form, so a * per-group pass visits only...`
   - `gi_build` (function, line 20) `size_t gi_build(const int *keys, size_t n, size_t nkeys, size_t *offs, size_t *items);`
   - `FREEDOM_GROUP_INDEX_H` (macro, line 2) `#define FREEDOM_GROUP_INDEX_H`
-- Imported by: [`fuzz/fuzz_group_index.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/fuzz/fuzz_group_index.c), [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/gui/browser_ui.c), [`src/group_index.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/group_index.c), [`tests/test_group_index.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_group_index.c)
+- Imported by: [`fuzz/fuzz_group_index.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/fuzz/fuzz_group_index.c), [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/gui/browser_ui.c), [`src/group_index.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/group_index.c), [`tests/test_group_index.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_group_index.c)
 
 ## include/hls.h
 - Doc: hls_segment: or variant info.
@@ -76,7 +81,7 @@ Previous: [KB_include_p3.md](Agent-KB_include_p3)
   - `domain` (function, line 87) `* domain (everything after the first label). Writes NUL-terminated into out and * returns the length, or 0 when...`
   - `FREEDOM_HLS_H` (macro, line 2) `#define FREEDOM_HLS_H`
   - `HLS_MAX_MIRRORS` (macro, line 83) `#define HLS_MAX_MIRRORS`
-- Imported by: [`fuzz/fuzz_hls.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/fuzz/fuzz_hls.c), [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/gui/browser_ui.c), [`include/video_controls.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/video_controls.h), [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/freedom.c), [`src/hls.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/hls.c), [`tests/test_hls.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_hls.c)
+- Imported by: [`fuzz/fuzz_hls.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/fuzz/fuzz_hls.c), [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/gui/browser_ui.c), [`include/video_controls.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/video_controls.h), [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/freedom.c), [`src/hls.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/hls.c), [`tests/test_hls.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_hls.c)
 
 ## include/host_conf.h
 - Doc: hcf_search_dirs: Pure.
@@ -92,8 +97,8 @@ Previous: [KB_include_p3.md](Agent-KB_include_p3)
   - `HCF_MAX_DIRS` (macro, line 15) `#define HCF_MAX_DIRS`
   - `HCF_PATH_MAX` (macro, line 16) `#define HCF_PATH_MAX`
   - `HCF_MAX_FILE_BYTES` (macro, line 18) `#define HCF_MAX_FILE_BYTES`
-- Depends on: [`include/hostblock.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/hostblock.h)
-- Imported by: [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/gui/browser_ui.c), [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/freedom.c), [`src/host_conf.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/host_conf.c), [`tests/test_host_conf.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_host_conf.c)
+- Depends on: [`include/hostblock.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/hostblock.h)
+- Imported by: [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/gui/browser_ui.c), [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/freedom.c), [`src/host_conf.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/host_conf.c), [`tests/test_host_conf.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_host_conf.c)
 
 ## include/hostblock.h
 - Doc: hb_new: } hb_list; typedef enum hb_decision { HB_ALLOW = 0,  /* the host may be contacted...
@@ -110,7 +115,7 @@ Previous: [KB_include_p3.md](Agent-KB_include_p3)
   - `hb_is_allowlisted` (function, line 75) `int hb_is_allowlisted(const hb_set *s, const char *host);`
   - `hb_count` (function, line 85) `size_t hb_count(const hb_set *s, hb_list list);`
   - `FREEDOM_HOSTBLOCK_H` (macro, line 2) `#define FREEDOM_HOSTBLOCK_H`
-- Imported by: [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/gui/browser_ui.c), [`include/host_conf.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/host_conf.h), [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/freedom.c), [`src/hostblock.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/hostblock.c), [`tests/test_hostblock.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_hostblock.c)
+- Imported by: [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/gui/browser_ui.c), [`include/host_conf.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/host_conf.h), [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/freedom.c), [`src/hostblock.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/hostblock.c), [`tests/test_hostblock.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_hostblock.c)
 
 ## include/hostedit.h
 - Doc: he_cdn_kind_t: Which auto-allow switch (config page) a subresource falls under, decided from the...
@@ -124,7 +129,7 @@ Previous: [KB_include_p3.md](Agent-KB_include_p3)
   - `he_cdn_kind` (function, line 62) `he_cdn_kind_t he_cdn_kind(const char *url);`
   - `FREEDOM_HOSTEDIT_H` (macro, line 2) `#define FREEDOM_HOSTEDIT_H`
   - `HE_MAX_HOST` (macro, line 32) `#define HE_MAX_HOST`
-- Imported by: [`fuzz/fuzz_identity.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/fuzz/fuzz_identity.c), [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/gui/browser_ui.c), [`src/hostedit.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/hostedit.c), [`tests/test_hostedit.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_hostedit.c)
+- Imported by: [`fuzz/fuzz_identity.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/fuzz/fuzz_identity.c), [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/gui/browser_ui.c), [`src/hostedit.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/hostedit.c), [`tests/test_hostedit.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_hostedit.c)
 
 ## include/html_parse.h
 - Doc: hp_script: One executable <script>.
@@ -156,7 +161,7 @@ Previous: [KB_include_p3.md](Agent-KB_include_p3)
   - `HP_DEFAULT_MAX_BYTES` (macro, line 44) `#define HP_DEFAULT_MAX_BYTES`
   - `HP_MAX_SCRIPTS` (macro, line 51) `#define HP_MAX_SCRIPTS`
   - `HP_MAX_STYLESHEETS` (macro, line 118) `#define HP_MAX_STYLESHEETS`
-- Imported by: [`fuzz/fuzz_anchor.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/fuzz/fuzz_anchor.c), [`fuzz/fuzz_dom.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/fuzz/fuzz_dom.c), [`fuzz/fuzz_dom_debug.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/fuzz/fuzz_dom_debug.c), [`fuzz/fuzz_html_parse.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/fuzz/fuzz_html_parse.c), [`fuzz/fuzz_js_dom.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/fuzz/fuzz_js_dom.c), [`fuzz/fuzz_page_view.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/fuzz/fuzz_page_view.c), [`gui/freedom_view.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/gui/freedom_view.c), [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/dom.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/page_view.h), [`src/dom.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/dom.c), [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/freedom.c), [`src/html_parse.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/html_parse.c), [`src/js_dom.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/js_dom.c), [`src/js_embed.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/js_embed.c), [`src/js_events.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/js_events.c), [`src/js_fetch.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/js_fetch.c), [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/page_view.c), [`src/renderer.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/renderer.c), [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/tab.c), [`tests/test_anchor.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_anchor.c), [`tests/test_dom.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_dom.c), [`tests/test_html_parse.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_html_parse.c), [`tests/test_js_dom.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_js_dom.c), [`tests/test_js_env.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_js_env.c), [`tests/test_js_native.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_js_native.c), [`tests/test_page_view.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_page_view.c)
+- Imported by: [`fuzz/fuzz_anchor.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/fuzz/fuzz_anchor.c), [`fuzz/fuzz_dom.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/fuzz/fuzz_dom.c), [`fuzz/fuzz_dom_debug.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/fuzz/fuzz_dom_debug.c), [`fuzz/fuzz_html_parse.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/fuzz/fuzz_html_parse.c), [`fuzz/fuzz_js_dom.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/fuzz/fuzz_js_dom.c), [`fuzz/fuzz_page_view.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/fuzz/fuzz_page_view.c), [`gui/freedom_view.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/gui/freedom_view.c), [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/dom.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/page_view.h), [`src/dom.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/dom.c), [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/freedom.c), [`src/html_parse.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/html_parse.c), [`src/js_dom.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/js_dom.c), [`src/js_embed.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/js_embed.c), [`src/js_events.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/js_events.c), [`src/js_fetch.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/js_fetch.c), [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/page_view.c), [`src/renderer.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/renderer.c), [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/tab.c), [`tests/test_anchor.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_anchor.c), [`tests/test_dom.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_dom.c), [`tests/test_html_parse.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_html_parse.c), [`tests/test_js_dom.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_js_dom.c), [`tests/test_js_env.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_js_env.c), [`tests/test_js_native.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_js_native.c), [`tests/test_page_view.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_page_view.c)
 
 ## include/http_cache.h
 - Doc: hc_parse_http_date: } hc_class; typedef struct hc_meta { char   final_url[HC_URL_MAX]; char...
@@ -182,8 +187,8 @@ Previous: [KB_include_p3.md](Agent-KB_include_p3)
   - `HC_MAX_TOTAL` (macro, line 24) `#define HC_MAX_TOTAL`
   - `HC_REDIRECT_TTL` (macro, line 25) `#define HC_REDIRECT_TTL`
   - `HC_HEURISTIC_CAP` (macro, line 26) `#define HC_HEURISTIC_CAP`
-- Depends on: [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/local_store.h)
-- Imported by: [`include/cached_fetch.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/cached_fetch.h), [`src/http_cache.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/http_cache.c), [`tests/test_http_cache.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_http_cache.c)
+- Depends on: [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/local_store.h)
+- Imported by: [`include/cached_fetch.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/cached_fetch.h), [`src/http_cache.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/http_cache.c), [`tests/test_http_cache.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_http_cache.c)
 
 ## include/identity.h
 - Doc: idn_defaults: typedef struct idn_config { char   user_agent[IDN_UA_MAX];  /* "" = FP_USER_AGENT...
@@ -212,7 +217,7 @@ Previous: [KB_include_p3.md](Agent-KB_include_p3)
   - `IDN_SERIAL_MAX` (macro, line 19) `#define IDN_SERIAL_MAX`
   - `IDN_GEO_ACC_MIN` (macro, line 21) `#define IDN_GEO_ACC_MIN`
   - `IDN_GEO_ACC_MAX` (macro, line 22) `#define IDN_GEO_ACC_MAX`
-- Imported by: [`fuzz/fuzz_identity.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/fuzz/fuzz_identity.c), [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/gui/browser_ui.c), [`include/settings_page.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/settings_page.h), [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/freedom.c), [`src/identity.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/identity.c), [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/tab.c), [`tests/test_identity.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_identity.c)
+- Imported by: [`fuzz/fuzz_identity.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/fuzz/fuzz_identity.c), [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/gui/browser_ui.c), [`include/settings_page.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/settings_page.h), [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/freedom.c), [`src/identity.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/identity.c), [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/tab.c), [`tests/test_identity.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_identity.c)
 
 ## include/image_decode.h
 - Doc: img_pixels: A decoded bitmap that owns its pixel buffer.
@@ -233,7 +238,25 @@ Previous: [KB_include_p3.md](Agent-KB_include_p3)
   - `IMG_MAX_SCALE` (macro, line 67) `#define IMG_MAX_SCALE`
   - `IMG_MAX_DIM` (macro, line 71) `#define IMG_MAX_DIM`
   - `IMG_MAX_PIXELS` (macro, line 72) `#define IMG_MAX_PIXELS`
-- Imported by: [`fuzz/fuzz_image_decode.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/fuzz/fuzz_image_decode.c), [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/gui/browser_ui.c), [`include/svg_raster.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/svg_raster.h), [`src/image_decode.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/image_decode.c), [`src/js_canvas.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/js_canvas.c), [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/tab.c), [`tests/test_freedom.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_freedom.c), [`tests/test_image_decode.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_image_decode.c)
+- Imported by: [`fuzz/fuzz_image_decode.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/fuzz/fuzz_image_decode.c), [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/gui/browser_ui.c), [`include/svg_raster.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/svg_raster.h), [`src/image_decode.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/image_decode.c), [`src/js_canvas.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/js_canvas.c), [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/tab.c), [`tests/test_freedom.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_freedom.c), [`tests/test_image_decode.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_image_decode.c)
+
+## include/image_loader.h
+- Doc: il_result: #ifdef __cplusplus #error "Freedom is pure C (C11).
+- Layer: utility
+- Language: h
+- Symbols:
+  - `il_result` (struct, line 22)
+  - `il_loader` (type_alias, line 18) `typedef struct il_loader il_loader;`
+  - `uid` (type_alias, line 22) `typedef struct il_result { uint64_t uid;`
+  - `il_new` (function, line 30) `il_loader *il_new(tab_fetch_fn fetch, void *fetch_ctx, void (*free_ctx)(void *), int write_fd);`
+  - `il_request` (function, line 33) `int il_request(il_loader *l, const char *href);`
+  - `il_uid` (function, line 34) `uint64_t il_uid(const il_loader *l);`
+  - `il_close` (function, line 37) `void il_close(il_loader *l);`
+  - `il_result_free` (function, line 38) `void il_result_free(il_result *r);`
+  - `FREEDOM_IMAGE_LOADER_H` (macro, line 6) `#define FREEDOM_IMAGE_LOADER_H`
+  - `IL_MAX_PENDING` (macro, line 17) `#define IL_MAX_PENDING`
+- Depends on: [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/tab.h)
+- Imported by: [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/gui/browser_ui.c), [`src/image_loader.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/image_loader.c), [`tests/test_page_load.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_page_load.c)
 
 ## include/img_memo.h
 - Doc: imc_new: img_memo -- a bounded LRU of decoded images by URL, reused across repaints of one page...
@@ -250,7 +273,7 @@ Previous: [KB_include_p3.md](Agent-KB_include_p3)
   - `imc_bytes` (function, line 32) `size_t imc_bytes(const imc_cache *c);`
   - `FREEDOM_IMG_MEMO_H` (macro, line 2) `#define FREEDOM_IMG_MEMO_H`
   - `IMC_KEY_MAX` (macro, line 15) `#define IMC_KEY_MAX`
-- Imported by: [`fuzz/fuzz_img_memo.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/fuzz/fuzz_img_memo.c), [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/gui/browser_ui.c), [`src/img_memo.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/img_memo.c), [`tests/test_img_memo.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_img_memo.c)
+- Imported by: [`fuzz/fuzz_img_memo.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/fuzz/fuzz_img_memo.c), [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/gui/browser_ui.c), [`src/img_memo.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/img_memo.c), [`tests/test_img_memo.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_img_memo.c)
 
 ## include/import_map.h
 - Doc: im_resolve: Resolves specifier as imported from base (the importing module's URL).
@@ -267,7 +290,28 @@ Previous: [KB_include_p3.md](Agent-KB_include_p3)
   - `IM_MAX_TEXT` (macro, line 17) `#define IM_MAX_TEXT`
   - `IM_MAX_ENTRIES` (macro, line 18) `#define IM_MAX_ENTRIES`
   - `IM_MAX_SCOPES` (macro, line 19) `#define IM_MAX_SCOPES`
-- Imported by: [`fuzz/fuzz_import_map.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/fuzz/fuzz_import_map.c), [`src/import_map.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/import_map.c), [`src/prefetch.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/prefetch.c), [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/tab.c), [`tests/test_import_map.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_import_map.c)
+- Imported by: [`fuzz/fuzz_import_map.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/fuzz/fuzz_import_map.c), [`src/import_map.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/import_map.c), [`src/prefetch.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/prefetch.c), [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/tab.c), [`tests/test_import_map.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_import_map.c)
+
+## include/input_queue.h
+- Doc: iq_push: char    *href;          /* owned: the link under a click int      submit_node;   /* the...
+- Layer: infrastructure
+- Language: h
+- Symbols:
+  - `iq_item` (struct, line 19)
+  - `iq_queue` (struct, line 35)
+  - `iq_kind` (enum, line 17)
+  - `kind` (type_alias, line 18) `typedef struct iq_item { iq_kind kind;`
+  - `iq_item_init` (function, line 40) `void iq_item_init(iq_item *it, iq_kind kind, int node);`
+  - `iq_item_free` (function, line 41) `void iq_item_free(iq_item *it);`
+  - `iq_push` (function, line 44) `int iq_push(iq_queue *q, iq_item *it);`
+  - `iq_pop` (function, line 46) `int iq_pop(iq_queue *q, iq_item *out);`
+  - `iq_has_text` (function, line 48) `int iq_has_text(const iq_queue *q, int node);`
+  - `iq_take_key` (function, line 50) `unsigned iq_take_key(iq_queue *q);`
+  - `iq_clear` (function, line 51) `void iq_clear(iq_queue *q);`
+  - `FREEDOM_INPUT_QUEUE_H` (macro, line 6) `#define FREEDOM_INPUT_QUEUE_H`
+  - `IQ_MAX` (macro, line 14) `#define IQ_MAX`
+  - `IQ_MAX_BYTES` (macro, line 15) `#define IQ_MAX_BYTES`
+- Imported by: [`fuzz/fuzz_input_queue.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/fuzz/fuzz_input_queue.c), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/tab.h), [`src/input_queue.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/input_queue.c), [`tests/test_input_queue.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_input_queue.c)
 
 ## include/interp.h
 - Doc: ip_ease: Compute eased t for normalized t ∈ [0,1].
@@ -296,7 +340,7 @@ Previous: [KB_include_p3.md](Agent-KB_include_p3)
   - `FREEDOM_INTERP_H` (macro, line 2) `#define FREEDOM_INTERP_H`
   - `IP_MAX_KEYFRAMES` (macro, line 68) `#define IP_MAX_KEYFRAMES`
   - `IP_ITERATION_INFINITE` (macro, line 85) `#define IP_ITERATION_INFINITE`
-- Imported by: [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/gui/browser_ui.c), [`src/css.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/css.c), [`src/interp.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/interp.c), [`tests/test_interp.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_interp.c)
+- Imported by: [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/gui/browser_ui.c), [`src/css.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/css.c), [`src/interp.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/interp.c), [`tests/test_interp.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_interp.c)
 
 ## include/js_canvas.h
 - Doc: jc_take_dirty: Installs the 2D context for every scripted page; with load_images != 0 (a trusted...
@@ -306,8 +350,8 @@ Previous: [KB_include_p3.md](Agent-KB_include_p3)
   - `jc_take_dirty` (function, line 23) `int jc_take_dirty(js_context *ctx);`
   - `jc_canvas_pixels` (function, line 28) `const uint8_t *jc_canvas_pixels(js_context *ctx, int32_t node, uint32_t *w, uint32_t *h);`
   - `FREEDOM_JS_CANVAS_H` (macro, line 2) `#define FREEDOM_JS_CANVAS_H`
-- Depends on: [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/js_dom.h)
-- Imported by: [`src/js_canvas.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/js_canvas.c), [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/tab.c)
+- Depends on: [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/js_dom.h)
+- Imported by: [`src/js_canvas.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/js_canvas.c), [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/tab.c)
 
 ## include/js_dom.h
 - Doc: jd_iframe_track: Tracks iframes already processed by jd_process_iframes, to avoid re-fetching...
@@ -338,8 +382,8 @@ Previous: [KB_include_p3.md](Agent-KB_include_p3)
   - `FREEDOM_JS_DOM_H` (macro, line 2) `#define FREEDOM_JS_DOM_H`
   - `JD_IFRAME_TRACK_MAX` (macro, line 40) `#define JD_IFRAME_TRACK_MAX`
   - `JD_REPL_CSS_MAX` (macro, line 86) `#define JD_REPL_CSS_MAX`
-- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/dom.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/freebug.h), [`include/js_geom.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/js_geom.h), [`include/js_location.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/js_location.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/js_sandbox.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/url.h)
-- Imported by: [`fuzz/fuzz_js_dom.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/fuzz/fuzz_js_dom.c), [`include/js_canvas.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/js_canvas.h), [`include/js_location.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/js_location.h), [`include/js_media.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/js_media.h), [`include/js_trusted.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/js_trusted.h), [`include/js_wasm.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/js_wasm.h), [`src/js_dom.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/js_dom.c), [`src/js_dom_ext.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/js_dom_ext.c), [`src/js_dom_internal.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/js_dom_internal.h), [`src/js_embed.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/js_embed.c), [`src/js_events.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/js_events.c), [`src/js_fetch.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/js_fetch.c), [`src/js_location.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/js_location.c), [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/tab.c), [`tests/test_js_dom.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_js_dom.c), [`tests/test_js_env.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_js_env.c), [`tests/test_js_native.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_js_native.c)
+- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/dom.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/freebug.h), [`include/js_geom.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/js_geom.h), [`include/js_location.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/js_location.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/js_sandbox.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/url.h)
+- Imported by: [`fuzz/fuzz_js_dom.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/fuzz/fuzz_js_dom.c), [`include/js_canvas.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/js_canvas.h), [`include/js_location.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/js_location.h), [`include/js_media.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/js_media.h), [`include/js_trusted.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/js_trusted.h), [`include/js_wasm.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/js_wasm.h), [`src/js_dom.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/js_dom.c), [`src/js_dom_ext.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/js_dom_ext.c), [`src/js_dom_internal.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/js_dom_internal.h), [`src/js_embed.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/js_embed.c), [`src/js_events.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/js_events.c), [`src/js_fetch.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/js_fetch.c), [`src/js_location.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/js_location.c), [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/tab.c), [`tests/test_js_dom.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_js_dom.c), [`tests/test_js_env.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_js_env.c), [`tests/test_js_native.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_js_native.c)
 
 ## include/js_env.h
 - Layer: infrastructure
@@ -349,8 +393,8 @@ Previous: [KB_include_p3.md](Agent-KB_include_p3)
   - `poisoned` (function, line 49) `* readback is poisoned (deterministic within an origin, unlinkable across * sessions and across origins) to defeat...`
   - `FREEDOM_JS_ENV_H` (macro, line 2) `#define FREEDOM_JS_ENV_H`
   - `JE_READBACK_EXACT` (macro, line 59) `#define JE_READBACK_EXACT`
-- Depends on: [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/js_sandbox.h)
-- Imported by: [`src/js_env.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/js_env.c), [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/tab.c), [`tests/test_js_env.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_js_env.c), [`tests/test_js_native.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_js_native.c)
+- Depends on: [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/js_sandbox.h)
+- Imported by: [`src/js_env.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/js_env.c), [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/tab.c), [`tests/test_js_env.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_js_env.c), [`tests/test_js_native.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_js_native.c)
 
 ## include/js_geom.h
 - Doc: jg_init: typedef struct jg_rect { dom_node_id node; int32_t     x, y, w, h;       /* document...
@@ -376,8 +420,8 @@ Previous: [KB_include_p3.md](Agent-KB_include_p3)
   - `JG_COORD_MAX` (macro, line 26) `#define JG_COORD_MAX`
   - `JG_HEADER_N` (macro, line 27) `#define JG_HEADER_N`
   - `JG_RECT_N` (macro, line 28) `#define JG_RECT_N`
-- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/dom.h)
-- Imported by: [`fuzz/fuzz_js_dom.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/fuzz/fuzz_js_dom.c), [`fuzz/fuzz_js_geom.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/fuzz/fuzz_js_geom.c), [`include/anchor.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/anchor.h), [`include/frame_host.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/frame_host.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/js_dom.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/tab.h), [`src/js_geom.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/js_geom.c), [`tests/test_anchor.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_anchor.c), [`tests/test_js_dom.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_js_dom.c), [`tests/test_js_geom.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_js_geom.c), [`tests/test_tab.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_tab.c)
+- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/dom.h)
+- Imported by: [`fuzz/fuzz_js_dom.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/fuzz/fuzz_js_dom.c), [`fuzz/fuzz_js_geom.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/fuzz/fuzz_js_geom.c), [`include/anchor.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/anchor.h), [`include/frame_host.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/frame_host.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/js_dom.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/tab.h), [`src/js_geom.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/js_geom.c), [`tests/test_anchor.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_anchor.c), [`tests/test_js_dom.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_js_dom.c), [`tests/test_js_geom.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_js_geom.c), [`tests/test_tab.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_tab.c)
 
 ## include/js_intl.h
 - Doc: ji_install: Installs `Intl` and the Number/BigInt/Date toLocale* methods that delegate to it. *...
@@ -386,8 +430,8 @@ Previous: [KB_include_p3.md](Agent-KB_include_p3)
 - Symbols:
   - `ji_install` (function, line 16) `int ji_install(js_context *ctx);`
   - `FREEDOM_JS_INTL_H` (macro, line 6) `#define FREEDOM_JS_INTL_H`
-- Depends on: [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/js_sandbox.h)
-- Imported by: [`src/js_dom.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/js_dom.c), [`src/js_intl.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/js_intl.c), [`tests/test_js_intl.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_js_intl.c)
+- Depends on: [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/js_sandbox.h)
+- Imported by: [`src/js_dom.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/js_dom.c), [`src/js_intl.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/js_intl.c), [`tests/test_js_intl.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_js_intl.c)
 
 ## include/js_location.h
 - Doc: jd_take_history: Drains the history operations page JS performed since the last call: an owned...
@@ -403,8 +447,8 @@ Previous: [KB_include_p3.md](Agent-KB_include_p3)
   - `FREEDOM_JS_LOCATION_H` (macro, line 2) `#define FREEDOM_JS_LOCATION_H`
   - `JD_HIST_MAX` (macro, line 31) `#define JD_HIST_MAX`
   - `JD_SCROLL_N` (macro, line 51) `#define JD_SCROLL_N`
-- Depends on: [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/js_dom.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/js_sandbox.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/url.h)
-- Imported by: [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/js_dom.h)
+- Depends on: [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/js_dom.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/js_sandbox.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/url.h)
+- Imported by: [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/js_dom.h)
 
 ## include/js_media.h
 - Layer: utility
@@ -412,8 +456,8 @@ Previous: [KB_include_p3.md](Agent-KB_include_p3)
 - Symbols:
   - `NULL` (function, line 25) `* be NULL (drawImage(video) then draws nothing). Call before jn_seal. */ jd_status jm_install(js_context *ctx...`
   - `FREEDOM_JS_MEDIA_H` (macro, line 2) `#define FREEDOM_JS_MEDIA_H`
-- Depends on: [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/js_dom.h), [`include/media_frames.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/media_frames.h)
-- Imported by: [`src/js_media.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/js_media.c), [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/tab.c)
+- Depends on: [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/js_dom.h), [`include/media_frames.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/media_frames.h)
+- Imported by: [`src/js_media.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/js_media.c), [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/tab.c)
 
 ## include/js_native.h
 - Layer: utility
@@ -421,8 +465,8 @@ Previous: [KB_include_p3.md](Agent-KB_include_p3)
 - Symbols:
   - `failure` (function, line 22) `* engine failure (the page then simply runs with the unsealed surface). */ int jn_seal(js_context *ctx);`
   - `FREEDOM_JS_NATIVE_H` (macro, line 12) `#define FREEDOM_JS_NATIVE_H`
-- Depends on: [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/js_sandbox.h)
-- Imported by: [`fuzz/fuzz_js_dom.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/fuzz/fuzz_js_dom.c), [`src/js_native.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/js_native.c), [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/tab.c), [`tests/test_js_dom.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_js_dom.c), [`tests/test_js_native.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_js_native.c)
+- Depends on: [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/js_sandbox.h)
+- Imported by: [`fuzz/fuzz_js_dom.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/fuzz/fuzz_js_dom.c), [`src/js_native.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/js_native.c), [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/tab.c), [`tests/test_js_dom.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_js_dom.c), [`tests/test_js_native.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_js_native.c)
 
 ## include/js_policy.h
 - Doc: jsp_trusted: Trusted-host doctrine (Hito 28): a host the user declared trustworthy TWICE -- its...
@@ -436,51 +480,7 @@ Previous: [KB_include_p3.md](Agent-KB_include_p3)
   - `jsp_present_trusted` (function, line 54) `bool jsp_present_trusted(int host_allowlisted);`
   - `jsp_mode_str` (function, line 64) `const char *jsp_mode_str(jsp_mode mode);`
   - `FREEDOM_JS_POLICY_H` (macro, line 2) `#define FREEDOM_JS_POLICY_H`
-- Imported by: [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/gui/browser_ui.c), [`include/webcaps.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/webcaps.h), [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/freedom.c), [`src/js_policy.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/js_policy.c), [`tests/test_js_policy.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_js_policy.c)
-
-## include/js_sandbox.h
-- Doc: js_limits: Per-evaluation resource limits.
-- Layer: utility
-- Language: h
-- Symbols:
-  - `js_limits` (struct, line 39)
-  - `js_result` (struct, line 49)
-  - `js_status` (enum, line 24)
-  - `max_source_bytes` (type_alias, line 39) `typedef struct js_limits { size_t max_source_bytes;`
-  - `js_context` (type_alias, line 47) `typedef struct js_context js_context;`
-  - `status` (type_alias, line 48) `typedef struct js_result { js_status status;`
-  - `js_stack_limit_for` (function, line 75) `size_t js_stack_limit_for(size_t soft_stack);`
-  - `js_prime_stack_limit` (function, line 79) `void js_prime_stack_limit(void);`
-  - `js_context_free` (function, line 96) `void js_context_free(js_context *ctx);`
-  - `loaded` (function, line 124) `* NULL when it cannot be loaded (policy refusal, network error, not JavaScript). */ typedef char...`
-  - `js_set_module_host` (function, line 129) `void js_set_module_host(js_context *ctx, js_module_resolve_fn resolve, js_module_fetch_fn fetch, void *host);`
-  - `js_loc_from_stack` (function, line 150) `int js_loc_from_stack(const char *stack, char *file_out, size_t file_cap, int *line, int *col);`
-  - `js_set_time_budget` (function, line 158) `void js_set_time_budget(js_context *ctx, uint64_t budget_ms);`
-  - `out` (function, line 163) `* into out (NUL-terminated, truncated at cap);`
-  - `js_profile_enable` (function, line 166) `void js_profile_enable(js_context *ctx);`
-  - `js_profile_report` (function, line 167) `size_t js_profile_report(js_context *ctx, char *out, size_t cap, size_t top_n);`
-  - `silently` (function, line 171) `* fails silently (an exception swallowed by a try/catch, a rejected promise nobody awaits) shows * its real first...`
-  - `js_throws_report` (function, line 176) `size_t js_throws_report(js_context *ctx, char *out, size_t cap, size_t top_n);`
-  - `global` (function, line 181) `* Freebug REPL installs: its shim takes them once and deletes them from the global (like * __netLog), because the...`
-  - `js_result_free` (function, line 187) `void js_result_free(js_result *res);`
-  - `js_pump_jobs` (function, line 195) `int js_pump_jobs(js_context *ctx, int max_jobs);`
-  - `handle` (function, line 198) `* as an opaque handle (so this header stays free of backend types), or NULL. * Valid only while ctx is alive....`
-  - `js_set_current_script` (function, line 207) `void js_set_current_script(js_context *ctx, const char *src, const char *type);`
-  - `FREEDOM_JS_SANDBOX_H` (macro, line 2) `#define FREEDOM_JS_SANDBOX_H`
-  - `JS_LOC_FILE_MAX` (macro, line 64) `#define JS_LOC_FILE_MAX`
-  - `JS_DEFAULT_MAX_SOURCE` (macro, line 66) `#define JS_DEFAULT_MAX_SOURCE`
-  - `JS_DEFAULT_MEM_LIMIT` (macro, line 67) `#define JS_DEFAULT_MEM_LIMIT`
-  - `JS_MIN_STACK_LIMIT` (macro, line 68) `#define JS_MIN_STACK_LIMIT`
-  - `JS_MAX_STACK_LIMIT` (macro, line 69) `#define JS_MAX_STACK_LIMIT`
-  - `JS_DEFAULT_STACK_LIMIT` (macro, line 70) `#define JS_DEFAULT_STACK_LIMIT`
-  - `JS_DEFAULT_TIME_BUDGET` (macro, line 71) `#define JS_DEFAULT_TIME_BUDGET`
-  - `JS_MODULE_MAX` (macro, line 115) `#define JS_MODULE_MAX`
-  - `JS_MODULE_BYTES_MAX` (macro, line 116) `#define JS_MODULE_BYTES_MAX`
-  - `JS_PROFILE_PERIOD_MS` (macro, line 165) `#define JS_PROFILE_PERIOD_MS`
-  - `JS_THROW_SLOTS` (macro, line 174) `#define JS_THROW_SLOTS`
-  - `JS_REALM_MAX` (macro, line 215) `#define JS_REALM_MAX`
-  - `JS_REJECT_MAX` (macro, line 218) `#define JS_REJECT_MAX`
-- Imported by: [`fuzz/fuzz_js_dom.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/fuzz/fuzz_js_dom.c), [`fuzz/fuzz_js_sandbox.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/fuzz/fuzz_js_sandbox.c), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/js_dom.h), [`include/js_env.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/js_env.h), [`include/js_intl.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/js_intl.h), [`include/js_location.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/js_location.h), [`include/js_native.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/js_native.h), [`include/js_trusted.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/js_trusted.h), [`src/js_canvas.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/js_canvas.c), [`src/js_dom.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/js_dom.c), [`src/js_dom_ext.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/js_dom_ext.c), [`src/js_embed.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/js_embed.c), [`src/js_env.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/js_env.c), [`src/js_events.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/js_events.c), [`src/js_fetch.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/js_fetch.c), [`src/js_media.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/js_media.c), [`src/js_sandbox.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/js_sandbox.c), [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/tab.c), [`tests/test_js_dom.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_js_dom.c), [`tests/test_js_env.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_js_env.c), [`tests/test_js_intl.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_js_intl.c), [`tests/test_js_native.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_js_native.c), [`tests/test_js_sandbox.c`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tests/test_js_sandbox.c)
+- Imported by: [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/gui/browser_ui.c), [`include/webcaps.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/webcaps.h), [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/freedom.c), [`src/js_policy.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/js_policy.c), [`tests/test_js_policy.c`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tests/test_js_policy.c)
 
 
 Next: [KB_include_p5.md](Agent-KB_include_p5)

@@ -1,6 +1,114 @@
 # Subsystem: src (page 7 of 11)
 Previous: [KB_src_p6.md](Agent-KB_src_p6)
 
+## src/js_sandbox.c
+- Doc: js_mem_state: We enforce the heap cap ourselves (not via JS_SetMemoryLimit, whose check runs...
+- Layer: utility
+- Language: c
+- Symbols:
+  - `js_mem_state` (struct, line 29)
+  - `js_context` (struct, line 38)
+  - `limit` (type_alias, line 29) `typedef struct js_mem_state { size_t limit;`
+  - `js_host_slot` (function, line 78) `JSValue *js_host_slot(struct js_context *ctx)`
+  - `rej_remove` (function, line 84) `static void rej_remove(js_context *c, size_t i)`
+  - `js_rejection_cb` (function, line 92) `static void js_rejection_cb(JSContext *jc, JSValueConst promise, JSValueConst reason,
+           ...`
+  - `rej_report` (function, line 111) `static void rej_report(js_context *c)`
+  - `jm_malloc` (function, line 136) `static void *jm_malloc(void *opaque, size_t size)`
+  - `jm_calloc` (function, line 144) `static void *jm_calloc(void *opaque, size_t count, size_t size)`
+  - `jm_free` (function, line 154) `static void jm_free(void *opaque, void *ptr)`
+  - `jm_realloc` (function, line 160) `static void *jm_realloc(void *opaque, void *ptr, size_t size)`
+  - `jm_usable_size` (function, line 170) `static size_t jm_usable_size(const void *ptr)`
+  - `host_dup` (function, line 180) `static char *host_dup(const char *src, size_t len)`
+  - `timespec_reached` (function, line 189) `static int timespec_reached(const struct timespec *now, const struct timespec *deadline)`
+  - `timespec_diff_ms` (function, line 194) `static long timespec_diff_ms(const struct timespec *a, const struct timespec *b)`
+  - `profile_sample` (function, line 199) `static void profile_sample(js_context *c, unsigned weight_ms)`
+  - `js_profile_enable` (function, line 231) `void js_profile_enable(js_context *ctx)`
+  - `js_profile_report` (function, line 237) `size_t js_profile_report(js_context *ctx, char *out, size_t cap, size_t top_n)`
+  - `throw_key` (function, line 260) `static void throw_key(JSContext *ctx, JSValueConst obj, char *key, size_t cap)`
+  - `throw_hook_cb` (function, line 317) `static void throw_hook_cb(JSContext *ctx, JSValueConst obj, void *opaque)`
+  - `js_throws_enable` (function, line 337) `void js_throws_enable(js_context *ctx)`
+  - `js_throws_report` (function, line 343) `size_t js_throws_report(js_context *ctx, char *out, size_t cap, size_t top_n)`
+  - `m_fb_report` (function, line 365) `static JSValue m_fb_report(JSContext *jsctx, JSValueConst this_val, int argc, JSValueConst *argv,...`
+  - `js_devtools_enable` (function, line 381) `void js_devtools_enable(js_context *ctx)`
+  - `js_devtools_expose` (function, line 387) `js_status js_devtools_expose(js_context *ctx)`
+  - `js_interrupt_cb` (function, line 403) `static int js_interrupt_cb(JSRuntime *rt, void *opaque)`
+  - `is_ascii_digit` (function, line 427) `static int is_ascii_digit(char c)`
+  - `js_loc_from_stack` (function, line 429) `int js_loc_from_stack(const char *stack, char *file_out, size_t file_cap,
+                      i...`
+  - `js_stack_limit_for` (function, line 548) `size_t js_stack_limit_for(size_t soft_stack)`
+  - `process_soft_stack` (function, line 559) `static size_t process_soft_stack(void)`
+  - `js_prime_stack_limit` (function, line 569) `void js_prime_stack_limit(void)`
+  - `js_limits_default` (function, line 571) `js_limits js_limits_default(void)`
+  - `limits_resolve` (function, line 580) `static js_limits limits_resolve(const js_limits *lim)`
+  - `js_validate_source` (function, line 589) `js_status js_validate_source(const char *src, size_t len, const js_limits *lim)`
+  - `js_context_new` (function, line 600) `js_status js_context_new(const js_limits *lim, js_context **out)`
+  - `js_context_free` (function, line 641) `void js_context_free(js_context *ctx)`
+  - `deadline_in` (function, line 654) `static struct timespec deadline_in(uint64_t ms)`
+  - `arm_deadline` (function, line 666) `static void arm_deadline(js_context *ctx, uint64_t budget_ms)`
+  - `js_task_begin` (function, line 672) `void js_task_begin(js_context *ctx)`
+  - `disarm_deadline` (function, line 681) `static void disarm_deadline(js_context *ctx)`
+  - `js_set_time_budget` (function, line 690) `void js_set_time_budget(js_context *ctx, uint64_t budget_ms)`
+  - `js_eval` (function, line 695) `js_status js_eval(js_context *ctx, const char *src, size_t len, js_result *res)`
+  - `js_eval_named` (function, line 699) `js_status js_eval_named(js_context *ctx, const char *src, size_t len,
+                        con...`
+  - `js_pump_jobs` (function, line 782) `int js_pump_jobs(js_context *ctx, int max_jobs)`
+  - `js_eval_once` (function, line 801) `js_status js_eval_once(const char *src, size_t len, const js_limits *lim, js_result *res)`
+  - `js_result_free` (function, line 814) `void js_result_free(js_result *res)`
+  - `js_set_current_script` (function, line 842) `void js_set_current_script(js_context *ctx, const char *src, const char *type)`
+  - `js_context_raw` (function, line 878) `void *js_context_raw(js_context *ctx)`
+  - `mod_set_meta` (function, line 910) `static void mod_set_meta(JSContext *jc, JSValueConst compiled, const char *url)`
+  - `mod_loader` (function, line 919) `static JSModuleDef *mod_loader(JSContext *jc, const char *name, void *opaque)`
+  - `js_set_module_host` (function, line 958) `void js_set_module_host(js_context *ctx, js_module_resolve_fn resolve,
+                        js...`
+  - `mod_fail` (function, line 973) `static js_status mod_fail(js_context *ctx, js_result *res, JSValue reason, int use_reason,
+      ...`
+  - `js_eval_module` (function, line 988) `js_status js_eval_module(js_context *ctx, const char *src, size_t len, const char *name,
+        ...`
+  - `realm_of` (function, line 1055) `static JSContext *realm_of(js_context *c, JSValueConst g)`
+  - `throw_named` (function, line 1068) `static JSValue throw_named(JSContext *ctx, const char *name, const char *msg)`
+  - `m_realm_new` (function, line 1078) `static JSValue m_realm_new(JSContext *ctx, JSValueConst this_val, int argc,
+                     ...`
+  - `m_realm_eval` (function, line 1092) `static JSValue m_realm_eval(JSContext *ctx, JSValueConst this_val, int argc,
+                    ...`
+  - `m_realm_clone` (function, line 1128) `static JSValue m_realm_clone(JSContext *ctx, JSValueConst this_val, int argc,
+                   ...`
+  - `js_install_realms` (function, line 1150) `js_status js_install_realms(js_context *ctx)`
+  - `undefined` (function, line 521) `* yields undefined (or a getter throws), in which case we leave it unknown. */ JSValue st = JS_GetPropertyStr(ctx...`
+  - `mod_normalize` (function, line 955) `static char *mod_normalize(JSContext *jc, const char *base, const char *name, void *opaque);`
+  - `_POSIX_C_SOURCE` (macro, line 12) `#define _POSIX_C_SOURCE`
+  - `JS_PROFILE_SLOTS` (macro, line 35) `#define JS_PROFILE_SLOTS`
+  - `JS_PROFILE_KEY_MAX` (macro, line 36) `#define JS_PROFILE_KEY_MAX`
+  - `JS_MODULE_URL_MAX` (macro, line 883) `#define JS_MODULE_URL_MAX`
+- Depends on: [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/js_sandbox.h)
+
+## src/js_trusted.c
+- Doc: ws_payload: } void jt_ws_ops_free(jt_ws_op *ops, size_t n) { if (ops == NULL) return; for...
+- Layer: utility
+- Language: c
+- Symbols:
+  - `jt_seed_ctx` (struct, line 596)
+  - `jt_enable_open` (function, line 45) `jd_status jt_enable_open(js_context *ctx)`
+  - `jt_enable_observers` (function, line 125) `jd_status jt_enable_observers(js_context *ctx)`
+  - `jt_geometry_changed` (function, line 138) `jd_status jt_geometry_changed(js_context *ctx)`
+  - `jt_enable_windows` (function, line 207) `jd_status jt_enable_windows(js_context *ctx, int has_opener)`
+  - `jt_take_opens` (function, line 231) `char *jt_take_opens(js_context *ctx)`
+  - `jt_enable_ws` (function, line 308) `jd_status jt_enable_ws(js_context *ctx)`
+  - `jt_ws_ops_free` (function, line 319) `void jt_ws_ops_free(jt_ws_op *ops, size_t n)`
+  - `hex_nibble` (function, line 324) `static int hex_nibble(char c)`
+  - `ws_payload` (function, line 331) `static char *ws_payload(int kind, const char *s, size_t n, size_t *out_len)`
+  - `jt_take_ws` (function, line 355) `size_t jt_take_ws(js_context *ctx, jt_ws_op *ops, size_t cap)`
+  - `jt_ws_event` (function, line 406) `int jt_ws_event(js_context *ctx, int id, int kind, int code, const char *data, size_t len)`
+  - `jt_enable_frames` (function, line 552) `jd_status jt_enable_frames(js_context *ctx, int frame_id)`
+  - `jt_seed_pair` (function, line 598) `static void jt_seed_pair(void *vctx, const char *k, size_t kl, const char *v, size_t vl)`
+  - `jt_enable_storage` (function, line 608) `jd_status jt_enable_storage(js_context *ctx, const char *blob, size_t len)`
+  - `jt_take_storage` (function, line 628) `int jt_take_storage(js_context *ctx, char **out, size_t *len)`
+  - `explicitly` (function, line 676) `* explicitly (no window, no document). Delivery is always a timer task. */
+static const char JT_W...`
+  - `jt_enable_worker` (function, line 757) `jd_status jt_enable_worker(js_context *ctx)`
+  - `JT_IO_MAX_STR` (macro, line 58) `#define JT_IO_MAX_STR`
+- Depends on: [`include/js_trusted.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/js_trusted.h), [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/web_storage.h), [`src/js_native_internal.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/js_native_internal.h)
+
 ## src/js_wasm.c
 - Doc: name_js: } } static JSValue to_js(JSContext *ctx, const wasm_val_t *v) { switch (v->kind) { case...
 - Layer: utility
@@ -38,7 +146,7 @@ Previous: [KB_src_p6.md](Agent-KB_src_p6)
   - `n_global_set` (function, line 556) `static JSValue n_global_set(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)`
   - `n_table_len` (function, line 573) `static JSValue n_table_len(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)`
   - `jw_install` (function, line 657) `jd_status jw_install(js_context *ctx)`
-- Depends on: [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/freedom_config.h), [`include/js_wasm.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/js_wasm.h), [`include/wamr_glue.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/wamr_glue.h), [`src/js_native_internal.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/src/js_native_internal.h)
+- Depends on: [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/freedom_config.h), [`include/js_wasm.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/js_wasm.h), [`include/wamr_glue.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/wamr_glue.h), [`src/js_native_internal.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/src/js_native_internal.h)
 
 ## src/link_nav.c
 - Doc: clean_href: Removes tab/newline/CR anywhere and trims leading/trailing spaces, in place * into out.
@@ -56,7 +164,7 @@ Previous: [KB_src_p6.md](Agent-KB_src_p6)
   - `resolve_file` (function, line 149) `static int resolve_file(const char *base, const char *ref, char *out, size_t outsz)`
   - `ln_resolve` (function, line 172) `ln_status ln_resolve(const char *base, const char *href, ln_result *out)`
   - `ln_block_reason_text` (function, line 241) `const char *ln_block_reason_text(ln_block_reason reason)`
-- Depends on: [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/link_nav.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/url.h)
+- Depends on: [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/link_nav.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/url.h)
 
 ## src/link_preview.c
 - Doc: link_preview -- the status-strip description of a hovered link (spec/link_preview.md).
@@ -70,7 +178,7 @@ Previous: [KB_src_p6.md](Agent-KB_src_p6)
   - `fit` (function, line 64) `static void fit(const char *s, size_t n, size_t hoff, size_t hlen, lp_preview *out)`
   - `frag_free_len` (function, line 100) `static size_t frag_free_len(const char *base)`
   - `lp_describe` (function, line 105) `lp_status lp_describe(const char *base, const char *href, lp_preview *out)`
-- Depends on: [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/link_nav.h), [`include/link_preview.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/link_preview.h)
+- Depends on: [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/link_nav.h), [`include/link_preview.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/link_preview.h)
 
 ## src/local_store.c
 - Layer: data_access
@@ -117,7 +225,7 @@ Previous: [KB_src_p6.md](Agent-KB_src_p6)
   - `OFF_KDF` (macro, line 61) `#define OFF_KDF`
   - `OFF_SALT` (macro, line 62) `#define OFF_SALT`
   - `OFF_NONCE` (macro, line 63) `#define OFF_NONCE`
-- Depends on: [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/local_store.h)
+- Depends on: [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/local_store.h)
 
 ## src/mask_cache.c
 - Doc: One retained mask. tick orders recency (larger = more recent); buf NULL = free slot.
@@ -138,7 +246,7 @@ Previous: [KB_src_p6.md](Agent-KB_src_p6)
   - `mkc_put` (function, line 81) `unsigned char *mkc_put(mkc_cache *c, const mkc_key *k, int stride)`
   - `mkc_bytes` (function, line 111) `size_t mkc_bytes(const mkc_cache *c)`
   - `mkc_count` (function, line 113) `size_t mkc_count(const mkc_cache *c)`
-- Depends on: [`include/mask_cache.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/mask_cache.h)
+- Depends on: [`include/mask_cache.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/mask_cache.h)
 
 ## src/media_decoder.c
 - Doc: mem_pb_free: Frees what mem_open attached to a context (the copy and the AVIO); the context...
@@ -168,7 +276,7 @@ Previous: [KB_src_p6.md](Agent-KB_src_p6)
   - `dropped` (function, line 394) `* the codec in permanent EOF state: every segment after the first decoded * one was silently dropped ("plays a...`
   - `fd` (function, line 494) `* prevent the Wayland display fd (inherited from the parent) from * surviving the exec. An inherited Wayland fd...`
   - `_POSIX_C_SOURCE` (macro, line 23) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/media_decoder.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/util.h)
+- Depends on: [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/media_decoder.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/util.h)
 
 ## src/media_frames.c
 - Layer: utility
@@ -182,7 +290,7 @@ Previous: [KB_src_p6.md](Agent-KB_src_p6)
   - `mf_at` (function, line 40) `int mf_at(const mf_set *s, int64_t t_us)`
   - `mf_write` (function, line 48) `int mf_write(mf_io_fn wr, void *ctx, const mf_set *s)`
   - `mf_read` (function, line 63) `int mf_read(mf_io_fn rd, void *ctx, mf_set *out)`
-- Depends on: [`include/media_frames.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/media_frames.h)
+- Depends on: [`include/media_frames.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/media_frames.h)
 
 ## src/media_frames_run.c
 - Doc: rd_until: #include <string.h> #include <sys/wait.h> #include <time.h> #include <unistd.h>...
@@ -195,7 +303,7 @@ Previous: [KB_src_p6.md](Agent-KB_src_p6)
   - `collect` (function, line 60) `static void collect(int fd, mf_set *out, int64_t deadline)`
   - `mf_decode_media` (function, line 93) `int mf_decode_media(const uint8_t *bytes, size_t len, mf_set *out)`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/media_decoder.h), [`include/media_frames.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/media_frames.h)
+- Depends on: [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/media_decoder.h), [`include/media_frames.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/media_frames.h)
 
 ## src/media_probe.c
 - Doc: mp4_walk: typedef struct walk { int boxes; mpr_info *out; int have_meta; } walk; static void...
@@ -218,7 +326,7 @@ Previous: [KB_src_p6.md](Agent-KB_src_p6)
   - `mkv_walk` (function, line 115) `static void mkv_walk(walk *wk, mkv *m, const uint8_t *p, size_t n, int depth,
                    ...`
   - `mpr_probe` (function, line 161) `mpr_status mpr_probe(const uint8_t *data, size_t len, mpr_info *out)`
-- Depends on: [`include/media_probe.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/media_probe.h)
+- Depends on: [`include/media_probe.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/media_probe.h)
 
 ## src/msg_port.c
 - Layer: utility
@@ -232,7 +340,7 @@ Previous: [KB_src_p6.md](Agent-KB_src_p6)
   - `mp_close` (function, line 47) `void mp_close(mp_table *t, uint32_t from, uint64_t gid, int side)`
   - `mp_gone` (function, line 53) `void mp_gone(mp_table *t, uint32_t uid)`
   - `mp_parse` (function, line 60) `int mp_parse(const char *s, size_t n, mp_ref *out, size_t cap)`
-- Depends on: [`include/msg_port.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/msg_port.h)
+- Depends on: [`include/msg_port.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/msg_port.h)
 
 ## src/nav_token.c
 - Doc: nav_token -- per-tab navigation identity shared with fetch threads. spec/nav_token.md
@@ -250,7 +358,7 @@ Previous: [KB_src_p6.md](Agent-KB_src_p6)
   - `nt_id` (function, line 56) `uint64_t nt_id(const nt_token *t)`
   - `nt_route` (function, line 58) `nt_route_kind nt_route(const nt_token *job, const nt_token *active, nt_token *const *parked,
     ...`
-- Depends on: [`include/nav_token.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/nav_token.h)
+- Depends on: [`include/nav_token.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/nav_token.h)
 
 ## src/net_guard.c
 - Doc: net_guard -- see include/net_guard.h and spec/net_guard.md.
@@ -271,7 +379,7 @@ Previous: [KB_src_p6.md](Agent-KB_src_p6)
   - `NG_V4_LEN` (macro, line 8) `#define NG_V4_LEN`
   - `NG_V6_LEN` (macro, line 9) `#define NG_V6_LEN`
   - `NG_TEXT_MAX` (macro, line 10) `#define NG_TEXT_MAX`
-- Depends on: [`include/net_guard.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/net_guard.h)
+- Depends on: [`include/net_guard.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/net_guard.h)
 
 ## src/net_realm.c
 - Doc: ends_with_realm: True if the lowercased host (length n) ends with ".suffix" AND has at least one...
@@ -288,7 +396,7 @@ Previous: [KB_src_p6.md](Agent-KB_src_p6)
   - `nr_realm_name` (function, line 94) `const char *nr_realm_name(nr_realm r)`
   - `nr_route_name` (function, line 103) `const char *nr_route_name(nr_route r)`
   - `NR_MAX_HOST` (macro, line 15) `#define NR_MAX_HOST`
-- Depends on: [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/net_realm.h)
+- Depends on: [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/net_realm.h)
 
 ## src/os_sandbox.c
 - Doc: os_prot_allowed: W^X mirror: mmap/mprotect keep their membership but lose any request that asks...
@@ -329,7 +437,31 @@ int os_namespac...`
   - `OS_SECCOMP_ARCH` (macro, line 140) `#  define OS_SECCOMP_ARCH`
   - `OS_SECCOMP_ARCH` (macro, line 142) `#  define OS_SECCOMP_ARCH`
   - `LL_FS_BASE` (macro, line 254) `#define LL_FS_BASE`
-- Depends on: [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/include/os_sandbox.h)
+- Depends on: [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/os_sandbox.h)
+
+## src/page_load.c
+- Doc: css_sink: c[n] = '\0'; return c; } void pgl_css_free(pgl_css *c) { if (c == NULL) return; for...
+- Layer: presentation
+- Language: c
+- Symbols:
+  - `pgl_fonts` (struct, line 96)
+  - `dup_n` (function, line 21) `static char *dup_n(const char *s, size_t n)`
+  - `pgl_css_free` (function, line 30) `void pgl_css_free(pgl_css *c)`
+  - `css_sink` (function, line 40) `static void css_sink(void *ctx, const char *url, const char *body, size_t len, const char *ctype)`
+  - `pgl_run` (function, line 70) `void pgl_run(pgl_load *l)`
+  - `pgl_fonts_new` (function, line 108) `pgl_fonts *pgl_fonts_new(pgl_css *css, const char *html, size_t html_len, const char *url,
+      ...`
+  - `fetch_keep` (function, line 130) `static int fetch_keep(void *ctx, const char *url, int *st, char **body, size_t *len, char **ctype)`
+  - `fetch_kept` (function, line 144) `static int fetch_kept(void *ctx, const char *url, int *st, char **body, size_t *len, char **ctype)`
+  - `pgl_fonts_run` (function, line 157) `void pgl_fonts_run(pgl_fonts *f)`
+  - `pgl_fonts_apply` (function, line 162) `int pgl_fonts_apply(pgl_fonts *f)`
+  - `pgl_fonts_url` (function, line 167) `const char *pgl_fonts_url(const pgl_fonts *f)`
+  - `pgl_fonts_free` (function, line 169) `void pgl_fonts_free(pgl_fonts *f)`
+  - `_GNU_SOURCE` (macro, line 4) `#define _GNU_SOURCE`
+  - `PGL_CSS_MAX_SHEETS` (macro, line 17) `#define PGL_CSS_MAX_SHEETS`
+  - `PGL_CSS_MAX_BYTES` (macro, line 18) `#define PGL_CSS_MAX_BYTES`
+  - `PGL_FONTS_MAX` (macro, line 19) `#define PGL_FONTS_MAX`
+- Depends on: [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/link_nav.h), [`include/page_load.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/page_load.h), [`include/prefetch.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/prefetch.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/url.h), [`include/webfont_load.h`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/include/webfont_load.h)
 
 
 Next: [KB_src_p8.md](Agent-KB_src_p8)

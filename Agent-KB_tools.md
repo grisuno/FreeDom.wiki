@@ -79,7 +79,7 @@
   - `one_page` (function, line 48) `def one_page(binary, page, env, prof, tmp, notches, hover)`
   - `main` (function, line 95) `def main()`
   - `procs_display` (function, line 149) `def procs_display(procs)`
-- Depends on: [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tools/guitime.py)
+- Depends on: [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tools/guitime.py)
 
 ## tools/guishot.py
 - Doc: guishot -- a picture of the REAL Freedom window for the README.
@@ -88,7 +88,19 @@
 - Symbols:
   - `xdo` (function, line 38) `def xdo(env)`
   - `main` (function, line 43) `def main()`
-- Depends on: [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tools/guitime.py)
+- Depends on: [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tools/guitime.py)
+
+## tools/guistall.py
+- Doc: guistall -- how long the REAL Freedom window stops answering while the user interacts....
+- Layer: utility
+- Language: py
+- Symbols:
+  - `phases_of` (function, line 37) `def phases_of(lines)`
+  - `drive` (function, line 49) `def drive(xenv)`
+  - `one_page` (function, line 66) `def one_page(a, url, env, tmp)`
+  - `main` (function, line 95) `def main()`
+  - `xdo` (function, line 50) `def xdo()`
+- Depends on: [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tools/guitime.py)
 
 ## tools/guitime.py
 - Doc: guitime -- how long the REAL Freedom window takes from "navigate" to "painted and idle".
@@ -98,7 +110,7 @@
   - `start_display` (function, line 34) `def start_display(workdir)`
   - `one_run` (function, line 67) `def one_run(binary, page, env, hosts_dir, tmp)`
   - `main` (function, line 96) `def main()`
-- Imported by: [`tools/guiscroll.py`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tools/guiscroll.py), [`tools/guishot.py`](https://github.com/grisuno/FreeDom/blob/8165ff104378eac91300a06f822cd12afa30d670/tools/guishot.py)
+- Imported by: [`tools/guiscroll.py`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tools/guiscroll.py), [`tools/guishot.py`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tools/guishot.py), [`tools/guistall.py`](https://github.com/grisuno/FreeDom/blob/97ea74d6b012123cfb087f947f774eb2f706b46e/tools/guistall.py)
 
 ## tools/mutate.py
 - Doc: mutate -- compile-time mutation testing for the CMocka suites.
