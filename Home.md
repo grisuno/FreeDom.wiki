@@ -1,31 +1,31 @@
 # Second Brain
 
-*Last synthesized: 2026-12-08 | 495 files | 19 concept pages | offline, zero tokens*
+*Last synthesized: 2026-12-08 | 536 files | 20 concept pages | offline, zero tokens*
 
 > Raw sources -> readmenator wiki -> links (Karpathy LLM Wiki Pattern, deterministic).
 > Start here, then open one community page. Prefer grep over full reads.
 
 ## Vault Overview
 
-The codebase centres on `browser_ui.c`, `tab.c`, `css.h`. Architecturally it is 6 layers, dominant utility (305 files) across 19 import-based communities. Recorded risk surface: 0 security findings and 1 dependency cycles.
+The codebase centres on `bui_window.h`, `css.h`, `tab_internal.h`. Architecturally it is 6 layers, dominant utility (341 files) across 20 import-based communities. Recorded risk surface: 0 security findings and 1 dependency cycles.
 
-Surprising tissue lives between include: browser_ui, src: tab, src: css: 20 extracted cross-community imports and 0 inferred bridges. Follow `connections.json` sorted by strength before refactoring.
+Surprising tissue lives between include: tab, src: tab_internal, src: css_internal: 20 extracted cross-community imports and 0 inferred bridges. Follow `connections.json` sorted by strength before refactoring.
 
-Open work clusters around documentation (26% file coverage), 0 security findings, 20 taint paths, and 5 suggested exploration questions in `queries.md`.
+Open work clusters around documentation (24% file coverage), 0 security findings, 20 taint paths, and 5 suggested exploration questions in `queries.md`.
 
 ## Stats
 
 | Metric | Value |
 |--------|-------|
-| Files | 495 |
-| Symbols | 10272 |
-| Resolved imports | 890 |
+| Files | 536 |
+| Symbols | 11030 |
+| Resolved imports | 930 |
 | Languages | c, h, py, sh |
-| Communities | 19 |
-| Doc coverage | 26% (130/495 files) |
+| Communities | 20 |
+| Doc coverage | 24% (131/536 files) |
 | Security findings | 0 |
-| Estimated read cost | ~302536 tokens (chars/4, offline so $0) |
-| Large files (>256KB, maybe generated) | 6: `browser_ui.c`, `css.c`, `page_view.c`, `tab.c`, `test_css.c` (+1 more) |
+| Estimated read cost | ~305841 tokens (chars/4, offline so $0) |
+| Large files (>256KB, maybe generated) | 2: `test_css.c`, `test_page_view.c` |
 
 ## Reading Order
 
@@ -40,48 +40,49 @@ readmenator query "<question>" --target freedom-0.0.3
 
 ## Concept Wiki
 
-- [include: browser_ui (84 files, cohesion 0.55)](community_0_include_browser_ui)
-- [src: tab (71 files, cohesion 0.69)](community_1_src_tab)
-- [src: css (61 files, cohesion 0.69)](community_2_src_css)
+- [include: tab (84 files, cohesion 0.55)](community_0_include_tab)
+- [src: tab_internal (70 files, cohesion 0.67)](community_1_src_tab_internal)
+- [src: css_internal (57 files, cohesion 0.68)](community_2_src_css_internal)
 - [src: text_shape (52 files, cohesion 0.56)](community_3_src_text_shape)
-- [include: bui_chrome (35 files, cohesion 0.62)](community_4_include_bui_chrome)
-- [include: page_view (35 files, cohesion 0.47)](community_5_include_page_view)
-- [include: secure_fetch (35 files, cohesion 0.67)](community_6_include_secure_fetch)
-- [include: http_cache (28 files, cohesion 0.77)](community_7_include_http_cache)
-- [include: canvas2d (18 files, cohesion 0.56)](community_8_include_canvas2d)
-- [src: media_decoder (14 files, cohesion 0.58)](community_9_src_media_decoder)
-- [include: download (8 files, cohesion 0.78)](community_10_include_download)
-- [include: fb_cmdline (7 files, cohesion 0.46)](community_11_include_fb_cmdline)
-- [include: pres_hints (7 files, cohesion 0.60)](community_12_include_pres_hints)
-- [include: os_sandbox (6 files, cohesion 0.62)](community_13_include_os_sandbox)
-- [include: media_probe (4 files, cohesion 0.75)](community_14_include_media_probe)
-- [tools (4 files, cohesion 1.00)](community_15_tools)
-- [include: sha2 (3 files, cohesion 0.67)](community_16_include_sha2)
-- [include: subreq_batch (3 files, cohesion 0.67)](community_17_include_subreq_batch)
-- [orphans (20 files, cohesion 0.00)](community_18_orphans)
+- [src: page_view_internal (48 files, cohesion 0.54)](community_4_src_page_view_internal)
+- [include: bui_chrome (34 files, cohesion 0.62)](community_5_include_bui_chrome)
+- [include: http_cache (28 files, cohesion 0.77)](community_6_include_http_cache)
+- [include: freedom_config (27 files, cohesion 0.50)](community_7_include_freedom_config)
+- [include: secure_fetch (24 files, cohesion 0.62)](community_8_include_secure_fetch)
+- [gui (23 files, cohesion 0.96)](community_9_gui)
+- [include: browser (18 files, cohesion 0.55)](community_10_include_browser)
+- [src: media_decoder (14 files, cohesion 0.58)](community_11_src_media_decoder)
+- [include: download (8 files, cohesion 0.78)](community_12_include_download)
+- [include: fb_cmdline (7 files, cohesion 0.46)](community_13_include_fb_cmdline)
+- [include: pres_hints (7 files, cohesion 0.60)](community_14_include_pres_hints)
+- [include: media_probe (4 files, cohesion 0.75)](community_15_include_media_probe)
+- [tools (4 files, cohesion 1.00)](community_16_tools)
+- [include: sha2 (3 files, cohesion 0.67)](community_17_include_sha2)
+- [include: subreq_batch (3 files, cohesion 0.67)](community_18_include_subreq_batch)
+- [orphans (21 files, cohesion 0.00)](community_19_orphans)
 
 ## God Nodes
 
 | File | Score |
 |------|-------|
-| [`gui/browser_ui.c`](https://github.com/grisuno/FreeDom/blob/aa4bffae64279747b23effa559e5f6b6dd533cc1/gui/browser_ui.c) | 248.8 (large, maybe generated) |
-| [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/aa4bffae64279747b23effa559e5f6b6dd533cc1/src/tab.c) | 105.5 (large, maybe generated) |
-| [`include/css.h`](https://github.com/grisuno/FreeDom/blob/aa4bffae64279747b23effa559e5f6b6dd533cc1/include/css.h) | 104.8 |
-| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/aa4bffae64279747b23effa559e5f6b6dd533cc1/src/page_view.c) | 63.8 (large, maybe generated) |
-| [`src/css.c`](https://github.com/grisuno/FreeDom/blob/aa4bffae64279747b23effa559e5f6b6dd533cc1/src/css.c) | 63.6 (large, maybe generated) |
+| [`gui/bui_window.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/gui/bui_window.h) | 170.5 |
+| [`include/css.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/css.h) | 104.8 |
+| [`src/tab_internal.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/src/tab_internal.h) | 99.6 |
+| [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/gui/bui_shared.h) | 80.1 |
+| [`src/css_internal.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/src/css_internal.h) | 67.5 |
 
 ## Strongest Connections
 
-- 2 -> 5: depends_on (strength 0.9, EXTRACTED)
-- 5 -> 1: depends_on (strength 0.9, EXTRACTED)
+- 4 -> 2: depends_on (strength 0.9, EXTRACTED)
 - 4 -> 1: depends_on (strength 0.9, EXTRACTED)
+- 7 -> 1: depends_on (strength 0.9, EXTRACTED)
+- 7 -> 4: depends_on (strength 0.9, EXTRACTED)
+- 5 -> 1: depends_on (strength 0.9, EXTRACTED)
+- 5 -> 7: depends_on (strength 0.9, EXTRACTED)
+- 9 -> 0: depends_on (strength 0.9, EXTRACTED)
+- 4 -> 5: depends_on (strength 0.9, EXTRACTED)
+- 5 -> 2: depends_on (strength 0.9, EXTRACTED)
 - 0 -> 1: depends_on (strength 0.9, EXTRACTED)
-- 0 -> 6: depends_on (strength 0.9, EXTRACTED)
-- 0 -> 12: depends_on (strength 0.9, EXTRACTED)
-- 0 -> 5: depends_on (strength 0.9, EXTRACTED)
-- 0 -> 2: depends_on (strength 0.9, EXTRACTED)
-- 0 -> 8: depends_on (strength 0.9, EXTRACTED)
-- 0 -> 3: depends_on (strength 0.9, EXTRACTED)
 
 ## Navigation Tips
 

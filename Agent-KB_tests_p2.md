@@ -360,41 +360,42 @@ static void test_backg...`
   - `test_border_color_alpha` (function, line 5494) `static void test_border_color_alpha(void **state)`
   - `test_filter_drop_shadow_alpha` (function, line 5509) `static void test_filter_drop_shadow_alpha(void **state)`
   - `test_backdrop_filter_blur` (function, line 5521) `static void test_backdrop_filter_blur(void **state)`
-  - `test_filter_blur_and_grayscale` (function, line 5533) `static void test_filter_blur_and_grayscale(void **state)`
-  - `test_anim_keyframes_resolved_from_sheet` (function, line 5561) `static void test_anim_keyframes_resolved_from_sheet(void **state)`
-  - `test_anim_transform_keyframes_from_sheet` (function, line 5594) `static void test_anim_transform_keyframes_from_sheet(void **state)`
-  - `test_keyframes_overflow_skips_block_not_sheet` (function, line 5665) `static void test_keyframes_overflow_skips_block_not_sheet(void **state)`
-  - `test_vw_resolves_against_render_width` (function, line 5696) `static void test_vw_resolves_against_render_width(void **state)`
-  - `assert_int_equal` (function, line 5732) `assert_int_equal(css_resolve(sh, "div", NULL, (const char *[])`
-  - `test_rem_rebased_on_root_font_size` (function, line 5737) `static void test_rem_rebased_on_root_font_size(void **state)`
-  - `test_rem_rebase_applies_to_box_lengths` (function, line 5749) `static void test_rem_rebase_applies_to_box_lengths(void **state)`
-  - `test_rem_rebase_absent_root_declaration_is_byte_identical` (function, line 5763) `static void test_rem_rebase_absent_root_declaration_is_byte_identical(void **state)`
-  - `test_rem_rebase_honours_root_pseudo_class` (function, line 5775) `static void test_rem_rebase_honours_root_pseudo_class(void **state)`
-  - `test_rem_rebase_skips_at_rule_prelude` (function, line 5785) `static void test_rem_rebase_skips_at_rule_prelude(void **state)`
-  - `test_rem_rebase_leaves_quoted_text_alone` (function, line 5808) `static void test_rem_rebase_leaves_quoted_text_alone(void **state)`
-  - `test_rem_rebase_ignores_identifier_lookalikes` (function, line 5819) `static void test_rem_rebase_ignores_identifier_lookalikes(void **state)`
-  - `test_rem_rebase_62_5_percent_idiom` (function, line 5834) `static void test_rem_rebase_62_5_percent_idiom(void **state)`
-  - `test_media_query_length_honours_its_unit` (function, line 5849) `static void test_media_query_length_honours_its_unit(void **state)`
-  - `assert_int_equal` (function, line 5856) `assert_int_equal(css_parse("@media (min-width: 200em)`
-  - `assert_int_equal` (function, line 5862) `assert_int_equal(css_parse("@media (min-width: 40em)`
-  - `test_clip_rect` (function, line 5870) `static void test_clip_rect(void **state)`
-  - `test_clip_auto` (function, line 5880) `static void test_clip_auto(void **state)`
-  - `grammar` (function, line 5897) `* grammar (spec/css.md), so they parse instead of dropping. */
+  - `test_backdrop_filter_owns_slot` (function, line 5536) `static void test_backdrop_filter_owns_slot(void **state)`
+  - `test_filter_blur_and_grayscale` (function, line 5554) `static void test_filter_blur_and_grayscale(void **state)`
+  - `test_anim_keyframes_resolved_from_sheet` (function, line 5582) `static void test_anim_keyframes_resolved_from_sheet(void **state)`
+  - `test_anim_transform_keyframes_from_sheet` (function, line 5615) `static void test_anim_transform_keyframes_from_sheet(void **state)`
+  - `test_keyframes_overflow_skips_block_not_sheet` (function, line 5686) `static void test_keyframes_overflow_skips_block_not_sheet(void **state)`
+  - `test_vw_resolves_against_render_width` (function, line 5717) `static void test_vw_resolves_against_render_width(void **state)`
+  - `assert_int_equal` (function, line 5753) `assert_int_equal(css_resolve(sh, "div", NULL, (const char *[])`
+  - `test_rem_rebased_on_root_font_size` (function, line 5758) `static void test_rem_rebased_on_root_font_size(void **state)`
+  - `test_rem_rebase_applies_to_box_lengths` (function, line 5770) `static void test_rem_rebase_applies_to_box_lengths(void **state)`
+  - `test_rem_rebase_absent_root_declaration_is_byte_identical` (function, line 5784) `static void test_rem_rebase_absent_root_declaration_is_byte_identical(void **state)`
+  - `test_rem_rebase_honours_root_pseudo_class` (function, line 5796) `static void test_rem_rebase_honours_root_pseudo_class(void **state)`
+  - `test_rem_rebase_skips_at_rule_prelude` (function, line 5806) `static void test_rem_rebase_skips_at_rule_prelude(void **state)`
+  - `test_rem_rebase_leaves_quoted_text_alone` (function, line 5829) `static void test_rem_rebase_leaves_quoted_text_alone(void **state)`
+  - `test_rem_rebase_ignores_identifier_lookalikes` (function, line 5840) `static void test_rem_rebase_ignores_identifier_lookalikes(void **state)`
+  - `test_rem_rebase_62_5_percent_idiom` (function, line 5855) `static void test_rem_rebase_62_5_percent_idiom(void **state)`
+  - `test_media_query_length_honours_its_unit` (function, line 5870) `static void test_media_query_length_honours_its_unit(void **state)`
+  - `assert_int_equal` (function, line 5877) `assert_int_equal(css_parse("@media (min-width: 200em)`
+  - `assert_int_equal` (function, line 5883) `assert_int_equal(css_parse("@media (min-width: 40em)`
+  - `test_clip_rect` (function, line 5891) `static void test_clip_rect(void **state)`
+  - `test_clip_auto` (function, line 5901) `static void test_clip_auto(void **state)`
+  - `grammar` (function, line 5918) `* grammar (spec/css.md), so they parse instead of dropping. */
 static void test_vendor_prefixes(v...`
-  - `test_fontface_local_only_is_alias` (function, line 5937) `static void test_fontface_local_only_is_alias(void **state)`
-  - `test_fontface_local_then_url_keeps_url` (function, line 5955) `static void test_fontface_local_then_url_keeps_url(void **state)`
-  - `test_box_shadow_layers_and_alpha` (function, line 5973) `static void test_box_shadow_layers_and_alpha(void **state)`
-  - `test_grid_template_rows_tracks` (function, line 5998) `static void test_grid_template_rows_tracks(void **state)`
-  - `test_inline_line_height_calc` (function, line 6017) `static void test_inline_line_height_calc(void **state)`
-  - `test_inline_outline_auto` (function, line 6032) `static void test_inline_outline_auto(void **state)`
-  - `test_anim_iterations_huge_is_infinite` (function, line 6046) `static void test_anim_iterations_huge_is_infinite(void **state)`
-  - `test_container_query_real_width` (function, line 6055) `static void test_container_query_real_width(void **state)`
-  - `main` (function, line 6105) `int main(void)`
+  - `test_fontface_local_only_is_alias` (function, line 5958) `static void test_fontface_local_only_is_alias(void **state)`
+  - `test_fontface_local_then_url_keeps_url` (function, line 5976) `static void test_fontface_local_then_url_keeps_url(void **state)`
+  - `test_box_shadow_layers_and_alpha` (function, line 5994) `static void test_box_shadow_layers_and_alpha(void **state)`
+  - `test_grid_template_rows_tracks` (function, line 6019) `static void test_grid_template_rows_tracks(void **state)`
+  - `test_inline_line_height_calc` (function, line 6038) `static void test_inline_line_height_calc(void **state)`
+  - `test_inline_outline_auto` (function, line 6053) `static void test_inline_outline_auto(void **state)`
+  - `test_anim_iterations_huge_is_infinite` (function, line 6067) `static void test_anim_iterations_huge_is_infinite(void **state)`
+  - `test_container_query_real_width` (function, line 6076) `static void test_container_query_real_width(void **state)`
+  - `main` (function, line 6126) `int main(void)`
   - `box` (function, line 234) `* box (CSS 2.1 section 10.8.1). With one line box per line and no separate * parent content edge, they land on the...`
   - `downstream` (function, line 663) `* and deciding whether to fetch happens downstream (render_doc.c) */ assert_string_equal(css_parse_inline(...`
   - `invalid` (function, line 765) `* invalid (fail closed), not silently coerced into some default. */ css_style s = css_parse_inline("color...`
   - `terminator` (function, line 2066) `* terminator (consumed, not painted);`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/aa4bffae64279747b23effa559e5f6b6dd533cc1/include/css.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/aa4bffae64279747b23effa559e5f6b6dd533cc1/include/css_select.h), [`include/css_vars.h`](https://github.com/grisuno/FreeDom/blob/aa4bffae64279747b23effa559e5f6b6dd533cc1/include/css_vars.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/aa4bffae64279747b23effa559e5f6b6dd533cc1/include/flex_layout.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/aa4bffae64279747b23effa559e5f6b6dd533cc1/include/webfont.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/css.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/css_select.h), [`include/css_vars.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/css_vars.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/flex_layout.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/webfont.h)
 
 ## tests/test_css_atrule.c
 - Doc: test_css_atrule -- @supports evaluation and @layer ranks (spec/css_atrule.md).
@@ -411,7 +412,7 @@ static void test_vendor_prefixes(v...`
   - `test_layer_ranks_first_appearance` (function, line 73) `static void test_layer_ranks_first_appearance(void **state)`
   - `test_effective_spec_orders` (function, line 87) `static void test_effective_spec_orders(void **state)`
   - `main` (function, line 102) `int main(void)`
-- Depends on: [`include/css_atrule.h`](https://github.com/grisuno/FreeDom/blob/aa4bffae64279747b23effa559e5f6b6dd533cc1/include/css_atrule.h)
+- Depends on: [`include/css_atrule.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/css_atrule.h)
 
 ## tests/test_css_box.c
 - Doc: test_lineheight_abs_vs_scale: line-height (CSS 2.1 10.8.1): a number, a percentage and an em...
@@ -433,7 +434,7 @@ static void test_vendor_prefixes(v...`
   - `test_grid_line_names` (function, line 163) `static void test_grid_line_names(void **state)`
   - `test_grid_minmax_mins` (function, line 178) `static void test_grid_minmax_mins(void **state)`
   - `main` (function, line 200) `int main(void)`
-- Depends on: [`include/css_box.h`](https://github.com/grisuno/FreeDom/blob/aa4bffae64279747b23effa559e5f6b6dd533cc1/include/css_box.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/aa4bffae64279747b23effa559e5f6b6dd533cc1/include/css_decl.h)
+- Depends on: [`include/css_box.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/css_box.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/css_decl.h)
 
 ## tests/test_css_color.c
 - Doc: test_hsl_fractional_hue: A fractional hue is a <number> too (and hsl() takes an <angle>, whose...
@@ -480,7 +481,7 @@ static void test...`
   - `main` (function, line 381) `int main(void)`
   - `oklch` (function, line 176) `* Tailwind v4 writes its whole palette in oklch();`
   - `rgba` (function, line 340) `* rgba(0,0,0,0)). Minifiers and frameworks write it as #0000, rgba(0,0,0,0) or * hsla(...,0);`
-- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/aa4bffae64279747b23effa559e5f6b6dd533cc1/include/css_color.h)
+- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/css_color.h)
 
 
 Next: [KB_tests_p3.md](Agent-KB_tests_p3)
