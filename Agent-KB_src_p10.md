@@ -1,4 +1,4 @@
-# Subsystem: src (page 10 of 12)
+# Subsystem: src (page 10 of 13)
 Previous: [KB_src_p9.md](Agent-KB_src_p9)
 
 ## src/pv_inline.c
@@ -61,15 +61,12 @@ stati...`
                         /* The innermo...`
   - `float` (function, line 1369) `* genuinely nested float (oid != id) takes the deferred-column path. */
     if (cont->float_oid =...`
-  - `sz_count` (function, line 1416) `static lxb_status_t sz_count(const lxb_char_t *data, size_t len, void *ctx)`
-  - `sz_write` (function, line 1424) `static lxb_status_t sz_write(const lxb_char_t *data, size_t len, void *ctx)`
-  - `serialize_subtree` (function, line 1432) `char *serialize_subtree(const lxb_dom_node_t *n, size_t *out_len)`
-  - `collapse_ws` (function, line 1451) `char *collapse_ws(const char *s, size_t n)`
-  - `pv_frame_marked` (function, line 1472) `int pv_frame_marked(const lxb_dom_node_t *n)`
-  - `parse_dim` (function, line 1481) `int parse_dim(const lxb_char_t *s, size_t len)`
+  - `collapse_ws` (function, line 1408) `char *collapse_ws(const char *s, size_t n)`
+  - `pv_frame_marked` (function, line 1429) `int pv_frame_marked(const lxb_dom_node_t *n)`
+  - `parse_dim` (function, line 1438) `int parse_dim(const lxb_char_t *s, size_t len)`
   - `outermost` (function, line 818) `* nearest IS the outermost (single-level float, old path). */ cont->float_oid = container_id(float_reg, p);`
   - `_POSIX_C_SOURCE` (macro, line 6) `#define _POSIX_C_SOURCE`
-- Depends on: [`src/page_view_internal.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/src/page_view_internal.h)
+- Depends on: [`src/page_view_internal.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/src/page_view_internal.h)
 
 ## src/pv_live.c
 - Layer: utility
@@ -94,7 +91,7 @@ stati...`
   - `flow` (function, line 1562) `* it is removed from flow (CSS 2.1 9.7), so neither a block change nor * a pending break may flush the band through...`
   - `line` (function, line 1702) `* to paint an empty line (Wikipedia: 412 such runs = ~11000px of blank page);`
   - `_POSIX_C_SOURCE` (macro, line 5) `#define _POSIX_C_SOURCE`
-- Depends on: [`src/page_view_internal.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/src/page_view_internal.h)
+- Depends on: [`src/page_view_internal.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/src/page_view_internal.h)
 
 ## src/pv_media.c
 - Doc: srcset_slot_width: Parses a sizes attribute ("(max-width: 600px) 100vw, 50vw") and returns the...
@@ -125,7 +122,7 @@ int root_els_match(void *ctx, const ...`
   - `collect_text` (function, line 369) `char *collect_text(const lxb_dom_node_t *el)`
   - `classify_input` (function, line 393) `pv_input_type classify_input(const char *type)`
   - `_POSIX_C_SOURCE` (macro, line 6) `#define _POSIX_C_SOURCE`
-- Depends on: [`src/page_view_internal.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/src/page_view_internal.h)
+- Depends on: [`src/page_view_internal.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/src/page_view_internal.h)
 
 ## src/pv_style.c
 - Doc: pseudo_inline_box: A plain inline ::before WITH TEXT whose margin/padding/border moves that text...
@@ -178,7 +175,23 @@ void apply_css_...`
   - `css_to_fx_justify` (function, line 782) `int css_to_fx_justify(css_justify j)`
   - `none` (function, line 613) `* inherited when it declares none (every hamburger bar and divider drawn as * a coloured empty box). A box cannot...`
   - `_POSIX_C_SOURCE` (macro, line 6) `#define _POSIX_C_SOURCE`
-- Depends on: [`src/page_view_internal.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/src/page_view_internal.h)
+- Depends on: [`src/page_view_internal.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/src/page_view_internal.h)
+
+## src/pv_svg_markup.c
+- Doc: svm_escaped: while (nc < o->n + n + 1) nc *= 2; char *g = (char *)realloc(o->b, nc); if (g ==...
+- Layer: utility
+- Language: c
+- Symbols:
+  - `svm_buf` (struct, line 16)
+  - `svm_put` (function, line 22) `static void svm_put(svm_buf *o, const char *s, size_t n)`
+  - `svm_puts` (function, line 38) `static void svm_puts(svm_buf *o, const char *s)`
+  - `svm_escaped` (function, line 41) `static void svm_escaped(svm_buf *o, const lxb_char_t *s, size_t n, int attr)`
+  - `svm_paint` (function, line 60) `static void svm_paint(svm_buf *o, const char *name, int v)`
+  - `svm_node` (function, line 69) `static void svm_node(svm_buf *o, const lxb_dom_node_t *n, int root, int depth,
+                  ...`
+  - `pv_svg_markup` (function, line 117) `char *pv_svg_markup(const lxb_dom_node_t *n, const css_sheet *sheet, pv_style_cache *cache,
+     ...`
+- Depends on: [`src/page_view_internal.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/src/page_view_internal.h)
 
 ## src/render_doc.c
 - Doc: rd_push: Appends one block, taking owned copies of text (required) and href (optional). *...
@@ -195,24 +208,24 @@ void apply_css_...`
 static void gate_box_image_...`
   - `rd_build` (function, line 299) `rd_status rd_build(const pv_view *view, rdp_caps caps,
                    const char *top_level_u...`
-  - `rd_free` (function, line 761) `void rd_free(rd_doc *d)`
-  - `rd_canvas_find` (function, line 779) `const pv_canvas *rd_canvas_find(const rd_doc *d, const char *href)`
-  - `rd_count` (function, line 784) `size_t rd_count(const rd_doc *d)`
-  - `rd_at` (function, line 788) `const rd_block *rd_at(const rd_doc *d, size_t i)`
-  - `rd_box_count` (function, line 793) `size_t rd_box_count(const rd_doc *d)`
-  - `rd_box_at` (function, line 797) `const pv_box_def *rd_box_at(const rd_doc *d, size_t i)`
-  - `rd_cont_count` (function, line 802) `size_t rd_cont_count(const rd_doc *d)`
-  - `rd_cont_at` (function, line 806) `const pv_cont_def *rd_cont_at(const rd_doc *d, size_t i)`
-  - `rd_kind_name` (function, line 811) `const char *rd_kind_name(rd_kind k)`
-  - `rd_block_heading_level` (function, line 825) `int rd_block_heading_level(const rd_block *b)`
-  - `rd_block_tag` (function, line 836) `const char *rd_block_tag(const rd_block *b)`
-  - `rd_input_label` (function, line 867) `const char *rd_input_label(int input_type)`
-  - `rd_input_invisible` (function, line 887) `int rd_input_invisible(int input_type)`
-  - `rd_image_label` (function, line 891) `const char *rd_image_label(rdp_img_decision d)`
-  - `rd_image_fail_label` (function, line 902) `const char *rd_image_fail_label(img_fail_reason reason)`
+  - `rd_free` (function, line 766) `void rd_free(rd_doc *d)`
+  - `rd_canvas_find` (function, line 784) `const pv_canvas *rd_canvas_find(const rd_doc *d, const char *href)`
+  - `rd_count` (function, line 789) `size_t rd_count(const rd_doc *d)`
+  - `rd_at` (function, line 793) `const rd_block *rd_at(const rd_doc *d, size_t i)`
+  - `rd_box_count` (function, line 798) `size_t rd_box_count(const rd_doc *d)`
+  - `rd_box_at` (function, line 802) `const pv_box_def *rd_box_at(const rd_doc *d, size_t i)`
+  - `rd_cont_count` (function, line 807) `size_t rd_cont_count(const rd_doc *d)`
+  - `rd_cont_at` (function, line 811) `const pv_cont_def *rd_cont_at(const rd_doc *d, size_t i)`
+  - `rd_kind_name` (function, line 816) `const char *rd_kind_name(rd_kind k)`
+  - `rd_block_heading_level` (function, line 830) `int rd_block_heading_level(const rd_block *b)`
+  - `rd_block_tag` (function, line 841) `const char *rd_block_tag(const rd_block *b)`
+  - `rd_input_label` (function, line 872) `const char *rd_input_label(int input_type)`
+  - `rd_input_invisible` (function, line 892) `int rd_input_invisible(int input_type)`
+  - `rd_image_label` (function, line 896) `const char *rd_image_label(rdp_img_decision d)`
+  - `rd_image_fail_label` (function, line 907) `const char *rd_image_fail_label(img_fail_reason reason)`
   - `place` (function, line 243) `* judges it under the exact same policy an <img> already goes through: a data: * URI is judged in place (never...`
-  - `unset` (function, line 723) `* background paints as if unset (no border/box-shadow-style * "broken image" placeholder) -- it is decoration, not...`
-- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/css.h), [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/data_url.h), [`include/render_doc.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/render_doc.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/url.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/util.h)
+  - `unset` (function, line 728) `* background paints as if unset (no border/box-shadow-style * "broken image" placeholder) -- it is decoration, not...`
+- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/css.h), [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/data_url.h), [`include/render_doc.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/render_doc.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/url.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/util.h)
 
 ## src/render_policy.c
 - Layer: presentation
@@ -224,7 +237,7 @@ static void gate_box_image_...`
                                     const char...`
   - `rdp_img_reason` (function, line 60) `const char *rdp_img_reason(rdp_img_decision d)`
   - `rdp_images_warning` (function, line 71) `const char *rdp_images_warning(void)`
-- Depends on: [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/data_url.h), [`include/render_policy.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/render_policy.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/request_policy.h)
+- Depends on: [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/data_url.h), [`include/render_policy.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/render_policy.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/request_policy.h)
 
 ## src/renderer.c
 - Layer: presentation
@@ -236,7 +249,7 @@ static void gate_box_image_...`
   - `rd_result_free` (function, line 120) `void rd_result_free(rd_result *out)`
   - `write_full` (function, line 40) `&& write_full(wfd, &tl, sizeof tl) == 0 && (tl == 0 || write_full(wfd, title, tl) == 0) && write_full(wfd, &xl...`
   - `_POSIX_C_SOURCE` (macro, line 7) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/html_parse.h), [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/os_sandbox.h), [`include/renderer.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/renderer.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/util.h)
+- Depends on: [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/html_parse.h), [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/os_sandbox.h), [`include/renderer.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/renderer.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/util.h)
 
 ## src/request_policy.c
 - Doc: public_suffix_labels: Number of labels of the public suffix (eTLD) of a lowercased host...
@@ -260,7 +273,7 @@ static void gate_box_image_...`
   - `rp_sanitize_request_headers` (function, line 197) `int rp_sanitize_request_headers(const char *raw, char *out, size_t cap)`
   - `RP_MAX_HOST` (macro, line 17) `#define RP_MAX_HOST`
   - `RP_MAX_LABELS` (macro, line 18) `#define RP_MAX_LABELS`
-- Depends on: [`include/psl_data.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/psl_data.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/request_policy.h)
+- Depends on: [`include/psl_data.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/psl_data.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/request_policy.h)
 
 ## src/scroll_req.c
 - Doc: element_scroll: The element's scroll for one block alignment inside the optimal viewing region *...
@@ -277,7 +290,7 @@ static void gate_box_image_...`
   - `srq_target` (function, line 80) `int srq_target(const srq_req *r, const srq_view *v, double el_top, double el_bottom,
             ...`
   - `srq_smooth` (function, line 110) `int srq_smooth(const srq_req *r, int root_smooth)`
-- Depends on: [`include/scroll_req.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/scroll_req.h)
+- Depends on: [`include/scroll_req.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/scroll_req.h)
 
 ## src/secure_fetch.c
 - Doc: tls_capture: Snapshot of the negotiated TLS state. curl exposes the live SSL* only while a...
@@ -385,7 +398,7 @@ static void sf_guard_init(fetch_ctx *ctx, cons...`
   - `SF_GUARD_HOST_MAX` (macro, line 535) `#define SF_GUARD_HOST_MAX`
   - `SF_RCACHE_SLOTS` (macro, line 1289) `#define SF_RCACHE_SLOTS`
   - `SF_RCACHE_TTL_S` (macro, line 1290) `#define SF_RCACHE_TTL_S`
-- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/anti_fp.h), [`include/net_guard.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/net_guard.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/request_policy.h), [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/secure_fetch.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/url.h)
+- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/anti_fp.h), [`include/net_guard.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/net_guard.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/request_policy.h), [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/secure_fetch.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/url.h)
 
 ## src/settings_page.c
 - Doc: decode: Percent-decodes s[0..n) into out (cap bytes, terminated); '+' is a space.
@@ -425,7 +438,7 @@ static void sf_guard_init(fetch_ctx *ctx, cons...`
   - `STP_NBOX` (macro, line 473) `#define STP_NBOX`
   - `STP_KEY_MAX` (macro, line 495) `#define STP_KEY_MAX`
   - `STP_VAL_MAX` (macro, line 496) `#define STP_VAL_MAX`
-- Depends on: [`include/settings_page.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/settings_page.h)
+- Depends on: [`include/settings_page.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/settings_page.h)
 
 ## src/sha2.c
 - Doc: pad_tail: Pads the tail of a message into at most two blocks of `bs` bytes with a...
@@ -448,7 +461,7 @@ static void sf_guard_init(fetch_ctx *ctx, cons...`
   - `ROR32` (macro, line 8) `#define ROR32(x, n)`
   - `ROL32` (macro, line 9) `#define ROL32(x, n)`
   - `ROR64` (macro, line 10) `#define ROR64(x, n)`
-- Depends on: [`include/sha2.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/sha2.h)
+- Depends on: [`include/sha2.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/sha2.h)
 
 ## src/sheet_cache.c
 - Doc: sheet_cache -- see include/sheet_cache.h and spec/sheet_cache.md.
@@ -471,20 +484,7 @@ static void sf_guard_init(fetch_ctx *ctx, cons...`
   - `shc_key_matches` (function, line 117) `static int shc_key_matches(const shc_sheet *s, const shc_key *k)`
   - `shc_key_store` (function, line 136) `static int shc_key_store(shc_sheet *s, const shc_key *k)`
   - `shc_acquire` (function, line 155) `shc_sheet *shc_acquire(shc_cache *cache, const shc_key *key)`
-- Depends on: [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/css_select.h), [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/freedom_config.h), [`include/sheet_cache.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/sheet_cache.h)
-
-## src/smooth_scroll.c
-- Doc: smooth_scroll (sms_) -- spec/smooth_scroll.md.
-- Layer: utility
-- Language: c
-- Symbols:
-  - `sms_init` (function, line 7) `void sms_init(sms_state *s, double pos)`
-  - `sms_jump` (function, line 15) `void sms_jump(sms_state *s, double pos)`
-  - `sms_retarget` (function, line 21) `void sms_retarget(sms_state *s, double target, double now_ms, double dur_ms)`
-  - `sms_sample` (function, line 35) `double sms_sample(sms_state *s, double now_ms)`
-  - `sms_goal` (function, line 59) `double sms_goal(const sms_state *s)`
-  - `sms_active` (function, line 64) `int sms_active(const sms_state *s)`
-- Depends on: [`include/smooth_scroll.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/smooth_scroll.h)
+- Depends on: [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/css_select.h), [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/freedom_config.h), [`include/sheet_cache.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/sheet_cache.h)
 
 
 Next: [KB_src_p11.md](Agent-KB_src_p11)

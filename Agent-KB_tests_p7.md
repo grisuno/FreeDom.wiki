@@ -1,6 +1,62 @@
 # Subsystem: tests (page 7 of 11)
 Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
 
+## tests/test_js_sandbox.c
+- Doc: test_limits_default_heap_holds_real_bundles: A real site bundle (YouTube: ~1.2 MB of minified...
+- Layer: testing
+- Language: c
+- Symbols:
+  - `mod_host` (struct, line 474)
+  - `fetches` (type_alias, line 473) `typedef struct mod_host { int fetches;`
+  - `test_limits_default_heap_holds_real_bundles` (function, line 37) `static void test_limits_default_heap_holds_real_bundles(void **state)`
+  - `test_validate_rejects_null` (function, line 55) `static void test_validate_rejects_null(void **state)`
+  - `test_validate_rejects_empty` (function, line 60) `static void test_validate_rejects_empty(void **state)`
+  - `test_validate_rejects_oversize` (function, line 65) `static void test_validate_rejects_oversize(void **state)`
+  - `test_validate_accepts_within_cap` (function, line 72) `static void test_validate_accepts_within_cap(void **state)`
+  - `test_context_new_and_free` (function, line 79) `static void test_context_new_and_free(void **state)`
+  - `test_context_new_null_out` (function, line 87) `static void test_context_new_null_out(void **state)`
+  - `test_eval_arithmetic` (function, line 94) `static void test_eval_arithmetic(void **state)`
+  - `test_eval_string_concat` (function, line 108) `static void test_eval_string_concat(void **state)`
+  - `test_eval_syntax_error` (function, line 120) `static void test_eval_syntax_error(void **state)`
+  - `test_eval_runtime_exception` (function, line 129) `static void test_eval_runtime_exception(void **state)`
+  - `test_no_io_globals` (function, line 143) `static void test_no_io_globals(void **state)`
+  - `test_filesystem_access_is_reference_error` (function, line 156) `static void test_filesystem_access_is_reference_error(void **state)`
+  - `test_infinite_loop_times_out` (function, line 169) `static void test_infinite_loop_times_out(void **state)`
+  - `assert_int_equal` (function, line 175) `assert_int_equal(js_eval_once("while(true)`
+  - `test_set_time_budget_applies` (function, line 182) `static void test_set_time_budget_applies(void **state)`
+  - `assert_int_equal` (function, line 190) `assert_int_equal(js_eval(ctx, "while(true)`
+  - `test_profiler_names_the_hot_function` (function, line 201) `static void test_profiler_names_the_hot_function(void **state)`
+  - `test_throw_tracer_records_caught_exceptions` (function, line 235) `static void test_throw_tracer_records_caught_exceptions(void **state)`
+  - `test_memory_limit_is_enforced` (function, line 266) `static void test_memory_limit_is_enforced(void **state)`
+  - `test_stack_limit_follows_process_stack` (function, line 281) `static void test_stack_limit_follows_process_stack(void **state)`
+  - `test_deep_recursion_runs_and_runaway_is_caught` (function, line 294) `static void test_deep_recursion_runs_and_runaway_is_caught(void **state)`
+  - `test_result_free_on_zeroed` (function, line 312) `static void test_result_free_on_zeroed(void **state)`
+  - `test_context_free_null_and_double` (function, line 321) `static void test_context_free_null_and_double(void **state)`
+  - `test_eval_null_args` (function, line 329) `static void test_eval_null_args(void **state)`
+  - `test_loc_parses_named_frame` (function, line 343) `static void test_loc_parses_named_frame(void **state)`
+  - `test_loc_parses_gecko_frame` (function, line 354) `static void test_loc_parses_gecko_frame(void **state)`
+  - `test_loc_parses_bare_frame` (function, line 368) `static void test_loc_parses_bare_frame(void **state)`
+  - `test_loc_file_may_contain_colons` (function, line 377) `static void test_loc_file_may_contain_colons(void **state)`
+  - `test_loc_line_only_sets_col_zero` (function, line 388) `static void test_loc_line_only_sets_col_zero(void **state)`
+  - `test_loc_truncates_to_cap` (function, line 397) `static void test_loc_truncates_to_cap(void **state)`
+  - `test_loc_rejects_garbage_and_null` (function, line 405) `static void test_loc_rejects_garbage_and_null(void **state)`
+  - `test_eval_named_captures_location` (function, line 420) `static void test_eval_named_captures_location(void **state)`
+  - `test_eval_named_null_filename_defaults` (function, line 441) `static void test_eval_named_null_filename_defaults(void **state)`
+  - `test_eval_thrown_primitive_has_no_location` (function, line 456) `static void test_eval_thrown_primitive_has_no_location(void **state)`
+  - `mh_resolve` (function, line 476) `static int mh_resolve(void *host, const char *base, const char *spec, char *out, size_t outsz)`
+  - `mh_fetch` (function, line 497) `static char *mh_fetch(void *host, const char *url, size_t *len)`
+  - `test_module_imports_resolve_and_run` (function, line 521) `static void test_module_imports_resolve_and_run(void **state)`
+  - `test_module_errors_are_reported` (function, line 542) `static void test_module_errors_are_reported(void **state)`
+  - `test_dynamic_import_of_long_data_url` (function, line 596) `static void test_dynamic_import_of_long_data_url(void **state)`
+  - `test_module_without_host_cannot_import` (function, line 622) `static void test_module_without_host_cannot_import(void **state)`
+  - `self_fetch` (function, line 644) `static char *self_fetch(void *host, const char *url, size_t *len)`
+  - `test_module_self_await_teardown` (function, line 654) `static void test_module_self_await_teardown(void **state)`
+  - `realm_expect` (function, line 683) `static void realm_expect(js_context *ctx, const char *src, const char *want)`
+  - `test_realms_isolate_and_clone` (function, line 691) `static void test_realms_isolate_and_clone(void **state)`
+  - `test_realm_shares_time_budget` (function, line 722) `static void test_realm_shares_time_budget(void **state)`
+  - `main` (function, line 736) `int main(void)`
+- Depends on: [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/js_sandbox.h)
+
 ## tests/test_js_wasm.c
 - Doc: test_huge_declared_count_is_refused: A few bytes declaring 2^32-1 functions made WAMR's loader...
 - Layer: testing
@@ -22,7 +78,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `WASM_MEM` (macro, line 24) `#define WASM_MEM`
   - `WASM_SPIN` (macro, line 28) `#define WASM_SPIN`
   - `WASM_BIG` (macro, line 30) `#define WASM_BIG`
-- Depends on: [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/tab.h)
+- Depends on: [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/tab.h)
 
 ## tests/test_link_nav.c
 - Doc: test_resolve_long_bundle_target: Modern bundle URLs exceed the old 4096 target cap (google's xjs...
@@ -51,7 +107,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_block_reason_text` (function, line 234) `static void test_block_reason_text(void **state)`
   - `test_fragment_capture` (function, line 244) `static void test_fragment_capture(void **state)`
   - `main` (function, line 273) `int main(void)`
-- Depends on: [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/link_nav.h)
+- Depends on: [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/link_nav.h)
 
 ## tests/test_link_preview.c
 - Doc: Suite for link_preview (spec/link_preview.md).
@@ -71,7 +127,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_long_path_keeps_host` (function, line 106) `static void test_long_path_keeps_host(void **state)`
   - `test_long_blocked_bounded` (function, line 124) `static void test_long_blocked_bounded(void **state)`
   - `main` (function, line 139) `int main(void)`
-- Depends on: [`include/link_preview.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/link_preview.h)
+- Depends on: [`include/link_preview.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/link_preview.h)
 
 ## tests/test_local_store.c
 - Layer: testing
@@ -95,7 +151,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_null_and_limits` (function, line 181) `static void test_null_and_limits(void **s)`
   - `main` (function, line 193) `int main(void)`
   - `local_store` (function, line 2) `* TDD suite for local_store (Hito 5 - Zero Knowledge: encrypted local state). * * RED state until src/local_store.c...`
-- Depends on: [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/local_store.h)
+- Depends on: [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/local_store.h)
 
 ## tests/test_mask_cache.c
 - Layer: testing
@@ -111,7 +167,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_replace_keeps_one_entry` (function, line 119) `static void test_replace_keeps_one_entry(void **state)`
   - `test_clear_and_null_safety` (function, line 133) `static void test_clear_and_null_safety(void **state)`
   - `main` (function, line 158) `int main(void)`
-- Depends on: [`include/mask_cache.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/mask_cache.h)
+- Depends on: [`include/mask_cache.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/mask_cache.h)
 
 ## tests/test_media_decoder.c
 - Doc: test_pacer_paces_by_pts_delta: #include "media_decoder.h" /* First frame anchors the epoch and...
@@ -124,23 +180,28 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_pacer_hostile_pts_bounded` (function, line 69) `static void test_pacer_hostile_pts_bounded(void **state)`
   - `test_pacer_null_safe` (function, line 84) `static void test_pacer_null_safe(void **state)`
   - `main` (function, line 89) `int main(void)`
-- Depends on: [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/media_decoder.h)
+- Depends on: [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/media_decoder.h)
 
 ## tests/test_media_frames.c
 - Doc: test_media_frames -- spec/media_frames.md.
 - Layer: testing
 - Language: c
 - Symbols:
-  - `mem` (struct, line 65)
-  - `px` (function, line 15) `static uint8_t *px(uint32_t w, uint32_t h, uint8_t v)`
-  - `test_admit_push_at` (function, line 21) `static void test_admit_push_at(void **state)`
-  - `test_byte_budget_and_count` (function, line 48) `static void test_byte_budget_and_count(void **state)`
-  - `mem_wr` (function, line 66) `static int mem_wr(void *c, void *buf, size_t n)`
-  - `mem_rd` (function, line 76) `static int mem_rd(void *c, void *buf, size_t n)`
-  - `test_wire_roundtrip_and_hostile` (function, line 82) `static void test_wire_roundtrip_and_hostile(void **state)`
-  - `test_decode_real_mp4` (function, line 114) `static void test_decode_real_mp4(void **state)`
-  - `main` (function, line 133) `int main(int argc, char **argv)`
-- Depends on: [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/media_decoder.h), [`include/media_frames.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/media_frames.h), [`tests/tiny_mp4.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/tests/tiny_mp4.h)
+  - `mem` (struct, line 69)
+  - `px` (function, line 19) `static uint8_t *px(uint32_t w, uint32_t h, uint8_t v)`
+  - `test_admit_push_at` (function, line 25) `static void test_admit_push_at(void **state)`
+  - `test_byte_budget_and_count` (function, line 52) `static void test_byte_budget_and_count(void **state)`
+  - `mem_wr` (function, line 70) `static int mem_wr(void *c, void *buf, size_t n)`
+  - `mem_rd` (function, line 80) `static int mem_rd(void *c, void *buf, size_t n)`
+  - `test_wire_roundtrip_and_hostile` (function, line 86) `static void test_wire_roundtrip_and_hostile(void **state)`
+  - `test_decode_real_mp4` (function, line 118) `static void test_decode_real_mp4(void **state)`
+  - `status_field` (function, line 139) `static int status_field(pid_t pid, const char *key)`
+  - `test_decoder_process_is_confined` (function, line 152) `static void test_decoder_process_is_confined(void **state)`
+  - `rd_n` (function, line 172) `static int rd_n(int fd, void *b, size_t n)`
+  - `test_confined_decoder_decodes_ts` (function, line 180) `static void test_confined_decoder_decodes_ts(void **state)`
+  - `main` (function, line 230) `int main(int argc, char **argv)`
+  - `_DEFAULT_SOURCE` (macro, line 2) `#define _DEFAULT_SOURCE`
+- Depends on: [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/media_decoder.h), [`include/media_frames.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/media_frames.h), [`tests/tiny_mp4.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/tests/tiny_mp4.h), [`tests/tiny_ts.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/tests/tiny_ts.h)
 
 ## tests/test_media_probe.c
 - Doc: make_mp4: #include <cmocka.h> #include "media_probe.h" static size_t put32(uint8_t *p, uint32_t...
@@ -156,7 +217,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_webm` (function, line 103) `static void test_webm(void **state)`
   - `test_not_media` (function, line 143) `static void test_not_media(void **state)`
   - `main` (function, line 152) `int main(void)`
-- Depends on: [`include/media_probe.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/media_probe.h)
+- Depends on: [`include/media_probe.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/media_probe.h)
 
 ## tests/test_msg_port.c
 - Doc: test_msg_port -- CMocka suite for the pure cross-window MessagePort registry (spec/msg_port.md).
@@ -169,7 +230,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_close_and_gone` (function, line 59) `static void test_close_and_gone(void **state)`
   - `test_parse` (function, line 75) `static void test_parse(void **state)`
   - `main` (function, line 94) `int main(void)`
-- Depends on: [`include/msg_port.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/msg_port.h)
+- Depends on: [`include/msg_port.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/msg_port.h)
 
 ## tests/test_nav_token.c
 - Doc: Suite for nav_token (spec/nav_token.md).
@@ -183,7 +244,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `hammer` (function, line 75) `static void *hammer(void *arg)`
   - `test_concurrent_refcount` (function, line 87) `static void test_concurrent_refcount(void **state)`
   - `main` (function, line 98) `int main(void)`
-- Depends on: [`include/nav_token.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/nav_token.h)
+- Depends on: [`include/nav_token.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/nav_token.h)
 
 ## tests/test_net_guard.c
 - Doc: Suite for net_guard (spec/net_guard.md).
@@ -200,7 +261,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_host_is_ip` (function, line 112) `static void test_host_is_ip(void **state)`
   - `test_decide` (function, line 124) `static void test_decide(void **state)`
   - `main` (function, line 150) `int main(void)`
-- Depends on: [`include/net_guard.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/net_guard.h)
+- Depends on: [`include/net_guard.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/net_guard.h)
 
 ## tests/test_net_realm.c
 - Doc: test_classify_host_lookalikes: static void test_classify_host_i2p(void **state) { (void)state...
@@ -220,7 +281,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_realm_allows_http` (function, line 118) `static void test_realm_allows_http(void **state)`
   - `test_names` (function, line 126) `static void test_names(void **state)`
   - `main` (function, line 140) `int main(void)`
-- Depends on: [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/net_realm.h)
+- Depends on: [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/net_realm.h)
 
 ## tests/test_os_sandbox.c
 - Doc: test_policy_denies_io_uring: io_uring is a seccomp-bypass primitive (its IORING_OP_* operations...
@@ -232,22 +293,24 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_policy_denies_io_uring` (function, line 64) `static void test_policy_denies_io_uring(void **state)`
   - `test_policy_size` (function, line 71) `static void test_policy_size(void **state)`
   - `test_harden_kills_denied_syscall` (function, line 79) `static void test_harden_kills_denied_syscall(void **state)`
-  - `test_harden_allows_permitted_syscall` (function, line 96) `static void test_harden_allows_permitted_syscall(void **state)`
-  - `test_harden_errno_denies_with_eperm` (function, line 112) `static void test_harden_errno_denies_with_eperm(void **state)`
-  - `test_harden_kills_io_uring_setup` (function, line 130) `static void test_harden_kills_io_uring_setup(void **state)`
-  - `test_prot_allowed_wx` (function, line 151) `static void test_prot_allowed_wx(void **state)`
-  - `test_harden_blocks_exec_mmap` (function, line 162) `static void test_harden_blocks_exec_mmap(void **state)`
-  - `test_harden_blocks_exec_mprotect` (function, line 182) `static void test_harden_blocks_exec_mprotect(void **state)`
-  - `test_no_dump_undumpable` (function, line 214) `static void test_no_dump_undumpable(void **state)`
-  - `test_landlock_abi_present` (function, line 233) `static void test_landlock_abi_present(void **state)`
-  - `test_landlock_deny_all` (function, line 239) `static void test_landlock_deny_all(void **state)`
-  - `test_landlock_allow_read` (function, line 257) `static void test_landlock_allow_read(void **state)`
-  - `net_ns_inode` (function, line 304) `static unsigned long net_ns_inode(void)`
-  - `suite` (function, line 313) `* suite (it is best-effort defense in depth), and on a host that allows them the
+  - `test_harden_decoder_soft_open` (function, line 97) `static void test_harden_decoder_soft_open(void **state)`
+  - `test_harden_allows_permitted_syscall` (function, line 136) `static void test_harden_allows_permitted_syscall(void **state)`
+  - `test_harden_errno_denies_with_eperm` (function, line 152) `static void test_harden_errno_denies_with_eperm(void **state)`
+  - `test_harden_kills_io_uring_setup` (function, line 170) `static void test_harden_kills_io_uring_setup(void **state)`
+  - `test_prot_allowed_wx` (function, line 191) `static void test_prot_allowed_wx(void **state)`
+  - `test_harden_blocks_exec_mmap` (function, line 202) `static void test_harden_blocks_exec_mmap(void **state)`
+  - `test_harden_blocks_exec_mprotect` (function, line 222) `static void test_harden_blocks_exec_mprotect(void **state)`
+  - `test_no_dump_undumpable` (function, line 254) `static void test_no_dump_undumpable(void **state)`
+  - `test_landlock_abi_present` (function, line 273) `static void test_landlock_abi_present(void **state)`
+  - `test_landlock_deny_all` (function, line 279) `static void test_landlock_deny_all(void **state)`
+  - `test_landlock_allow_read` (function, line 297) `static void test_landlock_allow_read(void **state)`
+  - `net_ns_inode` (function, line 344) `static unsigned long net_ns_inode(void)`
+  - `suite` (function, line 353) `* suite (it is best-effort defense in depth), and on a host that allows them the
  * isolation mus...`
-  - `main` (function, line 335) `int main(void)`
+  - `test_helper_denylist` (function, line 377) `static void test_helper_denylist(void **state)`
+  - `main` (function, line 413) `int main(void)`
   - `_GNU_SOURCE` (macro, line 14) `#define _GNU_SOURCE`
-- Depends on: [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/os_sandbox.h)
+- Depends on: [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/os_sandbox.h)
 
 ## tests/test_page_load.c
 - Doc: test_page_load -- page_load, image_loader and the tab's non-waiting calls (spec/page_load.md)
@@ -272,7 +335,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `main` (function, line 222) `int main(int argc, char **argv)`
   - `_GNU_SOURCE` (macro, line 2) `#define _GNU_SOURCE`
   - `PNG1` (macro, line 21) `#define PNG1`
-- Depends on: [`include/image_loader.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/image_loader.h), [`include/page_load.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/page_load.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/12d4123d393c8d05dac55f30953d5a09daa82b2e/include/tab.h)
+- Depends on: [`include/image_loader.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/image_loader.h), [`include/page_load.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/page_load.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/tab.h)
 
 
 Next: [KB_tests_p8.md](Agent-KB_tests_p8)
