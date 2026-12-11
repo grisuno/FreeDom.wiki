@@ -12,7 +12,18 @@ Previous: [KB_src_p10.md](Agent-KB_src_p10)
   - `sms_sample` (function, line 35) `double sms_sample(sms_state *s, double now_ms)`
   - `sms_goal` (function, line 59) `double sms_goal(const sms_state *s)`
   - `sms_active` (function, line 64) `int sms_active(const sms_state *s)`
-- Depends on: [`include/smooth_scroll.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/smooth_scroll.h)
+- Depends on: [`include/smooth_scroll.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/smooth_scroll.h)
+
+## src/style_set.c
+- Doc: has_layer: #include <stdlib.h> #include <string.h> static uint64_t fnv1a(const char *s, size_t...
+- Layer: utility
+- Language: c
+- Symbols:
+  - `fnv1a` (function, line 7) `static uint64_t fnv1a(const char *s, size_t n)`
+  - `lower_ascii` (function, line 13) `static int lower_ascii(int c)`
+  - `has_layer` (function, line 18) `static int has_layer(const char *s, size_t n)`
+  - `sts_keep_mask` (function, line 30) `size_t sts_keep_mask(const char *const *txt, const size_t *len, size_t n, unsigned char *keep)`
+- Depends on: [`include/style_set.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/style_set.h)
 
 ## src/subreq_batch.c
 - Doc: subreq_batch -- see include/subreq_batch.h and spec/subreq_async.md.
@@ -39,7 +50,7 @@ Previous: [KB_src_p10.md](Agent-KB_src_p10)
   - `sqb_abandon` (function, line 224) `void sqb_abandon(sqb *b)`
   - `sqb_free` (function, line 247) `void sqb_free(sqb *b)`
   - `_GNU_SOURCE` (macro, line 2) `#define _GNU_SOURCE`
-- Depends on: [`include/subreq_batch.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/subreq_batch.h)
+- Depends on: [`include/subreq_batch.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/subreq_batch.h)
 
 ## src/svg_paint.c
 - Doc: svg_paint — Cairo back end for the shapes svg_render extracted.
@@ -54,7 +65,7 @@ Previous: [KB_src_p10.md](Agent-KB_src_p10)
               double x, double y, double w, doubl...`
   - `svp_draw_ex` (function, line 144) `void svp_draw_ex(cairo_t *cr, const sv_image *img,
                  double x, double y, double w,...`
-- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/css_color.h), [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/freedom_config.h), [`include/svg_paint.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/svg_paint.h)
+- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/css_color.h), [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/freedom_config.h), [`include/svg_paint.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/svg_paint.h)
 
 ## src/svg_raster.c
 - Doc: svg_raster -- SVG served as an image, rasterized inside the confined worker. spec/svg_raster.md.
@@ -65,7 +76,7 @@ Previous: [KB_src_p10.md](Agent-KB_src_p10)
   - `sr_skip_past` (function, line 18) `static size_t sr_skip_past(const uint8_t *b, size_t i, size_t n, const char *end)`
   - `sr_sniff` (function, line 25) `int sr_sniff(const uint8_t *bytes, size_t len)`
   - `sr_rasterize` (function, line 50) `img_status sr_rasterize(const uint8_t *bytes, size_t len, img_pixels *out)`
-- Depends on: [`include/svg_paint.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/svg_paint.h), [`include/svg_raster.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/svg_raster.h), [`include/svg_render.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/svg_render.h)
+- Depends on: [`include/svg_paint.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/svg_paint.h), [`include/svg_raster.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/svg_raster.h), [`include/svg_render.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/svg_render.h)
 
 ## src/svg_render.c
 - Doc: svg_render — inline <svg> markup -> a bounded list of geometric shapes.
@@ -126,7 +137,7 @@ Previous: [KB_src_p10.md](Agent-KB_src_p10)
   - `point` (function, line 732) `* current point (SVG 8.3.6). */ int had = (prev == 'C' || prev == 'c' || prev == 'S' || prev == 's');`
   - `SV_MAX_ATTRS` (macro, line 98) `#define SV_MAX_ATTRS`
   - `SV_MAX_RULES` (macro, line 316) `#define SV_MAX_RULES`
-- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/css_color.h), [`include/svg_render.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/svg_render.h)
+- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/css_color.h), [`include/svg_render.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/svg_render.h)
 
 ## src/tab.c
 - Doc: tab_write_full: The buffered pipe I/O of the tab protocol.
@@ -203,7 +214,7 @@ Previous: [KB_src_p10.md](Agent-KB_src_p10)
   - `column` (function, line 364) `* a narrow column (jkanime's player). Mirrors the emission side, where a * control now carries the same annotation...`
   - `fn` (function, line 1189) `&& fn(fctx, method, url, body, blen, status, rbody, rlen, rctype) == 0);`
   - `_GNU_SOURCE` (macro, line 8) `#define _GNU_SOURCE`
-- Depends on: [`include/gpu_proc.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/gpu_proc.h), [`src/tab_internal.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/src/tab_internal.h)
+- Depends on: [`include/gpu_proc.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/gpu_proc.h), [`src/tab_internal.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/src/tab_internal.h)
 
 ## src/tab_child.c
 - Doc: child_cq_width: pv_cq_src.width: the element's laid-out border-box width from the last geometry...
@@ -215,7 +226,7 @@ Previous: [KB_src_p10.md](Agent-KB_src_p10)
   - `child_sheets` (function, line 56) `shc_cache *child_sheets(child_state *cs)`
   - `child_reset_page` (function, line 61) `void child_reset_page(child_state *cs)`
   - `sig_mix` (function, line 83) `static uint64_t sig_mix(uint64_t h, const char *s, size_t n)`
-  - `computed_signature` (function, line 91) `static uint64_t computed_signature(const dom_index *idx)`
+  - `computed_signature` (function, line 91) `static uint64_t computed_signature(dom_index *idx)`
   - `child_computed_style` (function, line 134) `int child_computed_style(child_state *cs, dom_node_id h, css_style *st,
                          ...`
   - `net_reply_free` (function, line 191) `static void net_reply_free(net_reply *r)`
@@ -238,21 +249,21 @@ Previous: [KB_src_p10.md](Agent-KB_src_p10)
 /* Installs the page-ind...`
   - `child_load` (function, line 450) `int child_load(child_state *cs, const char *html, size_t len, int run_js,
                       i...`
-  - `write_field` (function, line 555) `static int write_field(int fd, const char *s)`
-  - `write_view` (function, line 561) `int write_view(int wfd, const pv_view *v)`
-  - `write_view_raw` (function, line 572) `static int write_view_raw(int wfd, const pv_view *v)`
-  - `FB_MAX_FILE_BYTES` (function, line 1022) `* FB_MAX_FILE_BYTES (the buffer enforces all), so a hostile worker cannot amplify
+  - `write_field` (function, line 556) `static int write_field(int fd, const char *s)`
+  - `write_view` (function, line 562) `int write_view(int wfd, const pv_view *v)`
+  - `write_view_raw` (function, line 573) `static int write_view_raw(int wfd, const pv_view *v)`
+  - `FB_MAX_FILE_BYTES` (function, line 1023) `* FB_MAX_FILE_BYTES (the buffer enforces all), so a hostile worker cannot amplify
  * the stream. ...`
-  - `budget_remaining_ms` (function, line 1052) `uint64_t budget_remaining_ms(const struct timespec *start, uint64_t budget_ms)`
-  - `ctype_is_javascript` (function, line 1066) `int ctype_is_javascript(const char *ctype)`
-  - `ctype_is_css` (function, line 1075) `int ctype_is_css(const char *ctype)`
-  - `log_external_skip` (function, line 1083) `void log_external_skip(fb_buffer *log, const char *kind, const char *why,
+  - `budget_remaining_ms` (function, line 1053) `uint64_t budget_remaining_ms(const struct timespec *start, uint64_t budget_ms)`
+  - `ctype_is_javascript` (function, line 1067) `int ctype_is_javascript(const char *ctype)`
+  - `ctype_is_css` (function, line 1076) `int ctype_is_css(const char *ctype)`
+  - `log_external_skip` (function, line 1084) `void log_external_skip(fb_buffer *log, const char *kind, const char *why,
                        ...`
-  - `run` (function, line 1096) `* already contains a PV_VIDEO run (avoids duplicates on repeated injection).
+  - `run` (function, line 1097) `* already contains a PV_VIDEO run (avoids duplicates on repeated injection).
  * Call after every ...`
   - `buffer` (function, line 519) `* the buffer (stable child_state member) is wired into the new context's runtime * opaque. Installed regardless of...`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`include/gl_wire.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/gl_wire.h), [`src/tab_internal.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/src/tab_internal.h)
+- Depends on: [`include/gl_wire.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/gl_wire.h), [`src/tab_internal.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/src/tab_internal.h)
 
 ## src/tab_child_ev.c
 - Doc: write_ws: Writes the WebSocket block of a response: [n:int32] then per op *...
@@ -288,7 +299,7 @@ Previous: [KB_src_p10.md](Agent-KB_src_p10)
   - `tzset` (function, line 541) `* tzset() caches it while syscalls are still unrestricted. */ setenv("TZ", "UTC0", 1);`
   - `depth` (function, line 556) `* defense in depth (seccomp already excludes open/socket/exec);`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`src/tab_internal.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/src/tab_internal.h)
+- Depends on: [`src/tab_internal.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/src/tab_internal.h)
 
 ## src/tab_child_js.c
 - Doc: tab_url_resolve: Plain URL resolution of ref against base (https, or a local file confined to...
@@ -326,7 +337,7 @@ Previous: [KB_src_p10.md](Agent-KB_src_p10)
   - `once` (function, line 863) `* ensures the preserved view gets the video only once (initial load). */ inject_video_into_view(cs, &view);`
   - `tab_write_full` (function, line 893) `&& tab_write_full(wfd, &xl, sizeof xl) == 0 && (xl == 0 || tab_write_full(wfd, text, xl) == 0) && write_view(wfd...`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`include/js_webgl.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/js_webgl.h), [`src/tab_internal.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/src/tab_internal.h)
+- Depends on: [`include/js_webgl.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/js_webgl.h), [`src/tab_internal.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/src/tab_internal.h)
 
 ## src/tab_internal.h
 - Doc: tab_iobuf: Batched pipe I/O for the view codec. write_view/read_view move one int32 block and...
@@ -431,8 +442,8 @@ Previous: [KB_src_p10.md](Agent-KB_src_p10)
   - `TAB_CQ_REDERIVE_MAX` (macro, line 235) `#define TAB_CQ_REDERIVE_MAX`
   - `TAB_MAX_EXTERN_CSS` (macro, line 255) `#define TAB_MAX_EXTERN_CSS`
   - `TAB_CANCEL_POLL_MS` (macro, line 345) `#define TAB_CANCEL_POLL_MS`
-- Depends on: [`include/anchor.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/anchor.h), [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/anti_fp.h), [`include/box_tree.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/box_tree.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/css.h), [`include/css_chain.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/css_chain.h), [`include/css_computed.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/css_computed.h), [`include/css_gradient.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/css_gradient.h), [`include/css_import.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/css_import.h), [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/data_url.h), [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/dom.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/flex_layout.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/freebug.h), [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/freedom_config.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/html_parse.h), [`include/identity.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/identity.h), [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/image_decode.h), [`include/import_map.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/import_map.h), [`include/js_canvas.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/js_canvas.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/js_dom.h), [`include/js_env.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/js_env.h), [`include/js_media.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/js_media.h), [`include/js_native.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/js_native.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/js_sandbox.h), [`include/js_trusted.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/js_trusted.h), [`include/js_wasm.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/js_wasm.h), [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/link_nav.h), [`include/media_frames.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/media_frames.h), [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/os_sandbox.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/page_view.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/request_policy.h), [`include/scroll_req.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/scroll_req.h), [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/secure_fetch.h), [`include/sheet_cache.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/sheet_cache.h), [`include/subreq_batch.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/subreq_batch.h), [`include/svg_raster.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/svg_raster.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/tab.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/url.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/util.h), [`include/wamr_glue.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/wamr_glue.h), [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/web_storage.h)
-- Imported by: [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/src/tab.c), [`src/tab_child.c`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/src/tab_child.c), [`src/tab_child_ev.c`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/src/tab_child_ev.c), [`src/tab_child_js.c`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/src/tab_child_js.c), [`src/tab_parent.c`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/src/tab_parent.c)
+- Depends on: [`include/anchor.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/anchor.h), [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/anti_fp.h), [`include/box_tree.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/box_tree.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/css.h), [`include/css_chain.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/css_chain.h), [`include/css_computed.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/css_computed.h), [`include/css_gradient.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/css_gradient.h), [`include/css_import.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/css_import.h), [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/data_url.h), [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/dom.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/flex_layout.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/freebug.h), [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/freedom_config.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/html_parse.h), [`include/identity.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/identity.h), [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/image_decode.h), [`include/import_map.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/import_map.h), [`include/js_canvas.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/js_canvas.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/js_dom.h), [`include/js_env.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/js_env.h), [`include/js_media.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/js_media.h), [`include/js_native.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/js_native.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/js_sandbox.h), [`include/js_trusted.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/js_trusted.h), [`include/js_wasm.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/js_wasm.h), [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/link_nav.h), [`include/media_frames.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/media_frames.h), [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/os_sandbox.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/page_view.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/request_policy.h), [`include/scroll_req.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/scroll_req.h), [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/secure_fetch.h), [`include/sheet_cache.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/sheet_cache.h), [`include/subreq_batch.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/subreq_batch.h), [`include/svg_raster.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/svg_raster.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/tab.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/url.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/util.h), [`include/wamr_glue.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/wamr_glue.h), [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/web_storage.h)
+- Imported by: [`src/tab.c`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/src/tab.c), [`src/tab_child.c`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/src/tab_child.c), [`src/tab_child_ev.c`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/src/tab_child_ev.c), [`src/tab_child_js.c`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/src/tab_child_js.c), [`src/tab_parent.c`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/src/tab_parent.c)
 
 
 Next: [KB_src_p12.md](Agent-KB_src_p12)

@@ -33,7 +33,7 @@ Previous: [KB_src_p12.md](Agent-KB_src_p12)
   - `_POSIX_C_SOURCE` (macro, line 6) `#define _POSIX_C_SOURCE`
   - `WH_READS_PER_PUMP` (macro, line 21) `#define WH_READS_PER_PUMP`
   - `WH_RECV_CHUNK` (macro, line 22) `#define WH_RECV_CHUNK`
-- Depends on: [`include/ws_hub.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/ws_hub.h)
+- Depends on: [`include/ws_hub.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/ws_hub.h)
 
 ## src/zoom.c
 - Layer: utility
@@ -46,5 +46,5 @@ Previous: [KB_src_p12.md](Agent-KB_src_p12)
   - `zm_scale` (function, line 40) `double zm_scale(int pct)`
   - `zm_apply` (function, line 44) `double zm_apply(double base_px, int pct)`
   - `ZM_LADDER_N` (macro, line 12) `#define ZM_LADDER_N`
-- Depends on: [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/zoom.h)
+- Depends on: [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/zoom.h)
 

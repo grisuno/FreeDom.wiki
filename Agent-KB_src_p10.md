@@ -66,7 +66,7 @@ stati...`
   - `parse_dim` (function, line 1438) `int parse_dim(const lxb_char_t *s, size_t len)`
   - `outermost` (function, line 818) `* nearest IS the outermost (single-level float, old path). */ cont->float_oid = container_id(float_reg, p);`
   - `_POSIX_C_SOURCE` (macro, line 6) `#define _POSIX_C_SOURCE`
-- Depends on: [`src/page_view_internal.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/src/page_view_internal.h)
+- Depends on: [`src/page_view_internal.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/src/page_view_internal.h)
 
 ## src/pv_live.c
 - Layer: utility
@@ -91,7 +91,7 @@ stati...`
   - `flow` (function, line 1562) `* it is removed from flow (CSS 2.1 9.7), so neither a block change nor * a pending break may flush the band through...`
   - `line` (function, line 1702) `* to paint an empty line (Wikipedia: 412 such runs = ~11000px of blank page);`
   - `_POSIX_C_SOURCE` (macro, line 5) `#define _POSIX_C_SOURCE`
-- Depends on: [`src/page_view_internal.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/src/page_view_internal.h)
+- Depends on: [`src/page_view_internal.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/src/page_view_internal.h)
 
 ## src/pv_media.c
 - Doc: srcset_slot_width: Parses a sizes attribute ("(max-width: 600px) 100vw, 50vw") and returns the...
@@ -122,7 +122,7 @@ int root_els_match(void *ctx, const ...`
   - `collect_text` (function, line 369) `char *collect_text(const lxb_dom_node_t *el)`
   - `classify_input` (function, line 393) `pv_input_type classify_input(const char *type)`
   - `_POSIX_C_SOURCE` (macro, line 6) `#define _POSIX_C_SOURCE`
-- Depends on: [`src/page_view_internal.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/src/page_view_internal.h)
+- Depends on: [`src/page_view_internal.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/src/page_view_internal.h)
 
 ## src/pv_style.c
 - Doc: pseudo_inline_box: A plain inline ::before WITH TEXT whose margin/padding/border moves that text...
@@ -175,7 +175,7 @@ void apply_css_...`
   - `css_to_fx_justify` (function, line 782) `int css_to_fx_justify(css_justify j)`
   - `none` (function, line 613) `* inherited when it declares none (every hamburger bar and divider drawn as * a coloured empty box). A box cannot...`
   - `_POSIX_C_SOURCE` (macro, line 6) `#define _POSIX_C_SOURCE`
-- Depends on: [`src/page_view_internal.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/src/page_view_internal.h)
+- Depends on: [`src/page_view_internal.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/src/page_view_internal.h)
 
 ## src/pv_svg_markup.c
 - Doc: svm_escaped: while (nc < o->n + n + 1) nc *= 2; char *g = (char *)realloc(o->b, nc); if (g ==...
@@ -191,7 +191,7 @@ void apply_css_...`
                   ...`
   - `pv_svg_markup` (function, line 117) `char *pv_svg_markup(const lxb_dom_node_t *n, const css_sheet *sheet, pv_style_cache *cache,
      ...`
-- Depends on: [`src/page_view_internal.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/src/page_view_internal.h)
+- Depends on: [`src/page_view_internal.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/src/page_view_internal.h)
 
 ## src/render_doc.c
 - Doc: rd_push: Appends one block, taking owned copies of text (required) and href (optional). *...
@@ -225,7 +225,7 @@ static void gate_box_image_...`
   - `rd_image_fail_label` (function, line 907) `const char *rd_image_fail_label(img_fail_reason reason)`
   - `place` (function, line 243) `* judges it under the exact same policy an <img> already goes through: a data: * URI is judged in place (never...`
   - `unset` (function, line 728) `* background paints as if unset (no border/box-shadow-style * "broken image" placeholder) -- it is decoration, not...`
-- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/css.h), [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/data_url.h), [`include/render_doc.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/render_doc.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/url.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/util.h)
+- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/css.h), [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/data_url.h), [`include/render_doc.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/render_doc.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/url.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/util.h)
 
 ## src/render_policy.c
 - Layer: presentation
@@ -237,7 +237,7 @@ static void gate_box_image_...`
                                     const char...`
   - `rdp_img_reason` (function, line 60) `const char *rdp_img_reason(rdp_img_decision d)`
   - `rdp_images_warning` (function, line 71) `const char *rdp_images_warning(void)`
-- Depends on: [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/data_url.h), [`include/render_policy.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/render_policy.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/request_policy.h)
+- Depends on: [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/data_url.h), [`include/render_policy.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/render_policy.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/request_policy.h)
 
 ## src/renderer.c
 - Layer: presentation
@@ -249,7 +249,7 @@ static void gate_box_image_...`
   - `rd_result_free` (function, line 120) `void rd_result_free(rd_result *out)`
   - `write_full` (function, line 40) `&& write_full(wfd, &tl, sizeof tl) == 0 && (tl == 0 || write_full(wfd, title, tl) == 0) && write_full(wfd, &xl...`
   - `_POSIX_C_SOURCE` (macro, line 7) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/html_parse.h), [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/os_sandbox.h), [`include/renderer.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/renderer.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/util.h)
+- Depends on: [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/html_parse.h), [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/os_sandbox.h), [`include/renderer.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/renderer.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/util.h)
 
 ## src/request_policy.c
 - Doc: public_suffix_labels: Number of labels of the public suffix (eTLD) of a lowercased host...
@@ -273,7 +273,7 @@ static void gate_box_image_...`
   - `rp_sanitize_request_headers` (function, line 197) `int rp_sanitize_request_headers(const char *raw, char *out, size_t cap)`
   - `RP_MAX_HOST` (macro, line 17) `#define RP_MAX_HOST`
   - `RP_MAX_LABELS` (macro, line 18) `#define RP_MAX_LABELS`
-- Depends on: [`include/psl_data.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/psl_data.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/request_policy.h)
+- Depends on: [`include/psl_data.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/psl_data.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/request_policy.h)
 
 ## src/scroll_req.c
 - Doc: element_scroll: The element's scroll for one block alignment inside the optimal viewing region *...
@@ -290,7 +290,7 @@ static void gate_box_image_...`
   - `srq_target` (function, line 80) `int srq_target(const srq_req *r, const srq_view *v, double el_top, double el_bottom,
             ...`
   - `srq_smooth` (function, line 110) `int srq_smooth(const srq_req *r, int root_smooth)`
-- Depends on: [`include/scroll_req.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/scroll_req.h)
+- Depends on: [`include/scroll_req.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/scroll_req.h)
 
 ## src/secure_fetch.c
 - Doc: tls_capture: Snapshot of the negotiated TLS state. curl exposes the live SSL* only while a...
@@ -300,8 +300,8 @@ static void gate_box_image_...`
   - `body_sink` (struct, line 512)
   - `tls_capture` (struct, line 525)
   - `fetch_ctx` (struct, line 537)
-  - `sf_ws` (struct, line 1466)
-  - `sf_rcache_entry` (struct, line 1292)
+  - `sf_ws` (struct, line 1487)
+  - `sf_rcache_entry` (struct, line 1313)
   - `sink` (type_alias, line 536) `typedef struct fetch_ctx { body_sink sink;`
   - `ci_starts_with` (function, line 49) `static int ci_starts_with(const char *haystack, const char *prefix)`
   - `ci_index` (function, line 61) `static long ci_index(const char *haystack, const char *needle)`
@@ -337,68 +337,69 @@ static void gate_box_image_...`
                        ...`
   - `sf_ci_prefix` (function, line 442) `static int sf_ci_prefix(const char *s, const char *p)`
   - `sf_response_free` (function, line 482) `void sf_response_free(sf_response *resp)`
-  - `copy_bounded` (function, line 561) `static void copy_bounded(char *dst, size_t dstsz, const char *src)`
-  - `get_negotiated_group_name` (function, line 572) `static const char *get_negotiated_group_name(SSL *ssl)`
-  - `tls_capture_try` (function, line 605) `static void tls_capture_try(tls_capture *cap)`
-  - `tls_capture_from_ssl` (function, line 615) `static void tls_capture_from_ssl(tls_capture *cap, SSL *ssl)`
-  - `header_cb` (function, line 641) `static size_t header_cb(char *buffer, size_t size, size_t nitems, void *userdata)`
-  - `write_cb` (function, line 698) `static size_t write_cb(char *ptr, size_t size, size_t nmemb, void *userdata)`
-  - `name_is_pq_sig` (function, line 730) `static int name_is_pq_sig(int pknid)`
-  - `inspect_chain` (function, line 740) `static int inspect_chain(SSL *ssl, sf_chain_info *info, char *sigbuf, size_t sigbuf_len)`
-  - `refused` (function, line 798) `* a private peer is then refused (fail closed). */
+  - `copy_bounded` (function, line 567) `static void copy_bounded(char *dst, size_t dstsz, const char *src)`
+  - `get_negotiated_group_name` (function, line 578) `static const char *get_negotiated_group_name(SSL *ssl)`
+  - `tls_capture_try` (function, line 611) `static void tls_capture_try(tls_capture *cap)`
+  - `tls_capture_from_ssl` (function, line 621) `static void tls_capture_from_ssl(tls_capture *cap, SSL *ssl)`
+  - `header_cb` (function, line 647) `static size_t header_cb(char *buffer, size_t size, size_t nitems, void *userdata)`
+  - `write_cb` (function, line 704) `static size_t write_cb(char *ptr, size_t size, size_t nmemb, void *userdata)`
+  - `name_is_pq_sig` (function, line 736) `static int name_is_pq_sig(int pknid)`
+  - `inspect_chain` (function, line 746) `static int inspect_chain(SSL *ssl, sf_chain_info *info, char *sigbuf, size_t sigbuf_len)`
+  - `refused` (function, line 804) `* a private peer is then refused (fail closed). */
 static void sf_guard_init(fetch_ctx *ctx, cons...`
-  - `sf_guard_opensocket` (function, line 825) `static curl_socket_t sf_guard_opensocket(void *clientp, curlsocktype purpose,
+  - `sf_guard_opensocket` (function, line 831) `static curl_socket_t sf_guard_opensocket(void *clientp, curlsocktype purpose,
                    ...`
-  - `sf_guard_prereq` (function, line 852) `static int sf_guard_prereq(void *clientp, char *conn_primary_ip, char *conn_local_ip,
+  - `sf_guard_prereq` (function, line 858) `static int sf_guard_prereq(void *clientp, char *conn_primary_ip, char *conn_local_ip,
            ...`
-  - `add_header` (function, line 916) `static int add_header(struct curl_slist **h, const char *line)`
-  - `sf_setup_handle` (function, line 930) `static sf_status sf_setup_handle(CURL *curl, const char *url, const sf_config *local,
+  - `add_header` (function, line 931) `static int add_header(struct curl_slist **h, const char *line)`
+  - `sf_setup_handle` (function, line 945) `static sf_status sf_setup_handle(CURL *curl, const char *url, const sf_config *local,
            ...`
-  - `redirect` (function, line 1012) `* redirect (CURLOPT_UNRESTRICTED_AUTH is 0), so credentials never leak to a
+  - `redirect` (function, line 1027) `* redirect (CURLOPT_UNRESTRICTED_AUTH is 0), so credentials never leak to a
      * different orig...`
-  - `sf_perform` (function, line 1104) `static sf_status sf_perform(const char *url, const sf_config *cfg, sf_response *out,
+  - `sf_perform` (function, line 1119) `static sf_status sf_perform(const char *url, const sf_config *cfg, sf_response *out,
             ...`
-  - `sf_get` (function, line 1269) `sf_status sf_get(const char *url, const sf_config *cfg, sf_response *out)`
-  - `sf_post` (function, line 1273) `sf_status sf_post(const char *url, const sf_config *cfg,
+  - `sf_get` (function, line 1290) `sf_status sf_get(const char *url, const sf_config *cfg, sf_response *out)`
+  - `sf_post` (function, line 1294) `sf_status sf_post(const char *url, const sf_config *cfg,
                   const void *body, size...`
-  - `sf_rcache_clear` (function, line 1303) `void sf_rcache_clear(void)`
-  - `sf_rcache_set_backing` (function, line 1314) `void sf_rcache_set_backing(sf_rcache_load_fn load, sf_rcache_save_fn save, void *ctx)`
-  - `rcache_put_ram` (function, line 1322) `static int rcache_put_ram(const char *from, const char *to, time_t now)`
-  - `sf_rcache_put` (function, line 1341) `int sf_rcache_put(const char *from, const char *to, time_t now)`
-  - `sf_rcache_get` (function, line 1351) `int sf_rcache_get(const char *from, time_t now, char *out, size_t cap)`
-  - `sf_get_follow` (function, line 1380) `sf_status sf_get_follow(const char *url, const sf_config *cfg, sf_response *out,
+  - `sf_rcache_clear` (function, line 1324) `void sf_rcache_clear(void)`
+  - `sf_rcache_set_backing` (function, line 1335) `void sf_rcache_set_backing(sf_rcache_load_fn load, sf_rcache_save_fn save, void *ctx)`
+  - `rcache_put_ram` (function, line 1343) `static int rcache_put_ram(const char *from, const char *to, time_t now)`
+  - `sf_rcache_put` (function, line 1362) `int sf_rcache_put(const char *from, const char *to, time_t now)`
+  - `sf_rcache_get` (function, line 1372) `int sf_rcache_get(const char *from, time_t now, char *out, size_t cap)`
+  - `sf_get_follow` (function, line 1401) `sf_status sf_get_follow(const char *url, const sf_config *cfg, sf_response *out,
                 ...`
-  - `ws_ssl_info_cb` (function, line 1452) `static void ws_ssl_info_cb(const SSL *ssl, int where, int ret)`
-  - `ws_ssl_ctx_cb` (function, line 1459) `static CURLcode ws_ssl_ctx_cb(CURL *curl, void *sslctx, void *userdata)`
-  - `sf_ws_url_check` (function, line 1473) `sf_status sf_ws_url_check(const char *url)`
-  - `ws_free` (function, line 1485) `static void ws_free(sf_ws *ws)`
-  - `sf_ws_open` (function, line 1494) `sf_status sf_ws_open(const char *url, const sf_config *cfg, sf_ws **out)`
-  - `sf_ws_send` (function, line 1550) `sf_status sf_ws_send(sf_ws *ws, const void *data, size_t len, int binary)`
-  - `sf_ws_recv` (function, line 1573) `sf_status sf_ws_recv(sf_ws *ws, void *buf, size_t cap, size_t *got, int *flags, size_t *left)`
-  - `sf_ws_fd` (function, line 1595) `int sf_ws_fd(const sf_ws *ws)`
-  - `sf_ws_close` (function, line 1602) `void sf_ws_close(sf_ws *ws)`
-  - `sf_fallback_policy` (function, line 1613) `int sf_fallback_policy(sf_status failed, sf_policy tried, int allowlisted, sf_policy *next)`
-  - `sf_downgrade_of` (function, line 1634) `static int sf_downgrade_of(sf_policy p)`
-  - `sf_attempt_get` (function, line 1643) `static sf_status sf_attempt_get(const char *url, const sf_config *cfg, sf_response *out,
+  - `ws_ssl_info_cb` (function, line 1473) `static void ws_ssl_info_cb(const SSL *ssl, int where, int ret)`
+  - `ws_ssl_ctx_cb` (function, line 1480) `static CURLcode ws_ssl_ctx_cb(CURL *curl, void *sslctx, void *userdata)`
+  - `sf_ws_url_check` (function, line 1494) `sf_status sf_ws_url_check(const char *url)`
+  - `ws_free` (function, line 1506) `static void ws_free(sf_ws *ws)`
+  - `sf_ws_open` (function, line 1515) `sf_status sf_ws_open(const char *url, const sf_config *cfg, sf_ws **out)`
+  - `sf_ws_send` (function, line 1571) `sf_status sf_ws_send(sf_ws *ws, const void *data, size_t len, int binary)`
+  - `sf_ws_recv` (function, line 1594) `sf_status sf_ws_recv(sf_ws *ws, void *buf, size_t cap, size_t *got, int *flags, size_t *left)`
+  - `sf_ws_fd` (function, line 1616) `int sf_ws_fd(const sf_ws *ws)`
+  - `sf_ws_close` (function, line 1623) `void sf_ws_close(sf_ws *ws)`
+  - `sf_may_resend` (function, line 1634) `int sf_may_resend(int idempotent, int request_sent)`
+  - `sf_fallback_policy` (function, line 1638) `int sf_fallback_policy(sf_status failed, sf_policy tried, int allowlisted, sf_policy *next)`
+  - `sf_downgrade_of` (function, line 1659) `static int sf_downgrade_of(sf_policy p)`
+  - `sf_attempt_get` (function, line 1668) `static sf_status sf_attempt_get(const char *url, const sf_config *cfg, sf_response *out,
         ...`
-  - `sf_attempt_post` (function, line 1649) `static sf_status sf_attempt_post(const char *url, const sf_config *cfg, sf_response *out,
+  - `sf_attempt_post` (function, line 1674) `static sf_status sf_attempt_post(const char *url, const sf_config *cfg, sf_response *out,
        ...`
-  - `sf_navigable` (function, line 1654) `static sf_status sf_navigable(sf_attempt_fn attempt, const char *url, sf_config *cfg,
+  - `sf_navigable` (function, line 1679) `static sf_status sf_navigable(sf_attempt_fn attempt, int idempotent, const char *url,
            ...`
-  - `sf_get_follow_navigable` (function, line 1674) `sf_status sf_get_follow_navigable(const char *url, sf_config *cfg, sf_response *out,
+  - `sf_get_follow_navigable` (function, line 1701) `sf_status sf_get_follow_navigable(const char *url, sf_config *cfg, sf_response *out,
             ...`
-  - `sf_post_navigable` (function, line 1679) `sf_status sf_post_navigable(const char *url, sf_config *cfg, const void *body,
+  - `sf_post_navigable` (function, line 1706) `sf_status sf_post_navigable(const char *url, sf_config *cfg, const void *body,
                   ...`
   - `module` (function, line 435) `* pure url module (DRY);`
   - `progress` (function, line 521) `* transfer is in progress (via CURLINFO_TLS_SSL_PTR);`
-  - `database` (function, line 576) `* NID in the OBJ database (OBJ_sn2nid returns 0 on OpenSSL 3.6), so the * NID path below reports every PQ-hybrid...`
-  - `group` (function, line 590) `* group (for both TLS 1.2 ECDHE and TLS 1.3). */ nid = SSL_get_shared_group(ssl, 0);`
-  - `this` (function, line 622) `* We must NOT hardcode this (e.g., to "X25519"), as it breaks the checks. * PQ for groups that are not X25519 and...`
+  - `database` (function, line 582) `* NID in the OBJ database (OBJ_sn2nid returns 0 on OpenSSL 3.6), so the * NID path below reports every PQ-hybrid...`
+  - `group` (function, line 596) `* group (for both TLS 1.2 ECDHE and TLS 1.3). */ nid = SSL_get_shared_group(ssl, 0);`
+  - `this` (function, line 628) `* We must NOT hardcode this (e.g., to "X25519"), as it breaks the checks. * PQ for groups that are not X25519 and...`
   - `_POSIX_C_SOURCE` (macro, line 12) `#define _POSIX_C_SOURCE`
   - `SF_GUARD_HOST_MAX` (macro, line 535) `#define SF_GUARD_HOST_MAX`
-  - `SF_RCACHE_SLOTS` (macro, line 1289) `#define SF_RCACHE_SLOTS`
-  - `SF_RCACHE_TTL_S` (macro, line 1290) `#define SF_RCACHE_TTL_S`
-- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/anti_fp.h), [`include/net_guard.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/net_guard.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/request_policy.h), [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/secure_fetch.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/url.h)
+  - `SF_RCACHE_SLOTS` (macro, line 1310) `#define SF_RCACHE_SLOTS`
+  - `SF_RCACHE_TTL_S` (macro, line 1311) `#define SF_RCACHE_TTL_S`
+- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/anti_fp.h), [`include/net_guard.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/net_guard.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/request_policy.h), [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/secure_fetch.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/url.h)
 
 ## src/settings_page.c
 - Doc: decode: Percent-decodes s[0..n) into out (cap bytes, terminated); '+' is a space.
@@ -438,7 +439,7 @@ static void sf_guard_init(fetch_ctx *ctx, cons...`
   - `STP_NBOX` (macro, line 473) `#define STP_NBOX`
   - `STP_KEY_MAX` (macro, line 495) `#define STP_KEY_MAX`
   - `STP_VAL_MAX` (macro, line 496) `#define STP_VAL_MAX`
-- Depends on: [`include/settings_page.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/settings_page.h)
+- Depends on: [`include/settings_page.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/settings_page.h)
 
 ## src/sha2.c
 - Doc: pad_tail: Pads the tail of a message into at most two blocks of `bs` bytes with a...
@@ -461,7 +462,7 @@ static void sf_guard_init(fetch_ctx *ctx, cons...`
   - `ROR32` (macro, line 8) `#define ROR32(x, n)`
   - `ROL32` (macro, line 9) `#define ROL32(x, n)`
   - `ROR64` (macro, line 10) `#define ROR64(x, n)`
-- Depends on: [`include/sha2.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/sha2.h)
+- Depends on: [`include/sha2.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/sha2.h)
 
 ## src/sheet_cache.c
 - Doc: sheet_cache -- see include/sheet_cache.h and spec/sheet_cache.md.
@@ -484,7 +485,7 @@ static void sf_guard_init(fetch_ctx *ctx, cons...`
   - `shc_key_matches` (function, line 117) `static int shc_key_matches(const shc_sheet *s, const shc_key *k)`
   - `shc_key_store` (function, line 136) `static int shc_key_store(shc_sheet *s, const shc_key *k)`
   - `shc_acquire` (function, line 155) `shc_sheet *shc_acquire(shc_cache *cache, const shc_key *key)`
-- Depends on: [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/css_select.h), [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/freedom_config.h), [`include/sheet_cache.h`](https://github.com/grisuno/FreeDom/blob/1badaceb0417eb725c0b56648dda86c206bd9ebe/include/sheet_cache.h)
+- Depends on: [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/css_select.h), [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/freedom_config.h), [`include/sheet_cache.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/sheet_cache.h)
 
 
 Next: [KB_src_p11.md](Agent-KB_src_p11)
