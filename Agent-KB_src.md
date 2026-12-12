@@ -12,7 +12,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `ab_classify` (function, line 37) `ab_page ab_classify(const char *url, const char **query)`
   - `ab_query_len` (function, line 54) `unsigned long ab_query_len(const char *query)`
   - `ab_canonical` (function, line 61) `const char *ab_canonical(ab_page p)`
-- Depends on: [`include/about_page.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/about_page.h)
+- Depends on: [`include/about_page.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/about_page.h)
 
 ## src/anchor.c
 - Doc: — the indicated part of a document and where it sits (spec/anchor.md).
@@ -34,7 +34,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `anc_target_top` (function, line 134) `int anc_target_top(const jg_table *g, const dom_node_id *h, size_t n, size_t nsub,
               ...`
   - `anc_scroll_for` (function, line 142) `double anc_scroll_for(double top, double max_scroll)`
-- Depends on: [`include/anchor.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/anchor.h)
+- Depends on: [`include/anchor.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/anchor.h)
 
 ## src/anti_fp.c
 - Layer: utility
@@ -63,7 +63,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `splitmix64` (function, line 121) `static uint64_t splitmix64(uint64_t *state)`
   - `fp_perturb` (function, line 128) `void fp_perturb(uint8_t *buf, size_t len, uint64_t session_key)`
   - `fp_origin_key` (function, line 139) `uint64_t fp_origin_key(uint64_t session_key, const char *registrable_domain)`
-- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/anti_fp.h)
+- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/anti_fp.h)
 
 ## src/app_menu.c
 - Layer: utility
@@ -79,7 +79,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `am_hit` (function, line 110) `int am_hit(const am_layout *l, double x, double y, am_part *part)`
   - `am_step` (function, line 131) `int am_step(int row, int dir)`
   - `AM_N` (macro, line 32) `#define AM_N`
-- Depends on: [`include/app_menu.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/app_menu.h)
+- Depends on: [`include/app_menu.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/app_menu.h)
 
 ## src/block_flow.c
 - Doc: block_flow (bf_) -- vertical margin collapsing.
@@ -90,7 +90,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `bf_collapse_n` (function, line 15) `double bf_collapse_n(const double *m, size_t n)`
   - `bf_collapse` (function, line 30) `double bf_collapse(double a, double b)`
   - `bf_margins_adjoin` (function, line 35) `int bf_margins_adjoin(double border_px, double padding_px)`
-- Depends on: [`include/block_flow.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/block_flow.h)
+- Depends on: [`include/block_flow.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/block_flow.h)
 
 ## src/box_blur.c
 - Doc: box_recip: floor((sum + bw/2) / bw) without a division: m = floor(2^32 / bw) + 1 makes (n * m)...
@@ -107,14 +107,21 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `bb_ink_rect` (function, line 102) `int bb_ink_rect(const unsigned char *argb, int w, int h, int stride, double sigma, int rect[4])`
   - `variance` (function, line 11) `* width w has variance (w^2 - 1) / 12): the ideal common width, rounded down * to an odd wl and up to wu = wl + 2...`
   - `BB_BOX_MAX` (macro, line 31) `#define BB_BOX_MAX`
-- Depends on: [`include/box_blur.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/box_blur.h)
+- Depends on: [`include/box_blur.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/box_blur.h)
 
 ## src/box_hit.c
+- Doc: inside: box_hit -- the element under the pointer when no text is (spec/box_hit.md).
 - Layer: utility
 - Language: c
 - Symbols:
-  - `bh_pick` (function, line 8) `dom_node_id bh_pick(const bh_rect *r, size_t n, double px, double py)`
-- Depends on: [`include/box_hit.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/box_hit.h)
+  - `contains` (function, line 8) `static int contains(const bh_rect *b, double px, double py)`
+  - `inside` (function, line 16) `static int inside(int box, int anc, const int *parent, size_t nparent)`
+  - `smallest` (function, line 25) `static const bh_rect *smallest(const bh_rect *r, size_t n, double px, double py,
+                ...`
+  - `bh_pick_tree` (function, line 40) `dom_node_id bh_pick_tree(const bh_rect *r, size_t n, double px, double py,
+                      ...`
+  - `bh_pick` (function, line 52) `dom_node_id bh_pick(const bh_rect *r, size_t n, double px, double py)`
+- Depends on: [`include/box_hit.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/box_hit.h)
 
 ## src/box_style.c
 - Doc: tag_row: One row of the user-agent sheet.
@@ -181,62 +188,62 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `T_COL` (macro, line 81) `#define T_COL`
   - `TAG_N` (macro, line 161) `#define TAG_N`
   - `DISP_N` (macro, line 259) `#define DISP_N`
-- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/box_style.h)
+- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/box_style.h)
 
 ## src/box_tree.c
 - Doc: layout_block: Block container: stack non-none children vertically, collapsing each child's top *...
 - Layer: utility
 - Language: c
 - Symbols:
-  - `sc_chain` (struct, line 626)
-  - `len` (type_alias, line 625) `typedef struct sc_chain { uint16_t len;`
+  - `sc_chain` (struct, line 629)
+  - `len` (type_alias, line 628) `typedef struct sc_chain { uint16_t len;`
   - `layout_block` (function, line 40) `static bt_status layout_block(bt_node *node, bt_node *const *kids, size_t nk,
                    ...`
-  - `bt_nn` (function, line 61) `static double bt_nn(double v)`
-  - `height` (function, line 81) `* exactly that height (Flexbox 9.4 step 15).
+  - `height` (function, line 77) `* exactly that height (Flexbox 9.4 step 15).
  *
  * wrap_reverse (node->wrap_reverse): when node->...`
-  - `layout_flex` (function, line 101) `static bt_status layout_flex(bt_node *node, bt_node *const *kids, size_t nk,
+  - `hypothetical_main` (function, line 98) `static double hypothetical_main(const bt_node *n)`
+  - `layout_flex` (function, line 102) `static bt_status layout_flex(bt_node *node, bt_node *const *kids, size_t nk,
                     ...`
-  - `layout_grid` (function, line 283) `static bt_status layout_grid(bt_node *node, bt_node *const *kids, size_t nk,
+  - `layout_grid` (function, line 286) `static bt_status layout_grid(bt_node *node, bt_node *const *kids, size_t nk,
                     ...`
-  - `layout_node` (function, line 423) `static bt_status layout_node(bt_node *node, double avail_w, unsigned depth)`
-  - `bt_layout` (function, line 468) `bt_status bt_layout(bt_node *root, double avail_w)`
-  - `tree_order` (function, line 510) `static void tree_order(const pv_box_def *boxes, size_t nbox, size_t *order)`
-  - `find_positioned_ancestor` (function, line 540) `static int find_positioned_ancestor(const pv_box_def *boxes, size_t nbox,
+  - `layout_node` (function, line 426) `static bt_status layout_node(bt_node *node, double avail_w, unsigned depth)`
+  - `bt_layout` (function, line 471) `bt_status bt_layout(bt_node *root, double avail_w)`
+  - `tree_order` (function, line 513) `static void tree_order(const pv_box_def *boxes, size_t nbox, size_t *order)`
+  - `find_positioned_ancestor` (function, line 543) `static int find_positioned_ancestor(const pv_box_def *boxes, size_t nbox,
                        ...`
-  - `resolve_inset` (function, line 560) `static double resolve_inset(int v, int pct_pm, double basis)`
-  - `inset_unset` (function, line 569) `static int inset_unset(int v, int pct_pm)`
-  - `bt_containing_block` (function, line 573) `void bt_containing_block(const pv_box_def *boxes, size_t nbox, size_t i,
+  - `resolve_inset` (function, line 563) `static double resolve_inset(int v, int pct_pm, double basis)`
+  - `inset_unset` (function, line 572) `static int inset_unset(int v, int pct_pm)`
+  - `bt_containing_block` (function, line 576) `void bt_containing_block(const pv_box_def *boxes, size_t nbox, size_t i,
                         ...`
-  - `block` (function, line 584) `* true block (same flow neighbourhood), strictly better than zeros. NULL
+  - `block` (function, line 587) `* true block (same flow neighbourhood), strictly better than zeros. NULL
      * placed keeps lega...`
-  - `bt_resolve_positioning` (function, line 603) `bt_status bt_resolve_positioning(const pv_box_def *boxes, size_t nbox,
+  - `bt_resolve_positioning` (function, line 606) `bt_status bt_resolve_positioning(const pv_box_def *boxes, size_t nbox,
                           ...`
-  - `box_has_transform` (function, line 632) `static int box_has_transform(const pv_box_def *b)`
-  - `sc_forms` (function, line 639) `static int sc_forms(const pv_box_def *b)`
-  - `sc_chain_compare` (function, line 649) `static int sc_chain_compare(const sc_chain *a, const sc_chain *b, const cx_item *by_ref)`
-  - `nest_in_contexts` (function, line 658) `static void nest_in_contexts(const pv_box_def *boxes, size_t nbox, const bt_positioned *tmp,
+  - `box_has_transform` (function, line 635) `static int box_has_transform(const pv_box_def *b)`
+  - `sc_forms` (function, line 642) `static int sc_forms(const pv_box_def *b)`
+  - `sc_chain_compare` (function, line 652) `static int sc_chain_compare(const sc_chain *a, const sc_chain *b, const cx_item *by_ref)`
+  - `nest_in_contexts` (function, line 661) `static void nest_in_contexts(const pv_box_def *boxes, size_t nbox, const bt_positioned *tmp,
     ...`
-  - `bt_position_of` (function, line 728) `int bt_position_of(const pv_box_def *boxes, size_t nbox, size_t i,
+  - `bt_position_of` (function, line 731) `int bt_position_of(const pv_box_def *boxes, size_t nbox, size_t i,
                    const doubl...`
-  - `bt_resolve_positioning_ex` (function, line 795) `bt_status bt_resolve_positioning_ex(const pv_box_def *boxes, size_t nbox,
+  - `bt_resolve_positioning_ex` (function, line 798) `bt_status bt_resolve_positioning_ex(const pv_box_def *boxes, size_t nbox,
                        ...`
-  - `oof_walk` (function, line 877) `static int oof_walk(const pv_box_def *boxes, size_t nbox, int bid, int nearest)`
-  - `bt_oof_anchor` (function, line 894) `int bt_oof_anchor(const pv_box_def *boxes, size_t nbox, int bid)`
-  - `bt_oof_root` (function, line 898) `int bt_oof_root(const pv_box_def *boxes, size_t nbox, int bid)`
-  - `box_captures_fixed` (function, line 904) `static int box_captures_fixed(const pv_box_def *b)`
-  - `bt_fixed_pinned` (function, line 912) `int bt_fixed_pinned(const pv_box_def *boxes, size_t nbox, int bid)`
-  - `bt_box_hidden` (function, line 929) `int bt_box_hidden(const pv_box_def *boxes, size_t nbox, size_t bid)`
-  - `bt_in_subtree` (function, line 942) `int bt_in_subtree(const pv_box_def *boxes, size_t nbox, size_t root, size_t bid)`
-  - `bt_oof_avail` (function, line 953) `double bt_oof_avail(int a, int a_pct, int b, int b_pct, double cb, int *both)`
-  - `bt_defer_roots` (function, line 961) `size_t bt_defer_roots(const pv_box_def *boxes, size_t nbox,
+  - `oof_walk` (function, line 880) `static int oof_walk(const pv_box_def *boxes, size_t nbox, int bid, int nearest)`
+  - `bt_oof_anchor` (function, line 897) `int bt_oof_anchor(const pv_box_def *boxes, size_t nbox, int bid)`
+  - `bt_oof_root` (function, line 901) `int bt_oof_root(const pv_box_def *boxes, size_t nbox, int bid)`
+  - `box_captures_fixed` (function, line 907) `static int box_captures_fixed(const pv_box_def *b)`
+  - `bt_fixed_pinned` (function, line 915) `int bt_fixed_pinned(const pv_box_def *boxes, size_t nbox, int bid)`
+  - `bt_box_hidden` (function, line 932) `int bt_box_hidden(const pv_box_def *boxes, size_t nbox, size_t bid)`
+  - `bt_in_subtree` (function, line 945) `int bt_in_subtree(const pv_box_def *boxes, size_t nbox, size_t root, size_t bid)`
+  - `bt_oof_avail` (function, line 956) `double bt_oof_avail(int a, int a_pct, int b, int b_pct, double cb, int *both)`
+  - `bt_defer_roots` (function, line 964) `size_t bt_defer_roots(const pv_box_def *boxes, size_t nbox,
                       const bt_positi...`
-  - `sized` (function, line 353) `* the tracks are sized (CSS Grid 1 11.5, items spanning several tracks come * last);`
+  - `sized` (function, line 356) `* the tracks are sized (CSS Grid 1 11.5, items spanning several tracks come * last);`
   - `BT_LEN_AUTO` (macro, line 34) `#define BT_LEN_AUTO`
-  - `BT_WRAP_EPS` (macro, line 65) `#define BT_WRAP_EPS`
-  - `BT_SC_DEPTH` (macro, line 624) `#define BT_SC_DEPTH`
-- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/box_style.h), [`include/box_tree.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/box_tree.h), [`include/compositor.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/compositor.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/css.h)
+  - `BT_WRAP_EPS` (macro, line 61) `#define BT_WRAP_EPS`
+  - `BT_SC_DEPTH` (macro, line 627) `#define BT_SC_DEPTH`
+- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/box_style.h), [`include/box_tree.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/box_tree.h), [`include/compositor.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/compositor.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css.h)
 
 ## src/browser.c
 - Doc: clear_status: #include <stdlib.h> #include <math.h> #include <string.h> static void...
@@ -295,7 +302,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `browser_abort_pending` (function, line 621) `int browser_abort_pending(browser_state *bs)`
   - `browser_has_pending` (function, line 651) `int browser_has_pending(const browser_state *bs)`
   - `_POSIX_C_SOURCE` (macro, line 7) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/about_page.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/about_page.h), [`include/browser.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/browser.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/util.h)
+- Depends on: [`include/about_page.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/about_page.h), [`include/browser.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/browser.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/util.h)
 
 ## src/cached_fetch.c
 - Doc: trace: fetcher, and so the same policy, as an uncached request.  #define _POSIX_C_SOURCE 200809L...
@@ -318,7 +325,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `redirect_save` (function, line 144) `static void redirect_save(void *ctx, const char *from, const char *to, time_t now)`
   - `cf_attach_redirect_memory` (function, line 148) `void cf_attach_redirect_memory(hc_store *store)`
   - `_POSIX_C_SOURCE` (macro, line 7) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/cached_fetch.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/cached_fetch.h)
+- Depends on: [`include/cached_fetch.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/cached_fetch.h)
 
 ## src/canvas2d.c
 - Doc: singular: Degenerate (draws nothing): not invertible, or scaling past C2D_MAX_SCALE, where one...
@@ -410,7 +417,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `_GNU_SOURCE` (macro, line 4) `#define _GNU_SOURCE`
   - `C2D_COORD_LIMIT` (macro, line 19) `#define C2D_COORD_LIMIT`
   - `NOPS` (macro, line 70) `#define NOPS`
-- Depends on: [`include/canvas2d.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/canvas2d.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/css_color.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/css_values.h)
+- Depends on: [`include/canvas2d.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/canvas2d.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_color.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_values.h)
 
 ## src/chrome_layout.c
 - Doc: chrome_layout -- browser chrome geometry + identity badge. spec/chrome_layout.md
@@ -440,7 +447,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `CHL_URL_GAP` (macro, line 11) `#define CHL_URL_GAP`
   - `CHL_ID_INSET` (macro, line 13) `#define CHL_ID_INSET`
   - `CHL_WIDTH_MAX` (macro, line 15) `#define CHL_WIDTH_MAX`
-- Depends on: [`include/chrome_layout.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/chrome_layout.h)
+- Depends on: [`include/chrome_layout.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/chrome_layout.h)
 
 ## src/compositor.c
 - Doc: eff_z: Not a stacking context: a positioned box with z:auto still paints in the *...
@@ -461,7 +468,7 @@ sta...`
   - `cx_span_visible` (function, line 123) `int cx_span_visible(double top, double h, double reach, double view_top, double view_h)`
   - `CX_RUN` (macro, line 73) `#define CX_RUN`
   - `CX_BUF` (macro, line 74) `#define CX_BUF`
-- Depends on: [`include/compositor.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/compositor.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/css.h)
+- Depends on: [`include/compositor.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/compositor.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css.h)
 
 
 Next: [KB_src_p2.md](Agent-KB_src_p2)

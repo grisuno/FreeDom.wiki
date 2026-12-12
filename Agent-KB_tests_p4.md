@@ -17,7 +17,7 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `test_dom_and_storage_tabs` (function, line 127) `static void test_dom_and_storage_tabs(void **state)`
   - `test_expr_selector_cannot_escape_the_literal` (function, line 144) `static void test_expr_selector_cannot_escape_the_literal(void **state)`
   - `main` (function, line 167) `int main(void)`
-- Depends on: [`include/fb_panes.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/fb_panes.h)
+- Depends on: [`include/fb_panes.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/fb_panes.h)
 
 ## tests/test_find_text.c
 - Doc: Suite for find_text (spec/find_text.md).
@@ -37,7 +37,7 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `test_step` (function, line 120) `static void test_step(void **state)`
   - `test_rejects_bad_input` (function, line 130) `static void test_rejects_bad_input(void **state)`
   - `main` (function, line 144) `int main(void)`
-- Depends on: [`include/find_text.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/find_text.h)
+- Depends on: [`include/find_text.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/find_text.h)
 
 ## tests/test_flex_layout.c
 - Doc: test_grid_column_count_for_column_flow: Given `grid-auto-flow: column` with no explicit rows...
@@ -121,9 +121,10 @@ static void test_floa...`
   - `test_column_place_stack_and_justify` (function, line 1193) `static void test_column_place_stack_and_justify(void **state)`
   - `test_cross_offset` (function, line 1222) `static void test_cross_offset(void **state)`
   - `test_column_place_auto_margins` (function, line 1236) `static void test_column_place_auto_margins(void **state)`
-  - `main` (function, line 1277) `int main(void)`
+  - `test_flex_bounds_do_not_shift_the_share` (function, line 1278) `static void test_flex_bounds_do_not_shift_the_share(void **state)`
+  - `main` (function, line 1306) `int main(void)`
   - `to` (function, line 296) `* jumps to (1,0);`
-- Depends on: [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/flex_layout.h)
+- Depends on: [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/flex_layout.h)
 
 ## tests/test_form.c
 - Layer: testing
@@ -149,7 +150,7 @@ static void test_floa...`
   - `test_build_null_args` (function, line 192) `static void test_build_null_args(void **state)`
   - `test_get_no_fields_still_navigates` (function, line 199) `static void test_get_no_fields_still_navigates(void **state)`
   - `main` (function, line 207) `int main(void)`
-- Depends on: [`include/form.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/form.h)
+- Depends on: [`include/form.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/form.h)
 
 ## tests/test_frame_broker.c
 - Doc: test_frame_broker -- CMocka suite for the pure iframe tree + postMessage router.
@@ -167,7 +168,7 @@ static void test_floa...`
   - `test_limits_fail_closed` (function, line 113) `static void test_limits_fail_closed(void **state)`
   - `test_remove_subtree_and_top` (function, line 125) `static void test_remove_subtree_and_top(void **state)`
   - `main` (function, line 139) `int main(void)`
-- Depends on: [`include/frame_broker.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/frame_broker.h)
+- Depends on: [`include/frame_broker.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/frame_broker.h)
 
 ## tests/test_frame_clock.c
 - Layer: testing
@@ -177,7 +178,7 @@ static void test_floa...`
   - `test_set_active_twice` (function, line 36) `static void test_set_active_twice(void **state)`
   - `test_null_safe` (function, line 45) `static void test_null_safe(void **state)`
   - `main` (function, line 53) `int main(void)`
-- Depends on: [`include/frame_clock.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/frame_clock.h)
+- Depends on: [`include/frame_clock.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/frame_clock.h)
 
 ## tests/test_frame_host.c
 - Doc: on_top_msg: static const char FRAME_PAGE[] = "<html><body><script>"...
@@ -200,33 +201,33 @@ static void test_floa...`
   - `test_redirected_frame_has_its_real_origin` (function, line 322) `static void test_redirected_frame_has_its_real_origin(void **state)`
   - `test_open_route_both_ways_and_drop_mismatch` (function, line 342) `static void test_open_route_both_ways_and_drop_mismatch(void **state)`
   - `test_frame_view_is_exposed_for_painting` (function, line 376) `static void test_frame_view_is_exposed_for_painting(void **state)`
-  - `test_removing_iframe_closes_worker` (function, line 398) `static void test_removing_iframe_closes_worker(void **state)`
-  - `test_failed_fetch_leaves_no_frame` (function, line 423) `static void test_failed_fetch_leaves_no_frame(void **state)`
-  - `sleep_ms` (function, line 442) `static void sleep_ms(long ms)`
-  - `slow_stub_fetch` (function, line 447) `static int slow_stub_fetch(void *ctx, const char *method, const char *url, const char *body, size...`
-  - `ms_since` (function, line 453) `static long ms_since(const struct timespec *a)`
-  - `test_async_frames_load_off_thread` (function, line 459) `static void test_async_frames_load_off_thread(void **state)`
-  - `test_bad_args` (function, line 499) `static void test_bad_args(void **state)`
-  - `log_fetch` (function, line 516) `static int log_fetch(void *ctx, const char *method, const char *url, const char *body, size_t bl,...`
-  - `count_text` (function, line 528) `static size_t count_text(const fb_buffer *b, const char *needle, const char *file)`
-  - `test_frame_console_reaches_host_once` (function, line 538) `static void test_frame_console_reaches_host_once(void **state)`
-  - `busy_fetch` (function, line 578) `static int busy_fetch(void *ctx, const char *method, const char *url, const char *body, size_t bl...`
-  - `test_async_frame_ticks_do_not_block` (function, line 590) `static void test_async_frame_ticks_do_not_block(void **state)`
-  - `geom_fetch` (function, line 626) `static int geom_fetch(void *ctx, const char *method, const char *url, const char *body, size_t bl...`
-  - `geometry_case` (function, line 638) `static void geometry_case(int async)`
-  - `test_frame_geometry_reaches_frame_js` (function, line 675) `static void test_frame_geometry_reaches_frame_js(void **state)`
-  - `drag_fetch` (function, line 690) `static int drag_fetch(void *ctx, const char *method, const char *url, const char *body, size_t bl...`
-  - `test_frame_pointer_drag` (function, line 702) `static void test_frame_pointer_drag(void **state)`
-  - `vid_fetch` (function, line 743) `static int vid_fetch(void *ctx, const char *method, const char *url, const char *body, size_t bl,...`
-  - `red_frames` (function, line 760) `static int red_frames(const uint8_t *b, size_t n, mf_set *out)`
-  - `video_frame_case` (function, line 770) `static void video_frame_case(tab_media_fn dec, const char *want)`
-  - `test_frame_draws_its_video` (function, line 789) `static void test_frame_draws_its_video(void **state)`
-  - `key_fetch` (function, line 803) `static int key_fetch(void *ctx, const char *method, const char *url, const char *body, size_t bl,...`
-  - `test_frame_keyboard` (function, line 815) `static void test_frame_keyboard(void **state)`
-  - `test_frame_load_event_reaches_parent` (function, line 850) `static void test_frame_load_event_reaches_parent(void **state)`
-  - `main` (function, line 883) `int main(int argc, char **argv)`
+  - `test_removing_iframe_closes_worker` (function, line 400) `static void test_removing_iframe_closes_worker(void **state)`
+  - `test_failed_fetch_leaves_no_frame` (function, line 425) `static void test_failed_fetch_leaves_no_frame(void **state)`
+  - `sleep_ms` (function, line 444) `static void sleep_ms(long ms)`
+  - `slow_stub_fetch` (function, line 449) `static int slow_stub_fetch(void *ctx, const char *method, const char *url, const char *body, size...`
+  - `ms_since` (function, line 455) `static long ms_since(const struct timespec *a)`
+  - `test_async_frames_load_off_thread` (function, line 461) `static void test_async_frames_load_off_thread(void **state)`
+  - `test_bad_args` (function, line 501) `static void test_bad_args(void **state)`
+  - `log_fetch` (function, line 518) `static int log_fetch(void *ctx, const char *method, const char *url, const char *body, size_t bl,...`
+  - `count_text` (function, line 530) `static size_t count_text(const fb_buffer *b, const char *needle, const char *file)`
+  - `test_frame_console_reaches_host_once` (function, line 540) `static void test_frame_console_reaches_host_once(void **state)`
+  - `busy_fetch` (function, line 580) `static int busy_fetch(void *ctx, const char *method, const char *url, const char *body, size_t bl...`
+  - `test_async_frame_ticks_do_not_block` (function, line 592) `static void test_async_frame_ticks_do_not_block(void **state)`
+  - `geom_fetch` (function, line 628) `static int geom_fetch(void *ctx, const char *method, const char *url, const char *body, size_t bl...`
+  - `geometry_case` (function, line 640) `static void geometry_case(int async)`
+  - `test_frame_geometry_reaches_frame_js` (function, line 677) `static void test_frame_geometry_reaches_frame_js(void **state)`
+  - `drag_fetch` (function, line 692) `static int drag_fetch(void *ctx, const char *method, const char *url, const char *body, size_t bl...`
+  - `test_frame_pointer_drag` (function, line 704) `static void test_frame_pointer_drag(void **state)`
+  - `vid_fetch` (function, line 745) `static int vid_fetch(void *ctx, const char *method, const char *url, const char *body, size_t bl,...`
+  - `red_frames` (function, line 762) `static int red_frames(const uint8_t *b, size_t n, mf_set *out)`
+  - `video_frame_case` (function, line 772) `static void video_frame_case(tab_media_fn dec, const char *want)`
+  - `test_frame_draws_its_video` (function, line 791) `static void test_frame_draws_its_video(void **state)`
+  - `key_fetch` (function, line 805) `static int key_fetch(void *ctx, const char *method, const char *url, const char *body, size_t bl,...`
+  - `test_frame_keyboard` (function, line 817) `static void test_frame_keyboard(void **state)`
+  - `test_frame_load_event_reaches_parent` (function, line 852) `static void test_frame_load_event_reaches_parent(void **state)`
+  - `main` (function, line 885) `int main(int argc, char **argv)`
   - `_POSIX_C_SOURCE` (macro, line 1) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/frame_host.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/frame_host.h), [`include/media_frames.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/media_frames.h), [`include/msg_port.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/msg_port.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/tab.h), [`tests/tiny_mp4.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/tests/tiny_mp4.h)
+- Depends on: [`include/frame_host.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/frame_host.h), [`include/media_frames.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/media_frames.h), [`include/msg_port.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/msg_port.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/tab.h), [`tests/tiny_mp4.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/tests/tiny_mp4.h)
 
 ## tests/test_freebug.c
 - Layer: testing
@@ -245,7 +246,7 @@ static void test_floa...`
   - `test_push_loc_null_file_and_negative_nums` (function, line 197) `static void test_push_loc_null_file_and_negative_nums(void **state)`
   - `test_push_loc_file_truncated` (function, line 214) `static void test_push_loc_file_truncated(void **state)`
   - `main` (function, line 228) `int main(void)`
-- Depends on: [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/freebug.h)
+- Depends on: [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/freebug.h)
 
 ## tests/test_freedom.c
 - Doc: run_freedom_raw: Runs the binary with a raw argument string (no implicit --headless), capturing...
@@ -382,7 +383,7 @@ static void tes...`
   - `ERR_FILE` (macro, line 29) `#define ERR_FILE`
   - `PIXEL` (macro, line 509) `#define PIXEL(yy, xx)`
   - `NAV_CSS` (macro, line 2758) `#define NAV_CSS`
-- Depends on: [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/image_decode.h)
+- Depends on: [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/image_decode.h)
 
 ## tests/test_gl_wire.c
 - Doc: test_gl_wire -- CMocka suite for the WebGL command stream codec (spec/webgl.md).
@@ -397,7 +398,7 @@ static void tes...`
   - `test_image_bytes` (function, line 143) `static void test_image_bytes(void **state)`
   - `test_replies` (function, line 155) `static void test_replies(void **state)`
   - `main` (function, line 175) `int main(void)`
-- Depends on: [`include/gl_wire.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/gl_wire.h)
+- Depends on: [`include/gl_wire.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/gl_wire.h)
 
 ## tests/test_gpu_proc.c
 - Doc: test_gpu_proc -- the confined GPU process runs a real WebGL stream (spec/webgl.md).
@@ -415,7 +416,7 @@ static void tes...`
   - `OP` (macro, line 22) `#define OP(s, op, ...)`
   - `OPB` (macro, line 24) `#define OPB(s, op, blob, bl, ...)`
   - `OP0` (macro, line 26) `#define OP0(s, op)`
-- Depends on: [`include/gl_wire.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/gl_wire.h), [`include/gpu_proc.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/gpu_proc.h)
+- Depends on: [`include/gl_wire.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/gl_wire.h), [`include/gpu_proc.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/gpu_proc.h)
 
 ## tests/test_group_index.c
 - Doc: Tests for group_index (spec/group_index.md).
@@ -427,7 +428,7 @@ static void tes...`
   - `test_no_keys` (function, line 31) `static void test_no_keys(void **state)`
   - `test_invalid_arguments` (function, line 40) `static void test_invalid_arguments(void **state)`
   - `main` (function, line 50) `int main(void)`
-- Depends on: [`include/group_index.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/group_index.h)
+- Depends on: [`include/group_index.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/group_index.h)
 
 ## tests/test_hls.c
 - Doc: test_unterminated_tag_stays_in_bounds: static void test_segment_single_packet_and_bmff(void...
@@ -459,7 +460,7 @@ static void tes...`
   - `test_mirror_uses_declared_sibling_hosts` (function, line 307) `static void test_mirror_uses_declared_sibling_hosts(void **state)`
   - `test_mirror_rejects_bad_inputs` (function, line 321) `static void test_mirror_rejects_bad_inputs(void **state)`
   - `main` (function, line 337) `int main(void)`
-- Depends on: [`include/hls.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/hls.h)
+- Depends on: [`include/hls.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/hls.h)
 
 ## tests/test_host_conf.c
 - Layer: testing
@@ -473,7 +474,7 @@ static void tes...`
   - `test_missing_files_fail_open` (function, line 88) `static void test_missing_files_fail_open(void **state)`
   - `main` (function, line 101) `int main(void)`
   - `_DEFAULT_SOURCE` (macro, line 6) `#define _DEFAULT_SOURCE`
-- Depends on: [`include/host_conf.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/host_conf.h)
+- Depends on: [`include/host_conf.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/host_conf.h)
 
 
 Next: [KB_tests_p5.md](Agent-KB_tests_p5)

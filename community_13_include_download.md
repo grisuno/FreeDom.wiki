@@ -4,53 +4,53 @@
 
 ## Definition
 
-This community groups 8 file(s) rooted at `include` with dominant language c (cohesion 0.78). Central symbols: `DL_ERR_OVERFLOW`, `DL_FALLBACK_NAME`, `DL_MAX_BYTES`, `DL_NAME_MAX`, `FREEDOM_DOWNLOAD_H`, `FREEDOM_PDF_EXPORT_H`, `LLVMFuzzerTestOneInput`, `PE_EXT`. Core file: [`tests/test_pdf_export.c`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/tests/test_pdf_export.c) (30 symbols).
+This community groups 8 file(s) rooted at `include` with dominant language c (cohesion 0.78). Central symbols: `DL_ERR_OVERFLOW`, `DL_FALLBACK_NAME`, `DL_MAX_BYTES`, `DL_NAME_MAX`, `FREEDOM_DOWNLOAD_H`, `FREEDOM_PDF_EXPORT_H`, `LLVMFuzzerTestOneInput`, `PE_EXT`. Core file: [`tests/test_pdf_export.c`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/tests/test_pdf_export.c) (30 symbols).
 
 ## Files
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`fuzz/fuzz_download.c`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/fuzz/fuzz_download.c) | c | utility | 1 | no |
-| [`fuzz/fuzz_pdf_export.c`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/fuzz/fuzz_pdf_export.c) | c | utility | 1 | no |
-| [`include/download.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/download.h) | h | utility | 9 | no |
-| [`include/pdf_export.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/pdf_export.h) | h | utility | 10 | no |
-| [`src/download.c`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/src/download.c) | c | utility | 12 | no |
-| [`src/pdf_export.c`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/src/pdf_export.c) | c | utility | 4 | no |
-| [`tests/test_download.c`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/tests/test_download.c) | c | testing | 21 | no |
-| [`tests/test_pdf_export.c`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/tests/test_pdf_export.c) | c | testing | 30 | no |
+| [`fuzz/fuzz_download.c`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/fuzz/fuzz_download.c) | c | utility | 1 | no |
+| [`fuzz/fuzz_pdf_export.c`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/fuzz/fuzz_pdf_export.c) | c | utility | 1 | no |
+| [`include/download.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/download.h) | h | utility | 9 | no |
+| [`include/pdf_export.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/pdf_export.h) | h | utility | 10 | no |
+| [`src/download.c`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/src/download.c) | c | utility | 12 | no |
+| [`src/pdf_export.c`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/src/pdf_export.c) | c | utility | 4 | no |
+| [`tests/test_download.c`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/tests/test_download.c) | c | testing | 21 | no |
+| [`tests/test_pdf_export.c`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/tests/test_pdf_export.c) | c | testing | 30 | no |
 
 ## Key Symbols
 
-- `LLVMFuzzerTestOneInput` (function, [`fuzz/fuzz_download.c:31`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/fuzz/fuzz_download.c#L31)) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
-- `LLVMFuzzerTestOneInput` (function, [`fuzz/fuzz_pdf_export.c:30`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/fuzz/fuzz_pdf_export.c#L30)) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
-- `FREEDOM_DOWNLOAD_H` (macro, [`include/download.h:2`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/download.h#L2)) `#define FREEDOM_DOWNLOAD_H`
-- `DL_NAME_MAX` (macro, [`include/download.h:29`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/download.h#L29)) `#define DL_NAME_MAX`
-- `DL_FALLBACK_NAME` (macro, [`include/download.h:30`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/download.h#L30)) `#define DL_FALLBACK_NAME`
-- `DL_MAX_BYTES` (macro, [`include/download.h:31`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/download.h#L31)) `#define DL_MAX_BYTES`
-- `dl_status` (enum, [`include/download.h:33`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/download.h#L33))
-- `dl_should_download` (function, [`include/download.h:43`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/download.h#L43)) `int dl_should_download(const char *content_type, const char *content_disposition` - 1 if the response should be saved (attachment, or a non-renderable media type), 0 if it should be re
-- `literal` (function, [`include/download.h:47`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/download.h#L47)) `* a static string literal (never freed). */ const char *dl_ext_for_type(const ch`
-- `DL_ERR_OVERFLOW` (function, [`include/download.h:56`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/download.h#L56)) `* DL_ERR_OVERFLOW (out left empty). url/content_disposition NULL => absent. */ d`
-- `basename` (function, [`include/download.h:61`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/download.h#L61)) `* sanitized basename (a name still containing '/' is rejected => DL_ERR_OVERFLOW`
-- `FREEDOM_PDF_EXPORT_H` (macro, [`include/pdf_export.h:2`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/pdf_export.h#L2)) `#define FREEDOM_PDF_EXPORT_H`
-- `PE_NAME_MAX` (macro, [`include/pdf_export.h:28`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/pdf_export.h#L28)) `#define PE_NAME_MAX`
-- `PE_EXT` (macro, [`include/pdf_export.h:29`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/pdf_export.h#L29)) `#define PE_EXT`
-- `PE_EXT_PNG` (macro, [`include/pdf_export.h:30`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/pdf_export.h#L30)) `#define PE_EXT_PNG`
-- `PE_FALLBACK_NAME` (macro, [`include/pdf_export.h:31`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/pdf_export.h#L31)) `#define PE_FALLBACK_NAME`
-- `pe_status` (enum, [`include/pdf_export.h:33`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/pdf_export.h#L33))
-- `fallback` (function, [`include/pdf_export.h:46`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/pdf_export.h#L46)) `* fallback (PE_ERR_OVERFLOW, out left empty). title == NULL is treated as empty.`
-- `trusted` (function, [`include/pdf_export.h:51`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/pdf_export.h#L51)) `* dir is trusted (chosen by the app from XDG/$HOME);`
-- `literal` (function, [`include/pdf_export.h:52`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/pdf_export.h#L52)) `* trusted literal (e.g. PE_EXT / PE_EXT_PNG);`
-- `pe_paginate` (function, [`include/pdf_export.h:70`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/pdf_export.h#L70)) `size_t pe_paginate(const double *tops, const double *heights, size_t n, double p` - Deterministic pagination: lays the rows (document-space tops + heights, in order) onto pages of usab
-- `lc` (function, [`src/download.c:13`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/src/download.c#L13)) `static int lc(int c)` - download — pure helpers for "save this resource to disk". See include/download.h and spec/download.m
-- `ci_find` (function, [`src/download.c:19`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/src/download.c#L19)) `static const char *ci_find(const char *hay, const char *needle)` - #include "download.h" #include "pdf_export.h"   /* pe_safe_basename: the single audited sanitizer #i
-- `media_type` (function, [`src/download.c:33`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/src/download.c#L33)) `static void media_type(const char *content_type, char *buf, size_t bufsz)` - Writes the lowercased media type of content_type (the part before ';', with * surrounding spaces tri
-- `dl_should_download` (function, [`src/download.c:47`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/src/download.c#L47)) `int dl_should_download(const char *content_type, const char *content_disposition`
-- `dl_ext_for_type` (function, [`src/download.c:58`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/src/download.c#L58)) `const char *dl_ext_for_type(const char *content_type)`
-- `copy_span` (function, [`src/download.c:85`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/src/download.c#L85)) `static void copy_span(const char *src, const char *end, char *buf, size_t bufsz)` - { "application/xhtml+xml",  ".html" }, { "text/plain",            ".txt"  }, { "image/png",
-- `extract_disposition_name` (function, [`src/download.c:96`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/src/download.c#L96)) `static int extract_disposition_name(const char *cd, char *buf, size_t bufsz)` - Extracts a filename candidate from a Content-Disposition value into buf. Handles filename="...", fil
-- `extract_url_name` (function, [`src/download.c:134`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/src/download.c#L134)) `static int extract_url_name(const char *url, char *buf, size_t bufsz)` - Extracts the last path segment of url (without ?query or #fragment) into buf. * Returns 1 if a non-e
-- `has_extension` (function, [`src/download.c:148`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/src/download.c#L148)) `static int has_extension(const char *name)` - Does name already carry an extension (a '.' past the first byte with at least * one character after
+- `LLVMFuzzerTestOneInput` (function, [`fuzz/fuzz_download.c:31`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/fuzz/fuzz_download.c#L31)) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
+- `LLVMFuzzerTestOneInput` (function, [`fuzz/fuzz_pdf_export.c:30`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/fuzz/fuzz_pdf_export.c#L30)) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
+- `FREEDOM_DOWNLOAD_H` (macro, [`include/download.h:2`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/download.h#L2)) `#define FREEDOM_DOWNLOAD_H`
+- `DL_NAME_MAX` (macro, [`include/download.h:29`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/download.h#L29)) `#define DL_NAME_MAX`
+- `DL_FALLBACK_NAME` (macro, [`include/download.h:30`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/download.h#L30)) `#define DL_FALLBACK_NAME`
+- `DL_MAX_BYTES` (macro, [`include/download.h:31`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/download.h#L31)) `#define DL_MAX_BYTES`
+- `dl_status` (enum, [`include/download.h:33`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/download.h#L33))
+- `dl_should_download` (function, [`include/download.h:43`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/download.h#L43)) `int dl_should_download(const char *content_type, const char *content_disposition` - 1 if the response should be saved (attachment, or a non-renderable media type), 0 if it should be re
+- `literal` (function, [`include/download.h:47`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/download.h#L47)) `* a static string literal (never freed). */ const char *dl_ext_for_type(const ch`
+- `DL_ERR_OVERFLOW` (function, [`include/download.h:56`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/download.h#L56)) `* DL_ERR_OVERFLOW (out left empty). url/content_disposition NULL => absent. */ d`
+- `basename` (function, [`include/download.h:61`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/download.h#L61)) `* sanitized basename (a name still containing '/' is rejected => DL_ERR_OVERFLOW`
+- `FREEDOM_PDF_EXPORT_H` (macro, [`include/pdf_export.h:2`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/pdf_export.h#L2)) `#define FREEDOM_PDF_EXPORT_H`
+- `PE_NAME_MAX` (macro, [`include/pdf_export.h:28`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/pdf_export.h#L28)) `#define PE_NAME_MAX`
+- `PE_EXT` (macro, [`include/pdf_export.h:29`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/pdf_export.h#L29)) `#define PE_EXT`
+- `PE_EXT_PNG` (macro, [`include/pdf_export.h:30`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/pdf_export.h#L30)) `#define PE_EXT_PNG`
+- `PE_FALLBACK_NAME` (macro, [`include/pdf_export.h:31`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/pdf_export.h#L31)) `#define PE_FALLBACK_NAME`
+- `pe_status` (enum, [`include/pdf_export.h:33`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/pdf_export.h#L33))
+- `fallback` (function, [`include/pdf_export.h:46`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/pdf_export.h#L46)) `* fallback (PE_ERR_OVERFLOW, out left empty). title == NULL is treated as empty.`
+- `trusted` (function, [`include/pdf_export.h:51`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/pdf_export.h#L51)) `* dir is trusted (chosen by the app from XDG/$HOME);`
+- `literal` (function, [`include/pdf_export.h:52`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/pdf_export.h#L52)) `* trusted literal (e.g. PE_EXT / PE_EXT_PNG);`
+- `pe_paginate` (function, [`include/pdf_export.h:70`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/pdf_export.h#L70)) `size_t pe_paginate(const double *tops, const double *heights, size_t n, double p` - Deterministic pagination: lays the rows (document-space tops + heights, in order) onto pages of usab
+- `lc` (function, [`src/download.c:13`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/src/download.c#L13)) `static int lc(int c)` - download — pure helpers for "save this resource to disk". See include/download.h and spec/download.m
+- `ci_find` (function, [`src/download.c:19`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/src/download.c#L19)) `static const char *ci_find(const char *hay, const char *needle)` - #include "download.h" #include "pdf_export.h"   /* pe_safe_basename: the single audited sanitizer #i
+- `media_type` (function, [`src/download.c:33`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/src/download.c#L33)) `static void media_type(const char *content_type, char *buf, size_t bufsz)` - Writes the lowercased media type of content_type (the part before ';', with * surrounding spaces tri
+- `dl_should_download` (function, [`src/download.c:47`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/src/download.c#L47)) `int dl_should_download(const char *content_type, const char *content_disposition`
+- `dl_ext_for_type` (function, [`src/download.c:58`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/src/download.c#L58)) `const char *dl_ext_for_type(const char *content_type)`
+- `copy_span` (function, [`src/download.c:85`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/src/download.c#L85)) `static void copy_span(const char *src, const char *end, char *buf, size_t bufsz)` - { "application/xhtml+xml",  ".html" }, { "text/plain",            ".txt"  }, { "image/png",
+- `extract_disposition_name` (function, [`src/download.c:96`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/src/download.c#L96)) `static int extract_disposition_name(const char *cd, char *buf, size_t bufsz)` - Extracts a filename candidate from a Content-Disposition value into buf. Handles filename="...", fil
+- `extract_url_name` (function, [`src/download.c:134`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/src/download.c#L134)) `static int extract_url_name(const char *url, char *buf, size_t bufsz)` - Extracts the last path segment of url (without ?query or #fragment) into buf. * Returns 1 if a non-e
+- `has_extension` (function, [`src/download.c:148`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/src/download.c#L148)) `static int has_extension(const char *name)` - Does name already carry an extension (a '.' past the first byte with at least * one character after
 
 ## Internal vs External Edges
 
@@ -59,7 +59,7 @@ This community groups 8 file(s) rooted at `include` with dominant language c (co
 
 ## Connections
 
-- [EXTRACTED] depends_on community 0 <-> 13 (strength 0.9): Extracted import edge crosses communities: gui/bui_window.h imports include/download.h.
+- [EXTRACTED] depends_on community 1 <-> 13 (strength 0.9): Extracted import edge crosses communities: gui/bui_window.h imports include/download.h.
 
 ## Risks
 
@@ -67,17 +67,17 @@ This community groups 8 file(s) rooted at `include` with dominant language c (co
 
 ## Open Questions
 
-- Why do 8 file(s) lack file-level docs (e.g. [`fuzz/fuzz_download.c`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/fuzz/fuzz_download.c))? What purpose do they serve?
+- Why do 8 file(s) lack file-level docs (e.g. [`fuzz/fuzz_download.c`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/fuzz/fuzz_download.c))? What purpose do they serve?
 - What would break if the most connected file in include: download changed?
 - Should include: download be split, given cohesion 0.78?
 
 ## Sources
 
-- [`fuzz/fuzz_download.c`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/fuzz/fuzz_download.c)
-- [`fuzz/fuzz_pdf_export.c`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/fuzz/fuzz_pdf_export.c)
-- [`include/download.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/download.h)
-- [`include/pdf_export.h`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/include/pdf_export.h)
-- [`src/download.c`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/src/download.c)
-- [`src/pdf_export.c`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/src/pdf_export.c)
-- [`tests/test_download.c`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/tests/test_download.c)
-- [`tests/test_pdf_export.c`](https://github.com/grisuno/FreeDom/blob/d78b7ad677ef877ed6495e7480c79f390e767ef6/tests/test_pdf_export.c)
+- [`fuzz/fuzz_download.c`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/fuzz/fuzz_download.c)
+- [`fuzz/fuzz_pdf_export.c`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/fuzz/fuzz_pdf_export.c)
+- [`include/download.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/download.h)
+- [`include/pdf_export.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/pdf_export.h)
+- [`src/download.c`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/src/download.c)
+- [`src/pdf_export.c`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/src/pdf_export.c)
+- [`tests/test_download.c`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/tests/test_download.c)
+- [`tests/test_pdf_export.c`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/tests/test_pdf_export.c)
