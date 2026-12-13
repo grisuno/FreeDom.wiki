@@ -21,14 +21,14 @@ Editing these files can break the listed number of dependents. Run their tests a
 
 - [`include/url.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/url.h) -- 22 direct, 74 total dependents
 - [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/page_view.h) -- 17 direct, 71 total dependents
+- [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_color.h) -- 15 direct, 64 total dependents
 - [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_decl.h) -- 12 direct, 64 total dependents
 - [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/freedom_config.h) -- 15 direct, 63 total dependents
 - [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/flex_layout.h) -- 13 direct, 62 total dependents
-- [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/dom.h) -- 24 direct, 59 total dependents
-- [`include/css.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css.h) -- 42 direct, 55 total dependents
 - [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/box_style.h) -- 12 direct, 54 total dependents
-- [`include/css_counter.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_counter.h) -- 4 direct, 52 total dependents
-- [`include/css_mq.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_mq.h) -- 5 direct, 51 total dependents
+- [`include/css.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css.h) -- 42 direct, 54 total dependents
+- [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/dom.h) -- 24 direct, 52 total dependents
+- [`include/css_counter.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_counter.h) -- 4 direct, 51 total dependents
 
 ## Hotspots (complexity + centrality)
 

@@ -1094,26 +1094,26 @@ Taint analysis traces how dangerous imports propagate through the codebase via t
   Path: tab.h
 - `tab.h` imports `input` (1 hop to `input_queue.h`) [medium]
   Path: tab.h -> input_queue.h
-- `tab.h` imports `input` (1 hop to `freebug.h`) [medium]
-  Path: tab.h -> freebug.h
-- `tab.h` imports `input` (1 hop to `page_view.h`) [medium]
-  Path: tab.h -> page_view.h
-- `tab.h` imports `input` (1 hop to `js_geom.h`) [medium]
-  Path: tab.h -> js_geom.h
 - `tab.h` imports `input` (1 hop to `scroll_req.h`) [medium]
   Path: tab.h -> scroll_req.h
+- `tab.h` imports `input` (1 hop to `js_geom.h`) [medium]
+  Path: tab.h -> js_geom.h
+- `tab.h` imports `input` (1 hop to `page_view.h`) [medium]
+  Path: tab.h -> page_view.h
+- `tab.h` imports `input` (1 hop to `freebug.h`) [medium]
+  Path: tab.h -> freebug.h
+- `tab.h` imports `input` (2 hops to `dom.h`) [medium]
+  Path: tab.h -> js_geom.h -> dom.h
 - `tab.h` imports `input` (2 hops to `css.h`) [medium]
   Path: tab.h -> page_view.h -> css.h
 - `tab.h` imports `input` (2 hops to `html_parse.h`) [medium]
   Path: tab.h -> page_view.h -> html_parse.h
-- `tab.h` imports `input` (2 hops to `dom.h`) [medium]
-  Path: tab.h -> page_view.h -> dom.h
 - `tab.h` imports `input` (3 hops to `css_mq.h`) [medium]
   Path: tab.h -> page_view.h -> css.h -> css_mq.h
-- `tab.h` imports `input` (3 hops to `css_counter.h`) [medium]
-  Path: tab.h -> page_view.h -> css.h -> css_counter.h
 - `tab.h` imports `input` (3 hops to `css_color.h`) [medium]
   Path: tab.h -> page_view.h -> css.h -> css_color.h
+- `tab.h` imports `input` (3 hops to `css_counter.h`) [medium]
+  Path: tab.h -> page_view.h -> css.h -> css_counter.h
 - `input_queue.c` imports `input` (0 hop to `input_queue.c`) [medium]
   Path: input_queue.c
 - `input_queue.c` imports `input` (1 hop to `input_queue.h`) [medium]
@@ -1319,17 +1319,17 @@ Files sorted by how many other files would be affected if they changed. High-imp
 |------|------------------|----------------------|--------------|
 | `url.h` | 22 | 50 | 74 |
 | `page_view.h` | 17 | 50 | 71 |
+| `css_color.h` | 15 | 49 | 64 |
 | `css_decl.h` | 12 | 50 | 64 |
 | `freedom_config.h` | 15 | 48 | 63 |
 | `flex_layout.h` | 13 | 49 | 62 |
-| `dom.h` | 24 | 35 | 59 |
-| `css.h` | 42 | 13 | 55 |
 | `box_style.h` | 12 | 42 | 54 |
-| `css_counter.h` | 4 | 48 | 52 |
+| `css.h` | 42 | 12 | 54 |
+| `dom.h` | 24 | 28 | 52 |
+| `css_counter.h` | 4 | 47 | 51 |
 | `css_mq.h` | 5 | 46 | 51 |
 | `req_meta.h` | 7 | 44 | 51 |
 | `anti_fp.h` | 8 | 42 | 50 |
-| `css_color.h` | 15 | 35 | 50 |
 | `css_select.h` | 16 | 34 | 50 |
 | `freebug.h` | 15 | 35 | 50 |
 
