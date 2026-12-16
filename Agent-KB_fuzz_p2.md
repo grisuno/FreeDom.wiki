@@ -1,6 +1,32 @@
 # Subsystem: fuzz (page 2 of 2)
 Previous: [KB_fuzz.md](Agent-KB_fuzz)
 
+## fuzz/fuzz_smooth_scroll.c
+- Doc: libFuzzer harness for smooth_scroll (spec/smooth_scroll.md): drives random sequences of
+- Layer: utility
+- Language: c
+- Symbols:
+  - `take` (function, line 11) `static double take(const uint8_t **d, size_t *n)`
+  - `LLVMFuzzerTestOneInput` (function, line 18) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
+- Depends on: [`include/smooth_scroll.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/smooth_scroll.h)
+
+## fuzz/fuzz_style_set.c
+- Doc: libFuzzer: sts_keep_mask over hostile texts (spec/style_set.md).
+- Layer: utility
+- Language: c
+- Symbols:
+  - `lower_ascii` (function, line 12) `static int lower_ascii(int c)`
+  - `oracle_layer` (function, line 14) `static int oracle_layer(const char *s, size_t n)`
+  - `LLVMFuzzerTestOneInput` (function, line 25) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
+- Depends on: [`include/style_set.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/style_set.h)
+
+## fuzz/fuzz_svg_render.c
+- Layer: presentation
+- Language: c
+- Symbols:
+  - `LLVMFuzzerTestOneInput` (function, line 24) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
+- Depends on: [`include/svg_render.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/svg_render.h)
+
 ## fuzz/fuzz_table_layout.c
 - Doc: libFuzzer harness for table_layout and pres_hints (spec/table_layout.md, spec/pres_hints.md).
 - Layer: presentation
@@ -9,7 +35,7 @@ Previous: [KB_fuzz.md](Agent-KB_fuzz)
   - `attr_src` (struct, line 15)
   - `attr_get` (function, line 17) `static const char *attr_get(void *ctx, const char *name, size_t *len)`
   - `LLVMFuzzerTestOneInput` (function, line 24) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
-- Depends on: [`include/pres_hints.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/pres_hints.h), [`include/table_layout.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/table_layout.h)
+- Depends on: [`include/pres_hints.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/pres_hints.h), [`include/table_layout.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/table_layout.h)
 
 ## fuzz/fuzz_text_case.c
 - Doc: libFuzzer harness for text_case (spec/text_case.md): case mapping and the
@@ -17,7 +43,7 @@ Previous: [KB_fuzz.md](Agent-KB_fuzz)
 - Language: c
 - Symbols:
   - `LLVMFuzzerTestOneInput` (function, line 13) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css.h), [`include/text_case.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/text_case.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css.h), [`include/text_case.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/text_case.h)
 
 ## fuzz/fuzz_text_shape.c
 - Layer: utility
@@ -27,12 +53,12 @@ Previous: [KB_fuzz.md](Agent-KB_fuzz)
   - `glyph` (function, line 54) `* one lacks a glyph (spec/text_shape.md 8);`
   - `ASCII` (function, line 56) `* printable ASCII (one run, the requested face) the two must agree. */ double m = tsh_measure(&f, px, text, len);`
   - `FZ_CAP` (macro, line 23) `#define FZ_CAP`
-- Depends on: [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/text_shape.h)
+- Depends on: [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/text_shape.h)
 
 ## fuzz/fuzz_tls_impersonate.c
 - Layer: utility
 - Language: c
-- Depends on: [`include/tls_impersonate.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/tls_impersonate.h)
+- Depends on: [`include/tls_impersonate.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/tls_impersonate.h)
 
 ## fuzz/fuzz_url.c
 - Layer: utility
@@ -40,7 +66,7 @@ Previous: [KB_fuzz.md](Agent-KB_fuzz)
 - Symbols:
   - `check_split` (function, line 31) `static void check_split(const char *url)`
   - `LLVMFuzzerTestOneInput` (function, line 59) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
-- Depends on: [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/link_nav.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/url.h)
+- Depends on: [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/link_nav.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/url.h)
 
 ## fuzz/fuzz_url_whatwg.c
 - Doc: Hostile URLs and setter values.
@@ -49,7 +75,7 @@ Previous: [KB_fuzz.md](Agent-KB_fuzz)
 - Symbols:
   - `stable` (function, line 9) `static void stable(const uw_url *u)`
   - `LLVMFuzzerTestOneInput` (function, line 21) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
-- Depends on: [`include/url_whatwg.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/url_whatwg.h)
+- Depends on: [`include/url_whatwg.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/url_whatwg.h)
 
 ## fuzz/fuzz_video_controls.c
 - Layer: utility
@@ -57,7 +83,7 @@ Previous: [KB_fuzz.md](Agent-KB_fuzz)
 - Symbols:
   - `take` (function, line 8) `static double take(const uint8_t **p, size_t *n)`
   - `LLVMFuzzerTestOneInput` (function, line 14) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
-- Depends on: [`include/video_controls.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/video_controls.h)
+- Depends on: [`include/video_controls.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/video_controls.h)
 
 ## fuzz/fuzz_wasm.c
 - Doc: fuzz_wasm -- hostile bytes into WAMR's loader, then instantiate and run every nullary export...
@@ -65,12 +91,23 @@ Previous: [KB_fuzz.md](Agent-KB_fuzz)
 - Language: c
 - Symbols:
   - `LLVMFuzzerTestOneInput` (function, line 14) `int LLVMFuzzerTestOneInput(const uint8_t *d, size_t n)`
-- Depends on: [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/freedom_config.h), [`include/wamr_glue.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/wamr_glue.h)
+- Depends on: [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/freedom_config.h), [`include/wamr_glue.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/wamr_glue.h)
 
 ## fuzz/fuzz_web_storage.c
 - Layer: data_access
 - Language: c
-- Depends on: [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/web_storage.h)
+- Depends on: [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/web_storage.h)
+
+## fuzz/fuzz_webcrypto.c
+- Doc: webcrypto (spec/webcrypto.md) over hostile key material and ciphertext -- what a page hands to
+- Layer: utility
+- Language: c
+- Symbols:
+  - `check_keys` (function, line 14) `static void check_keys(const uint8_t *data, size_t size)`
+  - `check_ciphers` (function, line 41) `static void check_ciphers(const uint8_t *data, size_t size)`
+  - `LLVMFuzzerTestOneInput` (function, line 74) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
+  - `MAXN` (macro, line 12) `#define MAXN`
+- Depends on: [`include/webcrypto.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/webcrypto.h)
 
 ## fuzz/fuzz_webfont.c
 - Doc: libFuzzer harness for the webfont lookahead scanner (spec/webfont.md).
@@ -78,7 +115,7 @@ Previous: [KB_fuzz.md](Agent-KB_fuzz)
 - Language: c
 - Symbols:
   - `LLVMFuzzerTestOneInput` (function, line 11) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
-- Depends on: [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/webfont.h)
+- Depends on: [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/webfont.h)
 
 ## fuzz/fuzz_webfont_register.c
 - Layer: utility
@@ -86,5 +123,14 @@ Previous: [KB_fuzz.md](Agent-KB_fuzz)
 - Symbols:
   - `LLVMFuzzerTestOneInput` (function, line 26) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
   - `FZ_GLYPHS` (macro, line 24) `#define FZ_GLYPHS`
-- Depends on: [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/text_shape.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/webfont.h)
+- Depends on: [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/text_shape.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/webfont.h)
+
+## fuzz/fuzz_wire_identity.c
+- Doc: wire_identity (spec/wire_identity.md) over hostile header lists and extension bodies.
+- Layer: utility
+- Language: c
+- Symbols:
+  - `LLVMFuzzerTestOneInput` (function, line 12) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
+  - `MAXH` (macro, line 10) `#define MAXH`
+- Depends on: [`include/wire_identity.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/wire_identity.h)
 

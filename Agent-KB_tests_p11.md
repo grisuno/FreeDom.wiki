@@ -19,7 +19,25 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `assert_memory_equal` (function, line 203) `assert_memory_equal(&(rdp_caps)`
   - `test_tick_quota` (function, line 211) `static void test_tick_quota(void **state)`
   - `main` (function, line 224) `int main(void)`
-- Depends on: [`include/webcaps.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/webcaps.h)
+- Depends on: [`include/webcaps.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/webcaps.h)
+
+## tests/test_webcrypto.c
+- Doc: test_webcrypto -- spec/webcrypto.md.
+- Layer: testing
+- Language: c
+- Symbols:
+  - `unhex` (function, line 12) `static size_t unhex(const char *h, uint8_t *out)`
+  - `test_sizes` (function, line 23) `static void test_sizes(void **st)`
+  - `test_hmac` (function, line 33) `static void test_hmac(void **st)`
+  - `test_hkdf` (function, line 43) `static void test_hkdf(void **st)`
+  - `test_pbkdf2` (function, line 55) `static void test_pbkdf2(void **st)`
+  - `test_aes_gcm` (function, line 65) `static void test_aes_gcm(void **st)`
+  - `test_aes_cbc_ctr` (function, line 85) `static void test_aes_cbc_ctr(void **st)`
+  - `test_ecdh_agree` (function, line 105) `static void test_ecdh_agree(void **st)`
+  - `test_ecdsa` (function, line 126) `static void test_ecdsa(void **st)`
+  - `test_der` (function, line 137) `static void test_der(void **st)`
+  - `main` (function, line 156) `int main(void)`
+- Depends on: [`include/webcrypto.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/webcrypto.h)
 
 ## tests/test_webfont.c
 - Layer: testing
@@ -38,7 +56,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_ref_move_transfers_bytes` (function, line 204) `static void test_ref_move_transfers_bytes(void **state)`
   - `test_name_hash` (function, line 224) `static void test_name_hash(void **state)`
   - `main` (function, line 251) `int main(void)`
-- Depends on: [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/webfont.h)
+- Depends on: [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/webfont.h)
 
 ## tests/test_webfont_load.c
 - Doc: test_b64: if (b == NULL) { fclose(f); return NULL; } if (fread(b, 1, (size_t)sz, f) !=...
@@ -62,7 +80,24 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `teardown` (function, line 343) `static int teardown(void **state)`
   - `main` (function, line 350) `int main(void)`
   - `_POSIX_C_SOURCE` (macro, line 13) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css.h), [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/text_shape.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/webfont.h), [`include/webfont_load.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/webfont_load.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css.h), [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/text_shape.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/webfont.h), [`include/webfont_load.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/webfont_load.h)
+
+## tests/test_wire_identity.c
+- Doc: wire_identity: Firefox 153's ClientHello and HTTP/2 shape (spec/wire_identity.md).
+- Layer: testing
+- Language: c
+- Symbols:
+  - `H` (function, line 10) `static wid_h2_hdr H(const char *n, const char *v)`
+  - `assert_name` (function, line 15) `static void assert_name(const wid_h2_hdr *h, const char *n)`
+  - `test_settings` (function, line 20) `static void test_settings(void **st)`
+  - `test_rank` (function, line 33) `static void test_rank(void **st)`
+  - `test_order` (function, line 44) `static void test_order(void **st)`
+  - `test_order_bounds` (function, line 76) `static void test_order_bounds(void **st)`
+  - `test_rsl` (function, line 89) `static void test_rsl(void **st)`
+  - `test_ech` (function, line 108) `static void test_ech(void **st)`
+  - `test_profile` (function, line 127) `static void test_profile(void **st)`
+  - `main` (function, line 136) `int main(void)`
+- Depends on: [`include/wire_identity.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/wire_identity.h)
 
 ## tests/test_wl_display.c
 - Doc: test_wl_display — CMocka suite for the pure Wayland socket picker.
@@ -74,7 +109,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_small_cap_fails_closed` (function, line 27) `static void test_small_cap_fails_closed(void **state)`
   - `test_null_entry` (function, line 35) `static void test_null_entry(void **state)`
   - `main` (function, line 43) `int main(void)`
-- Depends on: [`include/wl_display.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/wl_display.h)
+- Depends on: [`include/wl_display.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/wl_display.h)
 
 ## tests/test_wl_guard.c
 - Doc: test_guard_starts_idles_and_stops_promptly: The helper starts on a live display, tolerates an...
@@ -86,7 +121,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_guard_survives_peer_hangup` (function, line 41) `static void test_guard_survives_peer_hangup(void **state)`
   - `main` (function, line 55) `int main(void)`
   - `_DEFAULT_SOURCE` (macro, line 1) `#define _DEFAULT_SOURCE`
-- Depends on: [`include/wl_guard.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/wl_guard.h)
+- Depends on: [`include/wl_guard.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/wl_guard.h)
 
 ## tests/test_ws_hub.c
 - Doc: wait_notify: #include <string.h> #include <cmocka.h> #include "ws_hub.h" typedef struct rec {...
@@ -106,7 +141,28 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_free_with_pending_open` (function, line 132) `static void test_free_with_pending_open(void **state)`
   - `main` (function, line 142) `int main(void)`
   - `_POSIX_C_SOURCE` (macro, line 7) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/ws_hub.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/ws_hub.h)
+- Depends on: [`include/ws_hub.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/ws_hub.h)
+
+## tests/test_xfer_loop.c
+- Doc: test_xfer_loop -- spec/xfer_loop.md: many threads, one pool of connections.
+- Layer: testing
+- Language: c
+- Symbols:
+  - `sink` (struct, line 77)
+  - `b` (type_alias, line 76) `typedef struct sink { char b[256];`
+  - `serve_conn` (function, line 28) `static void *serve_conn(void *arg)`
+  - `accept_main` (function, line 50) `static void *accept_main(void *arg)`
+  - `setup` (function, line 61) `static int setup(void **state)`
+  - `on_body` (function, line 79) `static size_t on_body(char *p, size_t s, size_t n, void *ud)`
+  - `get` (function, line 88) `static CURLcode get(int port, const char *path, sink *k, long *code)`
+  - `client_main` (function, line 102) `static void *client_main(void *arg)`
+  - `test_concurrent_callers_share_connections` (function, line 114) `static void test_concurrent_callers_share_connections(void **state)`
+  - `test_errors_reach_the_caller` (function, line 129) `static void test_errors_reach_the_caller(void **state)`
+  - `main` (function, line 141) `int main(void)`
+  - `_GNU_SOURCE` (macro, line 2) `#define _GNU_SOURCE`
+  - `THREADS` (macro, line 21) `#define THREADS`
+  - `REQUESTS` (macro, line 22) `#define REQUESTS`
+- Depends on: [`include/xfer_loop.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/xfer_loop.h)
 
 ## tests/test_zoom.c
 - Layer: testing
@@ -123,17 +179,17 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_scale_factor` (function, line 91) `static void test_scale_factor(void **state)`
   - `test_apply_scales_and_floors` (function, line 100) `static void test_apply_scales_and_floors(void **state)`
   - `main` (function, line 112) `int main(void)`
-- Depends on: [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/zoom.h)
+- Depends on: [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/zoom.h)
 
 ## tests/tiny_mp4.h
 - Doc: 64x48, 2 s H.264 test clip (ffmpeg testsrc, faststart): the <video> load tests...
 - Layer: testing
 - Language: h
-- Imported by: [`tests/test_frame_host.c`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/tests/test_frame_host.c), [`tests/test_media_frames.c`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/tests/test_media_frames.c), [`tests/test_tab.c`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/tests/test_tab.c)
+- Imported by: [`tests/test_frame_host.c`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/tests/test_frame_host.c), [`tests/test_media_frames.c`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/tests/test_media_frames.c), [`tests/test_tab.c`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/tests/test_tab.c)
 
 ## tests/tiny_ts.h
 - Doc: 32x32, 10 frames H.264 in MPEG-TS (ffmpeg testsrc): carries an SDT, whose service name makes...
 - Layer: testing
 - Language: h
-- Imported by: [`tests/test_media_frames.c`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/tests/test_media_frames.c)
+- Imported by: [`tests/test_media_frames.c`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/tests/test_media_frames.c)
 

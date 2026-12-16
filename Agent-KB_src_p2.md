@@ -1,4 +1,4 @@
-# Subsystem: src (page 2 of 13)
+# Subsystem: src (page 2 of 14)
 Previous: [KB_src.md](Agent-KB_src)
 
 ## src/css.c
@@ -130,7 +130,7 @@ int interp_border_spacing(...`
   - `download` (function, line 1670) `* the download (spec/webfont.md b3b). An empty src_url
                      * simply never resolv...`
   - `csel_substr` (function, line 1271) `return known && csel_substr(val, "var(", 1);`
-- Depends on: [`src/css_internal.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/src/css_internal.h)
+- Depends on: [`src/css_internal.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/src/css_internal.h)
 
 ## src/css_atrule.c
 - Doc: keyword_at: Scratch size for one declaration or selector handed to the caller.
@@ -150,7 +150,7 @@ int interp_border_spacing(...`
   - `car_layer_rank` (function, line 148) `int car_layer_rank(car_layers *L, const char *name, size_t len)`
   - `car_effective_spec` (function, line 171) `int car_effective_spec(int spec, int layer, int important)`
   - `CAR_TEXT_MAX` (macro, line 13) `#define CAR_TEXT_MAX`
-- Depends on: [`include/css_atrule.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_atrule.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_select.h)
+- Depends on: [`include/css_atrule.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_atrule.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_select.h)
 
 ## src/css_box.c
 - Doc: calc_val: bare0: the token was a unitless 0.
@@ -215,7 +215,7 @@ int interp_border_spacing(...`
   - `AUTO_VALUE` (macro, line 1286) `#define AUTO_VALUE`
   - `AUTO_RESET` (macro, line 1287) `#define AUTO_RESET`
   - `AUTO_RESET_NONE` (macro, line 1291) `#define AUTO_RESET_NONE`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css.h), [`include/css_box.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_box.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_color.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_decl.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_length.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_select.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_values.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css.h), [`include/css_box.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_box.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_color.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_decl.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_length.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_select.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_values.h)
 
 ## src/css_cascade.c
 - Doc: cq_container_box: The element's nearest query container's content box for container query units...
@@ -239,18 +239,18 @@ int interp_border_spacing(...`
   - `css_resolve_pseudo` (function, line 237) `css_style css_resolve_pseudo(const css_sheet *sheet, const css_element *el, int which)`
   - `resolve_core` (function, line 248) `static css_style resolve_core(const css_sheet *sheet, const css_element *el,
                     ...`
-  - `css_resolve` (function, line 537) `css_style css_resolve(const css_sheet *sheet, const char *tag, const char *id,
+  - `css_resolve` (function, line 544) `css_style css_resolve(const css_sheet *sheet, const char *tag, const char *id,
                   ...`
-  - `NULL` (function, line 561) `* Sheet can be NULL (inline style, no @keyframes). */
+  - `NULL` (function, line 568) `* Sheet can be NULL (inline style, no @keyframes). */
 void css_resolve_anim_keyframes(css_style *...`
-  - `css_font_face_count` (function, line 593) `size_t css_font_face_count(const css_sheet *sheet)`
-  - `css_font_face_at` (function, line 597) `int css_font_face_at(const css_sheet *sheet, size_t i,
+  - `css_font_face_count` (function, line 600) `size_t css_font_face_count(const css_sheet *sheet)`
+  - `css_font_face_at` (function, line 604) `int css_font_face_at(const css_sheet *sheet, size_t i,
                      char *family, size_t ...`
-  - `css_parse_inline` (function, line 607) `css_style css_parse_inline(const char *style, size_t len)`
-  - `css_sheet_uses_containers` (function, line 611) `int css_sheet_uses_containers(const css_sheet *sheet)`
-  - `css_sheet_uses_counters` (function, line 619) `int css_sheet_uses_counters(const css_sheet *sheet)`
+  - `css_parse_inline` (function, line 614) `css_style css_parse_inline(const char *style, size_t len)`
+  - `css_sheet_uses_containers` (function, line 618) `int css_sheet_uses_containers(const css_sheet *sheet)`
+  - `css_sheet_uses_counters` (function, line 626) `int css_sheet_uses_counters(const css_sheet *sheet)`
   - `css_resolve_anim_keyframes` (function, line 14) `void css_resolve_anim_keyframes(css_style *s, const css_sheet *sheet);`
-- Depends on: [`src/css_internal.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/src/css_internal.h)
+- Depends on: [`src/css_internal.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/src/css_internal.h)
 
 ## src/css_chain.c
 - Doc: cch_node: One element's selector inputs (tag/id/classes) plus its css_element view, with *...
@@ -294,7 +294,7 @@ static const css_element *build_chain(lxb_dom_ele...`
   - `CCH_MAX_ATTRS` (macro, line 22) `#define CCH_MAX_ATTRS`
   - `CCH_ATTR_BUF` (macro, line 23) `#define CCH_ATTR_BUF`
   - `CCH_ATTR_SPILL_MAX` (macro, line 24) `#define CCH_ATTR_SPILL_MAX`
-- Depends on: [`include/css_chain.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_chain.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_select.h)
+- Depends on: [`include/css_chain.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_chain.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_select.h)
 
 ## src/css_color.c
 - Doc: normalize: Trims surrounding ASCII spaces and lowercases into out (CC_TOKEN_MAX bytes). *...
@@ -338,21 +338,21 @@ static const css_element *build_chain(lxb_dom_ele...`
   - `CC_HSL_SCALE` (macro, line 32) `#define CC_HSL_SCALE`
   - `CC_CALC_DEPTH` (macro, line 221) `#define CC_CALC_DEPTH`
   - `CC_PI` (macro, line 577) `#define CC_PI`
-- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_color.h)
+- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_color.h)
 
 ## src/css_computed.c
-- Doc: ua_display: The HTML Rendering UA sheet's `display` for a tag when the cascade declared none *...
+- Doc: ccm_ua_display: The HTML Rendering UA sheet's `display` for a tag when the cascade declared none...
 - Layer: utility
 - Language: c
 - Symbols:
-  - `ccm_prop` (struct, line 279)
+  - `ccm_prop` (struct, line 303)
   - `put` (function, line 9) `static size_t put(char *out, size_t cap, const char *s)`
   - `putf` (function, line 17) `static size_t putf(char *out, size_t cap, const char *fmt, ...)`
   - `put_rgb` (function, line 26) `static size_t put_rgb(char *out, size_t cap, int rgb, int alpha_pct)`
   - `put_len` (function, line 37) `static size_t put_len(char *out, size_t cap, int v, const char *unset_text)`
   - `put_enum` (function, line 42) `static size_t put_enum(char *out, size_t cap, int v, const char *const *names, size_t n,
         ...`
-  - `ua_display` (function, line 49) `static const char *ua_display(const char *tag)`
+  - `ccm_ua_display` (function, line 49) `const char *ccm_ua_display(const char *tag)`
   - `f_display` (function, line 77) `static size_t f_display(const ccm_input *in, char *out, size_t cap)`
   - `f_position` (function, line 98) `static size_t f_position(const ccm_input *in, char *out, size_t cap)`
   - `f_visibility` (function, line 103) `static size_t f_visibility(const ccm_input *in, char *out, size_t cap)`
@@ -371,27 +371,28 @@ static const css_element *build_chain(lxb_dom_ele...`
   - `f_text_transform` (function, line 171) `static size_t f_text_transform(const ccm_input *in, char *out, size_t cap)`
   - `f_font_style` (function, line 176) `static size_t f_font_style(const ccm_input *in, char *out, size_t cap)`
   - `f_font_weight` (function, line 180) `static size_t f_font_weight(const ccm_input *in, char *out, size_t cap)`
-  - `f_font_size` (function, line 184) `static size_t f_font_size(const ccm_input *in, char *out, size_t cap)`
-  - `f_line_height` (function, line 190) `static size_t f_line_height(const ccm_input *in, char *out, size_t cap)`
-  - `f_color` (function, line 196) `static size_t f_color(const ccm_input *in, char *out, size_t cap)`
-  - `f_background_color` (function, line 201) `static size_t f_background_color(const ccm_input *in, char *out, size_t cap)`
-  - `f_opacity` (function, line 207) `static size_t f_opacity(const ccm_input *in, char *out, size_t cap)`
-  - `f_z_index` (function, line 215) `static size_t f_z_index(const ccm_input *in, char *out, size_t cap)`
-  - `f_border_style` (function, line 220) `static size_t f_border_style(int v, char *out, size_t cap)`
-  - `NAME` (function, line 227) `static size_t NAME(const ccm_input *in, char *out, size_t cap)`
-  - `f_gap` (function, line 247) `static size_t f_gap(const ccm_input *in, char *out, size_t cap)`
-  - `f_border_top_style` (function, line 259) `static size_t f_border_top_style(const ccm_input *in, char *out, size_t cap)`
-  - `f_border_right_style` (function, line 262) `static size_t f_border_right_style(const ccm_input *in, char *out, size_t cap)`
-  - `f_border_bottom_style` (function, line 265) `static size_t f_border_bottom_style(const ccm_input *in, char *out, size_t cap)`
-  - `f_border_left_style` (function, line 268) `static size_t f_border_left_style(const ccm_input *in, char *out, size_t cap)`
-  - `f_flex_grow` (function, line 272) `static size_t f_flex_grow(const ccm_input *in, char *out, size_t cap)`
-  - `f_flex_shrink` (function, line 275) `static size_t f_flex_shrink(const ccm_input *in, char *out, size_t cap)`
-  - `ccm_get` (function, line 313) `size_t ccm_get(const ccm_input *in, const char *prop, char *out, size_t cap)`
-  - `ccm_property_count` (function, line 326) `size_t ccm_property_count(void)`
-  - `ccm_property_name` (function, line 328) `const char *ccm_property_name(size_t i)`
-  - `LEN_FIELD` (macro, line 226) `#define LEN_FIELD(NAME, FIELD, UNSET)`
-  - `CCM_NPROPS` (macro, line 311) `#define CCM_NPROPS`
-- Depends on: [`include/css_computed.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_computed.h)
+  - `f_font_family` (function, line 184) `static size_t f_font_family(const ccm_input *in, char *out, size_t cap)`
+  - `f_font_size` (function, line 208) `static size_t f_font_size(const ccm_input *in, char *out, size_t cap)`
+  - `f_line_height` (function, line 214) `static size_t f_line_height(const ccm_input *in, char *out, size_t cap)`
+  - `f_color` (function, line 220) `static size_t f_color(const ccm_input *in, char *out, size_t cap)`
+  - `f_background_color` (function, line 225) `static size_t f_background_color(const ccm_input *in, char *out, size_t cap)`
+  - `f_opacity` (function, line 231) `static size_t f_opacity(const ccm_input *in, char *out, size_t cap)`
+  - `f_z_index` (function, line 239) `static size_t f_z_index(const ccm_input *in, char *out, size_t cap)`
+  - `f_border_style` (function, line 244) `static size_t f_border_style(int v, char *out, size_t cap)`
+  - `NAME` (function, line 251) `static size_t NAME(const ccm_input *in, char *out, size_t cap)`
+  - `f_gap` (function, line 271) `static size_t f_gap(const ccm_input *in, char *out, size_t cap)`
+  - `f_border_top_style` (function, line 283) `static size_t f_border_top_style(const ccm_input *in, char *out, size_t cap)`
+  - `f_border_right_style` (function, line 286) `static size_t f_border_right_style(const ccm_input *in, char *out, size_t cap)`
+  - `f_border_bottom_style` (function, line 289) `static size_t f_border_bottom_style(const ccm_input *in, char *out, size_t cap)`
+  - `f_border_left_style` (function, line 292) `static size_t f_border_left_style(const ccm_input *in, char *out, size_t cap)`
+  - `f_flex_grow` (function, line 296) `static size_t f_flex_grow(const ccm_input *in, char *out, size_t cap)`
+  - `f_flex_shrink` (function, line 299) `static size_t f_flex_shrink(const ccm_input *in, char *out, size_t cap)`
+  - `ccm_get` (function, line 337) `size_t ccm_get(const ccm_input *in, const char *prop, char *out, size_t cap)`
+  - `ccm_property_count` (function, line 350) `size_t ccm_property_count(void)`
+  - `ccm_property_name` (function, line 352) `const char *ccm_property_name(size_t i)`
+  - `LEN_FIELD` (macro, line 250) `#define LEN_FIELD(NAME, FIELD, UNSET)`
+  - `CCM_NPROPS` (macro, line 335) `#define CCM_NPROPS`
+- Depends on: [`include/css_computed.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_computed.h)
 
 ## src/css_counter.c
 - Doc: valid_name: A <custom-ident> usable as a counter name: identifier syntax, not a CSS-wide *...
@@ -434,7 +435,7 @@ static const css_element *build_chain(lxb_dom_ele...`
   - `CNT_FIELD_SEP` (macro, line 14) `#define CNT_FIELD_SEP`
   - `CNT_VALUE_LIMIT` (macro, line 15) `#define CNT_VALUE_LIMIT`
   - `CNT_STR_MAX` (macro, line 16) `#define CNT_STR_MAX`
-- Depends on: [`include/css_counter.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_counter.h)
+- Depends on: [`include/css_counter.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_counter.h)
 
 ## src/css_dispatch.c
 - Doc: is_inert_prop: Properties that are valid CSS but change nothing in a static, non-interactive...
@@ -449,17 +450,20 @@ static const css_element *build_chain(lxb_dom_ele...`
 static int expand_scroll_box...`
   - `interpret_prop_dispatch` (function, line 134) `static int interpret_prop_dispatch(const char *prop, const char *val, css_decl *dst, int cap,
    ...`
-  - `wide_claim` (function, line 945) `static int wide_claim(const char *prop, css_decl *dst, int cap,
+  - `wide_claim` (function, line 951) `static int wide_claim(const char *prop, css_decl *dst, int cap,
                       char (*urlt...`
-  - `interpret_prop` (function, line 985) `int interpret_prop(const char *prop, const char *val, css_decl *dst, int cap,
+  - `settle_wide_font` (function, line 990) `static void settle_wide_font(const char *val, css_decl *d, int n)`
+  - `interpret_prop_value` (function, line 1010) `static int interpret_prop_value(const char *prop, const char *val, css_decl *dst, int cap,
+      ...`
+  - `drop_copy_text` (function, line 1039) `static void drop_copy_text(char *dst, size_t cap, const char *src)`
+  - `drop_record` (function, line 1058) `void drop_record(css_drop_log *log, const char *prop, const char *val, int cause)`
+  - `raw_add` (function, line 1084) `int raw_add(css_sheet *sh, const char *a, size_t al, const char *b, size_t bl)`
+  - `interpret_prop` (function, line 1104) `int interpret_prop(const char *prop, const char *val, css_decl *dst, int cap,
                    ...`
-  - `drop_copy_text` (function, line 1014) `static void drop_copy_text(char *dst, size_t cap, const char *src)`
-  - `drop_record` (function, line 1033) `void drop_record(css_drop_log *log, const char *prop, const char *val, int cause)`
-  - `raw_add` (function, line 1059) `int raw_add(css_sheet *sh, const char *a, size_t al, const char *b, size_t bl)`
   - `slots` (function, line 324) `* expand to several slots (border / box-shadow / outline / flex). */ if (strcmp(prop, "top") == 0) return...`
   - `sentinel` (function, line 464) `* cascade carries as the currentColor sentinel (in `color` the two are the * same thing);`
-  - `here` (function, line 677) `* servers have no form here (fail closed). */ int o = csel_ci_eq(val, "none") ? CSS_SVG_PAINT_NONE : interp_color(val);`
-- Depends on: [`src/css_internal.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/src/css_internal.h)
+  - `here` (function, line 683) `* servers have no form here (fail closed). */ int o = csel_ci_eq(val, "none") ? CSS_SVG_PAINT_NONE : interp_color(val);`
+- Depends on: [`src/css_internal.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/src/css_internal.h)
 
 
 Next: [KB_src_p3.md](Agent-KB_src_p3)

@@ -1,6 +1,47 @@
 # Subsystem: gui (page 5 of 5)
 Previous: [KB_gui_p4.md](Agent-KB_gui_p4)
 
+## gui/bui_tabs.c
+- Doc: forget_history: #define _GNU_SOURCE #include "bui_shared.h" /* --- about:preferences...
+- Layer: utility
+- Language: c
+- Symbols:
+  - `forget_history` (function, line 19) `static void forget_history(browser_window *w)`
+  - `apply_settings` (function, line 27) `static void apply_settings(browser_window *w, const stp_changes *c)`
+  - `settings_state_of` (function, line 49) `static void settings_state_of(const browser_window *w, stp_state *st)`
+  - `load_settings_page` (function, line 73) `static void load_settings_page(browser_window *w, const char *query, double keep_scroll)`
+  - `arrives` (function, line 120) `* on screen until the result arrives (deliver_fetch_result renders it). about:blank
+ * and local ...`
+  - `strcmp` (function, line 207) `&& strcmp(auth_host_buf, w->auth_host) != 0)`
+  - `tab_save` (function, line 281) `void tab_save(browser_window *w)`
+  - `tab_restore` (function, line 309) `void tab_restore(browser_window *w)`
+  - `free_live_page` (function, line 334) `static void free_live_page(browser_window *w)`
+  - `tab_ctx_release` (function, line 345) `void tab_ctx_release(tab_ctx *c)`
+  - `tab_show_ready` (function, line 374) `static void tab_show_ready(browser_window *w)`
+  - `tab_switch` (function, line 383) `void tab_switch(browser_window *w, int idx)`
+  - `uitab_close` (function, line 449) `void uitab_close(browser_window *w, int idx)`
+  - `chrome_of` (function, line 505) `chl_layout chrome_of(const browser_window *w)`
+  - `tab_move` (function, line 516) `void tab_move(browser_window *w, int from, int to)`
+  - `tab_title` (function, line 543) `const char *tab_title(const browser_window *w, int i, char *buf, size_t cap)`
+  - `tabbar_top` (function, line 563) `static double tabbar_top(const browser_window *w)`
+  - `toolbar_top` (function, line 570) `double toolbar_top(const browser_window *w)`
+  - `content_geometry` (function, line 574) `void content_geometry(const browser_window *w, double *top, double *height)`
+  - `page_side` (function, line 604) `static double page_side(const browser_window *w, int side)`
+  - `content_margin_x` (function, line 608) `double content_margin_x(const browser_window *w)`
+  - `content_margins_x` (function, line 619) `static double content_margins_x(const browser_window *w)`
+  - `content_width` (function, line 624) `double content_width(const browser_window *w)`
+  - `html_center_offset` (function, line 634) `double html_center_offset(const browser_window *w)`
+  - `scrollbar_metrics` (function, line 648) `int scrollbar_metrics(const browser_window *w, double *track_x, double *track_y,
+                ...`
+  - `scrollbar_drag_to` (function, line 676) `void scrollbar_drag_to(browser_window *w)`
+  - `draw_scrollbar` (function, line 693) `void draw_scrollbar(cairo_t *cr, const browser_window *w)`
+  - `chrome_hot_at` (function, line 732) `ui_hot chrome_hot_at(const browser_window *w, double px, double py)`
+  - `hot_actionable` (function, line 744) `int hot_actionable(const browser_window *w, ui_hot hot)`
+  - `menu_layout_of` (function, line 756) `am_layout menu_layout_of(const browser_window *w)`
+  - `resolve` (function, line 244) `* origin so its relative references and local images resolve (confined to the * document's directory) -- a local...`
+  - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/gui/bui_shared.h)
+
 ## gui/bui_text.c
 - Doc: rc_float_bottom: bui_text — text primitives of the content layout: fonts, shaped slices...
 - Layer: utility
@@ -34,19 +75,20 @@ Previous: [KB_gui_p4.md](Agent-KB_gui_p4)
                           double cb_w, ...`
   - `area` (function, line 393) `* box spans its CONTENT area (the font's ascent + descent plus its vertical padding
  * and border...`
-  - `leave_inline_box` (function, line 448) `void leave_inline_box(rc_layout *L, rc_state *s, const rd_doc *doc, int block_id)`
-  - `atoms_extend_line` (function, line 477) `static void atoms_extend_line(const rc_layout *L, rc_state *s, double *h,
+  - `leave_inline_box` (function, line 449) `void leave_inline_box(rc_layout *L, rc_state *s, const rd_doc *doc, int block_id)`
+  - `atoms_extend_line` (function, line 478) `static void atoms_extend_line(const rc_layout *L, rc_state *s, double *h,
                        ...`
-  - `flush_line` (function, line 525) `void flush_line(rc_layout *L, rc_state *s, const ui_theme *th)`
-  - `open_line_height` (function, line 596) `double open_line_height(const rc_state *s, const ui_theme *th)`
-  - `open_line` (function, line 611) `void open_line(rc_layout *L, rc_state *s)`
-  - `flow_emit_frag` (function, line 630) `void flow_emit_frag(rc_layout *L, rc_state *s, cairo_font_extents_t *fe,
+  - `line_owner` (function, line 534) `static int line_owner(const rc_layout *L, const rc_state *s)`
+  - `flush_line` (function, line 545) `void flush_line(rc_layout *L, rc_state *s, const ui_theme *th)`
+  - `open_line_height` (function, line 626) `double open_line_height(const rc_state *s, const ui_theme *th)`
+  - `open_line` (function, line 641) `void open_line(rc_layout *L, rc_state *s)`
+  - `flow_emit_frag` (function, line 660) `void flow_emit_frag(rc_layout *L, rc_state *s, cairo_font_extents_t *fe,
                         ...`
-  - `flow_smallcaps_word` (function, line 697) `double flow_smallcaps_word(cairo_t *cr, rc_layout *L, rc_state *s,
+  - `flow_smallcaps_word` (function, line 733) `double flow_smallcaps_word(cairo_t *cr, rc_layout *L, rc_state *s,
                               ...`
   - `HarfBuzz` (function, line 178) `* descriptor via HarfBuzz (text_shape);`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/gui/bui_shared.h)
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/gui/bui_shared.h)
 
 ## gui/bui_theme.c
 - Doc: ui_theme_default: bui_theme — presentation palettes for the Wayland/Cairo GUI.
@@ -59,85 +101,107 @@ Previous: [KB_gui_p4.md](Agent-KB_gui_p4)
   - `ui_theme_for` (function, line 189) `ui_theme ui_theme_for(int mode)`
   - `rgb_from_packed` (function, line 198) `ui_rgb rgb_from_packed(int packed)`
   - `set_rgb` (function, line 203) `void set_rgb(cairo_t *cr, ui_rgb c)`
-- Depends on: [`gui/browser_ui_internal.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/gui/browser_ui_internal.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_color.h)
+- Depends on: [`gui/browser_ui_internal.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/gui/browser_ui_internal.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_color.h)
+
+## gui/bui_valign.c
+- Doc: Freedom - vertical-align inside one line box (CSS 2.1 10.8.1, spec/page_view.md).
+- Layer: utility
+- Language: c
+- Symbols:
+  - `valign_note_frag` (function, line 10) `void valign_note_frag(rc_state *s, rc_frag *f, const cairo_font_extents_t *fe, double half_gap,
+ ...`
+  - `valign_extend_line` (function, line 27) `void valign_extend_line(const rc_state *s, double *h, double *baseline_off)`
+  - `valign_place_line` (function, line 43) `void valign_place_line(rc_layout *L, const rc_state *s, double h, double baseline_off)`
+  - `valign_raise_atom` (function, line 60) `void valign_raise_atom(const rc_state *s, rc_ibox *ib)`
+  - `valign_ibox_raise` (function, line 73) `double valign_ibox_raise(const rc_state *s, const rc_ibox *ib)`
+  - `valign_ibox_offset` (function, line 85) `void valign_ibox_offset(const rc_state *s, const rc_ibox *ib, double *x, double *y)`
+  - `valign_offset_line` (function, line 97) `void valign_offset_line(rc_layout *L, const rc_state *s)`
+  - `valign_in_atom` (function, line 118) `int valign_in_atom(const rc_state *s)`
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/gui/bui_shared.h)
 
 ## gui/bui_window.h
 - Doc: ui_input_state: Live editable state for one form text control, aliasing a block of the current...
 - Layer: utility
 - Language: h
 - Symbols:
-  - `ui_input_state` (struct, line 194)
-  - `ui_image` (struct, line 221)
-  - `ui_bg_image` (struct, line 235)
-  - `page_live` (struct, line 258)
-  - `tab_ctx` (struct, line 303)
-  - `browser_window` (struct, line 329)
-  - `sub_defer_item` (struct, line 485)
-  - `win_act` (struct, line 612)
-  - `fip_hit` (struct, line 732)
-  - `tab_page` (struct, line 744)
-  - `repl_edges` (struct, line 776)
-  - `gui_sub_prep` (struct, line 785)
-  - `gui_net_ctx` (struct, line 797)
-  - `fetch_prep` (struct, line 808)
-  - `gui_load` (struct, line 817)
-  - `fetch_job` (struct, line 819)
-  - `gui_load` (struct, line 871)
-  - `ui_hot` (type_alias, line 186) `typedef int ui_hot;`
-  - `bs` (type_alias, line 302) `typedef struct tab_ctx { browser_state bs;`
-  - `addr` (type_alias, line 731) `typedef struct fip_hit { uintptr_t addr;`
-  - `freebug_window` (type_alias, line 741) `typedef struct freebug_window freebug_window;`
-  - `pl` (type_alias, line 776) `typedef struct repl_edges { double mt, mr, mb, ml, bt, br, bb, bl, pt, pr, pb, pl;`
-  - `ln` (type_alias, line 784) `typedef struct gui_sub_prep { ln_result ln;`
-  - `allowlisted` (type_alias, line 808) `typedef struct fetch_prep { int allowlisted;`
-  - `write_fd` (type_alias, line 818) `typedef struct fetch_job { int write_fd;`
-  - `l` (type_alias, line 871) `typedef struct gui_load { pgl_load l;`
-  - `fields` (function, line 250) `* fields (so the 200+ render/event call sites stay unchanged);`
-  - `landed` (function, line 445) `* yet when the document landed (spec/anchor.md);`
-  - `delay` (function, line 462) `* timer delay (tab_page.next_timer_ms);`
-  - `main` (function, line 640) `* * Feeder thread: downloads TS segments and writes them to the decoder pipe * so the main (Wayland) thread never...`
+  - `ui_input_state` (struct, line 203)
+  - `ui_image` (struct, line 230)
+  - `ui_bg_image` (struct, line 245)
+  - `page_live` (struct, line 268)
+  - `tab_ctx` (struct, line 315)
+  - `browser_window` (struct, line 342)
+  - `sub_defer_item` (struct, line 498)
+  - `win_act` (struct, line 626)
+  - `fip_hit` (struct, line 741)
+  - `tab_page` (struct, line 753)
+  - `repl_edges` (struct, line 785)
+  - `gui_sub_prep` (struct, line 794)
+  - `gui_net_ctx` (struct, line 806)
+  - `fetch_prep` (struct, line 817)
+  - `gui_load` (struct, line 826)
+  - `fetch_job` (struct, line 828)
+  - `gui_load` (struct, line 880)
+  - `ui_hot` (type_alias, line 195) `typedef int ui_hot;`
+  - `bs` (type_alias, line 314) `typedef struct tab_ctx { browser_state bs;`
+  - `addr` (type_alias, line 740) `typedef struct fip_hit { uintptr_t addr;`
+  - `freebug_window` (type_alias, line 750) `typedef struct freebug_window freebug_window;`
+  - `pl` (type_alias, line 785) `typedef struct repl_edges { double mt, mr, mb, ml, bt, br, bb, bl, pt, pr, pb, pl;`
+  - `ln` (type_alias, line 793) `typedef struct gui_sub_prep { ln_result ln;`
+  - `allowlisted` (type_alias, line 817) `typedef struct fetch_prep { int allowlisted;`
+  - `write_fd` (type_alias, line 827) `typedef struct fetch_job { int write_fd;`
+  - `l` (type_alias, line 880) `typedef struct gui_load { pgl_load l;`
+  - `fields` (function, line 260) `* fields (so the 200+ render/event call sites stay unchanged);`
+  - `landed` (function, line 458) `* yet when the document landed (spec/anchor.md);`
+  - `delay` (function, line 475) `* timer delay (tab_page.next_timer_ms);`
+  - `main` (function, line 654) `* * Feeder thread: downloads TS segments and writes them to the decoder pipe * so the main (Wayland) thread never...`
   - `FREEDOM_BUI_WINDOW_H` (macro, line 7) `#define FREEDOM_BUI_WINDOW_H`
-  - `UI_TOOLBAR_H` (macro, line 118) `#define UI_TOOLBAR_H`
-  - `UI_MARGIN` (macro, line 119) `#define UI_MARGIN`
-  - `UI_BTN_LEFT` (macro, line 120) `#define UI_BTN_LEFT`
-  - `UI_BTN_MIDDLE` (macro, line 121) `#define UI_BTN_MIDDLE`
-  - `UI_LIST_INDENT` (macro, line 125) `#define UI_LIST_INDENT`
-  - `UI_SCROLLBAR_W` (macro, line 130) `#define UI_SCROLLBAR_W`
-  - `UI_SCROLLBAR_MIN` (macro, line 131) `#define UI_SCROLLBAR_MIN`
-  - `UI_SCROLLBAR_PAD` (macro, line 132) `#define UI_SCROLLBAR_PAD`
-  - `UI_RESIZE_MARGIN` (macro, line 136) `#define UI_RESIZE_MARGIN`
-  - `UI_CURSOR_SIZE` (macro, line 139) `#define UI_CURSOR_SIZE`
-  - `UI_TOAST_PAD` (macro, line 140) `#define UI_TOAST_PAD`
-  - `OMNI_MAX_SUGG` (macro, line 141) `#define OMNI_MAX_SUGG`
-  - `UI_OMNI_ROW_H` (macro, line 142) `#define UI_OMNI_ROW_H`
-  - `UI_TWO_PI` (macro, line 143) `#define UI_TWO_PI`
-  - `UI_PLACEHOLDER_OPACITY` (macro, line 147) `#define UI_PLACEHOLDER_OPACITY`
-  - `UI_FIELD_PAD_X` (macro, line 148) `#define UI_FIELD_PAD_X`
-  - `UI_FIELD_PAD_Y` (macro, line 149) `#define UI_FIELD_PAD_Y`
-  - `UI_SELECT_PAD_L` (macro, line 150) `#define UI_SELECT_PAD_L`
-  - `UI_SELECT_ARROW_W` (macro, line 151) `#define UI_SELECT_ARROW_W`
-  - `UI_INPUT_PAD` (macro, line 152) `#define UI_INPUT_PAD`
-  - `UI_CONTROL_FONT` (macro, line 155) `#define UI_CONTROL_FONT`
-  - `UI_INPUT_MEASURE_W` (macro, line 161) `#define UI_INPUT_MEASURE_W`
-  - `UI_INPUT_WIDTH` (macro, line 162) `#define UI_INPUT_WIDTH`
-  - `UI_BUTTON_HPAD` (macro, line 163) `#define UI_BUTTON_HPAD`
-  - `UI_FORM_FIELDS_MAX` (macro, line 164) `#define UI_FORM_FIELDS_MAX`
-  - `UI_UNDERLINE_OFFSET` (macro, line 169) `#define UI_UNDERLINE_OFFSET`
-  - `UI_UNDERLINE_THICK` (macro, line 170) `#define UI_UNDERLINE_THICK`
-  - `UI_STRIKE_OFFSET` (macro, line 171) `#define UI_STRIKE_OFFSET`
-  - `UI_OVERLINE_OFFSET` (macro, line 172) `#define UI_OVERLINE_OFFSET`
-  - `UI_SLICE_MAX` (macro, line 176) `#define UI_SLICE_MAX`
-  - `AA_QUEUE_MAX` (macro, line 180) `#define AA_QUEUE_MAX`
-  - `UI_HOT_NONE` (macro, line 187) `#define UI_HOT_NONE`
-  - `UI_HOT_PART` (macro, line 188) `#define UI_HOT_PART(h)`
-  - `UI_HOT_TAB` (macro, line 189) `#define UI_HOT_TAB(h)`
-  - `UI_IMAGE_MAX_BODY` (macro, line 202) `#define UI_IMAGE_MAX_BODY`
-  - `UI_MAX_TABS` (macro, line 246) `#define UI_MAX_TABS`
-  - `UI_READER_COLUMN_W` (macro, line 753) `#define UI_READER_COLUMN_W`
-  - `JS_NAV_MAX` (macro, line 866) `#define JS_NAV_MAX`
-  - `HIST_STEP_DEPTH_MAX` (macro, line 868) `#define HIST_STEP_DEPTH_MAX`
-- Depends on: [`gui/browser_ui_internal.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/gui/browser_ui_internal.h), [`include/about_page.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/about_page.h), [`include/anchor.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/anchor.h), [`include/app_menu.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/app_menu.h), [`include/block_flow.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/block_flow.h), [`include/box_blur.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/box_blur.h), [`include/box_hit.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/box_hit.h), [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/box_style.h), [`include/box_tree.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/box_tree.h), [`include/browser.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/browser.h), [`include/cached_fetch.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/cached_fetch.h), [`include/compositor.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/compositor.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_color.h), [`include/css_gradient.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_gradient.h), [`include/css_mask.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_mask.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_values.h), [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/data_url.h), [`include/doc_title.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/doc_title.h), [`include/download.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/download.h), [`include/exact_key.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/exact_key.h), [`include/fb_cmdline.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/fb_cmdline.h), [`include/fb_panes.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/fb_panes.h), [`include/find_text.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/find_text.h), [`include/form.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/form.h), [`include/frame_broker.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/frame_broker.h), [`include/frame_clock.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/frame_clock.h), [`include/frame_host.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/frame_host.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/freebug.h), [`include/group_index.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/group_index.h), [`include/hls.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/hls.h), [`include/host_conf.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/host_conf.h), [`include/hostblock.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/hostblock.h), [`include/hostedit.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/hostedit.h), [`include/identity.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/identity.h), [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/image_decode.h), [`include/image_loader.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/image_loader.h), [`include/img_memo.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/img_memo.h), [`include/interp.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/interp.h), [`include/js_policy.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/js_policy.h), [`include/lazy_load.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/lazy_load.h), [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/link_nav.h), [`include/mask_cache.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/mask_cache.h), [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/media_decoder.h), [`include/media_frames.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/media_frames.h), [`include/msg_port.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/msg_port.h), [`include/nav_token.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/nav_token.h), [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/net_realm.h), [`include/page_load.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/page_load.h), [`include/pdf_export.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/pdf_export.h), [`include/popup_link.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/popup_link.h), [`include/prefetch.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/prefetch.h), [`include/prefs.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/prefs.h), [`include/profile.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/profile.h), [`include/render_doc.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/render_doc.h), [`include/render_policy.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/render_policy.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/request_policy.h), [`include/scroll_req.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/scroll_req.h), [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/secure_fetch.h), [`include/settings_page.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/settings_page.h), [`include/shm_slots.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/shm_slots.h), [`include/smooth_scroll.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/smooth_scroll.h), [`include/svg_paint.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/svg_paint.h), [`include/svg_render.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/svg_render.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/tab.h), [`include/table_layout.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/table_layout.h), [`include/text_case.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/text_case.h), [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/text_shape.h), [`include/textfield.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/textfield.h), [`include/tls_impersonate.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/tls_impersonate.h), [`include/ui.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/ui.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/url.h), [`include/video_controls.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/video_controls.h), [`include/video_pick.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/video_pick.h), [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/web_storage.h), [`include/webcaps.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/webcaps.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/webfont.h), [`include/webfont_load.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/webfont_load.h), [`include/wl_guard.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/wl_guard.h), [`include/ws_hub.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/ws_hub.h), [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/zoom.h)
-- Imported by: [`gui/bui_layout.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/gui/bui_layout.h)
+  - `UI_TOOLBAR_H` (macro, line 119) `#define UI_TOOLBAR_H`
+  - `UI_MARGIN` (macro, line 120) `#define UI_MARGIN`
+  - `UI_BTN_LEFT` (macro, line 121) `#define UI_BTN_LEFT`
+  - `UI_BTN_MIDDLE` (macro, line 122) `#define UI_BTN_MIDDLE`
+  - `UI_LIST_INDENT` (macro, line 126) `#define UI_LIST_INDENT`
+  - `UI_SCROLLBAR_W` (macro, line 131) `#define UI_SCROLLBAR_W`
+  - `UI_SCROLLBAR_MIN` (macro, line 132) `#define UI_SCROLLBAR_MIN`
+  - `UI_SCROLLBAR_PAD` (macro, line 133) `#define UI_SCROLLBAR_PAD`
+  - `UI_RESIZE_MARGIN` (macro, line 137) `#define UI_RESIZE_MARGIN`
+  - `UI_CURSOR_SIZE` (macro, line 140) `#define UI_CURSOR_SIZE`
+  - `UI_TOAST_PAD` (macro, line 141) `#define UI_TOAST_PAD`
+  - `OMNI_MAX_SUGG` (macro, line 142) `#define OMNI_MAX_SUGG`
+  - `UI_OMNI_ROW_H` (macro, line 143) `#define UI_OMNI_ROW_H`
+  - `UI_TWO_PI` (macro, line 144) `#define UI_TWO_PI`
+  - `UI_PLACEHOLDER_OPACITY` (macro, line 148) `#define UI_PLACEHOLDER_OPACITY`
+  - `UI_FIELD_COLS` (macro, line 151) `#define UI_FIELD_COLS`
+  - `UI_FIELD_AVG_ADVANCE` (macro, line 152) `#define UI_FIELD_AVG_ADVANCE`
+  - `UI_FIELD_MAX_ADVANCE` (macro, line 153) `#define UI_FIELD_MAX_ADVANCE`
+  - `UI_AREA_ROWS` (macro, line 154) `#define UI_AREA_ROWS`
+  - `UI_AREA_SCROLL_W` (macro, line 155) `#define UI_AREA_SCROLL_W`
+  - `UI_FIELD_RADIUS` (macro, line 156) `#define UI_FIELD_RADIUS`
+  - `UI_FIELD_PAD_X` (macro, line 157) `#define UI_FIELD_PAD_X`
+  - `UI_FIELD_PAD_Y` (macro, line 158) `#define UI_FIELD_PAD_Y`
+  - `UI_SELECT_PAD_L` (macro, line 159) `#define UI_SELECT_PAD_L`
+  - `UI_SELECT_ARROW_W` (macro, line 160) `#define UI_SELECT_ARROW_W`
+  - `UI_INPUT_PAD` (macro, line 161) `#define UI_INPUT_PAD`
+  - `UI_CONTROL_FONT` (macro, line 164) `#define UI_CONTROL_FONT`
+  - `UI_INPUT_MEASURE_W` (macro, line 170) `#define UI_INPUT_MEASURE_W`
+  - `UI_INPUT_WIDTH` (macro, line 171) `#define UI_INPUT_WIDTH`
+  - `UI_BUTTON_HPAD` (macro, line 172) `#define UI_BUTTON_HPAD`
+  - `UI_FORM_FIELDS_MAX` (macro, line 173) `#define UI_FORM_FIELDS_MAX`
+  - `UI_UNDERLINE_OFFSET` (macro, line 178) `#define UI_UNDERLINE_OFFSET`
+  - `UI_UNDERLINE_THICK` (macro, line 179) `#define UI_UNDERLINE_THICK`
+  - `UI_STRIKE_OFFSET` (macro, line 180) `#define UI_STRIKE_OFFSET`
+  - `UI_OVERLINE_OFFSET` (macro, line 181) `#define UI_OVERLINE_OFFSET`
+  - `UI_SLICE_MAX` (macro, line 185) `#define UI_SLICE_MAX`
+  - `AA_QUEUE_MAX` (macro, line 189) `#define AA_QUEUE_MAX`
+  - `UI_HOT_NONE` (macro, line 196) `#define UI_HOT_NONE`
+  - `UI_HOT_PART` (macro, line 197) `#define UI_HOT_PART(h)`
+  - `UI_HOT_TAB` (macro, line 198) `#define UI_HOT_TAB(h)`
+  - `UI_IMAGE_MAX_BODY` (macro, line 211) `#define UI_IMAGE_MAX_BODY`
+  - `UI_MAX_TABS` (macro, line 256) `#define UI_MAX_TABS`
+  - `UI_READER_COLUMN_W` (macro, line 762) `#define UI_READER_COLUMN_W`
+  - `JS_NAV_MAX` (macro, line 875) `#define JS_NAV_MAX`
+  - `HIST_STEP_DEPTH_MAX` (macro, line 877) `#define HIST_STEP_DEPTH_MAX`
+- Depends on: [`gui/browser_ui_internal.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/gui/browser_ui_internal.h), [`include/about_page.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/about_page.h), [`include/anchor.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/anchor.h), [`include/app_menu.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/app_menu.h), [`include/audio_sink.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/audio_sink.h), [`include/block_flow.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/block_flow.h), [`include/box_blur.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/box_blur.h), [`include/box_hit.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/box_hit.h), [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/box_style.h), [`include/box_tree.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/box_tree.h), [`include/browser.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/browser.h), [`include/cached_fetch.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/cached_fetch.h), [`include/compositor.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/compositor.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_color.h), [`include/css_gradient.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_gradient.h), [`include/css_mask.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_mask.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_values.h), [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/data_url.h), [`include/doc_title.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/doc_title.h), [`include/download.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/download.h), [`include/exact_key.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/exact_key.h), [`include/fb_cmdline.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/fb_cmdline.h), [`include/fb_panes.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/fb_panes.h), [`include/find_text.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/find_text.h), [`include/form.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/form.h), [`include/frame_broker.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/frame_broker.h), [`include/frame_clock.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/frame_clock.h), [`include/frame_host.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/frame_host.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/freebug.h), [`include/group_index.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/group_index.h), [`include/hls.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/hls.h), [`include/host_conf.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/host_conf.h), [`include/hostblock.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/hostblock.h), [`include/hostedit.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/hostedit.h), [`include/identity.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/identity.h), [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/image_decode.h), [`include/image_loader.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/image_loader.h), [`include/img_memo.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/img_memo.h), [`include/interp.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/interp.h), [`include/js_policy.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/js_policy.h), [`include/lazy_load.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/lazy_load.h), [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/link_nav.h), [`include/mask_cache.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/mask_cache.h), [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/media_decoder.h), [`include/media_frames.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/media_frames.h), [`include/mse_player.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/mse_player.h), [`include/msg_port.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/msg_port.h), [`include/nav_token.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/nav_token.h), [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/net_realm.h), [`include/page_load.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/page_load.h), [`include/pdf_export.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/pdf_export.h), [`include/popup_link.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/popup_link.h), [`include/prefetch.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/prefetch.h), [`include/prefs.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/prefs.h), [`include/profile.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/profile.h), [`include/render_doc.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/render_doc.h), [`include/render_policy.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/render_policy.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/request_policy.h), [`include/scroll_req.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/scroll_req.h), [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/secure_fetch.h), [`include/settings_page.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/settings_page.h), [`include/shm_slots.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/shm_slots.h), [`include/smooth_scroll.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/smooth_scroll.h), [`include/svg_paint.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/svg_paint.h), [`include/svg_render.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/svg_render.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/tab.h), [`include/table_layout.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/table_layout.h), [`include/text_case.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/text_case.h), [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/text_shape.h), [`include/textfield.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/textfield.h), [`include/tls_impersonate.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/tls_impersonate.h), [`include/ui.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/ui.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/url.h), [`include/video_controls.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/video_controls.h), [`include/video_pick.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/video_pick.h), [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/web_storage.h), [`include/webcaps.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/webcaps.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/webfont.h), [`include/webfont_load.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/webfont_load.h), [`include/wl_guard.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/wl_guard.h), [`include/ws_hub.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/ws_hub.h), [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/zoom.h)
+- Imported by: [`gui/bui_layout.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/gui/bui_layout.h)
 
 ## gui/freedom_view.c
 - Layer: presentation
@@ -145,7 +209,7 @@ Previous: [KB_gui_p4.md](Agent-KB_gui_p4)
 - Symbols:
   - `main` (function, line 37) `int main(int argc, char **argv)`
   - `_POSIX_C_SOURCE` (macro, line 10) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/html_parse.h), [`include/ui.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/ui.h)
+- Depends on: [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/html_parse.h), [`include/ui.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/ui.h)
 
 ## gui/ui_render.c
 - Doc: sanitize_utf8_inplace: Rewrites s in place to well-formed UTF-8, replacing any byte that is not...
@@ -186,5 +250,5 @@ Previous: [KB_gui_p4.md](Agent-KB_gui_p4)
   - `UI_TITLEBAR_H` (macro, line 30) `#define UI_TITLEBAR_H`
   - `UI_BTN_W` (macro, line 31) `#define UI_BTN_W`
   - `UI_BTN_LEFT` (macro, line 32) `#define UI_BTN_LEFT`
-- Depends on: [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/freedom_config.h), [`include/ui.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/ui.h)
+- Depends on: [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/freedom_config.h), [`include/ui.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/ui.h)
 

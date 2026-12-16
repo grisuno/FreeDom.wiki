@@ -11,6 +11,14 @@
   - `unit_of` (function, line 167) `def unit_of(line)`
   - `unstatic` (function, line 198) `def unstatic(s)`
 
+## tools/css_props.py
+- Doc: css_props -- the CSSOM property tables of Firefox 153 (spec/js_cssom.md).
+- Layer: utility
+- Language: py
+- Symbols:
+  - `cstr` (function, line 25) `def cstr(s)`
+  - `main` (function, line 29) `def main()`
+
 ## tools/fbench.py
 - Doc: fbench -- turn the PNG pairs `make parity` leaves behind into something you can act on.
 - Layer: utility
@@ -90,16 +98,16 @@
   - `one_page` (function, line 48) `def one_page(binary, page, env, prof, tmp, notches, hover)`
   - `main` (function, line 95) `def main()`
   - `procs_display` (function, line 149) `def procs_display(procs)`
-- Depends on: [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/tools/guitime.py)
+- Depends on: [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/tools/guitime.py)
 
 ## tools/guishot.py
 - Doc: guishot -- a picture of the REAL Freedom window for the README.
 - Layer: utility
 - Language: py
 - Symbols:
-  - `xdo` (function, line 38) `def xdo(env)`
-  - `main` (function, line 43) `def main()`
-- Depends on: [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/tools/guitime.py)
+  - `xdo` (function, line 42) `def xdo(env)`
+  - `main` (function, line 47) `def main()`
+- Depends on: [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/tools/guitime.py)
 
 ## tools/guistall.py
 - Doc: guistall -- how long the REAL Freedom window stops answering while the user interacts....
@@ -111,7 +119,7 @@
   - `one_page` (function, line 66) `def one_page(a, url, env, tmp)`
   - `main` (function, line 95) `def main()`
   - `xdo` (function, line 50) `def xdo()`
-- Depends on: [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/tools/guitime.py)
+- Depends on: [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/tools/guitime.py)
 
 ## tools/guitime.py
 - Doc: guitime -- how long the REAL Freedom window takes from "navigate" to "painted and idle".
@@ -121,7 +129,29 @@
   - `start_display` (function, line 34) `def start_display(workdir)`
   - `one_run` (function, line 67) `def one_run(binary, page, env, hosts_dir, tmp)`
   - `main` (function, line 96) `def main()`
-- Imported by: [`tools/guiscroll.py`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/tools/guiscroll.py), [`tools/guishot.py`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/tools/guishot.py), [`tools/guistall.py`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/tools/guistall.py)
+- Imported by: [`tools/guiscroll.py`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/tools/guiscroll.py), [`tools/guishot.py`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/tools/guishot.py), [`tools/guistall.py`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/tools/guistall.py)
+
+## tools/idl_dump.js
+- Layer: utility
+- Language: js
+- Symbols:
+  - `walk` (function, line 2)
+
+## tools/idl_lengths.py
+- Doc: idl_lengths -- the `length` Firefox 153 gives each platform function, where Freedom's differs.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `load` (function, line 18) `def load(path)`
+  - `keep` (function, line 28) `def keep(key)`
+  - `main` (function, line 37) `def main()`
+
+## tools/idl_parents.py
+- Doc: idl_parents -- the interface each Firefox 153 interface inherits from (WebIDL `: Parent`).
+- Layer: utility
+- Language: py
+- Symbols:
+  - `main` (function, line 32) `def main()`
 
 ## tools/mutate.py
 - Doc: mutate -- compile-time mutation testing for the CMocka suites.

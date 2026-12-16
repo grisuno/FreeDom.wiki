@@ -1,4 +1,4 @@
-# Subsystem: src (page 3 of 13)
+# Subsystem: src (page 3 of 14)
 Previous: [KB_src_p2.md](Agent-KB_src_p2)
 
 ## src/css_expand.c
@@ -39,21 +39,23 @@ Previous: [KB_src_p2.md](Agent-KB_src_p2)
                          ...`
   - `expand_counter_decls` (function, line 995) `int expand_counter_decls(const char *prop, const char *val, css_decl *dst, int cap,
              ...`
-  - `expand_content` (function, line 1014) `int expand_content(const char *val, css_decl *dst, int cap,
-                          char (*cont...`
-  - `expand_grid_areas` (function, line 1065) `int expand_grid_areas(const char *val, css_decl *dst, int cap,
+  - `content_string_end` (function, line 1013) `static const char *content_string_end(const char *p)`
+  - `content_drop_alt` (function, line 1023) `static void content_drop_alt(char *v)`
+  - `expand_content` (function, line 1042) `int expand_content(const char *decl, css_decl *dst, int cap,
+                          char (*con...`
+  - `expand_grid_areas` (function, line 1104) `int expand_grid_areas(const char *val, css_decl *dst, int cap,
                              char ...`
-  - `expand_grid_area_lines` (function, line 1093) `static int expand_grid_area_lines(const char *val, css_decl *dst, int cap)`
-  - `expand_grid_line` (function, line 1118) `int expand_grid_line(const char *val, css_decl *dst, int cap, int p_start, int p_end)`
-  - `expand_grid_area` (function, line 1127) `int expand_grid_area(const char *val, css_decl *dst, int cap)`
-  - `expand_grid_template` (function, line 1166) `int expand_grid_template(const char *val, css_decl *dst, int cap,
+  - `expand_grid_area_lines` (function, line 1132) `static int expand_grid_area_lines(const char *val, css_decl *dst, int cap)`
+  - `expand_grid_line` (function, line 1157) `int expand_grid_line(const char *val, css_decl *dst, int cap, int p_start, int p_end)`
+  - `expand_grid_area` (function, line 1166) `int expand_grid_area(const char *val, css_decl *dst, int cap)`
+  - `expand_grid_template` (function, line 1205) `int expand_grid_template(const char *val, css_decl *dst, int cap,
                                ...`
   - `declaration` (function, line 428) `* declaration (precedent: expand_filter);`
   - `order` (function, line 655) `* declaration order (dx, dy, optional blur >= 0);`
   - `blur` (function, line 690) `* The painter consumes only blur(Npx), but ONE value owns the slot, as with `filter`: * `none` or a valid list...`
   - `cap` (function, line 964) `* string past the cap (emit_content): a conforming declaration must not * count as a discard just because an icon...`
-  - `empty` (function, line 1018) `* the slot with an explicit empty (ival -1) instead of dropping, or a * lower-priority string would leak through and...`
-- Depends on: [`src/css_internal.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/src/css_internal.h)
+  - `empty` (function, line 1051) `* the slot with an explicit empty (ival -1) instead of dropping, or a * lower-priority string would leak through and...`
+- Depends on: [`src/css_internal.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/src/css_internal.h)
 
 ## src/css_expand_fx.c
 - Doc: box_shadow_layer: One box-shadow layer: up to four lengths in order dx, dy, blur, spread, an...
@@ -73,46 +75,46 @@ Previous: [KB_src_p2.md](Agent-KB_src_p2)
   - `interp_flex_wrap` (function, line 260) `int interp_flex_wrap(const char *v)`
   - `interp_grid_flow` (function, line 268) `int interp_grid_flow(const char *v)`
   - `copy_trim` (function, line 286) `size_t copy_trim(const char *s, size_t a, size_t b, char *dst, size_t cap)`
-  - `strip_important` (function, line 299) `int strip_important(char *val)`
-  - `var` (function, line 324) `* cvr_resolve then substitutes var() references when a declaration's value is
+  - `strip_important` (function, line 305) `int strip_important(char *val)`
+  - `var` (function, line 330) `* cvr_resolve then substitutes var() references when a declaration's value is
  * interpreted (par...`
-  - `has_double_dash` (function, line 346) `int has_double_dash(const char *p, size_t n)`
-  - `subject_may_be_root` (function, line 355) `static int subject_may_be_root(const char *s, size_t a, size_t b, const char *root_scope)`
-  - `selector_matches_root` (function, line 403) `int selector_matches_root(const char *s, size_t a, size_t b, const css_media *m,
+  - `has_double_dash` (function, line 352) `int has_double_dash(const char *p, size_t n)`
+  - `subject_may_be_root` (function, line 361) `static int subject_may_be_root(const char *s, size_t a, size_t b, const char *root_scope)`
+  - `selector_matches_root` (function, line 409) `int selector_matches_root(const char *s, size_t a, size_t b, const css_media *m,
                 ...`
-  - `tr_mul` (function, line 524) `static void tr_mul(double out[6], const double l[6], const double r[6])`
-  - `tr_decompose` (function, line 544) `static int tr_decompose(const double m[6], int *tx, int *ty, int *rot,
+  - `tr_mul` (function, line 530) `static void tr_mul(double out[6], const double l[6], const double r[6])`
+  - `tr_decompose` (function, line 550) `static int tr_decompose(const double m[6], int *tx, int *ty, int *rot,
                         in...`
-  - `parse_numlist` (function, line 567) `static int parse_numlist(const char *p, size_t argn, double *m6, int count)`
-  - `parse_matrix6` (function, line 590) `static int parse_matrix6(const char *p, size_t argn, double m6[6])`
-  - `split_top_args` (function, line 603) `static int split_top_args(const char *s, size_t n, size_t *starts, size_t *stops,
+  - `parse_numlist` (function, line 573) `static int parse_numlist(const char *p, size_t argn, double *m6, int count)`
+  - `parse_matrix6` (function, line 596) `static int parse_matrix6(const char *p, size_t argn, double m6[6])`
+  - `split_top_args` (function, line 609) `static int split_top_args(const char *s, size_t n, size_t *starts, size_t *stops,
                ...`
-  - `translate3d` (function, line 633) `* translate3d()/translateZ() flatten to their 2D projection (a 2D engine
+  - `translate3d` (function, line 639) `* translate3d()/translateZ() flatten to their 2D projection (a 2D engine
  * renders z as nothing,...`
-  - `function` (function, line 955) `* transform function (perspective/rotate3d/...), or unparseable syntax,
+  - `function` (function, line 961) `* transform function (perspective/rotate3d/...), or unparseable syntax,
  * rejects the WHOLE decl...`
-  - `origin_component` (function, line 1156) `static int origin_component(const char *tok, int axis, int *out)`
-  - `expand_transform_origin` (function, line 1182) `int expand_transform_origin(const char *val, css_decl *dst, int cap)`
-  - `expand_gap` (function, line 1214) `int expand_gap(const char *val, css_decl *dst, int cap)`
-  - `shorthand` (function, line 1238) `* An uninterpretable token drops the whole shorthand (fail closed). */
+  - `origin_component` (function, line 1162) `static int origin_component(const char *tok, int axis, int *out)`
+  - `expand_transform_origin` (function, line 1188) `int expand_transform_origin(const char *val, css_decl *dst, int cap)`
+  - `expand_gap` (function, line 1220) `int expand_gap(const char *val, css_decl *dst, int cap)`
+  - `shorthand` (function, line 1244) `* An uninterpretable token drops the whole shorthand (fail closed). */
 int expand_place(const cha...`
-  - `property` (function, line 1273) `* error drops the whole property (fail closed). */
+  - `property` (function, line 1279) `* error drops the whole property (fail closed). */
 int expand_clip(const char *val, css_decl *dst...`
-  - `expand_clip_path` (function, line 1317) `int expand_clip_path(const char *val, css_decl *dst, int cap)`
-  - `font_list_alias` (function, line 1364) `void font_list_alias(const css_sheet *sheet, const char *ls, char *out, size_t cap)`
-  - `font_list_norm` (function, line 1398) `static int font_list_norm(const char *val, char *out, size_t cap)`
-  - `writing` (function, line 1442) `* Wide keywords claim BOTH slots without writing (inheritance then flows, as
+  - `expand_clip_path` (function, line 1323) `int expand_clip_path(const char *val, css_decl *dst, int cap)`
+  - `font_list_alias` (function, line 1370) `void font_list_alias(const css_sheet *sheet, const char *ls, char *out, size_t cap)`
+  - `font_list_norm` (function, line 1404) `static int font_list_norm(const char *val, char *out, size_t cap)`
+  - `writing` (function, line 1448) `* Wide keywords claim BOTH slots without writing (inheritance then flows, as
  * the tail does for...`
-  - `shorthand` (function, line 1485) `* generic bucket keeps the rest of the shorthand (same net effect as the
+  - `shorthand` (function, line 1491) `* generic bucket keeps the rest of the shorthand (same net effect as the
  * font-family longhand ...`
   - `column` (function, line 115) `* column (`flex: 1 1 0%`);`
-  - `matrix` (function, line 537) `* * Contract: the matrix() branch's math, shared so the single-function and * list paths cannot disagree. Skew lands...`
-  - `LIST` (function, line 626) `* transform FUNCTION LIST (CSS Transforms 1 3). * * Contract: space-separated functions apply in order and compose...`
-  - `translateX` (function, line 944) `* translateX()/translateY() offsets in px via interp_len (allow_auto=0 -- %, * viewport units and bare non-calc...`
-  - `parse_angle_deg` (function, line 948) `* parse_angle_deg (any of deg/grad/rad/turn, fractional allowed, rounded to * whole degrees);`
-  - `expand_transform_list` (function, line 951) `* LISTS compose in order through expand_transform_list (CSS Transforms 1 3);`
-  - `translateZ` (function, line 953) `* translateZ(), rotateX(0) and rotateY(0) emit the identity (with the stacking * context Firefox builds);`
-- Depends on: [`src/css_internal.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/src/css_internal.h)
+  - `matrix` (function, line 543) `* * Contract: the matrix() branch's math, shared so the single-function and * list paths cannot disagree. Skew lands...`
+  - `LIST` (function, line 632) `* transform FUNCTION LIST (CSS Transforms 1 3). * * Contract: space-separated functions apply in order and compose...`
+  - `translateX` (function, line 950) `* translateX()/translateY() offsets in px via interp_len (allow_auto=0 -- %, * viewport units and bare non-calc...`
+  - `parse_angle_deg` (function, line 954) `* parse_angle_deg (any of deg/grad/rad/turn, fractional allowed, rounded to * whole degrees);`
+  - `expand_transform_list` (function, line 957) `* LISTS compose in order through expand_transform_list (CSS Transforms 1 3);`
+  - `translateZ` (function, line 959) `* translateZ(), rotateX(0) and rotateY(0) emit the identity (with the stacking * context Firefox builds);`
+- Depends on: [`src/css_internal.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/src/css_internal.h)
 
 ## src/css_gradient.c
 - Doc: find_gradient_call: Locates a gradient function call `fn` (e.g. "linear-gradient(") in v...
@@ -161,7 +163,7 @@ int cg_expand_bg_imag...`
   - `CG_RAD_PX_MAX` (macro, line 677) `#define CG_RAD_PX_MAX`
   - `CG_RAD_FLOOR` (macro, line 833) `#define CG_RAD_FLOOR`
   - `CG_SQRT2` (macro, line 834) `#define CG_SQRT2`
-- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_color.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_decl.h), [`include/css_gradient.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_gradient.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_length.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_select.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_values.h)
+- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_color.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_decl.h), [`include/css_gradient.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_gradient.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_length.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_select.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_values.h)
 
 ## src/css_import.c
 - Doc: css_import -- @import prelude reader (spec/css_import.md).
@@ -188,7 +190,7 @@ int cg_expand_bg_imag...`
   - `abs_ok` (function, line 353) `static int abs_ok(const char *u)`
   - `ci_rebase_urls` (function, line 359) `int ci_rebase_urls(const char *css, size_t len, const char *base,
                    ci_resolve_f...`
-- Depends on: [`include/css_import.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_import.h)
+- Depends on: [`include/css_import.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_import.h)
 
 ## src/css_index.c
 - Doc: css_index -- see include/css_index.h and spec/css_index.md.
@@ -209,7 +211,7 @@ int cg_expand_bg_imag...`
                       uint32_t...`
   - `cix_build` (function, line 166) `void cix_build(const css_sel *sels, size_t n, cix_index *idx)`
   - `cix_build_ptrs` (function, line 168) `void cix_build_ptrs(css_sel *const *sels, size_t n, cix_index *idx)`
-- Depends on: [`include/css_index.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_index.h)
+- Depends on: [`include/css_index.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_index.h)
 
 ## src/css_internal.h
 - Doc: css_cq: @container conditions (spec/css_mq.md): a rule inside one is kept and gated per element....
@@ -347,7 +349,7 @@ int cg_expand_bg_imag...`
   - `expand_bg_position` (function, line 407) `int expand_bg_position(const char *val, css_decl *dst, int cap);`
   - `expand_bg_size` (function, line 408) `int expand_bg_size(const char *val, css_decl *dst, int cap);`
   - `expand_counter_decls` (function, line 409) `int expand_counter_decls(const char *prop, const char *val, css_decl *dst, int cap, char (*contenttab)[CSS_URL_MAX]...`
-  - `expand_content` (function, line 412) `int expand_content(const char *val, css_decl *dst, int cap, char (*contenttab)[CSS_URL_MAX], size_t *ncontent...`
+  - `expand_content` (function, line 412) `int expand_content(const char *decl, css_decl *dst, int cap, char (*contenttab)[CSS_URL_MAX], size_t *ncontent...`
   - `expand_grid_areas` (function, line 414) `int expand_grid_areas(const char *val, css_decl *dst, int cap, char (*contenttab)[CSS_URL_MAX], size_t *ncontent...`
   - `expand_grid_line` (function, line 417) `int expand_grid_line(const char *val, css_decl *dst, int cap, int p_start, int p_end);`
   - `expand_grid_area` (function, line 418) `int expand_grid_area(const char *val, css_decl *dst, int cap);`
@@ -386,9 +388,10 @@ int cg_expand_bg_imag...`
   - `collect_custom_props_scoped` (function, line 466) `void collect_custom_props_scoped(const char *s, size_t start, size_t end, const css_media *m, const char...`
   - `parse_block` (function, line 469) `void parse_block(css_sheet *sh, const char *s, size_t start, size_t end, const css_media *media, int depth...`
   - `css_media_height` (function, line 471) `int css_media_height(const css_media *m);`
-  - `len_rebase` (function, line 472) `char *len_rebase(const char *s, size_t n, const len_rebase_ctx *c, size_t *outlen);`
-  - `apply_decl` (function, line 473) `void apply_decl(css_style *o, int *wi, int *ws, int *wo, int *wem, int *wv, const css_decl *d, int spec, int layer...`
-  - `computed_font_size` (function, line 478) `double computed_font_size(const css_style *o, const css_element *el);`
+  - `strip_comments` (function, line 474) `char *strip_comments(const char *text, size_t len, size_t *outlen);`
+  - `len_rebase` (function, line 475) `char *len_rebase(const char *s, size_t n, const len_rebase_ctx *c, size_t *outlen);`
+  - `apply_decl` (function, line 476) `void apply_decl(css_style *o, int *wi, int *ws, int *wo, int *wem, int *wv, const css_decl *d, int spec, int layer...`
+  - `computed_font_size` (function, line 481) `double computed_font_size(const css_style *o, const css_element *el);`
   - `FREEDOM_CSS_INTERNAL_H` (macro, line 7) `#define FREEDOM_CSS_INTERNAL_H`
   - `CSS_INIT_SELS` (macro, line 53) `#define CSS_INIT_SELS`
   - `CSS_INIT_DECLS` (macro, line 54) `#define CSS_INIT_DECLS`
@@ -413,8 +416,8 @@ int cg_expand_bg_imag...`
   - `CSS_CQ_TEXT_MAX` (macro, line 253) `#define CSS_CQ_TEXT_MAX`
   - `CSS_MEDIA_MAX_DEPTH` (macro, line 257) `#define CSS_MEDIA_MAX_DEPTH`
   - `CSS_VAR_POOL` (macro, line 281) `#define CSS_VAR_POOL`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css.h), [`include/css_atrule.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_atrule.h), [`include/css_box.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_box.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_color.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_decl.h), [`include/css_gradient.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_gradient.h), [`include/css_index.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_index.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_length.h), [`include/css_mask.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_mask.h), [`include/css_mq.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_mq.h), [`include/css_nest.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_nest.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_select.h), [`include/css_text.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_text.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_values.h), [`include/css_vars.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_vars.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/flex_layout.h), [`include/interp.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/interp.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/webfont.h)
-- Imported by: [`src/css.c`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/src/css.c), [`src/css_cascade.c`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/src/css_cascade.c), [`src/css_dispatch.c`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/src/css_dispatch.c), [`src/css_expand.c`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/src/css_expand.c), [`src/css_expand_fx.c`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/src/css_expand_fx.c), [`src/css_rebase.c`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/src/css_rebase.c)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css.h), [`include/css_atrule.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_atrule.h), [`include/css_box.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_box.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_color.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_decl.h), [`include/css_gradient.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_gradient.h), [`include/css_index.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_index.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_length.h), [`include/css_mask.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_mask.h), [`include/css_mq.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_mq.h), [`include/css_nest.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_nest.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_select.h), [`include/css_text.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_text.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_values.h), [`include/css_vars.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_vars.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/flex_layout.h), [`include/interp.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/interp.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/webfont.h)
+- Imported by: [`src/css.c`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/src/css.c), [`src/css_cascade.c`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/src/css_cascade.c), [`src/css_dispatch.c`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/src/css_dispatch.c), [`src/css_expand.c`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/src/css_expand.c), [`src/css_expand_fx.c`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/src/css_expand_fx.c), [`src/css_rebase.c`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/src/css_rebase.c)
 
 ## src/css_length.c
 - Doc: cl_unit_eq: ASCII case-insensitive compare of a possibly-unterminated unit slice against a...
@@ -449,7 +452,7 @@ int cg_expand_bg_imag...`
   - `cl_has_cq_units` (function, line 518) `int cl_has_cq_units(const char *s)`
   - `CL_PX_PER_IN` (macro, line 21) `#define CL_PX_PER_IN`
   - `CQ_PUT` (macro, line 455) `#define CQ_PUT(c)`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_length.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_length.h)
 
 ## src/css_mask.c
 - Doc: A layer token can be a whole url(...) (a data: SVG icon is routinely 400-900 bytes): the token...
@@ -468,7 +471,7 @@ int cg_expand_bg_imag...`
   - `cm_expand` (function, line 201) `int cm_expand(const char *prop, const char *val, css_decl *dst, int cap, int webkit_vocab)`
   - `CM_TOK_MAX` (macro, line 10) `#define CM_TOK_MAX`
   - `CM_MAX_TOKS` (macro, line 11) `#define CM_MAX_TOKS`
-- Depends on: [`include/css_gradient.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_gradient.h), [`include/css_mask.h`](https://github.com/grisuno/FreeDom/blob/654add2c8ebb4285ebd454622555d25916c8585f/include/css_mask.h)
+- Depends on: [`include/css_gradient.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_gradient.h), [`include/css_mask.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/css_mask.h)
 
 
 Next: [KB_src_p4.md](Agent-KB_src_p4)
