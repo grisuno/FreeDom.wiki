@@ -1,6 +1,72 @@
 # Subsystem: src (page 6 of 15)
 Previous: [KB_src_p5.md](Agent-KB_src_p5)
 
+## src/freedom.c
+- Doc: hl_frames: Frames of a trusted page, headless: the same frame_host the window drives, so the...
+- Layer: utility
+- Language: c
+- Symbols:
+  - `hl_frames` (struct, line 218)
+  - `hl_font_stash` (struct, line 670)
+  - `print_usage` (function, line 60) `static void print_usage(FILE *fp, const char *prog)`
+  - `is_https_url` (function, line 90) `static int is_https_url(const char *s)`
+  - `is_http_url` (function, line 94) `static int is_http_url(const char *s)`
+  - `is_overlay_http` (function, line 99) `static int is_overlay_http(const char *s)`
+  - `now_us` (function, line 155) `static uint64_t now_us(void)`
+  - `timings_ensure_init` (function, line 161) `static void timings_ensure_init(void)`
+  - `timings_enabled` (function, line 165) `static int timings_enabled(void)`
+  - `timings_dump` (function, line 169) `static void timings_dump(void)`
+  - `hl_frame_top_msg` (function, line 223) `static void hl_frame_top_msg(void *ctx, const char *data, size_t len)`
+  - `user_impersonate_enabled` (function, line 244) `static int user_impersonate_enabled(void)`
+  - `read_file` (function, line 251) `static char *read_file(const char *path, size_t *out_len)`
+  - `headless_load_hosts` (function, line 269) `static void headless_load_hosts(void)`
+  - `apply_identity` (function, line 290) `static void apply_identity(sf_config *cfg)`
+  - `apply_as_gui` (function, line 295) `static void apply_as_gui(const char *top_url, int flag_js, int flag_css, int flag_images)`
+  - `is_blank_text` (function, line 333) `static int is_blank_text(const char *s)`
+  - `print_doc` (function, line 346) `static void print_doc(const rd_doc *doc)`
+  - `print_console` (function, line 439) `static void print_console(const fb_buffer *log)`
+  - `print_dom` (function, line 456) `static void print_dom(const rd_doc *doc)`
+  - `print_dom_css` (function, line 471) `static void print_dom_css(const rd_doc *doc)`
+  - `headless_fetch` (function, line 495) `static int headless_fetch(void *ctx, const char *method, const char *url,
+                       ...`
+  - `foldback_cookies` (function, line 609) `static void foldback_cookies(const char *url, const char *jar)`
+  - `print_css_drops` (function, line 633) `static void print_css_drops(const char *html, size_t len)`
+  - `hl_font_stash_free` (function, line 678) `static void hl_font_stash_free(hl_font_stash *s)`
+  - `hl_css_sink` (function, line 691) `static void hl_css_sink(void *vctx, const char *url,
+                        const char *body, si...`
+  - `hl_font_fetch` (function, line 728) `static int hl_font_fetch(void *vctx, const char *url,
+                         int *out_status, c...`
+  - `render_page` (function, line 756) `static int render_page(const char *html, size_t len, const char *top_url,
+                       ...`
+  - `first` (function, line 845) `* always cleared first (fetch_and_render may paint several pages per
+     * process). A NULL top_...`
+  - `sf_reason` (function, line 1043) `static const char *sf_reason(sf_status ss)`
+  - `fetch_and_render_one` (function, line 1065) `static int fetch_and_render_one(const char *url, char **out_nav)`
+  - `elsewhere` (function, line 1143) `* page whose script immediately forwards elsewhere (e.g. a search engine's
+ * JS-capability inter...`
+  - `parent` (function, line 1169) `* gated by the parent (ln_resolve: a local target stays under the document's
+ * directory, a remo...`
+  - `run_headless` (function, line 1206) `static int run_headless(const char *target)`
+  - `video_fetch_with_fallback` (function, line 1243) `static sf_status video_fetch_with_fallback(const char *url, sf_config *cfg,
+                     ...`
+  - `run_dump_video` (function, line 1354) `static int run_dump_video(const char *url)`
+  - `run_ext_backgrounds` (function, line 1375) `static int run_ext_backgrounds(long ms)`
+  - `main` (function, line 1423) `int main(int argc, char **argv)`
+  - `gets` (function, line 491) `* gate a click gets (https-only, no downgrade, no foreign scheme), so relative * subresources work. Realm-routed...`
+  - `pool` (function, line 831) `* the pool (unconsumed results freed, in-flight fetches joined). */ tab_set_fetcher(t, headless_fetch, (void...`
+  - `only` (function, line 917) `* styling for the local render only (no network). --images enables image loading * AND rendering, including remote...`
+  - `BLOCKED` (function, line 1102) `* is BLOCKED (fail closed), never leaked over the clearnet. */ nr_route route = nr_route_for(url, global_net);`
+  - `_POSIX_C_SOURCE` (macro, line 9) `#define _POSIX_C_SOURCE`
+  - `_DEFAULT_SOURCE` (macro, line 10) `#define _DEFAULT_SOURCE`
+  - `EXIT_OK` (macro, line 56) `#define EXIT_OK`
+  - `EXIT_ERROR` (macro, line 57) `#define EXIT_ERROR`
+  - `EXIT_USAGE` (macro, line 58) `#define EXIT_USAGE`
+  - `CSS_DROPS_REPORT_MAX` (macro, line 180) `#define CSS_DROPS_REPORT_MAX`
+  - `HL_FONT_MAX_SHEETS` (macro, line 667) `#define HL_FONT_MAX_SHEETS`
+  - `HL_FONT_MAX_BYTES` (macro, line 668) `#define HL_FONT_MAX_BYTES`
+  - `HL_JS_NAV_MAX` (macro, line 1061) `#define HL_JS_NAV_MAX`
+- Depends on: [`include/dom_debug.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/dom_debug.h), [`include/ext_api.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/ext_api.h), [`include/ext_host.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/ext_host.h), [`include/fb_panes.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/fb_panes.h), [`include/frame_host.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/frame_host.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/freebug.h), [`include/gpu_proc.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/gpu_proc.h), [`include/hls.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/hls.h), [`include/host_conf.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/host_conf.h), [`include/hostblock.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/hostblock.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/html_parse.h), [`include/identity.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/identity.h), [`include/js_policy.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/js_policy.h), [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/link_nav.h), [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/media_decoder.h), [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/net_realm.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/page_view.h), [`include/perf_trace.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/perf_trace.h), [`include/prefetch.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/prefetch.h), [`include/render_doc.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/render_doc.h), [`include/render_policy.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/render_policy.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/request_policy.h), [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/secure_fetch.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/tab.h), [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/text_shape.h), [`include/tls_impersonate.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/tls_impersonate.h), [`include/ui.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/ui.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/url.h), [`include/webcaps.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/webcaps.h), [`include/webext_store.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/webext_store.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/webfont.h), [`include/webfont_load.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/webfont_load.h), [`include/wl_display.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/wl_display.h)
+
 ## src/gl_wire.c
 - Doc: blob_kind: Argument kinds, one char per argument: i any 32 bits   f float bits   n id 1..MAX   z...
 - Layer: utility
@@ -29,7 +95,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `glw_reply_append` (function, line 359) `glw_status glw_reply_append(uint8_t **buf, size_t *len, size_t *cap, uint32_t seq, int32_t value,...`
   - `feedback` (function, line 115) `* transform feedback (out of scope) */ case 'T': return ANY(v, 0x8892, 0x8893, 0x8F36, 0x8F37, 0x8A11);`
   - `ANY` (macro, line 109) `#define ANY(v, ...)`
-- Depends on: [`include/gl_wire.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/gl_wire.h)
+- Depends on: [`include/gl_wire.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/gl_wire.h)
 
 ## src/gpu_exec.c
 - Doc: canvas_storage: } eglMakeCurrent(x->dpy, EGL_NO_SURFACE, EGL_NO_SURFACE, EGL_NO_CONTEXT); if...
@@ -64,7 +130,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `_POSIX_C_SOURCE` (macro, line 15) `#define _POSIX_C_SOURCE`
   - `CREATE` (macro, line 308) `#define CREATE(KIND, GEN)`
   - `DELETE` (macro, line 310) `#define DELETE(KIND, DEL)`
-- Depends on: [`include/gl_wire.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/gl_wire.h), [`include/gpu_proc.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/gpu_proc.h)
+- Depends on: [`include/gl_wire.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/gl_wire.h), [`include/gpu_proc.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/gpu_proc.h)
 
 ## src/gpu_proc.c
 - Doc: confine: Confinement before the driver loads.
@@ -86,7 +152,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
                     ...`
   - `denylist` (function, line 55) `* seccomp denylist (no connect, bind, listen, accept, no non-AF_UNIX socket). */ (void)os_no_dump();`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`include/gl_wire.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/gl_wire.h), [`include/gpu_proc.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/gpu_proc.h), [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/os_sandbox.h)
+- Depends on: [`include/gl_wire.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/gl_wire.h), [`include/gpu_proc.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/gpu_proc.h), [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/os_sandbox.h)
 
 ## src/group_index.c
 - Doc: group_index (gi_) -- spec/group_index.md.
@@ -95,7 +161,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
 - Symbols:
   - `key_ok` (function, line 6) `static int key_ok(int k, size_t nkeys)`
   - `gi_build` (function, line 10) `size_t gi_build(const int *keys, size_t n, size_t nkeys, size_t *offs, size_t *items)`
-- Depends on: [`include/group_index.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/group_index.h)
+- Depends on: [`include/group_index.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/group_index.h)
 
 ## src/hls.c
 - Doc: last_char: Finds the last occurrence of character `c` in `s` (length `n`). * Returns NULL if not...
@@ -126,7 +192,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `HLS_TS_PACKET` (macro, line 277) `#define HLS_TS_PACKET`
   - `HLS_TS_PROBE` (macro, line 278) `#define HLS_TS_PROBE`
   - `HLS_HOST_MAX` (macro, line 305) `#define HLS_HOST_MAX`
-- Depends on: [`include/hls.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/hls.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/request_policy.h)
+- Depends on: [`include/hls.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/hls.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/request_policy.h)
 
 ## src/host_conf.c
 - Doc: read_conf: } char shipped[HCF_PATH_MAX]; if (hcf_shipped_dir(exe, shipped, sizeof shipped) == 0)...
@@ -147,7 +213,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `HCF_DATA_SUBDIR` (macro, line 11) `#define HCF_DATA_SUBDIR`
   - `HCF_REPO_SUBDIR` (macro, line 12) `#define HCF_REPO_SUBDIR`
   - `HCF_SELF_EXE` (macro, line 13) `#define HCF_SELF_EXE`
-- Depends on: [`include/host_conf.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/host_conf.h)
+- Depends on: [`include/host_conf.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/host_conf.h)
 
 ## src/hostblock.c
 - Doc: table_probe: Finds the slot for key (length klen) in t, which must have a free slot.
@@ -173,7 +239,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `hb_count` (function, line 243) `size_t hb_count(const hb_set *s, hb_list list)`
   - `HB_MAX_HOST` (macro, line 19) `#define HB_MAX_HOST`
   - `HB_INIT_CAP` (macro, line 20) `#define HB_INIT_CAP`
-- Depends on: [`include/hostblock.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/hostblock.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/util.h)
+- Depends on: [`include/hostblock.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/hostblock.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/util.h)
 
 ## src/hostedit.c
 - Doc: valid_host: #include "hostedit.h" #include <string.h> static char he_lower(char c) { return (c...
@@ -195,7 +261,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `he_suggest` (function, line 164) `int he_suggest(const char *text, const char *query,
                char results[][HE_MAX_HOST + 1...`
   - `he_cdn_kind` (function, line 173) `he_cdn_kind_t he_cdn_kind(const char *url)`
-- Depends on: [`include/hostedit.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/hostedit.h)
+- Depends on: [`include/hostedit.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/hostedit.h)
 
 ## src/html_parse.c
 - Doc: node_next: }; /* --- helpers --- static char *dup_bytes(const lxb_char_t *src, size_t len) { if...
@@ -235,7 +301,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `hp_line_of` (function, line 510) `size_t hp_line_of(const char *html, size_t hlen, const char *needle, size_t nlen, size_t *from)`
   - `lxb_dom_element_has_attribute` (function, line 251) `&& lxb_dom_element_has_attribute(sel, (const lxb_char_t *)"nomodule", 8);`
   - `_POSIX_C_SOURCE` (macro, line 9) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/dom.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/html_parse.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/util.h)
+- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/dom.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/html_parse.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/util.h)
 
 ## src/http_cache.c
 - Doc: days_from_civil: #define HC_MAGIC      "FHC1\n" #define HC_NAME_HEX   64u #define HC_EVICT_EVERY...
@@ -286,7 +352,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `HC_NAME_HEX` (macro, line 33) `#define HC_NAME_HEX`
   - `HC_EVICT_EVERY` (macro, line 34) `#define HC_EVICT_EVERY`
   - `HC_MAX_AGE_CAP` (macro, line 35) `#define HC_MAX_AGE_CAP`
-- Depends on: [`include/disk_store.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/disk_store.h), [`include/http_cache.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/http_cache.h), [`include/pq_seal.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/pq_seal.h)
+- Depends on: [`include/disk_store.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/disk_store.h), [`include/http_cache.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/http_cache.h), [`include/pq_seal.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/pq_seal.h)
 
 ## src/identity.c
 - Doc: tag_valid: size_t n = strlen(ua); if (n >= IDN_UA_MAX) return -1; int printable = 0; for (size_t...
@@ -316,7 +382,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `idn_apply_query` (function, line 282) `unsigned idn_apply_query(idn_config *c, const char *query)`
   - `_GNU_SOURCE` (macro, line 7) `#define _GNU_SOURCE`
   - `IDN_QUERY_FIELD_MAX` (macro, line 18) `#define IDN_QUERY_FIELD_MAX`
-- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/anti_fp.h), [`include/identity.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/identity.h)
+- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/anti_fp.h), [`include/identity.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/identity.h)
 
 ## src/image_decode.c
 - Doc: jpeg_err_ctx: libjpeg error manager that longjmps instead of calling exit(), so a hostile JPEG *...
@@ -353,7 +419,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `exit` (function, line 6) `* malformed stream fails closed instead of calling exit(). GIF uses an own pure-C * bounded LZW decoder (no giflib)....`
   - `PNG_IHDR_MIN` (macro, line 34) `#define PNG_IHDR_MIN`
   - `GIF_LZW_MAX_CODES` (macro, line 254) `#define GIF_LZW_MAX_CODES`
-- Depends on: [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/image_decode.h)
+- Depends on: [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/image_decode.h)
 
 ## src/image_loader.c
 - Doc: destroy: if (free_ctx != NULL) free_ctx(fetch_ctx); return NULL; }...
@@ -372,7 +438,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `il_request` (function, line 126) `int il_request(il_loader *l, const char *href)`
   - `il_close` (function, line 151) `void il_close(il_loader *l)`
   - `_GNU_SOURCE` (macro, line 4) `#define _GNU_SOURCE`
-- Depends on: [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/data_url.h), [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/freedom_config.h), [`include/image_loader.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/image_loader.h)
+- Depends on: [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/data_url.h), [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/freedom_config.h), [`include/image_loader.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/image_loader.h)
 
 ## src/img_memo.c
 - Layer: utility
@@ -391,7 +457,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `imc_count` (function, line 102) `size_t imc_count(const imc_cache *c)`
   - `imc_bytes` (function, line 103) `size_t imc_bytes(const imc_cache *c)`
   - `_POSIX_C_SOURCE` (macro, line 4) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/img_memo.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/img_memo.h)
+- Depends on: [`include/img_memo.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/img_memo.h)
 
 ## src/import_map.c
 - Doc: str: A JSON string into an owned UTF-8 buffer (escapes decoded; a lone surrogate or a * raw...
@@ -423,60 +489,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `im_free` (function, line 343) `void im_free(im_map *m)`
   - `IM_MAX_DEPTH` (macro, line 16) `#define IM_MAX_DEPTH`
   - `IM_URL_MAX` (macro, line 17) `#define IM_URL_MAX`
-- Depends on: [`include/import_map.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/import_map.h)
-
-## src/input_queue.c
-- Doc: is_motion: it->submit_node = -1; } void iq_item_free(iq_item *it) { if (it == NULL) return...
-- Layer: infrastructure
-- Language: c
-- Symbols:
-  - `iq_item_init` (function, line 9) `void iq_item_init(iq_item *it, iq_kind kind, int node)`
-  - `iq_item_free` (function, line 16) `void iq_item_free(iq_item *it)`
-  - `at` (function, line 24) `static iq_item *at(const iq_queue *q, size_t i)`
-  - `is_motion` (function, line 27) `static int is_motion(const iq_item *it)`
-  - `is_type` (function, line 33) `static int is_type(const iq_item *it, const char *type)`
-  - `drop_tail` (function, line 37) `static void drop_tail(iq_queue *q)`
-  - `coalesce` (function, line 45) `static int coalesce(iq_queue *q, const iq_item *it)`
-  - `iq_push` (function, line 64) `int iq_push(iq_queue *q, iq_item *it)`
-  - `iq_pop` (function, line 92) `int iq_pop(iq_queue *q, iq_item *out)`
-  - `iq_has_text` (function, line 102) `int iq_has_text(const iq_queue *q, int node)`
-  - `iq_take_key` (function, line 108) `unsigned iq_take_key(iq_queue *q)`
-  - `iq_hold` (function, line 118) `void iq_hold(iq_queue *q)`
-  - `iq_release` (function, line 122) `int iq_release(iq_queue *q, iq_item *up)`
-  - `iq_clear` (function, line 132) `void iq_clear(iq_queue *q)`
-- Depends on: [`include/input_queue.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/input_queue.h)
-
-## src/interp.c
-- Doc: solve_bezier_t: } static double sample_bezier_dx(double t, double cx1, double cx2) { return 3.0...
-- Layer: utility
-- Language: c
-- Symbols:
-  - `sample_bezier_x` (function, line 18) `static double sample_bezier_x(double t, double cx1, double cx2)`
-  - `sample_bezier_dx` (function, line 23) `static double sample_bezier_dx(double t, double cx1, double cx2)`
-  - `sample_bezier_y` (function, line 29) `static double sample_bezier_y(double t, double cy1, double cy2)`
-  - `solve_bezier_t` (function, line 35) `static double solve_bezier_t(double x, double cx1, double cx2)`
-  - `ip_ease` (function, line 55) `double ip_ease(double t, const ip_ease_fn *fn)`
-  - `ip_ease` (function, line 64) `case IP_EASE_EASE:
-        return ip_ease(t, &(ip_ease_fn)`
-  - `ip_ease` (function, line 70) `case IP_EASE_EASE_IN:
-        return ip_ease(t, &(ip_ease_fn)`
-  - `ip_ease` (function, line 76) `case IP_EASE_EASE_OUT:
-        return ip_ease(t, &(ip_ease_fn)`
-  - `ip_ease` (function, line 82) `case IP_EASE_EASE_IN_OUT:
-        return ip_ease(t, &(ip_ease_fn)`
-  - `ip_lerp` (function, line 134) `double ip_lerp(double a, double b, double t)`
-  - `ip_lerp_color` (function, line 139) `uint32_t ip_lerp_color(uint32_t c1, uint32_t c2, double t)`
-  - `ip_interp` (function, line 162) `double ip_interp(ip_val_kind kind, double a, double b, double t)`
-  - `ip_kf_interp` (function, line 175) `double ip_kf_interp(ip_val_kind val_kind, const ip_keyframe *kf,
-                    int n_kf, do...`
-  - `ip_anim_init` (function, line 196) `void ip_anim_init(ip_anim *a, ip_val_kind vk, const ip_ease_fn *ease,
-                  const ip_...`
-  - `anim_effective_dir_for` (function, line 222) `static int anim_effective_dir_for(const ip_anim *a, int iter)`
-  - `anim_effective_dir` (function, line 232) `static int anim_effective_dir(const ip_anim *a)`
-  - `ip_anim_tick` (function, line 236) `int ip_anim_tick(ip_anim *a, double dt_ms)`
-  - `ip_anim_current` (function, line 282) `double ip_anim_current(const ip_anim *a)`
-  - `ip_anim_done` (function, line 320) `int ip_anim_done(const ip_anim *a)`
-- Depends on: [`include/interp.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/interp.h)
+- Depends on: [`include/import_map.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/import_map.h)
 
 
 Next: [KB_src_p7.md](Agent-KB_src_p7)

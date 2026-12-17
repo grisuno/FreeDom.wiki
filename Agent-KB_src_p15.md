@@ -1,6 +1,18 @@
 # Subsystem: src (page 15 of 15)
 Previous: [KB_src_p14.md](Agent-KB_src_p14)
 
+## src/wl_guard.c
+- Layer: utility
+- Language: c
+- Symbols:
+  - `wl_guard` (struct, line 19)
+  - `guard_main` (function, line 26) `static void *guard_main(void *arg)`
+  - `wlg_start` (function, line 45) `wl_guard *wlg_start(struct wl_display *display)`
+  - `wlg_stop` (function, line 61) `void wlg_stop(wl_guard *g)`
+  - `_DEFAULT_SOURCE` (macro, line 5) `#define _DEFAULT_SOURCE`
+  - `WLG_POLL_MS` (macro, line 17) `#define WLG_POLL_MS`
+- Depends on: [`include/wl_guard.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/wl_guard.h)
+
 ## src/ws_hub.c
 - Doc: wh_job: One open, owned by its thread until handed over through the pipe.
 - Layer: utility
@@ -33,7 +45,7 @@ Previous: [KB_src_p14.md](Agent-KB_src_p14)
   - `_POSIX_C_SOURCE` (macro, line 6) `#define _POSIX_C_SOURCE`
   - `WH_READS_PER_PUMP` (macro, line 21) `#define WH_READS_PER_PUMP`
   - `WH_RECV_CHUNK` (macro, line 22) `#define WH_RECV_CHUNK`
-- Depends on: [`include/ws_hub.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/ws_hub.h)
+- Depends on: [`include/ws_hub.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/ws_hub.h)
 
 ## src/xfer_loop.c
 - Doc: xl_job: #define _GNU_SOURCE #include "xfer_loop.h" #include <pthread.h> #include <signal.h>...
@@ -51,7 +63,7 @@ Previous: [KB_src_p14.md](Agent-KB_src_p14)
   - `XL_MAX_IDLE_CONNS` (macro, line 12) `#define XL_MAX_IDLE_CONNS`
   - `XL_POLL_MS` (macro, line 13) `#define XL_POLL_MS`
   - `XL_IDLE_POLL_MS` (macro, line 14) `#define XL_IDLE_POLL_MS`
-- Depends on: [`include/xfer_loop.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/xfer_loop.h)
+- Depends on: [`include/xfer_loop.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/xfer_loop.h)
 
 ## src/zip_read.c
 - Doc: find_eocd: skip = 12u + hs; } else if (ver == 2) { if (len < 16) return NULL; uint64_t ks =...
@@ -79,7 +91,7 @@ Previous: [KB_src_p14.md](Agent-KB_src_p14)
   - `ZR_LOC_LEN` (macro, line 14) `#define ZR_LOC_LEN`
   - `ZR_MAX_COMMENT` (macro, line 15) `#define ZR_MAX_COMMENT`
   - `ZR_FLAG_ENCRYPTED` (macro, line 16) `#define ZR_FLAG_ENCRYPTED`
-- Depends on: [`include/webext.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/webext.h), [`include/zip_read.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/zip_read.h)
+- Depends on: [`include/webext.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/webext.h), [`include/zip_read.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/zip_read.h)
 
 ## src/zoom.c
 - Layer: utility
@@ -92,5 +104,5 @@ Previous: [KB_src_p14.md](Agent-KB_src_p14)
   - `zm_scale` (function, line 40) `double zm_scale(int pct)`
   - `zm_apply` (function, line 44) `double zm_apply(double base_px, int pct)`
   - `ZM_LADDER_N` (macro, line 12) `#define ZM_LADDER_N`
-- Depends on: [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/zoom.h)
+- Depends on: [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/9e24269c9176c14caeb43954310b044c7dc7b9ca/include/zoom.h)
 
