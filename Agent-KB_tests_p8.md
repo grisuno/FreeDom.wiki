@@ -280,7 +280,7 @@ static void t...`
   - `reverted` (function, line 6037) `* behavior of treating inline display:none as visible when JS is off * was reverted (commit 897f414 regression)...`
   - `applies` (function, line 6077) `* <style>: an extern rule applies (presentation and display:none alike);`
   - `BOX` (macro, line 6919) `#define BOX(t)`
-- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/css.h), [`include/css_chain.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/css_chain.h), [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/dom.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/flex_layout.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/html_parse.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/page_view.h), [`include/sheet_cache.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/sheet_cache.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/webfont.h), [`src/page_view_internal.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/src/page_view_internal.h)
+- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/css.h), [`include/css_chain.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/css_chain.h), [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/dom.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/flex_layout.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/html_parse.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/page_view.h), [`include/sheet_cache.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/sheet_cache.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/webfont.h), [`src/page_view_internal.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/src/page_view_internal.h)
 
 ## tests/test_pdf_export.c
 - Layer: testing
@@ -317,7 +317,7 @@ static void t...`
   - `test_paginate_preserves_gaps` (function, line 264) `static void test_paginate_preserves_gaps(void **state)`
   - `test_paginate_invalid_args` (function, line 276) `static void test_paginate_invalid_args(void **state)`
   - `main` (function, line 290) `int main(void)`
-- Depends on: [`include/pdf_export.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/pdf_export.h)
+- Depends on: [`include/pdf_export.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/pdf_export.h)
 
 ## tests/test_perf_trace.c
 - Layer: testing
@@ -335,7 +335,7 @@ static void t...`
   - `test_format_null_or_zero_cap` (function, line 152) `static void test_format_null_or_zero_cap(void **state)`
   - `test_null_safe` (function, line 163) `static void test_null_safe(void **state)`
   - `main` (function, line 174) `int main(void)`
-- Depends on: [`include/perf_trace.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/perf_trace.h)
+- Depends on: [`include/perf_trace.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/perf_trace.h)
 
 ## tests/test_popup_link.c
 - Doc: test_popup_link -- CMocka suite for the pure opener/popup registry (spec/popup_link.md).
@@ -350,7 +350,7 @@ static void t...`
   - `test_target_admits_shared_rule` (function, line 102) `static void test_target_admits_shared_rule(void **state)`
   - `main` (function, line 121) `int main(void)`
   - `matter` (function, line 110) `* query do not matter (reCAPTCHA sends "https://www.google.com:443") */...`
-- Depends on: [`include/frame_broker.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/frame_broker.h), [`include/popup_link.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/popup_link.h)
+- Depends on: [`include/frame_broker.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/frame_broker.h), [`include/popup_link.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/popup_link.h)
 
 ## tests/test_pq_seal.c
 - Doc: test_requires_both_secrets_and_detects_tamper: static void test_each_seal_is_fresh(void **state)...
@@ -364,7 +364,7 @@ static void t...`
   - `test_export_import_keeps_decapsulation` (function, line 77) `static void test_export_import_keeps_decapsulation(void **state)`
   - `main` (function, line 95) `int main(void)`
   - `_GNU_SOURCE` (macro, line 1) `#define _GNU_SOURCE`
-- Depends on: [`include/pq_seal.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/pq_seal.h)
+- Depends on: [`include/pq_seal.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/pq_seal.h)
 
 ## tests/test_prefetch.c
 - Doc: Tests for prefetch (Hito 29): pure lookahead scanner + parallel download pool.
@@ -393,7 +393,7 @@ static void t...`
   - `test_pool_start_page_import_map` (function, line 399) `static void test_pool_start_page_import_map(void **state)`
   - `main` (function, line 416) `int main(void)`
   - `_POSIX_C_SOURCE` (macro, line 5) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/prefetch.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/prefetch.h)
+- Depends on: [`include/prefetch.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/prefetch.h)
 
 ## tests/test_prefs.c
 - Layer: testing
@@ -414,7 +414,7 @@ static void t...`
   - `test_format_null_args` (function, line 412) `static void test_format_null_args(void **state)`
   - `main` (function, line 424) `int main(void)`
   - `_POSIX_C_SOURCE` (macro, line 9) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/prefs.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/prefs.h), [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/zoom.h)
+- Depends on: [`include/prefs.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/prefs.h), [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/zoom.h)
 
 ## tests/test_pres_hints.c
 - Doc: test_pres_hints -- HTML presentational attributes (spec/pres_hints.md).
@@ -435,7 +435,7 @@ static void t...`
   - `test_cellspacing` (function, line 188) `static void test_cellspacing(void **state)`
   - `test_cellpadding` (function, line 211) `static void test_cellpadding(void **state)`
   - `main` (function, line 241) `int main(void)`
-- Depends on: [`include/pres_hints.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/pres_hints.h)
+- Depends on: [`include/pres_hints.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/pres_hints.h)
 
 ## tests/test_profile.c
 - Doc: dir: include "prefs.h" include "profile.h"
@@ -459,7 +459,7 @@ static void t...`
   - `test_null_and_not_ready` (function, line 261) `static void test_null_and_not_ready(void **state)`
   - `main` (function, line 278) `int main(void)`
   - `_GNU_SOURCE` (macro, line 9) `#define _GNU_SOURCE`
-- Depends on: [`include/prefs.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/prefs.h), [`include/profile.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/profile.h)
+- Depends on: [`include/prefs.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/prefs.h), [`include/profile.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/profile.h)
 
 
 Next: [KB_tests_p9.md](Agent-KB_tests_p9)

@@ -68,11 +68,11 @@ readmenator query "<question>" --target freedom-0.0.3
 
 | File | Score |
 |------|-------|
-| [`gui/bui_window.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/gui/bui_window.h) | 177.6 |
-| [`src/tab_internal.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/src/tab_internal.h) | 110.8 |
-| [`include/css.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/css.h) | 105.0 |
-| [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/gui/bui_shared.h) | 99.7 |
-| [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/js_sandbox.h) | 75.8 |
+| [`gui/bui_window.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/gui/bui_window.h) | 177.6 |
+| [`src/tab_internal.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/src/tab_internal.h) | 110.8 |
+| [`include/css.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/css.h) | 105.0 |
+| [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/gui/bui_shared.h) | 99.7 |
+| [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/js_sandbox.h) | 75.8 |
 
 ## Strongest Connections
 
