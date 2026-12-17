@@ -104,7 +104,7 @@ static dom_node_id qs_walk(const dom_inde...`
   - `_POSIX_C_SOURCE` (macro, line 11) `#define _POSIX_C_SOURCE`
   - `DOM_QS_MAX_SELECTORS` (macro, line 448) `#define DOM_QS_MAX_SELECTORS`
   - `IH_BLOCK_SIZE` (macro, line 916) `#define IH_BLOCK_SIZE`
-- Depends on: [`include/css_chain.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/css_chain.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/css_select.h), [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/dom.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/html_parse.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/util.h)
+- Depends on: [`include/css_chain.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/css_chain.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/css_select.h), [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/dom.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/html_parse.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/util.h)
 
 ## src/dom_debug.c
 - Doc: dd_cursor: Bounded write cursor: `pos` bytes are committed to `out` (always leaving room for the...
@@ -135,7 +135,7 @@ static dom_node_id qs_walk(const dom_inde...`
   - `dd_block_line` (function, line 323) `static void dd_block_line(dd_cursor *c, size_t i, const rd_block *b)`
   - `dd_format` (function, line 400) `size_t dd_format(const rd_doc *doc, char *out, size_t cap)`
   - `dd_format_css` (function, line 432) `size_t dd_format_css(const rd_doc *doc, char *out, size_t cap)`
-- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/css.h), [`include/dom_debug.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/dom_debug.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/flex_layout.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/page_view.h)
+- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/css.h), [`include/dom_debug.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/dom_debug.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/flex_layout.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/page_view.h)
 
 ## src/download.c
 - Doc: lc: download — pure helpers for "save this resource to disk".
@@ -155,7 +155,7 @@ static dom_node_id qs_walk(const dom_inde...`
                        c...`
   - `dl_build_path` (function, line 195) `dl_status dl_build_path(const char *dir, const char *name, char *out, size_t outsz)`
   - `dl_check_size` (function, line 213) `dl_status dl_check_size(size_t len)`
-- Depends on: [`include/download.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/download.h), [`include/pdf_export.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/pdf_export.h)
+- Depends on: [`include/download.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/download.h), [`include/pdf_export.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/pdf_export.h)
 
 ## src/exact_key.c
 - Layer: utility
@@ -167,88 +167,92 @@ static dom_node_id qs_walk(const dom_inde...`
   - `ek_equal` (function, line 36) `int ek_equal(const ek_key *a, const ek_key *b)`
   - `ek_swap` (function, line 41) `void ek_swap(ek_key *a, ek_key *b)`
   - `ek_free` (function, line 48) `void ek_free(ek_key *k)`
-- Depends on: [`include/exact_key.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/exact_key.h)
+- Depends on: [`include/exact_key.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/exact_key.h)
 
 ## src/ext_api.c
 - Doc: sl_from: char **g = (char **)realloc(l->v, (l->n + 1) * sizeof *g); if (g == NULL) return -1...
 - Layer: presentation
 - Language: c
 - Symbols:
-  - `xb` (struct, line 16)
-  - `xa_kv` (struct, line 50)
-  - `xa_area` (struct, line 51)
-  - `xa_sl` (struct, line 52)
-  - `xa_cs` (struct, line 54)
-  - `xa_rule` (struct, line 61)
-  - `xa_rules` (struct, line 62)
-  - `xa_ext` (struct, line 64)
-  - `xa_tabrec` (struct, line 75)
-  - `xa_state` (struct, line 77)
-  - `id` (type_alias, line 60) `typedef struct xa_rule { long id;`
-  - `on` (type_alias, line 63) `typedef struct xa_ext { int on;`
-  - `id` (type_alias, line 74) `typedef struct xa_tabrec { uint32_t id;`
-  - `put` (function, line 18) `static void put(xb *b, const char *s, size_t l)`
-  - `puts_` (function, line 34) `static void puts_(xb *b, const char *s)`
-  - `put_str` (function, line 36) `static void put_str(xb *b, const char *s, size_t l)`
-  - `dupn` (function, line 79) `static char *dupn(const char *s, size_t n)`
-  - `sl_free` (function, line 88) `static void sl_free(xa_sl *l)`
-  - `sl_add` (function, line 95) `static int sl_add(xa_sl *l, const char *s, size_t n)`
-  - `sl_has` (function, line 104) `static int sl_has(const xa_sl *l, const char *s)`
-  - `sl_from` (function, line 110) `static int sl_from(const jsl_doc *d, int node, xa_sl *l)`
-  - `put_sl` (function, line 121) `static void put_sl(xb *b, const xa_sl *l)`
-  - `area_free` (function, line 127) `static void area_free(xa_area *a)`
-  - `cs_free` (function, line 133) `static void cs_free(xa_cs *c)`
-  - `rules_free` (function, line 142) `static void rules_free(xa_rules *r)`
-  - `ext_clear` (function, line 149) `static void ext_clear(xa_ext *x)`
-  - `xa_new` (function, line 162) `xa_state *xa_new(void)`
-  - `xa_free` (function, line 164) `void xa_free(xa_state *s)`
-  - `is_origin` (function, line 172) `static int is_origin(const char *p)`
-  - `xa_add_ext` (function, line 176) `int xa_add_ext(xa_state *s, uint16_t ext, const char *manifest, size_t len)`
-  - `ok_json` (function, line 214) `static void ok_json(xa_result *o, xb *b)`
-  - `fail` (function, line 220) `static int fail(xa_result *o, const char *msg)`
-  - `answer` (function, line 229) `static int answer(xa_result *o, const char *json)`
-  - `answer_b` (function, line 237) `static int answer_b(xa_result *o, xb *b)`
-  - `area_find` (function, line 245) `static long area_find(const xa_area *a, const char *k, size_t kl)`
-  - `put_kv` (function, line 251) `static void put_kv(xb *b, int *first, const char *k, size_t kl, const char *v, size_t vl)`
-  - `st_get` (function, line 259) `static int st_get(xa_area *a, const jsl_doc *d, int arg, xa_result *o)`
-  - `put_change` (function, line 297) `static void put_change(xb *ch, const char *k, size_t kl, const char *ov, size_t ol, const char *n...`
-  - `st_set` (function, line 307) `static int st_set(xa_area *a, const jsl_doc *d, int arg, xa_result *o, xb *ch)`
-  - `area_drop` (function, line 356) `static void area_drop(xa_area *a, long i)`
-  - `st_remove` (function, line 364) `static int st_remove(xa_area *a, const jsl_doc *d, int arg, xa_result *o, xb *ch)`
-  - `st_op` (function, line 379) `static int st_op(xa_area *a, const char *what, const jsl_doc *d, int a0, xa_result *o, xb *ch)`
-  - `storage` (function, line 387) `static int storage(xa_ext *x, const char *what, const jsl_doc *d, int args, xa_result *o)`
-  - `covers` (function, line 431) `static int covers(const xa_sl *origins, const char *want)`
-  - `permissions` (function, line 449) `static int permissions(xa_ext *x, const char *what, const jsl_doc *d, int args, xa_result *o)`
-  - `rules_has` (function, line 468) `static int rules_has(const xa_rules *r, long id)`
-  - `rules_get` (function, line 473) `static int rules_get(const xa_rules *r, const jsl_doc *d, int filter, xa_result *o)`
-  - `is_regex_rule` (function, line 491) `static int is_regex_rule(const char *json)`
-  - `rules_update` (function, line 494) `static int rules_update(xa_rules *r, const xa_rules *other, const jsl_doc *d, int opt, xa_result *o)`
-  - `dnr` (function, line 556) `static int dnr(xa_ext *x, const char *what, const jsl_doc *d, int args, xa_result *o)`
-  - `cs_find` (function, line 613) `static long cs_find(const xa_ext *x, const char *id)`
-  - `cs_take` (function, line 619) `static int cs_take(const jsl_doc *d, int c, xa_cs *cs, const char **why)`
-  - `put_cs` (function, line 646) `static void put_cs(xb *b, const xa_cs *c, int manifest)`
-  - `cs_register` (function, line 669) `static int cs_register(xa_ext *x, const jsl_doc *d, int list, int update, xa_result *o)`
-  - `wanted` (function, line 721) `static int wanted(const jsl_doc *d, int filter, const char *id)`
-  - `inject` (function, line 733) `static int inject(const jsl_doc *d, int det, int css, xa_result *o)`
-  - `scripting` (function, line 779) `static int scripting(xa_ext *x, const char *what, const jsl_doc *d, int args, xa_result *o)`
-  - `tab_visible` (function, line 819) `static int tab_visible(const xa_ext *x, const char *url)`
-  - `put_tab` (function, line 826) `static void put_tab(xb *b, const xa_ext *x, const xa_tabrec *t)`
-  - `tab_passes` (function, line 842) `static int tab_passes(const xa_ext *x, const xa_tabrec *t, const jsl_doc *d, int q)`
-  - `tabs` (function, line 868) `static int tabs(const xa_state *s, const xa_ext *x, const char *what, const jsl_doc *d, int args,...`
-  - `xa_set_tabs` (function, line 899) `int xa_set_tabs(xa_state *s, const xa_tab *t, size_t n)`
-  - `xa_call` (function, line 919) `int xa_call(xa_state *s, uint16_t ext, const char *call, size_t len, xa_result *out)`
-  - `xa_wire` (function, line 951) `int xa_wire(xa_state *s, uint16_t ext, const char *d, size_t len, char **reply, size_t *rlen,
+  - `xb` (struct, line 17)
+  - `xa_kv` (struct, line 51)
+  - `xa_area` (struct, line 52)
+  - `xa_sl` (struct, line 53)
+  - `xa_cs` (struct, line 55)
+  - `xa_rule` (struct, line 62)
+  - `xa_rules` (struct, line 63)
+  - `xa_ext` (struct, line 65)
+  - `xa_tabrec` (struct, line 78)
+  - `xa_state` (struct, line 80)
+  - `id` (type_alias, line 61) `typedef struct xa_rule { long id;`
+  - `on` (type_alias, line 64) `typedef struct xa_ext { int on;`
+  - `id` (type_alias, line 77) `typedef struct xa_tabrec { uint32_t id;`
+  - `put` (function, line 19) `static void put(xb *b, const char *s, size_t l)`
+  - `puts_` (function, line 35) `static void puts_(xb *b, const char *s)`
+  - `put_str` (function, line 37) `static void put_str(xb *b, const char *s, size_t l)`
+  - `dupn` (function, line 82) `static char *dupn(const char *s, size_t n)`
+  - `sl_free` (function, line 91) `static void sl_free(xa_sl *l)`
+  - `sl_add` (function, line 98) `static int sl_add(xa_sl *l, const char *s, size_t n)`
+  - `sl_has` (function, line 107) `static int sl_has(const xa_sl *l, const char *s)`
+  - `sl_from` (function, line 113) `static int sl_from(const jsl_doc *d, int node, xa_sl *l)`
+  - `put_sl` (function, line 124) `static void put_sl(xb *b, const xa_sl *l)`
+  - `area_free` (function, line 130) `static void area_free(xa_area *a)`
+  - `cs_free` (function, line 136) `static void cs_free(xa_cs *c)`
+  - `rules_free` (function, line 145) `static void rules_free(xa_rules *r)`
+  - `ext_clear` (function, line 152) `static void ext_clear(xa_ext *x)`
+  - `xa_new` (function, line 166) `xa_state *xa_new(void)`
+  - `xa_free` (function, line 168) `void xa_free(xa_state *s)`
+  - `is_origin` (function, line 176) `static int is_origin(const char *p)`
+  - `xa_add_ext` (function, line 180) `int xa_add_ext(xa_state *s, uint16_t ext, const char *manifest, size_t len)`
+  - `ok_json` (function, line 218) `static void ok_json(xa_result *o, xb *b)`
+  - `fail` (function, line 224) `static int fail(xa_result *o, const char *msg)`
+  - `answer` (function, line 233) `static int answer(xa_result *o, const char *json)`
+  - `answer_b` (function, line 241) `static int answer_b(xa_result *o, xb *b)`
+  - `area_find` (function, line 249) `static long area_find(const xa_area *a, const char *k, size_t kl)`
+  - `put_kv` (function, line 255) `static void put_kv(xb *b, int *first, const char *k, size_t kl, const char *v, size_t vl)`
+  - `st_get` (function, line 263) `static int st_get(xa_area *a, const jsl_doc *d, int arg, xa_result *o)`
+  - `put_change` (function, line 301) `static void put_change(xb *ch, const char *k, size_t kl, const char *ov, size_t ol, const char *n...`
+  - `st_set` (function, line 311) `static int st_set(xa_area *a, const jsl_doc *d, int arg, xa_result *o, xb *ch)`
+  - `area_drop` (function, line 360) `static void area_drop(xa_area *a, long i)`
+  - `st_remove` (function, line 368) `static int st_remove(xa_area *a, const jsl_doc *d, int arg, xa_result *o, xb *ch)`
+  - `st_op` (function, line 383) `static int st_op(xa_area *a, const char *what, const jsl_doc *d, int a0, xa_result *o, xb *ch)`
+  - `storage` (function, line 391) `static int storage(xa_ext *x, const char *what, const jsl_doc *d, int args, xa_result *o)`
+  - `covers` (function, line 435) `static int covers(const xa_sl *origins, const char *want)`
+  - `permissions` (function, line 453) `static int permissions(xa_ext *x, const char *what, const jsl_doc *d, int args, xa_result *o)`
+  - `rules_has` (function, line 472) `static int rules_has(const xa_rules *r, long id)`
+  - `rules_get` (function, line 477) `static int rules_get(const xa_rules *r, const jsl_doc *d, int filter, xa_result *o)`
+  - `is_regex_rule` (function, line 495) `static int is_regex_rule(const char *json)`
+  - `rules_update` (function, line 498) `static int rules_update(xa_rules *r, const xa_rules *other, const jsl_doc *d, int opt, xa_result *o)`
+  - `dnr` (function, line 560) `static int dnr(xa_ext *x, const char *what, const jsl_doc *d, int args, xa_result *o)`
+  - `cs_find` (function, line 617) `static long cs_find(const xa_ext *x, const char *id)`
+  - `cs_take` (function, line 623) `static int cs_take(const jsl_doc *d, int c, xa_cs *cs, const char **why)`
+  - `put_cs` (function, line 650) `static void put_cs(xb *b, const xa_cs *c, int manifest)`
+  - `cs_register` (function, line 673) `static int cs_register(xa_ext *x, const jsl_doc *d, int list, int update, xa_result *o)`
+  - `wanted` (function, line 725) `static int wanted(const jsl_doc *d, int filter, const char *id)`
+  - `inject` (function, line 737) `static int inject(const jsl_doc *d, int det, int css, xa_result *o)`
+  - `scripting` (function, line 783) `static int scripting(xa_ext *x, const char *what, const jsl_doc *d, int args, xa_result *o)`
+  - `tab_visible` (function, line 823) `static int tab_visible(const xa_ext *x, const xa_tabrec *t)`
+  - `put_tab` (function, line 833) `static void put_tab(xb *b, const xa_ext *x, const xa_tabrec *t)`
+  - `tab_passes` (function, line 849) `static int tab_passes(const xa_ext *x, const xa_tabrec *t, const jsl_doc *d, int q)`
+  - `tab_arg` (function, line 876) `static const xa_tabrec *tab_arg(const xa_state *s, const jsl_doc *d, int a)`
+  - `tab_url` (function, line 888) `static int tab_url(const char *u, size_t n, char **out)`
+  - `props_url` (function, line 909) `static int props_url(const jsl_doc *d, int props, char **out)`
+  - `tabs` (function, line 918) `static int tabs(const xa_state *s, const xa_ext *x, const char *what, const jsl_doc *d, int args,...`
+  - `xa_set_tabs` (function, line 974) `int xa_set_tabs(xa_state *s, const xa_tab *t, size_t n)`
+  - `xa_grant_active_tab` (function, line 994) `int xa_grant_active_tab(xa_state *s, uint16_t ext, uint32_t id)`
+  - `xa_call` (function, line 1010) `int xa_call(xa_state *s, uint16_t ext, const char *call, size_t len, xa_result *out)`
+  - `xa_wire` (function, line 1046) `int xa_wire(xa_state *s, uint16_t ext, const char *d, size_t len, char **reply, size_t *rlen,
    ...`
-  - `xa_inject_message` (function, line 995) `char *xa_inject_message(int css, const char *text, size_t len, size_t *out_len)`
-  - `xa_result_free` (function, line 1007) `void xa_result_free(xa_result *r)`
-  - `xa_scripts_manifest` (function, line 1016) `char *xa_scripts_manifest(const xa_state *s, uint16_t ext, size_t *len)`
-  - `xa_net_state` (function, line 1029) `int xa_net_state(const xa_state *s, uint16_t ext, char **ids, size_t *ids_len, char **rules, size...`
-  - `put_u32` (function, line 1065) `static void put_u32(xb *b, size_t v)`
-  - `get_u32` (function, line 1070) `static uint32_t get_u32(const uint8_t *p)`
-  - `xa_storage_dump` (function, line 1074) `uint8_t *xa_storage_dump(const xa_state *s, uint16_t ext, size_t *len)`
-  - `xa_storage_restore` (function, line 1097) `int xa_storage_restore(xa_state *s, uint16_t ext, const uint8_t *img, size_t len)`
-  - `XA_IMG_MAGIC` (macro, line 1063) `#define XA_IMG_MAGIC`
-- Depends on: [`include/dnr_regex.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/dnr_regex.h), [`include/ext_api.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/ext_api.h), [`include/json_lite.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/json_lite.h), [`include/webext.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/webext.h)
+  - `xa_inject_message` (function, line 1090) `char *xa_inject_message(int css, const char *text, size_t len, size_t *out_len)`
+  - `xa_result_free` (function, line 1102) `void xa_result_free(xa_result *r)`
+  - `xa_scripts_manifest` (function, line 1112) `char *xa_scripts_manifest(const xa_state *s, uint16_t ext, size_t *len)`
+  - `xa_net_state` (function, line 1125) `int xa_net_state(const xa_state *s, uint16_t ext, char **ids, size_t *ids_len, char **rules, size...`
+  - `put_u32` (function, line 1161) `static void put_u32(xb *b, size_t v)`
+  - `get_u32` (function, line 1166) `static uint32_t get_u32(const uint8_t *p)`
+  - `xa_storage_dump` (function, line 1170) `uint8_t *xa_storage_dump(const xa_state *s, uint16_t ext, size_t *len)`
+  - `xa_storage_restore` (function, line 1193) `int xa_storage_restore(xa_state *s, uint16_t ext, const uint8_t *img, size_t len)`
+  - `XA_IMG_MAGIC` (macro, line 1159) `#define XA_IMG_MAGIC`
+- Depends on: [`include/dnr_regex.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/dnr_regex.h), [`include/ext_api.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/ext_api.h), [`include/json_lite.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/json_lite.h), [`include/webext.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/webext.h)
 
 ## src/ext_host.c
 - Doc: emit_locked: int             efd; xh_host        *h[WX_MAX_EXTS]; size_t          n; xh_out...
@@ -269,7 +273,7 @@ static dom_node_id qs_walk(const dom_inde...`
   - `xh_group_take` (function, line 287) `size_t xh_group_take(xh_group *g, xh_out *out, size_t cap)`
   - `xh_group_free` (function, line 302) `void xh_group_free(xh_group *g)`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`include/ext_host.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/ext_host.h), [`include/js_ext.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/js_ext.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/tab.h), [`include/webext.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/webext.h), [`include/webext_store.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/webext_store.h)
+- Depends on: [`include/ext_host.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/ext_host.h), [`include/js_ext.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/js_ext.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/tab.h), [`include/webext.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/webext.h), [`include/webext_store.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/webext_store.h)
 
 ## src/ext_msg.c
 - Doc: tab_prefix: } static xm_port *port_of_bg(xm_router *x, uint16_t ext, uint64_t key) { for (size_t...
@@ -296,13 +300,13 @@ static dom_node_id qs_walk(const dom_inde...`
 ...`
   - `json_str` (function, line 178) `static size_t json_str(const char *s, char *out, size_t cap)`
   - `sender_json` (function, line 199) `static size_t sender_json(const xm_sender *s, char *out, size_t cap)`
-  - `xm_from_window` (function, line 207) `int xm_from_window(xm_router *x, const xm_sender *s, uint16_t ext, const char *d, size_t len,
+  - `xm_from_window` (function, line 212) `int xm_from_window(xm_router *x, const xm_sender *s, uint16_t ext, const char *d, size_t len,
    ...`
-  - `xm_from_bg` (function, line 250) `int xm_from_bg(xm_router *x, uint16_t ext, const char *d, size_t len, xm_delivery *out)`
-  - `xm_notice` (function, line 292) `int xm_notice(const xm_req *q, xm_delivery *out)`
-  - `xm_delivery_free` (function, line 301) `void xm_delivery_free(xm_delivery *d)`
+  - `xm_from_bg` (function, line 255) `int xm_from_bg(xm_router *x, uint16_t ext, const char *d, size_t len, xm_delivery *out)`
+  - `xm_notice` (function, line 297) `int xm_notice(const xm_req *q, xm_delivery *out)`
+  - `xm_delivery_free` (function, line 306) `void xm_delivery_free(xm_delivery *d)`
   - `XM_URL_JSON` (macro, line 196) `#define XM_URL_JSON`
-- Depends on: [`include/ext_msg.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/ext_msg.h)
+- Depends on: [`include/ext_msg.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/ext_msg.h)
 
 ## src/ext_persist.c
 - Layer: utility
@@ -315,7 +319,7 @@ static dom_node_id qs_walk(const dom_inde...`
   - `xp_save` (function, line 59) `xp_status xp_save(const char *profile_dir, const uint8_t key[LS_KEY_LEN], const char *ext_id,
    ...`
   - `xp_free` (function, line 66) `void xp_free(uint8_t *buf, size_t len)`
-- Depends on: [`include/disk_store.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/disk_store.h), [`include/ext_persist.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/ext_persist.h)
+- Depends on: [`include/disk_store.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/disk_store.h), [`include/ext_persist.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/ext_persist.h)
 
 ## src/fb_cmdline.c
 - Layer: utility
@@ -335,7 +339,7 @@ static dom_node_id qs_walk(const dom_inde...`
   - `fbc_filter_passes` (function, line 159) `int fbc_filter_passes(int filter, int level)`
   - `fbc_filter_next` (function, line 168) `int fbc_filter_next(int filter)`
   - `fbc_filter_label` (function, line 173) `const char *fbc_filter_label(int filter)`
-- Depends on: [`include/fb_cmdline.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/fb_cmdline.h), [`include/fb_panes.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/fb_panes.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/freebug.h)
+- Depends on: [`include/fb_cmdline.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/fb_cmdline.h), [`include/fb_panes.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/fb_panes.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/freebug.h)
 
 ## src/fb_panes.c
 - Layer: utility
@@ -351,7 +355,7 @@ static dom_node_id qs_walk(const dom_inde...`
   - `fbp_is_pane` (function, line 155) `int fbp_is_pane(int tab)`
   - `fbp_js_quote` (function, line 157) `size_t fbp_js_quote(const char *s, size_t n, char *out, size_t cap)`
   - `fbp_expr` (function, line 186) `size_t fbp_expr(int tab, const char *sel, size_t n, char *out, size_t cap)`
-- Depends on: [`include/fb_panes.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/fb_panes.h)
+- Depends on: [`include/fb_panes.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/fb_panes.h)
 
 ## src/find_text.c
 - Doc: find_text (ft_) -- find in page over the rendered text. spec/find_text.md.
@@ -373,7 +377,7 @@ static dom_node_id qs_walk(const dom_inde...`
                 f...`
   - `ft_step` (function, line 180) `long ft_step(long cur, size_t n, int dir)`
   - `FT_INVALID` (macro, line 4) `#define FT_INVALID`
-- Depends on: [`include/find_text.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/find_text.h)
+- Depends on: [`include/find_text.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/find_text.h)
 
 ## src/flex_layout.c
 - Doc: nn: model (9.7): grow distributes positive free space by grow factor and shrink distributes...
@@ -437,9 +441,11 @@ static dom_node_id qs_walk(const dom_inde...`
   - `fx_grid_line_resolve` (function, line 987) `void fx_grid_line_resolve(int start, int end, int ntracks, int *pos0, int *span)`
   - `fx_col_free_split` (function, line 1029) `fx_status fx_col_free_split(double free_px, const int *grow, const int *mauto, size_t n,
         ...`
+  - `fx_abspos_static` (function, line 1059) `void fx_abspos_static(int justify, int align, int direction, double cw, double ch,
+              ...`
   - `FX_MAX_ITEMS` (function, line 5) `* bounded by FX_MAX_ITEMS (no VLAs). The flex algorithm follows the CSS single-line * model (9.7): grow distributes...`
   - `FX_EPS` (macro, line 17) `#define FX_EPS`
-- Depends on: [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/flex_layout.h)
+- Depends on: [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/flex_layout.h)
 
 ## src/fmp4.c
 - Doc: span: } if (is(&b, "tkhd")) tkhd(t, &b, w, h); else if (is(&b, "mdhd")) mdhd(t, &b); else if...
@@ -479,7 +485,7 @@ static dom_node_id qs_walk(const dom_inde...`
   - `TFHD_BASE_OFFSET` (macro, line 15) `#define TFHD_BASE_OFFSET`
   - `TFHD_DESC_INDEX` (macro, line 16) `#define TFHD_DESC_INDEX`
   - `TFHD_DURATION` (macro, line 17) `#define TFHD_DURATION`
-- Depends on: [`include/fmp4.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/fmp4.h)
+- Depends on: [`include/fmp4.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/fmp4.h)
 
 
 Next: [KB_src_p6.md](Agent-KB_src_p6)

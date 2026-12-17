@@ -16,7 +16,7 @@ Previous: [KB_src_p9.md](Agent-KB_src_p9)
   - `nr_realm_name` (function, line 94) `const char *nr_realm_name(nr_realm r)`
   - `nr_route_name` (function, line 103) `const char *nr_route_name(nr_route r)`
   - `NR_MAX_HOST` (macro, line 15) `#define NR_MAX_HOST`
-- Depends on: [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/net_realm.h)
+- Depends on: [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/net_realm.h)
 
 ## src/os_sandbox.c
 - Doc: os_prot_allowed: W^X mirror: mmap/mprotect keep their membership but lose any request that asks...
@@ -75,7 +75,7 @@ int os_namespac...`
   - `OS_SECCOMP_ARCH` (macro, line 186) `#  define OS_SECCOMP_ARCH`
   - `OS_HELPER_DENIED_N` (macro, line 289) `#define OS_HELPER_DENIED_N`
   - `LL_FS_BASE` (macro, line 369) `#define LL_FS_BASE`
-- Depends on: [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/os_sandbox.h)
+- Depends on: [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/os_sandbox.h)
 
 ## src/page_load.c
 - Doc: css_sink: c[n] = '\0'; return c; } void pgl_css_free(pgl_css *c) { if (c == NULL) return; for...
@@ -99,7 +99,7 @@ int os_namespac...`
   - `PGL_CSS_MAX_SHEETS` (macro, line 17) `#define PGL_CSS_MAX_SHEETS`
   - `PGL_CSS_MAX_BYTES` (macro, line 18) `#define PGL_CSS_MAX_BYTES`
   - `PGL_FONTS_MAX` (macro, line 19) `#define PGL_FONTS_MAX`
-- Depends on: [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/link_nav.h), [`include/page_load.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/page_load.h), [`include/prefetch.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/prefetch.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/url.h), [`include/webfont_load.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/webfont_load.h)
+- Depends on: [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/link_nav.h), [`include/page_load.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/page_load.h), [`include/prefetch.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/prefetch.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/url.h), [`include/webfont_load.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/webfont_load.h)
 
 ## src/page_view.c
 - Doc: round_pct: Rounds a font-size percent to int, clamped to the same window one declaration gets.
@@ -254,7 +254,7 @@ int os_namespac...`
   - `pv_computed_free` (function, line 1889) `void pv_computed_free(pv_computed *pc)`
   - `positions` (function, line 101) `* positions (cp == 0) keep the legacy '?' fallback. */ unsigned int cp = cp1252_to_ucs(c);`
   - `_POSIX_C_SOURCE` (macro, line 7) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/style_set.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/style_set.h), [`src/page_view_internal.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/src/page_view_internal.h)
+- Depends on: [`include/style_set.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/style_set.h), [`src/page_view_internal.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/src/page_view_internal.h)
 
 ## src/page_view_internal.h
 - Doc: pv_ptrmap: A small open-addressed map pointer -> int: the per-element verdict on a generated box...
@@ -462,8 +462,8 @@ int os_namespac...`
   - `PV_UA_BUTTON_EDGE` (macro, line 624) `#define PV_UA_BUTTON_EDGE`
   - `PV_UA_BUTTON_RADIUS` (macro, line 625) `#define PV_UA_BUTTON_RADIUS`
   - `PV_SVG_MARKUP_DEPTH` (macro, line 690) `#define PV_SVG_MARKUP_DEPTH`
-- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/box_style.h), [`include/box_tree.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/box_tree.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/css.h), [`include/css_chain.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/css_chain.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/css_color.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/css_decl.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/css_length.h), [`include/css_vars.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/css_vars.h), [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/dom.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/flex_layout.h), [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/freedom_config.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/html_parse.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/page_view.h), [`include/pres_hints.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/pres_hints.h), [`include/sheet_cache.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/sheet_cache.h), [`include/svg_render.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/svg_render.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/util.h)
-- Imported by: [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/src/page_view.c), [`src/pv_container.c`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/src/pv_container.c), [`src/pv_inline.c`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/src/pv_inline.c), [`src/pv_live.c`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/src/pv_live.c), [`src/pv_media.c`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/src/pv_media.c), [`src/pv_style.c`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/src/pv_style.c), [`src/pv_svg_markup.c`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/src/pv_svg_markup.c), [`tests/test_page_view.c`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/tests/test_page_view.c)
+- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/box_style.h), [`include/box_tree.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/box_tree.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/css.h), [`include/css_chain.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/css_chain.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/css_color.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/css_decl.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/css_length.h), [`include/css_vars.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/css_vars.h), [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/dom.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/flex_layout.h), [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/freedom_config.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/html_parse.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/page_view.h), [`include/pres_hints.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/pres_hints.h), [`include/sheet_cache.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/sheet_cache.h), [`include/svg_render.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/svg_render.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/util.h)
+- Imported by: [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/src/page_view.c), [`src/pv_container.c`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/src/pv_container.c), [`src/pv_inline.c`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/src/pv_inline.c), [`src/pv_live.c`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/src/pv_live.c), [`src/pv_media.c`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/src/pv_media.c), [`src/pv_style.c`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/src/pv_style.c), [`src/pv_svg_markup.c`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/src/pv_svg_markup.c), [`tests/test_page_view.c`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/tests/test_page_view.c)
 
 ## src/pdf_export.c
 - Layer: utility
@@ -475,7 +475,7 @@ int os_namespac...`
   - `pe_build_path` (function, line 91) `pe_status pe_build_path(const char *dir, const char *title, char *out, size_t outsz)`
   - `pe_paginate` (function, line 95) `size_t pe_paginate(const double *tops, const double *heights, size_t n,
                    double...`
-- Depends on: [`include/pdf_export.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/pdf_export.h)
+- Depends on: [`include/pdf_export.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/pdf_export.h)
 
 ## src/perf_trace.c
 - Layer: utility
@@ -493,7 +493,7 @@ int os_namespac...`
   - `pt_stage_name` (function, line 89) `const char *pt_stage_name(pt_stage stage)`
   - `pt_format` (function, line 109) `size_t pt_format(const pt_trace *t, char *buf, size_t cap)`
   - `PT_LINE_CAP` (macro, line 107) `#define PT_LINE_CAP`
-- Depends on: [`include/perf_trace.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/perf_trace.h)
+- Depends on: [`include/perf_trace.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/perf_trace.h)
 
 
 Next: [KB_src_p11.md](Agent-KB_src_p11)

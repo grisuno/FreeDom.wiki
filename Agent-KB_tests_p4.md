@@ -11,7 +11,7 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `test_bad_never_equal` (function, line 67) `static void test_bad_never_equal(void **state)`
   - `test_swap_and_null_safety` (function, line 94) `static void test_swap_and_null_safety(void **state)`
   - `main` (function, line 123) `int main(void)`
-- Depends on: [`include/exact_key.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/exact_key.h)
+- Depends on: [`include/exact_key.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/exact_key.h)
 
 ## tests/test_ext_api.c
 - Doc: call: #include <string.h> #include <cmocka.h> #include "ext_api.h" static const char MANIFEST[]...
@@ -27,10 +27,12 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `test_inject` (function, line 222) `static void test_inject(void **state)`
   - `changes` (function, line 281) `static const char *changes(xa_state *s, const char *c, int *bg_only)`
   - `test_storage_changes` (function, line 291) `static void test_storage_changes(void **state)`
-  - `test_tabs` (function, line 336) `static void test_tabs(void **state)`
-  - `test_storage_persist` (function, line 382) `static void test_storage_persist(void **state)`
-  - `main` (function, line 426) `int main(void)`
-- Depends on: [`include/ext_api.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/ext_api.h)
+  - `test_active_tab` (function, line 338) `static void test_active_tab(void **state)`
+  - `test_tab_actions` (function, line 367) `static void test_tab_actions(void **state)`
+  - `test_tabs` (function, line 412) `static void test_tabs(void **state)`
+  - `test_storage_persist` (function, line 458) `static void test_storage_persist(void **state)`
+  - `main` (function, line 502) `int main(void)`
+- Depends on: [`include/ext_api.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/ext_api.h)
 
 ## tests/test_ext_msg.c
 - Doc: win: /* a tab that owes an answer goes away: the bg hears "x" assert_int_equal(xm_from_bg(&x, 2...
@@ -41,11 +43,11 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `test_router` (function, line 40) `static void test_router(void **state)`
   - `test_capacity` (function, line 77) `static void test_capacity(void **state)`
   - `test_round_trips` (function, line 91) `static void test_round_trips(void **state)`
-  - `win` (function, line 145) `static void win(xm_router *x, uint32_t uid, uint16_t ext, const char *m, xm_delivery *d, int want)`
-  - `test_bg_ports` (function, line 151) `static void test_bg_ports(void **state)`
-  - `test_ports` (function, line 224) `static void test_ports(void **state)`
-  - `main` (function, line 314) `int main(void)`
-- Depends on: [`include/ext_msg.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/ext_msg.h)
+  - `win` (function, line 154) `static void win(xm_router *x, uint32_t uid, uint16_t ext, const char *m, xm_delivery *d, int want)`
+  - `test_bg_ports` (function, line 160) `static void test_bg_ports(void **state)`
+  - `test_ports` (function, line 233) `static void test_ports(void **state)`
+  - `main` (function, line 323) `int main(void)`
+- Depends on: [`include/ext_msg.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/ext_msg.h)
 
 ## tests/test_ext_persist.c
 - Doc: only_file: static int setup(void **state) { (void)state; strcpy(g_dir...
@@ -59,7 +61,7 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `test_tampered` (function, line 94) `static void test_tampered(void **state)`
   - `main` (function, line 115) `int main(void)`
   - `_GNU_SOURCE` (macro, line 4) `#define _GNU_SOURCE`
-- Depends on: [`include/ext_persist.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/ext_persist.h)
+- Depends on: [`include/ext_persist.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/ext_persist.h)
 
 ## tests/test_fb_cmdline.c
 - Layer: testing
@@ -72,7 +74,7 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `test_pick_common_prefix_and_list` (function, line 79) `static void test_pick_common_prefix_and_list(void **state)`
   - `test_filter` (function, line 98) `static void test_filter(void **state)`
   - `main` (function, line 117) `int main(void)`
-- Depends on: [`include/fb_cmdline.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/fb_cmdline.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/freebug.h)
+- Depends on: [`include/fb_cmdline.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/fb_cmdline.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/freebug.h)
 
 ## tests/test_fb_panes.c
 - Doc: test_net_pane_shows_timing_and_headers: assert_int_equal(fbp_expr(FBP_CONSOLE, "", 0, out...
@@ -90,7 +92,7 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `test_dom_and_storage_tabs` (function, line 127) `static void test_dom_and_storage_tabs(void **state)`
   - `test_expr_selector_cannot_escape_the_literal` (function, line 144) `static void test_expr_selector_cannot_escape_the_literal(void **state)`
   - `main` (function, line 167) `int main(void)`
-- Depends on: [`include/fb_panes.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/fb_panes.h)
+- Depends on: [`include/fb_panes.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/fb_panes.h)
 
 ## tests/test_find_text.c
 - Doc: Suite for find_text (spec/find_text.md).
@@ -110,7 +112,7 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `test_step` (function, line 120) `static void test_step(void **state)`
   - `test_rejects_bad_input` (function, line 130) `static void test_rejects_bad_input(void **state)`
   - `main` (function, line 144) `int main(void)`
-- Depends on: [`include/find_text.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/find_text.h)
+- Depends on: [`include/find_text.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/find_text.h)
 
 ## tests/test_flex_layout.c
 - Doc: test_grid_column_count_for_column_flow: Given `grid-auto-flow: column` with no explicit rows...
@@ -195,9 +197,9 @@ static void test_floa...`
   - `test_cross_offset` (function, line 1222) `static void test_cross_offset(void **state)`
   - `test_column_place_auto_margins` (function, line 1236) `static void test_column_place_auto_margins(void **state)`
   - `test_flex_bounds_do_not_shift_the_share` (function, line 1278) `static void test_flex_bounds_do_not_shift_the_share(void **state)`
-  - `main` (function, line 1306) `int main(void)`
+  - `main` (function, line 1335) `int main(void)`
   - `to` (function, line 296) `* jumps to (1,0);`
-- Depends on: [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/flex_layout.h)
+- Depends on: [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/flex_layout.h)
 
 ## tests/test_form.c
 - Layer: testing
@@ -223,7 +225,7 @@ static void test_floa...`
   - `test_build_null_args` (function, line 192) `static void test_build_null_args(void **state)`
   - `test_get_no_fields_still_navigates` (function, line 199) `static void test_get_no_fields_still_navigates(void **state)`
   - `main` (function, line 207) `int main(void)`
-- Depends on: [`include/form.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/form.h)
+- Depends on: [`include/form.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/form.h)
 
 ## tests/test_frame_broker.c
 - Doc: test_frame_broker -- CMocka suite for the pure iframe tree + postMessage router.
@@ -241,7 +243,7 @@ static void test_floa...`
   - `test_limits_fail_closed` (function, line 113) `static void test_limits_fail_closed(void **state)`
   - `test_remove_subtree_and_top` (function, line 125) `static void test_remove_subtree_and_top(void **state)`
   - `main` (function, line 139) `int main(void)`
-- Depends on: [`include/frame_broker.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/frame_broker.h)
+- Depends on: [`include/frame_broker.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/frame_broker.h)
 
 ## tests/test_frame_clock.c
 - Layer: testing
@@ -251,7 +253,7 @@ static void test_floa...`
   - `test_set_active_twice` (function, line 36) `static void test_set_active_twice(void **state)`
   - `test_null_safe` (function, line 45) `static void test_null_safe(void **state)`
   - `main` (function, line 53) `int main(void)`
-- Depends on: [`include/frame_clock.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/frame_clock.h)
+- Depends on: [`include/frame_clock.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/frame_clock.h)
 
 ## tests/test_frame_host.c
 - Doc: on_top_msg: static const char FRAME_PAGE[] = "<html><body><script>"...
@@ -303,7 +305,7 @@ static void test_floa...`
   - `test_frame_load_event_reaches_parent` (function, line 905) `static void test_frame_load_event_reaches_parent(void **state)`
   - `main` (function, line 938) `int main(int argc, char **argv)`
   - `_POSIX_C_SOURCE` (macro, line 1) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/frame_broker.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/frame_broker.h), [`include/frame_host.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/frame_host.h), [`include/media_frames.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/media_frames.h), [`include/msg_port.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/msg_port.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/tab.h), [`tests/tiny_mp4.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/tests/tiny_mp4.h)
+- Depends on: [`include/frame_broker.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/frame_broker.h), [`include/frame_host.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/frame_host.h), [`include/media_frames.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/media_frames.h), [`include/msg_port.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/msg_port.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/tab.h), [`tests/tiny_mp4.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/tests/tiny_mp4.h)
 
 ## tests/test_freebug.c
 - Layer: testing
@@ -322,7 +324,7 @@ static void test_floa...`
   - `test_push_loc_null_file_and_negative_nums` (function, line 197) `static void test_push_loc_null_file_and_negative_nums(void **state)`
   - `test_push_loc_file_truncated` (function, line 214) `static void test_push_loc_file_truncated(void **state)`
   - `main` (function, line 228) `int main(void)`
-- Depends on: [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/freebug.h)
+- Depends on: [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/freebug.h)
 
 ## tests/test_freedom.c
 - Doc: run_freedom_raw: Runs the binary with a raw argument string (no implicit --headless), capturing...
@@ -395,71 +397,72 @@ static void test_download_png_group...`
   - `test_dump_dom_prints_render_tree` (function, line 2461) `static void test_dump_dom_prints_render_tree(void **state)`
   - `ballooned` (function, line 2494) `* ballooned (body + wrapper re-opened per child) and the LAST wrapper piece
  * became the contain...`
-  - `test_dump_layout_oof_subtree_real_layout` (function, line 2563) `static void test_dump_layout_oof_subtree_real_layout(void **state)`
-  - `test_dump_layout_total_h_covers_overflowing_content` (function, line 2607) `static void test_dump_layout_total_h_covers_overflowing_content(void **state)`
-  - `dump_layout_of` (function, line 2635) `static void dump_layout_of(const char *html, const char *path, char *out, size_t cap)`
-  - `test_dump_layout_table_cells_do_not_reopen_wrappers` (function, line 2679) `static void test_dump_layout_table_cells_do_not_reopen_wrappers(void **state)`
-  - `test_dump_layout_margin_before_container_in_wrapper` (function, line 2704) `static void test_dump_layout_margin_before_container_in_wrapper(void **state)`
-  - `it` (function, line 2733) `* the clip does not hide it (slashdot with JS on, tanda 53). */
+  - `test_dump_layout_abspos_static_in_flex` (function, line 2566) `static void test_dump_layout_abspos_static_in_flex(void **state)`
+  - `test_dump_layout_oof_subtree_real_layout` (function, line 2589) `static void test_dump_layout_oof_subtree_real_layout(void **state)`
+  - `test_dump_layout_total_h_covers_overflowing_content` (function, line 2633) `static void test_dump_layout_total_h_covers_overflowing_content(void **state)`
+  - `dump_layout_of` (function, line 2661) `static void dump_layout_of(const char *html, const char *path, char *out, size_t cap)`
+  - `test_dump_layout_table_cells_do_not_reopen_wrappers` (function, line 2705) `static void test_dump_layout_table_cells_do_not_reopen_wrappers(void **state)`
+  - `test_dump_layout_margin_before_container_in_wrapper` (function, line 2730) `static void test_dump_layout_margin_before_container_in_wrapper(void **state)`
+  - `it` (function, line 2759) `* the clip does not hide it (slashdot with JS on, tanda 53). */
 static void test_dump_layout_rail...`
-  - `nav_layout_of` (function, line 2771) `static void nav_layout_of(const char *html, const char *path, char *out, size_t cap)`
-  - `test_dump_layout_fixed_header_float_navs` (function, line 2836) `static void test_dump_layout_fixed_header_float_navs(void **state)`
-  - `test_dump_layout_float_counts_icon_atom` (function, line 2864) `static void test_dump_layout_float_counts_icon_atom(void **state)`
-  - `test_dump_layout_flex_item_sibling_boxes` (function, line 2884) `static void test_dump_layout_flex_item_sibling_boxes(void **state)`
-  - `test_dump_layout_two_auto_floats_shrink_to_fit` (function, line 3002) `static void test_dump_layout_two_auto_floats_shrink_to_fit(void **state)`
-  - `test_dump_layout_deferred_float_column_shrinks_to_content` (function, line 3041) `static void test_dump_layout_deferred_float_column_shrinks_to_content(void **state)`
-  - `test_dump_layout_float_band_keeps_wrapper_width` (function, line 3080) `static void test_dump_layout_float_band_keeps_wrapper_width(void **state)`
-  - `test_dump_layout_nested_padded_item_opens_once` (function, line 3119) `static void test_dump_layout_nested_padded_item_opens_once(void **state)`
-  - `test_dump_layout_float_pct_widths_resolve_once` (function, line 3163) `static void test_dump_layout_float_pct_widths_resolve_once(void **state)`
-  - `layout_of` (function, line 3199) `static void layout_of(const char *html, const char *path, char *out, size_t cap)`
-  - `has_box` (function, line 3213) `static int has_box(const char *out, double w, double h, double t0, double t1)`
-  - `has_box_x` (function, line 3227) `static int has_box_x(const char *out, double x0, double w0)`
-  - `has_row_x` (function, line 3240) `static int has_row_x(const char *out, double x0)`
-  - `has_sub_x` (function, line 3251) `static int has_sub_x(const char *out, double x0)`
-  - `test_dump_layout_relative_offset_moves_content` (function, line 3263) `static void test_dump_layout_relative_offset_moves_content(void **state)`
-  - `test_dump_layout_inline_abs_static_position_on_line` (function, line 3280) `static void test_dump_layout_inline_abs_static_position_on_line(void **state)`
-  - `test_dump_layout_bounded_wrapper_around_lone_right_float` (function, line 3296) `static void test_dump_layout_bounded_wrapper_around_lone_right_float(void **state)`
-  - `test_dump_layout_sticky_footer` (function, line 3457) `static void test_dump_layout_sticky_footer(void **state)`
-  - `test_dump_layout_root_box_survives_replaced_run` (function, line 3492) `static void test_dump_layout_root_box_survives_replaced_run(void **state)`
-  - `test_dump_layout_pulled_rail_single_margin` (function, line 3585) `static void test_dump_layout_pulled_rail_single_margin(void **state)`
-  - `test_dump_layout_row_nested_in_column` (function, line 3702) `static void test_dump_layout_row_nested_in_column(void **state)`
-  - `test_dump_layout_inline_box_second_run_stays` (function, line 3753) `static void test_dump_layout_inline_box_second_run_stays(void **state)`
-  - `band` (function, line 3782) `* band (which already recurses into nested containers) owns it. */
+  - `nav_layout_of` (function, line 2797) `static void nav_layout_of(const char *html, const char *path, char *out, size_t cap)`
+  - `test_dump_layout_fixed_header_float_navs` (function, line 2862) `static void test_dump_layout_fixed_header_float_navs(void **state)`
+  - `test_dump_layout_float_counts_icon_atom` (function, line 2890) `static void test_dump_layout_float_counts_icon_atom(void **state)`
+  - `test_dump_layout_flex_item_sibling_boxes` (function, line 2910) `static void test_dump_layout_flex_item_sibling_boxes(void **state)`
+  - `test_dump_layout_two_auto_floats_shrink_to_fit` (function, line 3028) `static void test_dump_layout_two_auto_floats_shrink_to_fit(void **state)`
+  - `test_dump_layout_deferred_float_column_shrinks_to_content` (function, line 3067) `static void test_dump_layout_deferred_float_column_shrinks_to_content(void **state)`
+  - `test_dump_layout_float_band_keeps_wrapper_width` (function, line 3106) `static void test_dump_layout_float_band_keeps_wrapper_width(void **state)`
+  - `test_dump_layout_nested_padded_item_opens_once` (function, line 3145) `static void test_dump_layout_nested_padded_item_opens_once(void **state)`
+  - `test_dump_layout_float_pct_widths_resolve_once` (function, line 3189) `static void test_dump_layout_float_pct_widths_resolve_once(void **state)`
+  - `layout_of` (function, line 3225) `static void layout_of(const char *html, const char *path, char *out, size_t cap)`
+  - `has_box` (function, line 3239) `static int has_box(const char *out, double w, double h, double t0, double t1)`
+  - `has_box_x` (function, line 3253) `static int has_box_x(const char *out, double x0, double w0)`
+  - `has_row_x` (function, line 3266) `static int has_row_x(const char *out, double x0)`
+  - `has_sub_x` (function, line 3277) `static int has_sub_x(const char *out, double x0)`
+  - `test_dump_layout_relative_offset_moves_content` (function, line 3289) `static void test_dump_layout_relative_offset_moves_content(void **state)`
+  - `test_dump_layout_inline_abs_static_position_on_line` (function, line 3306) `static void test_dump_layout_inline_abs_static_position_on_line(void **state)`
+  - `test_dump_layout_bounded_wrapper_around_lone_right_float` (function, line 3322) `static void test_dump_layout_bounded_wrapper_around_lone_right_float(void **state)`
+  - `test_dump_layout_sticky_footer` (function, line 3483) `static void test_dump_layout_sticky_footer(void **state)`
+  - `test_dump_layout_root_box_survives_replaced_run` (function, line 3518) `static void test_dump_layout_root_box_survives_replaced_run(void **state)`
+  - `test_dump_layout_pulled_rail_single_margin` (function, line 3611) `static void test_dump_layout_pulled_rail_single_margin(void **state)`
+  - `test_dump_layout_row_nested_in_column` (function, line 3728) `static void test_dump_layout_row_nested_in_column(void **state)`
+  - `test_dump_layout_inline_box_second_run_stays` (function, line 3779) `static void test_dump_layout_inline_box_second_run_stays(void **state)`
+  - `band` (function, line 3808) `* band (which already recurses into nested containers) owns it. */
 static void test_dump_layout_c...`
-  - `test_dump_layout_line_opening_image_is_inline` (function, line 3825) `static void test_dump_layout_line_opening_image_is_inline(void **state)`
-  - `test_dump_layout_band_flushes_line_before_clear` (function, line 3851) `static void test_dump_layout_band_flushes_line_before_clear(void **state)`
-  - `test_dump_layout_flex_auto_margin_push_right` (function, line 3891) `static void test_dump_layout_flex_auto_margin_push_right(void **state)`
-  - `test_dump_layout_flex_item_negative_margin_widens_sibling` (function, line 3931) `static void test_dump_layout_flex_item_negative_margin_widens_sibling(void **state)`
-  - `test_dump_layout_flex_item_is_wrapper_around_nested_container` (function, line 3961) `static void test_dump_layout_flex_item_is_wrapper_around_nested_container(void **state)`
-  - `test_dump_layout_nested_column_takes_max` (function, line 3994) `static void test_dump_layout_nested_column_takes_max(void **state)`
-  - `test_rejects_http_url` (function, line 4044) `static void test_rejects_http_url(void **state)`
-  - `white` (function, line 4106) `* and not white (the old behaviour where only text rows got background fills). */
+  - `test_dump_layout_line_opening_image_is_inline` (function, line 3851) `static void test_dump_layout_line_opening_image_is_inline(void **state)`
+  - `test_dump_layout_band_flushes_line_before_clear` (function, line 3877) `static void test_dump_layout_band_flushes_line_before_clear(void **state)`
+  - `test_dump_layout_flex_auto_margin_push_right` (function, line 3917) `static void test_dump_layout_flex_auto_margin_push_right(void **state)`
+  - `test_dump_layout_flex_item_negative_margin_widens_sibling` (function, line 3957) `static void test_dump_layout_flex_item_negative_margin_widens_sibling(void **state)`
+  - `test_dump_layout_flex_item_is_wrapper_around_nested_container` (function, line 3987) `static void test_dump_layout_flex_item_is_wrapper_around_nested_container(void **state)`
+  - `test_dump_layout_nested_column_takes_max` (function, line 4020) `static void test_dump_layout_nested_column_takes_max(void **state)`
+  - `test_rejects_http_url` (function, line 4070) `static void test_rejects_http_url(void **state)`
+  - `white` (function, line 4132) `* and not white (the old behaviour where only text rows got background fills). */
 static void tes...`
-  - `test_png_leading_inline_block_shares_line` (function, line 4212) `static void test_png_leading_inline_block_shares_line(void **state)`
-  - `test_download_png_gradient_box_text_keeps_gradient` (function, line 4232) `static void test_download_png_gradient_box_text_keeps_gradient(void **state)`
-  - `test_download_png_flex_container_paints_one_band` (function, line 4257) `static void test_download_png_flex_container_paints_one_band(void **state)`
-  - `test_download_png_inline_block_shrinks_and_centers` (function, line 4277) `static void test_download_png_inline_block_shrinks_and_centers(void **state)`
-  - `test_download_png_inline_svg_path_and_drops_image` (function, line 4321) `static void test_download_png_inline_svg_path_and_drops_image(void **state)`
-  - `test_dump_timings_prints_stages` (function, line 4337) `static void test_dump_timings_prints_stages(void **state)`
-  - `test_dump_layout_shrink_pill_nested_container` (function, line 4367) `static void test_dump_layout_shrink_pill_nested_container(void **state)`
-  - `test_dump_layout_inline_input_shares_line` (function, line 4404) `static void test_dump_layout_inline_input_shares_line(void **state)`
-  - `test_dump_layout_oof_label_does_not_widen_nested_container` (function, line 4450) `static void test_dump_layout_oof_label_does_not_widen_nested_container(void **state)`
-  - `test_dump_layout_br_after_block_is_a_line` (function, line 4485) `static void test_dump_layout_br_after_block_is_a_line(void **state)`
-  - `test_dump_layout_flex_item_contains_block_margins` (function, line 4505) `static void test_dump_layout_flex_item_contains_block_margins(void **state)`
-  - `test_dump_layout_flex_definite_height_centres_item` (function, line 4530) `static void test_dump_layout_flex_definite_height_centres_item(void **state)`
-  - `test_download_png_text_color_alpha_blends` (function, line 4554) `static void test_download_png_text_color_alpha_blends(void **state)`
-  - `test_dump_layout_ua_margin_scales_with_font_size` (function, line 4591) `static void test_dump_layout_ua_margin_scales_with_font_size(void **state)`
-  - `main` (function, line 4637) `int main(void)`
+  - `test_png_leading_inline_block_shares_line` (function, line 4238) `static void test_png_leading_inline_block_shares_line(void **state)`
+  - `test_download_png_gradient_box_text_keeps_gradient` (function, line 4258) `static void test_download_png_gradient_box_text_keeps_gradient(void **state)`
+  - `test_download_png_flex_container_paints_one_band` (function, line 4283) `static void test_download_png_flex_container_paints_one_band(void **state)`
+  - `test_download_png_inline_block_shrinks_and_centers` (function, line 4303) `static void test_download_png_inline_block_shrinks_and_centers(void **state)`
+  - `test_download_png_inline_svg_path_and_drops_image` (function, line 4347) `static void test_download_png_inline_svg_path_and_drops_image(void **state)`
+  - `test_dump_timings_prints_stages` (function, line 4363) `static void test_dump_timings_prints_stages(void **state)`
+  - `test_dump_layout_shrink_pill_nested_container` (function, line 4393) `static void test_dump_layout_shrink_pill_nested_container(void **state)`
+  - `test_dump_layout_inline_input_shares_line` (function, line 4430) `static void test_dump_layout_inline_input_shares_line(void **state)`
+  - `test_dump_layout_oof_label_does_not_widen_nested_container` (function, line 4476) `static void test_dump_layout_oof_label_does_not_widen_nested_container(void **state)`
+  - `test_dump_layout_br_after_block_is_a_line` (function, line 4511) `static void test_dump_layout_br_after_block_is_a_line(void **state)`
+  - `test_dump_layout_flex_item_contains_block_margins` (function, line 4531) `static void test_dump_layout_flex_item_contains_block_margins(void **state)`
+  - `test_dump_layout_flex_definite_height_centres_item` (function, line 4556) `static void test_dump_layout_flex_definite_height_centres_item(void **state)`
+  - `test_download_png_text_color_alpha_blends` (function, line 4580) `static void test_download_png_text_color_alpha_blends(void **state)`
+  - `test_dump_layout_ua_margin_scales_with_font_size` (function, line 4617) `static void test_dump_layout_ua_margin_scales_with_font_size(void **state)`
+  - `main` (function, line 4663) `int main(void)`
   - `rows` (function, line 1628) `* rows (the bug) made it several times taller. */ assert_true(px.height < 60);`
-  - `bottom` (function, line 3565) `* at the page bottom (the grey-stripe bug had npositioned pushing it away). */ /* (Each sized float now has a box of...`
+  - `bottom` (function, line 3591) `* at the page bottom (the grey-stripe bug had npositioned pushing it away). */ /* (Each sized float now has a box of...`
   - `_DEFAULT_SOURCE` (macro, line 1) `#define _DEFAULT_SOURCE`
   - `_POSIX_C_SOURCE` (macro, line 12) `#define _POSIX_C_SOURCE`
   - `FREEDOM_BIN` (macro, line 28) `#define FREEDOM_BIN`
   - `OUT_FILE` (macro, line 29) `#define OUT_FILE`
   - `ERR_FILE` (macro, line 30) `#define ERR_FILE`
   - `PIXEL` (macro, line 535) `#define PIXEL(yy, xx)`
-  - `NAV_CSS` (macro, line 2784) `#define NAV_CSS`
-- Depends on: [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/image_decode.h)
+  - `NAV_CSS` (macro, line 2810) `#define NAV_CSS`
+- Depends on: [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/image_decode.h)
 
 ## tests/test_gl_wire.c
 - Doc: test_gl_wire -- CMocka suite for the WebGL command stream codec (spec/webgl.md).
@@ -474,25 +477,7 @@ static void tes...`
   - `test_image_bytes` (function, line 143) `static void test_image_bytes(void **state)`
   - `test_replies` (function, line 155) `static void test_replies(void **state)`
   - `main` (function, line 175) `int main(void)`
-- Depends on: [`include/gl_wire.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/gl_wire.h)
-
-## tests/test_gpu_proc.c
-- Doc: test_gpu_proc -- the confined GPU process runs a real WebGL stream (spec/webgl.md).
-- Layer: testing
-- Language: c
-- Symbols:
-  - `sbuf` (struct, line 15)
-  - `begin` (function, line 17) `static void begin(sbuf *s, uint32_t ctx, uint32_t w, uint32_t h)`
-  - `fb` (function, line 28) `static uint32_t fb(float f)`
-  - `run` (function, line 30) `static gpu_status run(gpu_client *g, sbuf *s, glw_reply *out, size_t nout)`
-  - `test_triangle_pixels` (function, line 44) `static void test_triangle_pixels(void **state)`
-  - `test_client_memory_paths_refused` (function, line 98) `static void test_client_memory_paths_refused(void **state)`
-  - `test_draw_work_bounded` (function, line 133) `static void test_draw_work_bounded(void **state)`
-  - `main` (function, line 152) `int main(void)`
-  - `OP` (macro, line 22) `#define OP(s, op, ...)`
-  - `OPB` (macro, line 24) `#define OPB(s, op, blob, bl, ...)`
-  - `OP0` (macro, line 26) `#define OP0(s, op)`
-- Depends on: [`include/gl_wire.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/gl_wire.h), [`include/gpu_proc.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/gpu_proc.h)
+- Depends on: [`include/gl_wire.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/gl_wire.h)
 
 
 Next: [KB_tests_p5.md](Agent-KB_tests_p5)

@@ -130,7 +130,7 @@ int interp_border_spacing(...`
   - `download` (function, line 1683) `* the download (spec/webfont.md b3b). An empty src_url
                      * simply never resolv...`
   - `csel_substr` (function, line 1271) `return known && csel_substr(val, "var(", 1);`
-- Depends on: [`src/css_internal.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/src/css_internal.h)
+- Depends on: [`src/css_internal.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/src/css_internal.h)
 
 ## src/css_atrule.c
 - Doc: keyword_at: Scratch size for one declaration or selector handed to the caller.
@@ -151,7 +151,7 @@ int interp_border_spacing(...`
   - `css_defang_origin` (function, line 172) `size_t css_defang_origin(char *s, size_t n)`
   - `car_effective_spec` (function, line 183) `int car_effective_spec(int spec, int layer, int important)`
   - `CAR_TEXT_MAX` (macro, line 14) `#define CAR_TEXT_MAX`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/css.h), [`include/css_atrule.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/css_atrule.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/css_select.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/css.h), [`include/css_atrule.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/css_atrule.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/css_select.h)
 
 ## src/css_box.c
 - Doc: calc_val: bare0: the token was a unitless 0.
@@ -216,7 +216,7 @@ int interp_border_spacing(...`
   - `AUTO_VALUE` (macro, line 1286) `#define AUTO_VALUE`
   - `AUTO_RESET` (macro, line 1287) `#define AUTO_RESET`
   - `AUTO_RESET_NONE` (macro, line 1291) `#define AUTO_RESET_NONE`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/css.h), [`include/css_box.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/css_box.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/css_color.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/css_decl.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/css_length.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/css_select.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/css_values.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/css.h), [`include/css_box.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/css_box.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/css_color.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/css_decl.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/css_length.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/css_select.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/css_values.h)
 
 ## src/css_cascade.c
 - Doc: cq_container_box: The element's nearest query container's content box for container query units...
@@ -251,7 +251,7 @@ void css_resolve_anim_keyframes(css_style *...`
   - `css_sheet_uses_containers` (function, line 618) `int css_sheet_uses_containers(const css_sheet *sheet)`
   - `css_sheet_uses_counters` (function, line 626) `int css_sheet_uses_counters(const css_sheet *sheet)`
   - `css_resolve_anim_keyframes` (function, line 14) `void css_resolve_anim_keyframes(css_style *s, const css_sheet *sheet);`
-- Depends on: [`src/css_internal.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/src/css_internal.h)
+- Depends on: [`src/css_internal.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/src/css_internal.h)
 
 ## src/css_chain.c
 - Doc: cch_node: One element's selector inputs (tag/id/classes) plus its css_element view, with *...
@@ -259,7 +259,7 @@ void css_resolve_anim_keyframes(css_style *...`
 - Language: c
 - Symbols:
   - `cch_node` (struct, line 28)
-  - `cch_path` (struct, line 390)
+  - `cch_path` (struct, line 432)
   - `tag` (type_alias, line 28) `typedef struct cch_node { char tag[CCH_TAG_MAX];`
   - `cls_space` (function, line 44) `static int cls_space(char c)`
   - `release_node` (function, line 91) `static void release_node(cch_node *node)`
@@ -267,26 +267,28 @@ void css_resolve_anim_keyframes(css_style *...`
   - `capture_attrs` (function, line 106) `static void capture_attrs(cch_node *node, lxb_dom_element_t *e)`
   - `fill_css_node` (function, line 161) `static void fill_css_node(lxb_dom_element_t *e, cch_node *node)`
   - `sibling_position` (function, line 224) `static void sibling_position(lxb_dom_node_t *n, int *nth, int *nsib)`
-  - `sibling_type_position` (function, line 242) `static void sibling_type_position(lxb_dom_node_t *n, int *nth, int *nsib)`
-  - `count_children` (function, line 270) `static int count_children(lxb_dom_node_t *n)`
-  - `inputs` (function, line 284) `* identical inputs (single source of truth). */
+  - `same_name` (function, line 240) `static int same_name(lxb_dom_node_t *a, const lxb_char_t *name, size_t nl)`
+  - `sibling_types` (function, line 250) `static void sibling_types(lxb_dom_node_t *subj, lxb_dom_node_t *const *sib, cch_node *sn, int ns)`
+  - `sibling_type_position` (function, line 281) `static void sibling_type_position(lxb_dom_node_t *n, int *nth, int *nsib)`
+  - `count_children` (function, line 309) `static int count_children(lxb_dom_node_t *n)`
+  - `inputs` (function, line 323) `* identical inputs (single source of truth). */
 static const css_element *build_chain(lxb_dom_ele...`
-  - `cch_element_style_vars` (function, line 353) `css_style cch_element_style_vars(lxb_dom_element_t *el, const css_sheet *sheet,
+  - `cch_element_style_vars` (function, line 395) `css_style cch_element_style_vars(lxb_dom_element_t *el, const css_sheet *sheet,
                  ...`
-  - `cch_path_new` (function, line 396) `cch_path *cch_path_new(void)`
-  - `path_truncate` (function, line 400) `static void path_truncate(cch_path *pa, int keep)`
-  - `cch_path_free` (function, line 407) `void cch_path_free(cch_path *pa)`
-  - `cch_element_style_path` (function, line 414) `css_style cch_element_style_path(cch_path *pa, lxb_dom_element_t *el, const css_sheet *sheet,
+  - `cch_path_new` (function, line 438) `cch_path *cch_path_new(void)`
+  - `path_truncate` (function, line 442) `static void path_truncate(cch_path *pa, int keep)`
+  - `cch_path_free` (function, line 449) `void cch_path_free(cch_path *pa)`
+  - `cch_element_style_path` (function, line 456) `css_style cch_element_style_path(cch_path *pa, lxb_dom_element_t *el, const css_sheet *sheet,
    ...`
-  - `cch_pseudo_style` (function, line 484) `css_style cch_pseudo_style(lxb_dom_element_t *el, const css_sheet *sheet, int which,
+  - `cch_pseudo_style` (function, line 529) `css_style cch_pseudo_style(lxb_dom_element_t *el, const css_sheet *sheet, int which,
             ...`
-  - `cch_element_style` (function, line 503) `css_style cch_element_style(lxb_dom_element_t *el, const css_sheet *sheet)`
-  - `matches_in` (function, line 508) `static int matches_in(lxb_dom_element_t *el, const css_sel *sel, lxb_dom_element_t *scope)`
-  - `cch_element_matches` (function, line 527) `int cch_element_matches(lxb_dom_element_t *el, const css_sel *sel)`
-  - `cch_element_matches_any` (function, line 531) `int cch_element_matches_any(lxb_dom_element_t *el, const css_sel *sels, size_t n)`
-  - `cch_element_matches_any_in` (function, line 535) `int cch_element_matches_any_in(lxb_dom_element_t *el, const css_sel *sels, size_t n,
+  - `cch_element_style` (function, line 548) `css_style cch_element_style(lxb_dom_element_t *el, const css_sheet *sheet)`
+  - `matches_in` (function, line 553) `static int matches_in(lxb_dom_element_t *el, const css_sel *sel, lxb_dom_element_t *scope)`
+  - `cch_element_matches` (function, line 572) `int cch_element_matches(lxb_dom_element_t *el, const css_sel *sel)`
+  - `cch_element_matches_any` (function, line 576) `int cch_element_matches_any(lxb_dom_element_t *el, const css_sel *sels, size_t n)`
+  - `cch_element_matches_any_in` (function, line 580) `int cch_element_matches_any_in(lxb_dom_element_t *el, const css_sel *sels, size_t n,
             ...`
-  - `cch_set_target` (function, line 549) `int cch_set_target(lxb_dom_node_t *doc_node, lxb_dom_element_t *el)`
+  - `cch_set_target` (function, line 594) `int cch_set_target(lxb_dom_node_t *doc_node, lxb_dom_element_t *el)`
   - `CCH_TAG_MAX` (macro, line 15) `#define CCH_TAG_MAX`
   - `CCH_ID_MAX` (macro, line 16) `#define CCH_ID_MAX`
   - `CCH_CLASS_BUF` (macro, line 17) `#define CCH_CLASS_BUF`
@@ -295,7 +297,7 @@ static const css_element *build_chain(lxb_dom_ele...`
   - `CCH_MAX_ATTRS` (macro, line 22) `#define CCH_MAX_ATTRS`
   - `CCH_ATTR_BUF` (macro, line 23) `#define CCH_ATTR_BUF`
   - `CCH_ATTR_SPILL_MAX` (macro, line 24) `#define CCH_ATTR_SPILL_MAX`
-- Depends on: [`include/css_chain.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/css_chain.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/css_select.h)
+- Depends on: [`include/css_chain.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/css_chain.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/css_select.h)
 
 ## src/css_color.c
 - Doc: normalize: Trims surrounding ASCII spaces and lowercases into out (CC_TOKEN_MAX bytes). *...
@@ -339,7 +341,7 @@ static const css_element *build_chain(lxb_dom_ele...`
   - `CC_HSL_SCALE` (macro, line 32) `#define CC_HSL_SCALE`
   - `CC_CALC_DEPTH` (macro, line 221) `#define CC_CALC_DEPTH`
   - `CC_PI` (macro, line 577) `#define CC_PI`
-- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/css_color.h)
+- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/css_color.h)
 
 ## src/css_computed.c
 - Doc: ccm_ua_display: The HTML Rendering UA sheet's `display` for a tag when the cascade declared none...
@@ -393,7 +395,7 @@ static const css_element *build_chain(lxb_dom_ele...`
   - `ccm_property_name` (function, line 352) `const char *ccm_property_name(size_t i)`
   - `LEN_FIELD` (macro, line 250) `#define LEN_FIELD(NAME, FIELD, UNSET)`
   - `CCM_NPROPS` (macro, line 335) `#define CCM_NPROPS`
-- Depends on: [`include/css_computed.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/css_computed.h)
+- Depends on: [`include/css_computed.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/css_computed.h)
 
 ## src/css_counter.c
 - Doc: valid_name: A <custom-ident> usable as a counter name: identifier syntax, not a CSS-wide *...
@@ -436,7 +438,7 @@ static const css_element *build_chain(lxb_dom_ele...`
   - `CNT_FIELD_SEP` (macro, line 14) `#define CNT_FIELD_SEP`
   - `CNT_VALUE_LIMIT` (macro, line 15) `#define CNT_VALUE_LIMIT`
   - `CNT_STR_MAX` (macro, line 16) `#define CNT_STR_MAX`
-- Depends on: [`include/css_counter.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/css_counter.h)
+- Depends on: [`include/css_counter.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/include/css_counter.h)
 
 ## src/css_dispatch.c
 - Doc: is_inert_prop: Properties that are valid CSS but change nothing in a static, non-interactive...
@@ -464,7 +466,7 @@ static int expand_scroll_box...`
   - `slots` (function, line 324) `* expand to several slots (border / box-shadow / outline / flex). */ if (strcmp(prop, "top") == 0) return...`
   - `sentinel` (function, line 464) `* cascade carries as the currentColor sentinel (in `color` the two are the * same thing);`
   - `here` (function, line 683) `* servers have no form here (fail closed). */ int o = csel_ci_eq(val, "none") ? CSS_SVG_PAINT_NONE : interp_color(val);`
-- Depends on: [`src/css_internal.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/src/css_internal.h)
+- Depends on: [`src/css_internal.h`](https://github.com/grisuno/FreeDom/blob/312a707eeb4e77dae414e00221d51181cf4f6de7/src/css_internal.h)
 
 
 Next: [KB_src_p3.md](Agent-KB_src_p3)
