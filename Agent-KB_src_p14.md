@@ -97,7 +97,7 @@ Previous: [KB_src_p13.md](Agent-KB_src_p13)
   - `TSH_MAX_RUNS` (macro, line 1024) `#define TSH_MAX_RUNS`
   - `TSH_MEASURE_SLOTS` (macro, line 1097) `#define TSH_MEASURE_SLOTS`
   - `TSH_MEASURE_TEXT_MAX` (macro, line 1098) `#define TSH_MEASURE_TEXT_MAX`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/css.h), [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/text_shape.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/webfont.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/css.h), [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/text_shape.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/webfont.h)
 
 ## src/textfield.c
 - Layer: utility
@@ -118,7 +118,7 @@ Previous: [KB_src_p13.md](Agent-KB_src_p13)
   - `tf_text` (function, line 83) `const char *tf_text(const tf_field *f)`
   - `tf_len` (function, line 87) `size_t tf_len(const tf_field *f)`
   - `tf_cursor` (function, line 91) `size_t tf_cursor(const tf_field *f)`
-- Depends on: [`include/textfield.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/textfield.h)
+- Depends on: [`include/textfield.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/textfield.h)
 
 ## src/tls_impersonate.c
 - Doc: get_bytes: | ((uint32_t)r->p[r->off + 3] << 24); r->off += 4; return v; } static uint64_t...
@@ -146,7 +146,7 @@ Previous: [KB_src_p13.md](Agent-KB_src_p13)
   - `ti_encode_resp` (function, line 177) `size_t ti_encode_resp(const ti_resp *r, uint8_t *out, size_t out_cap)`
   - `ti_decode_resp` (function, line 196) `int ti_decode_resp(const uint8_t *in, size_t len, ti_resp *out)`
   - `ti_resp_free` (function, line 230) `void ti_resp_free(ti_resp *r)`
-- Depends on: [`include/tls_impersonate.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/tls_impersonate.h)
+- Depends on: [`include/tls_impersonate.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/tls_impersonate.h)
 
 ## src/ui_layout.c
 - Layer: presentation
@@ -156,7 +156,7 @@ Previous: [KB_src_p13.md](Agent-KB_src_p13)
   - `ui_wrap_text` (function, line 27) `ui_status ui_wrap_text(const char *text, size_t len, size_t max_cols, ui_layout *out)`
   - `ui_layout_free` (function, line 91) `void ui_layout_free(ui_layout *lay)`
   - `ui_clamp_scroll` (function, line 99) `size_t ui_clamp_scroll(size_t desired, size_t total_lines, size_t viewport_lines)`
-- Depends on: [`include/ui.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/ui.h)
+- Depends on: [`include/ui.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/ui.h)
 
 ## src/url.c
 - Doc: ci_prefix: produced; every assembly is bounded and reports overflow rather than truncate....
@@ -199,7 +199,7 @@ static int looks_like_host(const c...`
   - `url_is_extension` (function, line 718) `int url_is_extension(const char *s)`
   - `url_resolve_extension` (function, line 725) `url_status url_resolve_extension(const char *base, const char *ref, char *out, size_t outsz)`
   - `_POSIX_C_SOURCE` (macro, line 9) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/url.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/url.h)
+- Depends on: [`include/url.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/url.h)
 
 ## src/url_whatwg.c
 - Doc: url_whatwg -- see include/url_whatwg.h and spec/url_whatwg.md.
@@ -230,7 +230,7 @@ static int looks_like_host(const c...`
   - `uw_free` (function, line 292) `void uw_free(uw_url *u)`
   - `LX` (macro, line 11) `#define LX(s)`
   - `MARK_N` (macro, line 43) `#define MARK_N`
-- Depends on: [`include/url.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/url.h), [`include/url_whatwg.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/url_whatwg.h)
+- Depends on: [`include/url.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/url.h), [`include/url_whatwg.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/url_whatwg.h)
 
 ## src/video_controls.c
 - Layer: utility
@@ -248,7 +248,7 @@ static int looks_like_host(const c...`
   - `vcl_segment_start` (function, line 82) `double vcl_segment_start(const hls_playlist *pl, size_t idx)`
   - `vcl_position` (function, line 90) `double vcl_position(double base_s, int64_t pts0_us, int64_t pts_us, double total)`
   - `vcl_format_time` (function, line 99) `size_t vcl_format_time(double seconds, char *buf, size_t cap)`
-- Depends on: [`include/video_controls.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/video_controls.h)
+- Depends on: [`include/video_controls.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/video_controls.h)
 
 ## src/video_pick.c
 - Doc: Only an absolute http(s) URL names a stream the decoder can fetch; anything else a script stored...
@@ -258,7 +258,7 @@ static int looks_like_host(const c...`
   - `vpk_first_video` (function, line 15) `const char *vpk_first_video(const pv_view *v)`
   - `vpk_own_player` (function, line 26) `int vpk_own_player(const pv_view *v)`
   - `vpk_for_frame` (function, line 35) `const char *vpk_for_frame(const pv_view *frame_view, const char *frame_video, const char *top_video)`
-- Depends on: [`include/video_pick.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/video_pick.h)
+- Depends on: [`include/video_pick.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/video_pick.h)
 
 ## src/video_scan.c
 - Doc: vsc_document: Scans a body buffer for `.m3u8` (HLS) or `.mp4` (progressive) video URLs.
@@ -266,7 +266,7 @@ static int looks_like_host(const c...`
 - Language: c
 - Symbols:
   - `vsc_document` (function, line 11) `int vsc_document(const char *body, size_t blen, char *out, size_t outsz)`
-- Depends on: [`include/video_scan.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/video_scan.h)
+- Depends on: [`include/video_scan.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/video_scan.h)
 
 ## src/wamr_glue.c
 - Layer: utility
@@ -287,7 +287,7 @@ static int looks_like_host(const c...`
   - `wg_heap_used` (function, line 109) `size_t wg_heap_used(void)`
   - `configuration` (function, line 3) `* configuration (WAMR_CFLAGS);`
   - `WG_HDR` (macro, line 65) `#define WG_HDR`
-- Depends on: [`include/wamr_glue.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/wamr_glue.h)
+- Depends on: [`include/wamr_glue.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/wamr_glue.h)
 
 ## src/web_storage.c
 - Doc: utf8_ok: Well-formed UTF-8, allowing encoded surrogates (WTF-8): a JS string may hold a lone...
@@ -313,7 +313,7 @@ static int looks_like_host(const c...`
   - `put_u32` (function, line 201) `static void put_u32(char *b, uint32_t v)`
   - `wst_pack` (function, line 206) `int wst_pack(const char *const *keys, const size_t *klens,
              const char *const *vals, ...`
-- Depends on: [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/web_storage.h)
+- Depends on: [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/web_storage.h)
 
 ## src/webcaps.c
 - Layer: utility
@@ -321,10 +321,10 @@ static int looks_like_host(const c...`
 - Symbols:
   - `wc_safe` (function, line 12) `wc_caps wc_safe(void)`
   - `wc_derive` (function, line 17) `wc_caps wc_derive(wc_input in)`
-  - `wc_from_flags` (function, line 46) `wc_caps wc_from_flags(bool js, bool css, bool images)`
-  - `wc_render_caps` (function, line 57) `rdp_caps wc_render_caps(wc_caps c)`
-  - `wc_tick_quota` (function, line 64) `int wc_tick_quota(const wc_caps *c)`
-- Depends on: [`include/webcaps.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/webcaps.h)
+  - `wc_from_flags` (function, line 53) `wc_caps wc_from_flags(bool js, bool css, bool images)`
+  - `wc_render_caps` (function, line 64) `rdp_caps wc_render_caps(wc_caps c)`
+  - `wc_tick_quota` (function, line 71) `int wc_tick_quota(const wc_caps *c)`
+- Depends on: [`include/webcaps.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/webcaps.h)
 
 ## src/webcrypto.c
 - Doc: webcrypto -- the primitives behind crypto.subtle (spec/webcrypto.md).
@@ -363,7 +363,7 @@ static int looks_like_host(const c...`
   - `wcr_pkcs8_encode` (function, line 363) `int wcr_pkcs8_encode(wcr_curve c, const uint8_t *d, const uint8_t *q, uint8_t *out, size_t cap, s...`
   - `wcr_pkcs8_decode` (function, line 377) `int wcr_pkcs8_decode(const uint8_t *der, size_t n, wcr_curve *c, uint8_t *d, uint8_t *q)`
   - `wcr_prime` (function, line 395) `void wcr_prime(void)`
-- Depends on: [`include/webcrypto.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/webcrypto.h)
+- Depends on: [`include/webcrypto.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/webcrypto.h)
 
 ## src/webext.c
 - Doc: --- small helpers ---
@@ -371,7 +371,7 @@ static int looks_like_host(const c...`
 - Language: c
 - Symbols:
   - `url_parts` (struct, line 74)
-  - `sbuf` (struct, line 698)
+  - `sbuf` (struct, line 755)
   - `dup_n` (function, line 16) `static char *dup_n(const char *s, size_t n)`
   - `lower` (function, line 25) `static char lower(char c)`
   - `eq_ci` (function, line 27) `static int eq_ci(const char *a, size_t al, const char *b, size_t bl)`
@@ -393,94 +393,103 @@ static int looks_like_host(const c...`
   - `text_field` (function, line 262) `static char *text_field(const jsl_doc *d, int root, const char *key)`
   - `gecko_id` (function, line 269) `static const char *gecko_id(const jsl_doc *d, int root)`
   - `wx_manifest_free` (function, line 279) `void wx_manifest_free(wx_manifest *m)`
-  - `has_permission` (function, line 292) `static int has_permission(const jsl_doc *d, int root, const char *a, const char *b)`
-  - `read_dnr` (function, line 304) `static int read_dnr(const jsl_doc *d, int root, wx_manifest *m)`
-  - `wx_manifest_parse` (function, line 361) `wx_status wx_manifest_parse(const char *text, size_t len, const char *fallback_id, wx_manifest *out)`
-  - `name_char` (function, line 403) `static int name_char(char c)`
-  - `message_of` (function, line 407) `static const char *message_of(const jsl_doc *d, const char *name, size_t nl)`
-  - `wx_i18n_expand` (function, line 417) `char *wx_i18n_expand(const char *text, const char *messages, size_t mlen)`
-  - `le32` (function, line 448) `static void le32(uint8_t *p, uint32_t v)`
-  - `rd32` (function, line 449) `static uint32_t rd32(const uint8_t *p)`
-  - `wx_buf_init` (function, line 451) `void wx_buf_init(wx_buf *b)`
-  - `wx_buf_free` (function, line 453) `void wx_buf_free(wx_buf *b)`
-  - `wx_buf_add` (function, line 455) `int wx_buf_add(wx_buf *b, wx_item_kind kind, wx_run_at run_at, uint16_t ext, const char *data, si...`
-  - `wx_buf_mark` (function, line 483) `size_t wx_buf_mark(const wx_buf *b, uint32_t *count)`
-  - `wx_buf_rollback` (function, line 488) `void wx_buf_rollback(wx_buf *b, size_t mark, uint32_t count)`
-  - `wx_buf_take` (function, line 494) `uint8_t *wx_buf_take(wx_buf *b, size_t *len)`
-  - `wx_bundle_ext_mask` (function, line 505) `uint64_t wx_bundle_ext_mask(const uint8_t *p, size_t n)`
-  - `wx_bundle_decode` (function, line 522) `int wx_bundle_decode(const uint8_t *p, size_t n, wx_item *items, size_t cap, size_t *count)`
-  - `sput` (function, line 700) `static void sput(sbuf *s, const char *t, size_t l)`
-  - `ident_ok` (function, line 718) `static int ident_ok(const char *c)`
-  - `wx_js_program_ch` (function, line 727) `char *wx_js_program_ch(const wx_item *items, size_t n, uint16_t ext, wx_run_at run_at,
+  - `has_permission` (function, line 294) `static int has_permission(const jsl_doc *d, int root, const char *a, const char *b)`
+  - `read_dnr` (function, line 306) `static int read_dnr(const jsl_doc *d, int root, wx_manifest *m)`
+  - `page_path` (function, line 365) `static char *page_path(const jsl_doc *d, int obj, const char *key, int *oom)`
+  - `read_pages` (function, line 377) `static int read_pages(const jsl_doc *d, int root, wx_manifest *m)`
+  - `wx_ext_url` (function, line 390) `int wx_ext_url(const char *url, char *id, size_t id_cap, char *path, size_t path_cap)`
+  - `wx_manifest_parse` (function, line 417) `wx_status wx_manifest_parse(const char *text, size_t len, const char *fallback_id, wx_manifest *out)`
+  - `name_char` (function, line 460) `static int name_char(char c)`
+  - `message_of` (function, line 464) `static const char *message_of(const jsl_doc *d, const char *name, size_t nl)`
+  - `wx_i18n_expand` (function, line 474) `char *wx_i18n_expand(const char *text, const char *messages, size_t mlen)`
+  - `le32` (function, line 505) `static void le32(uint8_t *p, uint32_t v)`
+  - `rd32` (function, line 506) `static uint32_t rd32(const uint8_t *p)`
+  - `wx_buf_init` (function, line 508) `void wx_buf_init(wx_buf *b)`
+  - `wx_buf_free` (function, line 510) `void wx_buf_free(wx_buf *b)`
+  - `wx_buf_add` (function, line 512) `int wx_buf_add(wx_buf *b, wx_item_kind kind, wx_run_at run_at, uint16_t ext, const char *data, si...`
+  - `wx_buf_mark` (function, line 540) `size_t wx_buf_mark(const wx_buf *b, uint32_t *count)`
+  - `wx_buf_rollback` (function, line 545) `void wx_buf_rollback(wx_buf *b, size_t mark, uint32_t count)`
+  - `wx_buf_take` (function, line 551) `uint8_t *wx_buf_take(wx_buf *b, size_t *len)`
+  - `wx_bundle_ext_mask` (function, line 562) `uint64_t wx_bundle_ext_mask(const uint8_t *p, size_t n)`
+  - `wx_bundle_decode` (function, line 579) `int wx_bundle_decode(const uint8_t *p, size_t n, wx_item *items, size_t cap, size_t *count)`
+  - `sput` (function, line 757) `static void sput(sbuf *s, const char *t, size_t l)`
+  - `ident_ok` (function, line 775) `static int ident_ok(const char *c)`
+  - `wx_js_program_ch` (function, line 784) `char *wx_js_program_ch(const wx_item *items, size_t n, uint16_t ext, wx_run_at run_at,
           ...`
-  - `SLIT` (function, line 740) `SLIT(&s, "(function()`
-  - `wx_js_program` (function, line 768) `char *wx_js_program(const wx_item *items, size_t n, uint16_t ext, wx_run_at run_at, size_t *len)`
+  - `SLIT` (function, line 797) `SLIT(&s, "(function()`
+  - `wx_js_program` (function, line 826) `char *wx_js_program(const wx_item *items, size_t n, uint16_t ext, wx_run_at run_at, size_t *len)`
   - `WX_MAX_PATTERN_LEN` (macro, line 8) `#define WX_MAX_PATTERN_LEN`
   - `WX_MAX_PATH_LEN` (macro, line 9) `#define WX_MAX_PATH_LEN`
   - `WX_ID_MAX` (macro, line 10) `#define WX_ID_MAX`
   - `WX_HDR` (macro, line 11) `#define WX_HDR`
   - `WX_ITEM_HDR` (macro, line 12) `#define WX_ITEM_HDR`
-  - `SLIT` (macro, line 716) `#define SLIT(s, lit)`
-- Depends on: [`include/json_lite.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/json_lite.h), [`include/webext.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/webext.h)
+  - `SLIT` (macro, line 773) `#define SLIT(s, lit)`
+- Depends on: [`include/json_lite.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/json_lite.h), [`include/webext.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/webext.h)
 
 ## src/webext_store.c
 - Doc: wxs_src: Where an extension's files come from: its directory, or the ZIP of a .xpi/.crx/.zip *...
 - Layer: data_access
 - Language: c
 - Symbols:
-  - `wxs_file` (struct, line 20)
-  - `wxs_entry` (struct, line 25)
-  - `wxs_src` (struct, line 31)
-  - `wxs_ext` (struct, line 36)
-  - `wxs_dyn` (struct, line 58)
-  - `wxs_store` (struct, line 64)
-  - `dfd` (type_alias, line 31) `typedef struct wxs_src { int dfd;`
-  - `m` (type_alias, line 35) `typedef struct wxs_ext { wx_manifest m;`
-  - `m` (type_alias, line 58) `typedef struct wxs_dyn { wx_manifest m;`
-  - `read_beneath` (function, line 75) `static char *read_beneath(int dirfd, const char *rel, size_t cap, size_t *len)`
-  - `src_read` (function, line 120) `static char *src_read(const wxs_src *s, const char *rel, size_t cap, size_t *len)`
-  - `files_free` (function, line 129) `static void files_free(wxs_file *f, size_t n)`
-  - `entries_free` (function, line 137) `static void entries_free(wxs_entry *en, const wx_manifest *m)`
-  - `dyn_free` (function, line 145) `static void dyn_free(wxs_dyn *d)`
-  - `ext_free` (function, line 152) `static void ext_free(wxs_ext *x)`
-  - `read_list` (function, line 168) `static wxs_file *read_list(const wxs_src *src, const wx_list *l)`
-  - `messages_of` (function, line 181) `static char *messages_of(const wxs_src *src, const wx_manifest *m, size_t *len)`
-  - `package_suffix` (function, line 198) `static const char *package_suffix(const char *name)`
-  - `src_close` (function, line 235) `static void src_close(wxs_src *src, char *pkg)`
-  - `net_build` (function, line 243) `static dnr_engine *net_build(const wxs_store *s, int verbose)`
-  - `war_extend` (function, line 267) `static void war_extend(wxs_store *s, const dnr_engine *e)`
-  - `net_start` (function, line 292) `static void net_start(wxs_store *s)`
-  - `load_one` (function, line 297) `static int load_one(wxs_store *s, int rootfd, const char *name, wxs_ext *x)`
-  - `name_cmp` (function, line 366) `static int name_cmp(const void *a, const void *b)`
-  - `load_into` (function, line 368) `static void load_into(wxs_store *s, const char *root)`
-  - `store_new` (function, line 390) `static wxs_store *store_new(void)`
-  - `wxs_load_root` (function, line 404) `wxs_store *wxs_load_root(const char *root)`
-  - `wxs_load_dirs` (function, line 412) `wxs_store *wxs_load_dirs(const hcf_dirs *dirs)`
-  - `wxs_count` (function, line 425) `size_t wxs_count(const wxs_store *s)`
-  - `wxs_id` (function, line 426) `const char *wxs_id(const wxs_store *s, size_t i)`
-  - `wxs_name` (function, line 427) `const char *wxs_name(const wxs_store *s, size_t i)`
-  - `wxs_bundle_for` (function, line 447) `uint8_t *wxs_bundle_for(const wxs_store *s, const char *url, int is_frame, size_t *len)`
-  - `wxs_styles` (function, line 468) `int wxs_styles(const wxs_store *s, const char *url, int is_frame)`
-  - `wxs_ext_applies` (function, line 479) `int wxs_ext_applies(const wxs_store *s, size_t ext, const char *url, int is_frame)`
-  - `wxs_manifest_json` (function, line 488) `const char *wxs_manifest_json(const wxs_store *s, size_t ext, size_t *len)`
-  - `wxs_set_dynamic` (function, line 495) `int wxs_set_dynamic(wxs_store *s, size_t ext, const char *scripts, size_t len)`
-  - `dnr_type_of` (function, line 531) `static dnr_type dnr_type_of(int dest)`
-  - `wxs_net_decide` (function, line 547) `dnr_result wxs_net_decide(const wxs_store *s, const char *url, const char *initiator, int dest, c...`
-  - `wxs_redirect_body` (function, line 557) `const char *wxs_redirect_body(const wxs_store *s, int ext, const char *path, size_t *len)`
-  - `wxs_mime_of` (function, line 570) `const char *wxs_mime_of(const char *path)`
-  - `wxs_net_rule_count` (function, line 586) `size_t wxs_net_rule_count(const wxs_store *s)`
-  - `wxs_set_net` (function, line 595) `int wxs_set_net(wxs_store *s, size_t ext, const char *enabled_ids, size_t ids_len,
+  - `wxs_file` (struct, line 21)
+  - `wxs_entry` (struct, line 26)
+  - `wxs_src` (struct, line 32)
+  - `wxs_ext` (struct, line 37)
+  - `wxs_dyn` (struct, line 60)
+  - `wxs_store` (struct, line 66)
+  - `dfd` (type_alias, line 32) `typedef struct wxs_src { int dfd;`
+  - `m` (type_alias, line 36) `typedef struct wxs_ext { wx_manifest m;`
+  - `m` (type_alias, line 60) `typedef struct wxs_dyn { wx_manifest m;`
+  - `read_beneath` (function, line 77) `static char *read_beneath(int dirfd, const char *rel, size_t cap, size_t *len)`
+  - `src_read` (function, line 122) `static char *src_read(const wxs_src *s, const char *rel, size_t cap, size_t *len)`
+  - `files_free` (function, line 131) `static void files_free(wxs_file *f, size_t n)`
+  - `entries_free` (function, line 139) `static void entries_free(wxs_entry *en, const wx_manifest *m)`
+  - `dyn_free` (function, line 147) `static void dyn_free(wxs_dyn *d)`
+  - `ext_free` (function, line 154) `static void ext_free(wxs_ext *x)`
+  - `read_list` (function, line 170) `static wxs_file *read_list(const wxs_src *src, const wx_list *l)`
+  - `messages_of` (function, line 183) `static char *messages_of(const wxs_src *src, const wx_manifest *m, size_t *len)`
+  - `package_suffix` (function, line 200) `static const char *package_suffix(const char *name)`
+  - `src_close` (function, line 237) `static void src_close(wxs_src *src, char *pkg)`
+  - `net_build` (function, line 245) `static dnr_engine *net_build(const wxs_store *s, int verbose)`
+  - `war_extend` (function, line 269) `static void war_extend(wxs_store *s, const dnr_engine *e)`
+  - `net_start` (function, line 294) `static void net_start(wxs_store *s)`
+  - `load_one` (function, line 299) `static int load_one(wxs_store *s, int rootfd, const char *name, wxs_ext *x)`
+  - `name_cmp` (function, line 368) `static int name_cmp(const void *a, const void *b)`
+  - `load_into` (function, line 370) `static void load_into(wxs_store *s, const char *root)`
+  - `store_new` (function, line 392) `static wxs_store *store_new(void)`
+  - `wxs_load_root` (function, line 406) `wxs_store *wxs_load_root(const char *root)`
+  - `wxs_load_dirs` (function, line 414) `wxs_store *wxs_load_dirs(const hcf_dirs *dirs)`
+  - `wxs_count` (function, line 427) `size_t wxs_count(const wxs_store *s)`
+  - `wxs_id` (function, line 428) `const char *wxs_id(const wxs_store *s, size_t i)`
+  - `wxs_name` (function, line 429) `const char *wxs_name(const wxs_store *s, size_t i)`
+  - `wxs_bundle_for` (function, line 449) `uint8_t *wxs_bundle_for(const wxs_store *s, const char *url, int is_frame, size_t *len)`
+  - `wxs_styles` (function, line 470) `int wxs_styles(const wxs_store *s, const char *url, int is_frame)`
+  - `wxs_ext_applies` (function, line 481) `int wxs_ext_applies(const wxs_store *s, size_t ext, const char *url, int is_frame)`
+  - `wxs_manifest_json` (function, line 493) `const char *wxs_manifest_json(const wxs_store *s, size_t ext, size_t *len)`
+  - `wxs_set_dynamic` (function, line 500) `int wxs_set_dynamic(wxs_store *s, size_t ext, const char *scripts, size_t len)`
+  - `dnr_type_of` (function, line 536) `static dnr_type dnr_type_of(int dest)`
+  - `wxs_net_decide` (function, line 552) `dnr_result wxs_net_decide(const wxs_store *s, const char *url, const char *initiator, int dest, c...`
+  - `wxs_redirect_body` (function, line 562) `const char *wxs_redirect_body(const wxs_store *s, int ext, const char *path, size_t *len)`
+  - `wxs_mime_of` (function, line 575) `const char *wxs_mime_of(const char *path)`
+  - `wxs_net_rule_count` (function, line 591) `size_t wxs_net_rule_count(const wxs_store *s)`
+  - `wxs_set_net` (function, line 600) `int wxs_set_net(wxs_store *s, size_t ext, const char *enabled_ids, size_t ids_len,
               ...`
-  - `wxs_free` (function, line 641) `void wxs_free(wxs_store *s)`
-  - `wxs_ext_id` (function, line 653) `const char *wxs_ext_id(const wxs_store *s, size_t ext)`
-  - `wxs_read` (function, line 657) `char *wxs_read(const wxs_store *s, size_t ext, const char *path, size_t *len)`
-  - `wxs_bg_bundle` (function, line 666) `uint8_t *wxs_bg_bundle(const wxs_store *s, size_t ext, size_t *len)`
-  - `wxs_bg_doc` (function, line 683) `char *wxs_bg_doc(const wxs_store *s, size_t ext, size_t *len)`
-  - `wxs_apply_api` (function, line 716) `int wxs_apply_api(wxs_store *s, const xa_state *api, size_t ext, const xa_result *res)`
+  - `wxs_free` (function, line 646) `void wxs_free(wxs_store *s)`
+  - `wxs_ext_id` (function, line 658) `const char *wxs_ext_id(const wxs_store *s, size_t ext)`
+  - `wxs_read` (function, line 662) `char *wxs_read(const wxs_store *s, size_t ext, const char *path, size_t *len)`
+  - `wxs_bg_bundle` (function, line 671) `uint8_t *wxs_bg_bundle(const wxs_store *s, size_t ext, size_t *len)`
+  - `wxs_ext_index` (function, line 688) `size_t wxs_ext_index(const wxs_store *s, const char *id)`
+  - `wxs_popup` (function, line 695) `const char *wxs_popup(const wxs_store *s, size_t ext)`
+  - `wxs_options` (function, line 699) `const char *wxs_options(const wxs_store *s, size_t ext)`
+  - `wxs_page_bundle` (function, line 703) `uint8_t *wxs_page_bundle(const wxs_store *s, size_t ext, size_t *len)`
+  - `wxs_page_read` (function, line 718) `char *wxs_page_read(const wxs_store *s, const char *page_url, const char *url, size_t *len, const...`
+  - `wxs_bg_doc` (function, line 736) `char *wxs_bg_doc(const wxs_store *s, size_t ext, size_t *len)`
+  - `wxs_apply_api` (function, line 769) `int wxs_apply_api(wxs_store *s, const xa_state *api, size_t ext, const xa_result *res)`
   - `_GNU_SOURCE` (macro, line 1) `#define _GNU_SOURCE`
-  - `WXS_MAX_RULES_FILE` (macro, line 53) `#define WXS_MAX_RULES_FILE`
-  - `WXS_MAX_REDIRECTS` (macro, line 54) `#define WXS_MAX_REDIRECTS`
-- Depends on: [`include/ext_api.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/ext_api.h), [`include/json_lite.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/json_lite.h), [`include/req_meta.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/req_meta.h), [`include/webext.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/webext.h), [`include/webext_store.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/webext_store.h), [`include/zip_read.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/zip_read.h)
+  - `WXS_MAX_RULES_FILE` (macro, line 54) `#define WXS_MAX_RULES_FILE`
+  - `WXS_MAX_REDIRECTS` (macro, line 55) `#define WXS_MAX_REDIRECTS`
+  - `WXS_ID_CAP` (macro, line 56) `#define WXS_ID_CAP`
+- Depends on: [`include/ext_api.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/ext_api.h), [`include/json_lite.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/json_lite.h), [`include/req_meta.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/req_meta.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/url.h), [`include/webext.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/webext.h), [`include/webext_store.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/webext_store.h), [`include/zip_read.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/zip_read.h)
 
 
 Next: [KB_src_p15.md](Agent-KB_src_p15)

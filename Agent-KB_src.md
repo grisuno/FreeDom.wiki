@@ -12,7 +12,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `ab_classify` (function, line 37) `ab_page ab_classify(const char *url, const char **query)`
   - `ab_query_len` (function, line 54) `unsigned long ab_query_len(const char *query)`
   - `ab_canonical` (function, line 61) `const char *ab_canonical(ab_page p)`
-- Depends on: [`include/about_page.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/about_page.h)
+- Depends on: [`include/about_page.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/about_page.h)
 
 ## src/anchor.c
 - Doc: — the indicated part of a document and where it sits (spec/anchor.md).
@@ -34,7 +34,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `anc_target_top` (function, line 134) `int anc_target_top(const jg_table *g, const dom_node_id *h, size_t n, size_t nsub,
               ...`
   - `anc_scroll_for` (function, line 142) `double anc_scroll_for(double top, double max_scroll)`
-- Depends on: [`include/anchor.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/anchor.h)
+- Depends on: [`include/anchor.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/anchor.h)
 
 ## src/anti_fp.c
 - Layer: utility
@@ -63,7 +63,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `splitmix64` (function, line 121) `static uint64_t splitmix64(uint64_t *state)`
   - `fp_perturb` (function, line 128) `void fp_perturb(uint8_t *buf, size_t len, uint64_t session_key)`
   - `fp_origin_key` (function, line 139) `uint64_t fp_origin_key(uint64_t session_key, const char *registrable_domain)`
-- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/anti_fp.h)
+- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/anti_fp.h)
 
 ## src/app_menu.c
 - Layer: utility
@@ -79,7 +79,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `am_hit` (function, line 110) `int am_hit(const am_layout *l, double x, double y, am_part *part)`
   - `am_step` (function, line 131) `int am_step(int row, int dir)`
   - `AM_N` (macro, line 32) `#define AM_N`
-- Depends on: [`include/app_menu.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/app_menu.h)
+- Depends on: [`include/app_menu.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/app_menu.h)
 
 ## src/audio_sink.c
 - Doc: exec_player: SIGKILL + blocking reap: a raw PCM player holds no state, and it MUST have released...
@@ -94,7 +94,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `_GNU_SOURCE` (macro, line 4) `#define _GNU_SOURCE`
   - `AUS_PLAYERS` (macro, line 15) `#define AUS_PLAYERS`
   - `AUS_RETRY_MS` (macro, line 16) `#define AUS_RETRY_MS`
-- Depends on: [`include/audio_sink.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/audio_sink.h)
+- Depends on: [`include/audio_sink.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/audio_sink.h)
 
 ## src/block_flow.c
 - Doc: block_flow (bf_) -- vertical margin collapsing.
@@ -105,7 +105,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `bf_collapse_n` (function, line 15) `double bf_collapse_n(const double *m, size_t n)`
   - `bf_collapse` (function, line 30) `double bf_collapse(double a, double b)`
   - `bf_margins_adjoin` (function, line 35) `int bf_margins_adjoin(double border_px, double padding_px)`
-- Depends on: [`include/block_flow.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/block_flow.h)
+- Depends on: [`include/block_flow.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/block_flow.h)
 
 ## src/box_blur.c
 - Doc: box_recip: floor((sum + bw/2) / bw) without a division: m = floor(2^32 / bw) + 1 makes (n * m)...
@@ -122,7 +122,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `bb_ink_rect` (function, line 102) `int bb_ink_rect(const unsigned char *argb, int w, int h, int stride, double sigma, int rect[4])`
   - `variance` (function, line 11) `* width w has variance (w^2 - 1) / 12): the ideal common width, rounded down * to an odd wl and up to wu = wl + 2...`
   - `BB_BOX_MAX` (macro, line 31) `#define BB_BOX_MAX`
-- Depends on: [`include/box_blur.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/box_blur.h)
+- Depends on: [`include/box_blur.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/box_blur.h)
 
 ## src/box_hit.c
 - Doc: inside: box_hit -- the element under the pointer when no text is (spec/box_hit.md).
@@ -136,7 +136,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `bh_pick_tree` (function, line 40) `dom_node_id bh_pick_tree(const bh_rect *r, size_t n, double px, double py,
                       ...`
   - `bh_pick` (function, line 52) `dom_node_id bh_pick(const bh_rect *r, size_t n, double px, double py)`
-- Depends on: [`include/box_hit.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/box_hit.h)
+- Depends on: [`include/box_hit.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/box_hit.h)
 
 ## src/box_style.c
 - Doc: tag_row: One row of the user-agent sheet.
@@ -204,7 +204,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `T_COL` (macro, line 81) `#define T_COL`
   - `TAG_N` (macro, line 161) `#define TAG_N`
   - `DISP_N` (macro, line 259) `#define DISP_N`
-- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/box_style.h)
+- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/box_style.h)
 
 ## src/box_tree.c
 - Doc: layout_block: Block container: stack non-none children vertically, collapsing each child's top *...
@@ -259,66 +259,66 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `BT_LEN_AUTO` (macro, line 34) `#define BT_LEN_AUTO`
   - `BT_WRAP_EPS` (macro, line 61) `#define BT_WRAP_EPS`
   - `BT_SC_DEPTH` (macro, line 627) `#define BT_SC_DEPTH`
-- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/box_style.h), [`include/box_tree.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/box_tree.h), [`include/compositor.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/compositor.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/css.h)
+- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/box_style.h), [`include/box_tree.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/box_tree.h), [`include/compositor.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/compositor.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/css.h)
 
 ## src/browser.c
 - Doc: clear_status: #include <stdlib.h> #include <math.h> #include <string.h> static void...
 - Layer: utility
 - Language: c
 - Symbols:
-  - `free_page` (function, line 17) `static void free_page(browser_state *bs)`
-  - `clear_status` (function, line 27) `static void clear_status(browser_state *bs)`
-  - `free_history` (function, line 32) `static void free_history(browser_state *bs)`
-  - `free_stash` (function, line 48) `static void free_stash(browser_state *bs)`
-  - `free_pending` (function, line 60) `static void free_pending(browser_state *bs)`
-  - `begin_pending` (function, line 73) `static void begin_pending(browser_state *bs, int kind)`
-  - `free_exceptions` (function, line 84) `static void free_exceptions(browser_state *bs)`
-  - `is_https_url` (function, line 93) `static int is_https_url(const char *s)`
-  - `is_local_path` (function, line 97) `static int is_local_path(const char *s)`
-  - `url_is_allowed` (function, line 102) `static int url_is_allowed(const char *url)`
-  - `xstrdup` (function, line 116) `static char *xstrdup(const char *s)`
-  - `cp1252_to_ucs` (function, line 130) `static unsigned int cp1252_to_ucs(unsigned char c)`
-  - `utf8_encode` (function, line 144) `static size_t utf8_encode(unsigned int cp, char *out)`
-  - `browser_init` (function, line 198) `browser_status browser_init(browser_state *bs)`
-  - `browser_free` (function, line 209) `void browser_free(browser_state *bs)`
-  - `browser_set_url_bar` (function, line 221) `browser_status browser_set_url_bar(browser_state *bs, const char *url)`
-  - `browser_commit_url_bar` (function, line 233) `browser_status browser_commit_url_bar(browser_state *bs)`
-  - `browser_navigate` (function, line 289) `browser_status browser_navigate(browser_state *bs, const char *url)`
-  - `browser_push_state` (function, line 321) `browser_status browser_push_state(browser_state *bs, const char *url)`
-  - `browser_replace_state` (function, line 329) `browser_status browser_replace_state(browser_state *bs, const char *url)`
-  - `browser_set_entry_scroll` (function, line 342) `void browser_set_entry_scroll(browser_state *bs, double scroll)`
-  - `browser_entry_scroll` (function, line 347) `double browser_entry_scroll(const browser_state *bs)`
-  - `browser_entry_doc` (function, line 352) `int browser_entry_doc(const browser_state *bs, size_t pos)`
-  - `browser_doc_index` (function, line 357) `int browser_doc_index(const browser_state *bs)`
-  - `browser_back` (function, line 365) `browser_status browser_back(browser_state *bs)`
-  - `browser_forward` (function, line 378) `browser_status browser_forward(browser_state *bs)`
-  - `browser_can_back` (function, line 391) `int browser_can_back(const browser_state *bs)`
-  - `browser_can_forward` (function, line 395) `int browser_can_forward(const browser_state *bs)`
-  - `browser_current_url` (function, line 399) `const char *browser_current_url(const browser_state *bs)`
-  - `browser_url_bar_selection` (function, line 404) `int browser_url_bar_selection(const browser_state *bs, size_t *start, size_t *len)`
-  - `browser_url_bar_delete_selection` (function, line 415) `int browser_url_bar_delete_selection(browser_state *bs)`
-  - `browser_url_bar_insert` (function, line 425) `browser_status browser_url_bar_insert(browser_state *bs, char c)`
-  - `browser_url_bar_backspace` (function, line 440) `browser_status browser_url_bar_backspace(browser_state *bs)`
-  - `browser_url_bar_delete` (function, line 454) `browser_status browser_url_bar_delete(browser_state *bs)`
-  - `browser_url_bar_move_cursor` (function, line 465) `browser_status browser_url_bar_move_cursor(browser_state *bs, long delta)`
-  - `browser_url_bar_extend_cursor` (function, line 475) `browser_status browser_url_bar_extend_cursor(browser_state *bs, long delta)`
-  - `browser_url_bar_set_cursor` (function, line 484) `browser_status browser_url_bar_set_cursor(browser_state *bs, size_t pos, int extend)`
-  - `browser_url_bar_select_all` (function, line 492) `browser_status browser_url_bar_select_all(browser_state *bs)`
-  - `browser_url_bar_clear` (function, line 499) `browser_status browser_url_bar_clear(browser_state *bs)`
-  - `browser_set_page` (function, line 508) `browser_status browser_set_page(browser_state *bs, const char *title,
+  - `free_page` (function, line 18) `static void free_page(browser_state *bs)`
+  - `clear_status` (function, line 28) `static void clear_status(browser_state *bs)`
+  - `free_history` (function, line 33) `static void free_history(browser_state *bs)`
+  - `free_stash` (function, line 49) `static void free_stash(browser_state *bs)`
+  - `free_pending` (function, line 61) `static void free_pending(browser_state *bs)`
+  - `begin_pending` (function, line 74) `static void begin_pending(browser_state *bs, int kind)`
+  - `free_exceptions` (function, line 85) `static void free_exceptions(browser_state *bs)`
+  - `is_https_url` (function, line 94) `static int is_https_url(const char *s)`
+  - `is_local_path` (function, line 98) `static int is_local_path(const char *s)`
+  - `url_is_allowed` (function, line 103) `static int url_is_allowed(const char *url)`
+  - `xstrdup` (function, line 118) `static char *xstrdup(const char *s)`
+  - `cp1252_to_ucs` (function, line 132) `static unsigned int cp1252_to_ucs(unsigned char c)`
+  - `utf8_encode` (function, line 146) `static size_t utf8_encode(unsigned int cp, char *out)`
+  - `browser_init` (function, line 200) `browser_status browser_init(browser_state *bs)`
+  - `browser_free` (function, line 211) `void browser_free(browser_state *bs)`
+  - `browser_set_url_bar` (function, line 223) `browser_status browser_set_url_bar(browser_state *bs, const char *url)`
+  - `browser_commit_url_bar` (function, line 235) `browser_status browser_commit_url_bar(browser_state *bs)`
+  - `browser_navigate` (function, line 291) `browser_status browser_navigate(browser_state *bs, const char *url)`
+  - `browser_push_state` (function, line 323) `browser_status browser_push_state(browser_state *bs, const char *url)`
+  - `browser_replace_state` (function, line 331) `browser_status browser_replace_state(browser_state *bs, const char *url)`
+  - `browser_set_entry_scroll` (function, line 344) `void browser_set_entry_scroll(browser_state *bs, double scroll)`
+  - `browser_entry_scroll` (function, line 349) `double browser_entry_scroll(const browser_state *bs)`
+  - `browser_entry_doc` (function, line 354) `int browser_entry_doc(const browser_state *bs, size_t pos)`
+  - `browser_doc_index` (function, line 359) `int browser_doc_index(const browser_state *bs)`
+  - `browser_back` (function, line 367) `browser_status browser_back(browser_state *bs)`
+  - `browser_forward` (function, line 380) `browser_status browser_forward(browser_state *bs)`
+  - `browser_can_back` (function, line 393) `int browser_can_back(const browser_state *bs)`
+  - `browser_can_forward` (function, line 397) `int browser_can_forward(const browser_state *bs)`
+  - `browser_current_url` (function, line 401) `const char *browser_current_url(const browser_state *bs)`
+  - `browser_url_bar_selection` (function, line 406) `int browser_url_bar_selection(const browser_state *bs, size_t *start, size_t *len)`
+  - `browser_url_bar_delete_selection` (function, line 417) `int browser_url_bar_delete_selection(browser_state *bs)`
+  - `browser_url_bar_insert` (function, line 427) `browser_status browser_url_bar_insert(browser_state *bs, char c)`
+  - `browser_url_bar_backspace` (function, line 442) `browser_status browser_url_bar_backspace(browser_state *bs)`
+  - `browser_url_bar_delete` (function, line 456) `browser_status browser_url_bar_delete(browser_state *bs)`
+  - `browser_url_bar_move_cursor` (function, line 467) `browser_status browser_url_bar_move_cursor(browser_state *bs, long delta)`
+  - `browser_url_bar_extend_cursor` (function, line 477) `browser_status browser_url_bar_extend_cursor(browser_state *bs, long delta)`
+  - `browser_url_bar_set_cursor` (function, line 486) `browser_status browser_url_bar_set_cursor(browser_state *bs, size_t pos, int extend)`
+  - `browser_url_bar_select_all` (function, line 494) `browser_status browser_url_bar_select_all(browser_state *bs)`
+  - `browser_url_bar_clear` (function, line 501) `browser_status browser_url_bar_clear(browser_state *bs)`
+  - `browser_set_page` (function, line 510) `browser_status browser_set_page(browser_state *bs, const char *title,
                            ...`
-  - `browser_set_status` (function, line 530) `browser_status browser_set_status(browser_state *bs, const char *msg, uint64_t now_ms)`
-  - `browser_status_text` (function, line 544) `const char *browser_status_text(const browser_state *bs, uint64_t now_ms)`
-  - `host_equal` (function, line 552) `static int host_equal(const char *a, const char *b)`
-  - `browser_is_exception` (function, line 563) `int browser_is_exception(const browser_state *bs, const char *host)`
-  - `browser_add_exception` (function, line 571) `browser_status browser_add_exception(browser_state *bs, const char *host)`
-  - `browser_closed_push` (function, line 589) `browser_status browser_closed_push(browser_closed *c, const char *url)`
-  - `browser_closed_pop` (function, line 604) `int browser_closed_pop(browser_closed *c, char *out, size_t cap)`
-  - `browser_commit_pending` (function, line 616) `void browser_commit_pending(browser_state *bs)`
-  - `browser_abort_pending` (function, line 621) `int browser_abort_pending(browser_state *bs)`
-  - `browser_has_pending` (function, line 651) `int browser_has_pending(const browser_state *bs)`
+  - `browser_set_status` (function, line 532) `browser_status browser_set_status(browser_state *bs, const char *msg, uint64_t now_ms)`
+  - `browser_status_text` (function, line 546) `const char *browser_status_text(const browser_state *bs, uint64_t now_ms)`
+  - `host_equal` (function, line 554) `static int host_equal(const char *a, const char *b)`
+  - `browser_is_exception` (function, line 565) `int browser_is_exception(const browser_state *bs, const char *host)`
+  - `browser_add_exception` (function, line 573) `browser_status browser_add_exception(browser_state *bs, const char *host)`
+  - `browser_closed_push` (function, line 591) `browser_status browser_closed_push(browser_closed *c, const char *url)`
+  - `browser_closed_pop` (function, line 606) `int browser_closed_pop(browser_closed *c, char *out, size_t cap)`
+  - `browser_commit_pending` (function, line 618) `void browser_commit_pending(browser_state *bs)`
+  - `browser_abort_pending` (function, line 623) `int browser_abort_pending(browser_state *bs)`
+  - `browser_has_pending` (function, line 653) `int browser_has_pending(const browser_state *bs)`
   - `_POSIX_C_SOURCE` (macro, line 7) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/about_page.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/about_page.h), [`include/browser.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/browser.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/util.h)
+- Depends on: [`include/about_page.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/about_page.h), [`include/browser.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/browser.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/url.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/util.h)
 
 ## src/cached_fetch.c
 - Doc: trace: fetcher, and so the same policy, as an uncached request.  #define _POSIX_C_SOURCE 200809L...
@@ -341,7 +341,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `redirect_save` (function, line 144) `static void redirect_save(void *ctx, const char *from, const char *to, time_t now)`
   - `cf_attach_redirect_memory` (function, line 148) `void cf_attach_redirect_memory(hc_store *store)`
   - `_POSIX_C_SOURCE` (macro, line 7) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/cached_fetch.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/cached_fetch.h)
+- Depends on: [`include/cached_fetch.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/cached_fetch.h)
 
 ## src/canvas2d.c
 - Doc: singular: Degenerate (draws nothing): not invertible, or scaling past C2D_MAX_SCALE, where one...
@@ -433,7 +433,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `_GNU_SOURCE` (macro, line 4) `#define _GNU_SOURCE`
   - `C2D_COORD_LIMIT` (macro, line 19) `#define C2D_COORD_LIMIT`
   - `NOPS` (macro, line 70) `#define NOPS`
-- Depends on: [`include/canvas2d.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/canvas2d.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/css_color.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/css_values.h)
+- Depends on: [`include/canvas2d.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/canvas2d.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/css_color.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/css_values.h)
 
 ## src/chrome_layout.c
 - Doc: chrome_layout -- browser chrome geometry + identity badge. spec/chrome_layout.md
@@ -463,7 +463,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `CHL_URL_GAP` (macro, line 11) `#define CHL_URL_GAP`
   - `CHL_ID_INSET` (macro, line 13) `#define CHL_ID_INSET`
   - `CHL_WIDTH_MAX` (macro, line 15) `#define CHL_WIDTH_MAX`
-- Depends on: [`include/chrome_layout.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/chrome_layout.h)
+- Depends on: [`include/chrome_layout.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/chrome_layout.h)
 
 ## src/compositor.c
 - Doc: eff_z: Not a stacking context: a positioned box with z:auto still paints in the *...
@@ -484,7 +484,7 @@ sta...`
   - `cx_span_visible` (function, line 123) `int cx_span_visible(double top, double h, double reach, double view_top, double view_h)`
   - `CX_RUN` (macro, line 73) `#define CX_RUN`
   - `CX_BUF` (macro, line 74) `#define CX_BUF`
-- Depends on: [`include/compositor.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/compositor.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/css.h)
+- Depends on: [`include/compositor.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/compositor.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/6fdcaacf6a2384e5275c8e0f1ad5ceceda5f9154/include/css.h)
 
 
 Next: [KB_src_p2.md](Agent-KB_src_p2)
