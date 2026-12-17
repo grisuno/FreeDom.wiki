@@ -1,6 +1,64 @@
 # Subsystem: src (page 9 of 14)
 Previous: [KB_src_p8.md](Agent-KB_src_p8)
 
+## src/mse_player.c
+- Doc: data_end: Where playback from pos must stop for lack of data: the nearest end of a buffered range.
+- Layer: utility
+- Language: c
+- Symbols:
+  - `pic` (struct, line 31)
+  - `track` (struct, line 34)
+  - `player` (struct, line 53)
+  - `msp_hub` (struct, line 65)
+  - `pts` (type_alias, line 30) `typedef struct pic { int64_t pts;`
+  - `player` (type_alias, line 32) `typedef struct player player;`
+  - `now_ns` (function, line 75) `static uint64_t now_ns(void)`
+  - `raw_pos` (function, line 83) `static int64_t raw_pos(const player *p, uint64_t t)`
+  - `set_pos` (function, line 90) `static void set_pos(player *p, int64_t us, uint64_t t)`
+  - `run` (function, line 92) `static void run(player *p, int on, uint64_t t)`
+  - `data_end` (function, line 101) `static int64_t data_end(const player *p, int64_t pos)`
+  - `tracks_ready` (function, line 122) `static int tracks_ready(const player *p)`
+  - `pic_free` (function, line 128) `static void pic_free(pic *c)`
+  - `show` (function, line 130) `static void show(player *p, track *k)`
+  - `step` (function, line 140) `static void step(player *p, uint64_t t)`
+  - `wait_ms` (function, line 171) `static void wait_ms(msp_hub *h, int ms)`
+  - `put` (function, line 179) `static int put(int fd, uint8_t cmd, const void *p, size_t n)`
+  - `feeder_main` (function, line 183) `static void *feeder_main(void *arg)`
+  - `scale_pcm` (function, line 237) `static void scale_pcm(uint8_t *b, size_t len, int volume)`
+  - `play_pcm` (function, line 248) `static void play_pcm(track *k, int64_t pts, uint8_t *b, size_t len, int rate, int ch)`
+  - `queue_pic` (function, line 280) `static void queue_pic(track *k, pic c)`
+  - `read_msg` (function, line 299) `static int read_msg(track *k)`
+  - `queue_pic` (function, line 312) `queue_pic(k, (pic)`
+  - `reader_main` (function, line 338) `static void *reader_main(void *arg)`
+  - `track_down` (function, line 350) `static void track_down(track *k)`
+  - `track_up` (function, line 372) `static void track_up(track *k, int64_t from_us)`
+  - `seek` (function, line 396) `static void seek(player *p, int64_t us)`
+  - `player_close` (function, line 406) `static void player_close(player *p)`
+  - `player_open` (function, line 421) `static void player_open(player *p, int node)`
+  - `store` (function, line 428) `static int store(player *p, track *k, const mw_req *q)`
+  - `serve` (function, line 436) `static void serve(msp_hub *h, const mw_req *q, mw_rep *rep)`
+  - `msp_request` (function, line 487) `void msp_request(msp_hub *h, const mw_req *q, mw_rep *rep)`
+  - `msp_advance` (function, line 499) `int msp_advance(msp_hub *h)`
+  - `msp_next_ms` (function, line 515) `int msp_next_ms(msp_hub *h)`
+  - `msp_lock_frame` (function, line 539) `const uint8_t *msp_lock_frame(msp_hub *h, int node, int *w, int *h_px)`
+  - `msp_video_size` (function, line 553) `int msp_video_size(msp_hub *h, int node, int *w, int *h_px)`
+  - `msp_size_serial` (function, line 559) `unsigned msp_size_serial(msp_hub *h)`
+  - `msp_unlock_frame` (function, line 567) `void msp_unlock_frame(msp_hub *h)`
+  - `msp_new` (function, line 569) `msp_hub *msp_new(int audio)`
+  - `msp_ref` (function, line 584) `msp_hub *msp_ref(msp_hub *h)`
+  - `stop_locked` (function, line 593) `static void stop_locked(msp_hub *h)`
+  - `msp_stop` (function, line 599) `void msp_stop(msp_hub *h)`
+  - `msp_unref` (function, line 606) `void msp_unref(msp_hub *h)`
+  - `_GNU_SOURCE` (macro, line 9) `#define _GNU_SOURCE`
+  - `PICS` (macro, line 24) `#define PICS`
+  - `AUDIO_LEAD_US` (macro, line 25) `#define AUDIO_LEAD_US`
+  - `RESUME_US` (macro, line 26) `#define RESUME_US`
+  - `POLL_MS` (macro, line 27) `#define POLL_MS`
+  - `MAX_PCM` (macro, line 28) `#define MAX_PCM`
+  - `MAX_PIC_BYTES` (macro, line 29) `#define MAX_PIC_BYTES`
+  - `GET` (macro, line 296) `#define GET(v)`
+- Depends on: [`include/audio_sink.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/audio_sink.h), [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/media_decoder.h), [`include/mse_player.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/mse_player.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/util.h)
+
 ## src/mse_store.c
 - Doc: free_init_slot: if (s == NULL) return; for (uint32_t i = 0; i < s->ninit; ++i)...
 - Layer: data_access
@@ -18,7 +76,7 @@ Previous: [KB_src_p8.md](Agent-KB_src_p8)
   - `mst_remove` (function, line 98) `void mst_remove(mst_store *s, int64_t a_us, int64_t b_us)`
   - `mst_find` (function, line 105) `long mst_find(const mst_store *s, int64_t t_us)`
   - `mst_ranges` (function, line 114) `size_t mst_ranges(const mst_store *s, mst_range *out, size_t max)`
-- Depends on: [`include/mse_store.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/mse_store.h)
+- Depends on: [`include/mse_store.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/mse_store.h)
 
 ## src/mse_wire.c
 - Layer: utility
@@ -34,7 +92,7 @@ Previous: [KB_src_p8.md](Agent-KB_src_p8)
   - `mw_write_rep` (function, line 66) `int mw_write_rep(mw_io w, void *ctx, const mw_rep *p)`
   - `mw_read_rep` (function, line 73) `int mw_read_rep(mw_io r, void *ctx, mw_rep *p)`
   - `MOVE` (macro, line 29) `#define MOVE(io, ctx, f)`
-- Depends on: [`include/mse_wire.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/mse_wire.h)
+- Depends on: [`include/mse_wire.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/mse_wire.h)
 
 ## src/msg_port.c
 - Layer: utility
@@ -48,7 +106,7 @@ Previous: [KB_src_p8.md](Agent-KB_src_p8)
   - `mp_close` (function, line 47) `void mp_close(mp_table *t, uint32_t from, uint64_t gid, int side)`
   - `mp_gone` (function, line 53) `void mp_gone(mp_table *t, uint32_t uid)`
   - `mp_parse` (function, line 60) `int mp_parse(const char *s, size_t n, mp_ref *out, size_t cap)`
-- Depends on: [`include/msg_port.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/msg_port.h)
+- Depends on: [`include/msg_port.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/msg_port.h)
 
 ## src/nav_token.c
 - Doc: nav_token -- per-tab navigation identity shared with fetch threads. spec/nav_token.md
@@ -66,7 +124,7 @@ Previous: [KB_src_p8.md](Agent-KB_src_p8)
   - `nt_id` (function, line 56) `uint64_t nt_id(const nt_token *t)`
   - `nt_route` (function, line 58) `nt_route_kind nt_route(const nt_token *job, const nt_token *active, nt_token *const *parked,
     ...`
-- Depends on: [`include/nav_token.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/nav_token.h)
+- Depends on: [`include/nav_token.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/nav_token.h)
 
 ## src/net_guard.c
 - Doc: net_guard -- see include/net_guard.h and spec/net_guard.md.
@@ -87,7 +145,7 @@ Previous: [KB_src_p8.md](Agent-KB_src_p8)
   - `NG_V4_LEN` (macro, line 8) `#define NG_V4_LEN`
   - `NG_V6_LEN` (macro, line 9) `#define NG_V6_LEN`
   - `NG_TEXT_MAX` (macro, line 10) `#define NG_TEXT_MAX`
-- Depends on: [`include/net_guard.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/net_guard.h)
+- Depends on: [`include/net_guard.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/net_guard.h)
 
 ## src/net_realm.c
 - Doc: ends_with_realm: True if the lowercased host (length n) ends with ".suffix" AND has at least one...
@@ -104,7 +162,7 @@ Previous: [KB_src_p8.md](Agent-KB_src_p8)
   - `nr_realm_name` (function, line 94) `const char *nr_realm_name(nr_realm r)`
   - `nr_route_name` (function, line 103) `const char *nr_route_name(nr_route r)`
   - `NR_MAX_HOST` (macro, line 15) `#define NR_MAX_HOST`
-- Depends on: [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/net_realm.h)
+- Depends on: [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/net_realm.h)
 
 ## src/os_sandbox.c
 - Doc: os_prot_allowed: W^X mirror: mmap/mprotect keep their membership but lose any request that asks...
@@ -163,7 +221,7 @@ int os_namespac...`
   - `OS_SECCOMP_ARCH` (macro, line 186) `#  define OS_SECCOMP_ARCH`
   - `OS_HELPER_DENIED_N` (macro, line 289) `#define OS_HELPER_DENIED_N`
   - `LL_FS_BASE` (macro, line 369) `#define LL_FS_BASE`
-- Depends on: [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/os_sandbox.h)
+- Depends on: [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/os_sandbox.h)
 
 ## src/page_load.c
 - Doc: css_sink: c[n] = '\0'; return c; } void pgl_css_free(pgl_css *c) { if (c == NULL) return; for...
@@ -187,7 +245,7 @@ int os_namespac...`
   - `PGL_CSS_MAX_SHEETS` (macro, line 17) `#define PGL_CSS_MAX_SHEETS`
   - `PGL_CSS_MAX_BYTES` (macro, line 18) `#define PGL_CSS_MAX_BYTES`
   - `PGL_FONTS_MAX` (macro, line 19) `#define PGL_FONTS_MAX`
-- Depends on: [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/link_nav.h), [`include/page_load.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/page_load.h), [`include/prefetch.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/prefetch.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/url.h), [`include/webfont_load.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/webfont_load.h)
+- Depends on: [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/link_nav.h), [`include/page_load.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/page_load.h), [`include/prefetch.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/prefetch.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/url.h), [`include/webfont_load.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/webfont_load.h)
 
 ## src/page_view.c
 - Doc: round_pct: Rounds a font-size percent to int, clamped to the same window one declaration gets.
@@ -340,7 +398,7 @@ int os_namespac...`
   - `pv_computed_free` (function, line 1856) `void pv_computed_free(pv_computed *pc)`
   - `positions` (function, line 101) `* positions (cp == 0) keep the legacy '?' fallback. */ unsigned int cp = cp1252_to_ucs(c);`
   - `_POSIX_C_SOURCE` (macro, line 7) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/style_set.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/include/style_set.h), [`src/page_view_internal.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/src/page_view_internal.h)
+- Depends on: [`include/style_set.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/include/style_set.h), [`src/page_view_internal.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/src/page_view_internal.h)
 
 
 Next: [KB_src_p10.md](Agent-KB_src_p10)

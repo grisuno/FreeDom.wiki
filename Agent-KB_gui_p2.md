@@ -29,37 +29,38 @@ Previous: [KB_gui.md](Agent-KB_gui)
   - `compute_page_js` (function, line 506) `int compute_page_js(const browser_window *w)`
   - `page_wc` (function, line 521) `wc_caps page_wc(const browser_window *w)`
   - `wc_derive` (function, line 522) `return wc_derive((wc_input)`
-  - `seed_session_cookies` (function, line 535) `void seed_session_cookies(tab *t, int trusted, const char *url)`
-  - `seed_local_storage` (function, line 559) `void seed_local_storage(browser_window *w, tab *t, int trusted)`
-  - `collect_local_storage` (function, line 574) `void collect_local_storage(browser_window *w, const tab_page *page)`
-  - `foldback_session_cookies` (function, line 584) `static void foldback_session_cookies(const char *url, const char *jar)`
-  - `live_close` (function, line 599) `static void live_close(page_live *l)`
-  - `live_release` (function, line 632) `void live_release(page_live *l)`
-  - `close_page_worker` (function, line 639) `void close_page_worker(browser_window *w)`
-  - `drop_repl_worker` (function, line 644) `void drop_repl_worker(browser_window *w)`
-  - `gui_viewport_w` (function, line 656) `int gui_viewport_w(const browser_window *w)`
-  - `schedule_js_tick` (function, line 670) `void schedule_js_tick(browser_window *w, int next_ms)`
-  - `gui_load_free` (function, line 681) `static void gui_load_free(gui_load *g)`
-  - `gui_load_new` (function, line 695) `static gui_load *gui_load_new(browser_window *w, const char *html, size_t len, const char *top)`
-  - `stage_thread` (function, line 743) `static void *stage_thread(void *arg)`
-  - `stage_launch` (function, line 751) `static int stage_launch(browser_window *w, fetch_job *j)`
-  - `fonts_drop` (function, line 762) `void fonts_drop(pgl_fonts *f)`
-  - `fonts_sync` (function, line 771) `void fonts_sync(browser_window *w)`
-  - `show_images` (function, line 815) `void show_images(browser_window *w)`
-  - `render_current_ex` (function, line 951) `void render_current_ex(browser_window *w, int allow_js_nav)`
-  - `post_preview` (function, line 964) `static void post_preview(void *ctx, char *title, pv_view *view)`
-  - `render_current` (function, line 1014) `void render_current(browser_window *w)`
-  - `show_busy` (function, line 1047) `void show_busy(browser_window *w)`
-  - `show_fetch_error` (function, line 1056) `void show_fetch_error(browser_window *w, const char *url, sf_status ss,
+  - `gui_seed_extensions` (function, line 534) `void gui_seed_extensions(browser_window *w, tab *t, const char *url)`
+  - `seed_session_cookies` (function, line 543) `void seed_session_cookies(tab *t, int trusted, const char *url)`
+  - `seed_local_storage` (function, line 567) `void seed_local_storage(browser_window *w, tab *t, int trusted)`
+  - `collect_local_storage` (function, line 582) `void collect_local_storage(browser_window *w, const tab_page *page)`
+  - `foldback_session_cookies` (function, line 592) `static void foldback_session_cookies(const char *url, const char *jar)`
+  - `live_close` (function, line 607) `static void live_close(page_live *l)`
+  - `live_release` (function, line 640) `void live_release(page_live *l)`
+  - `close_page_worker` (function, line 647) `void close_page_worker(browser_window *w)`
+  - `drop_repl_worker` (function, line 652) `void drop_repl_worker(browser_window *w)`
+  - `gui_viewport_w` (function, line 664) `int gui_viewport_w(const browser_window *w)`
+  - `schedule_js_tick` (function, line 678) `void schedule_js_tick(browser_window *w, int next_ms)`
+  - `gui_load_free` (function, line 689) `static void gui_load_free(gui_load *g)`
+  - `gui_load_new` (function, line 703) `static gui_load *gui_load_new(browser_window *w, const char *html, size_t len, const char *top)`
+  - `stage_thread` (function, line 752) `static void *stage_thread(void *arg)`
+  - `stage_launch` (function, line 760) `static int stage_launch(browser_window *w, fetch_job *j)`
+  - `fonts_drop` (function, line 771) `void fonts_drop(pgl_fonts *f)`
+  - `fonts_sync` (function, line 780) `void fonts_sync(browser_window *w)`
+  - `show_images` (function, line 824) `void show_images(browser_window *w)`
+  - `render_current_ex` (function, line 960) `void render_current_ex(browser_window *w, int allow_js_nav)`
+  - `post_preview` (function, line 973) `static void post_preview(void *ctx, char *title, pv_view *view)`
+  - `render_current` (function, line 1023) `void render_current(browser_window *w)`
+  - `show_busy` (function, line 1056) `void show_busy(browser_window *w)`
+  - `show_fetch_error` (function, line 1065) `void show_fetch_error(browser_window *w, const char *url, sf_status ss,
                          ...`
-  - `identity_load` (function, line 1123) `void identity_load(browser_window *w)`
+  - `identity_load` (function, line 1132) `void identity_load(browser_window *w)`
   - `records` (function, line 3) `* completion records (spec/page_load.md, spec/image_loader.md). */ #define _GNU_SOURCE #include "bui_shared.h"...`
   - `string` (function, line 427) `* or an empty string (unset, blocked, or off by caps.images), so there is no * decision to re-check, unlike...`
   - `toggle` (function, line 489) `* No network: a capability toggle (images/CSS) re-renders from cache. Does nothing * when there is no cached source...`
-  - `window` (function, line 705) `* after the first paint and no fetch thread ever reads the window (spec/subreq_async.md). */ g->nctx =...`
-  - `ALIVE` (function, line 921) `* keep the worker ALIVE (tab_worker): its handlers, timers and the console REPL run in it. */...`
+  - `window` (function, line 713) `* after the first paint and no fetch thread ever reads the window (spec/subreq_async.md). */ g->nctx =...`
+  - `ALIVE` (function, line 930) `* keep the worker ALIVE (tab_worker): its handlers, timers and the console REPL run in it. */...`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/gui/bui_shared.h)
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/gui/bui_shared.h)
 
 ## gui/bui_flow.c
 - Doc: ibx_advance: Advances the pen by the inter-word space `adv` before a word.
@@ -96,7 +97,7 @@ Previous: [KB_gui.md](Agent-KB_gui)
   - `time` (function, line 683) `* paint time (an icon button that is a flex item). */ r->x_off = repl_row_shift(doc, b, avail - sw);`
   - `box` (function, line 700) `* declared intrinsic size reserves that box (broken-image parity);`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/gui/bui_shared.h)
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/gui/bui_shared.h)
 
 ## gui/bui_frame.c
 - Doc: geom_add_layout: The rows and boxes of one layout (the page's or an out-of-flow subtree's own)...
@@ -136,7 +137,7 @@ Previous: [KB_gui.md](Agent-KB_gui)
                        ...`
   - `once` (function, line 526) `* box the layout never placed loads at once (fail open);`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/gui/bui_shared.h)
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/gui/bui_shared.h)
 
 ## gui/bui_freebug.c
 - Doc: fbw_split_y: bui_freebug — Freebug, the developer console in its own Wayland window...
@@ -169,21 +170,21 @@ Previous: [KB_gui.md](Agent-KB_gui)
   - `freebug_owns_surface` (function, line 486) `int freebug_owns_surface(const browser_window *w, const struct wl_surface *sf)`
   - `freebug_is_open` (function, line 490) `int freebug_is_open(const browser_window *w)`
   - `freebug_repl_worker` (function, line 497) `static tab *freebug_repl_worker(browser_window *w)`
-  - `freebug_pane_refresh` (function, line 534) `static void freebug_pane_refresh(browser_window *w)`
-  - `freebug_set_tab` (function, line 571) `static void freebug_set_tab(browser_window *w, int which)`
-  - `freebug_panes_invalidate` (function, line 589) `void freebug_panes_invalidate(browser_window *w)`
-  - `freebug_eval` (function, line 596) `static void freebug_eval(browser_window *w)`
-  - `freebug_set_editor` (function, line 639) `static void freebug_set_editor(freebug_window *fb, const char *s)`
-  - `freebug_complete` (function, line 647) `static void freebug_complete(browser_window *w)`
-  - `freebug_handle_key` (function, line 677) `void freebug_handle_key(browser_window *w, xkb_keysym_t sym,
+  - `freebug_pane_refresh` (function, line 535) `static void freebug_pane_refresh(browser_window *w)`
+  - `freebug_set_tab` (function, line 572) `static void freebug_set_tab(browser_window *w, int which)`
+  - `freebug_panes_invalidate` (function, line 590) `void freebug_panes_invalidate(browser_window *w)`
+  - `freebug_eval` (function, line 597) `static void freebug_eval(browser_window *w)`
+  - `freebug_set_editor` (function, line 640) `static void freebug_set_editor(freebug_window *fb, const char *s)`
+  - `freebug_complete` (function, line 648) `static void freebug_complete(browser_window *w)`
+  - `freebug_handle_key` (function, line 678) `void freebug_handle_key(browser_window *w, xkb_keysym_t sym,
                                const...`
-  - `freebug_pointer_button` (function, line 730) `void freebug_pointer_button(browser_window *w, uint32_t serial,
+  - `freebug_pointer_button` (function, line 731) `void freebug_pointer_button(browser_window *w, uint32_t serial,
                                  ...`
-  - `freebug_pointer_motion` (function, line 759) `void freebug_pointer_motion(browser_window *w)`
-  - `freebug_pointer_axis` (function, line 781) `void freebug_pointer_axis(browser_window *w, wl_fixed_t value)`
+  - `freebug_pointer_motion` (function, line 760) `void freebug_pointer_motion(browser_window *w)`
+  - `freebug_pointer_axis` (function, line 782) `void freebug_pointer_axis(browser_window *w, wl_fixed_t value)`
   - `sees` (function, line 504) `* what the user already sees (present-trust included). */ wc_caps wc = page_wc(w);`
   - `_GNU_SOURCE` (macro, line 5) `#define _GNU_SOURCE`
-- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/gui/bui_shared.h)
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/gui/bui_shared.h)
 
 ## gui/bui_hit.c
 - Doc: hit_scroll: The scroll the last frame was painted at: w->scroll clamped to the page, exactly as...
@@ -241,7 +242,7 @@ static void scrol...`
   - `box` (function, line 149) `* frame box (an embedded player) whose frame -- else the top document -- carries a video. * *host_out is the frame...`
   - `fragment` (function, line 227) `* fragment (not just linked ones): cursor:pointer commonly styles a non-link * clickable element (a JS-driven...`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/gui/bui_shared.h)
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/gui/bui_shared.h)
 
 ## gui/bui_items.c
 - Doc: run_is_content: Whether a run is real content, as opposed to the empty or whitespace-only...
@@ -317,7 +318,7 @@ static d...`
   - `width` (function, line 629) `* the line: the layout spends its width (reconcile_boxes_below), so the * measure must too, or the label wraps...`
   - `layout` (function, line 902) `* hypothetical size in the real layout (Flexbox 9.2.3). */ if (ibd != NULL && ibd->box_min_w > 0) base =...`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/gui/bui_shared.h)
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/gui/bui_shared.h)
 
 ## gui/bui_keys.c
 - Doc: mime_is_text: bui_keys — clipboard (wl_data_device), keyboard input through xkbcommon and the...
@@ -385,7 +386,7 @@ static d...`
   - `control` (function, line 3) `* bar control (spec/find_text.md). */ #define _GNU_SOURCE #include "bui_shared.h" static void...`
   - `loop` (function, line 189) `* we return to the event loop (without this, the clipboard offer stays queued * and a paste that follows immediately...`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/gui/bui_shared.h)
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/gui/bui_shared.h)
 
 ## gui/bui_layout.h
 - Doc: rc_box: One painted block box (Hito 23b-8 Step C): a border-box rectangle in layout space with...
@@ -474,8 +475,8 @@ static d...`
   - `FBW_COPY_BTN_H` (macro, line 762) `#define FBW_COPY_BTN_H`
   - `TIMING_QUIET_MS` (macro, line 795) `#define TIMING_QUIET_MS`
   - `GUI_EVAL_DEFAULT_AFTER_MS` (macro, line 803) `#define GUI_EVAL_DEFAULT_AFTER_MS`
-- Depends on: [`gui/bui_window.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/gui/bui_window.h)
-- Imported by: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/4f2d7db1093eaf34b12e30b5201d5071008faf2b/gui/bui_shared.h)
+- Depends on: [`gui/bui_window.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/gui/bui_window.h)
+- Imported by: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/784fdb6645fadebee26fdd4bbecba906be39705e/gui/bui_shared.h)
 
 
 Next: [KB_gui_p3.md](Agent-KB_gui_p3)
