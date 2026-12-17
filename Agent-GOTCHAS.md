@@ -4,72 +4,72 @@
 
 These files have the most connections. Changes here have high blast radius.
 
-- [`gui/bui_window.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/gui/bui_window.h) (score: 177.60, imported by 1 files)
-- [`src/tab_internal.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/src/tab_internal.h) (score: 110.80, imported by 6 files)
-- [`include/css.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/css.h) (score: 105.00, imported by 42 files)
-- [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/gui/bui_shared.h) (score: 99.70, imported by 28 files)
-- [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/js_sandbox.h) (score: 75.80, imported by 36 files)
-- [`src/page_view_internal.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/src/page_view_internal.h) (score: 70.10, imported by 8 files)
-- [`src/css_internal.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/src/css_internal.h) (score: 67.80, imported by 6 files)
-- [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/src/freedom.c) (score: 67.00)
-- [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/html_parse.h) (score: 58.60, imported by 28 files)
+- [`gui/bui_window.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/gui/bui_window.h) (score: 177.60, imported by 1 files)
+- [`src/tab_internal.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/tab_internal.h) (score: 110.80, imported by 6 files)
+- [`include/css.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/css.h) (score: 105.00, imported by 42 files)
+- [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/gui/bui_shared.h) (score: 99.70, imported by 28 files)
+- [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/js_sandbox.h) (score: 75.80, imported by 36 files)
+- [`src/page_view_internal.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/page_view_internal.h) (score: 70.10, imported by 8 files)
+- [`src/css_internal.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/css_internal.h) (score: 67.80, imported by 6 files)
+- [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/freedom.c) (score: 67.00)
+- [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/html_parse.h) (score: 58.60, imported by 28 files)
 
 ## Blast Radius (change impact)
 
 Editing these files can break the listed number of dependents. Run their tests after any change.
 
-- [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/page_view.h) -- 17 direct, 76 total dependents
-- [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/css_decl.h) -- 12 direct, 68 total dependents
-- [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/freedom_config.h) -- 15 direct, 67 total dependents
-- [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/flex_layout.h) -- 13 direct, 66 total dependents
-- [`include/mse_store.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/mse_store.h) -- 4 direct, 61 total dependents
-- [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/box_style.h) -- 12 direct, 58 total dependents
-- [`include/mse_wire.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/mse_wire.h) -- 6 direct, 58 total dependents
-- [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/css_color.h) -- 15 direct, 57 total dependents
-- [`include/req_meta.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/req_meta.h) -- 8 direct, 55 total dependents
-- [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/anti_fp.h) -- 8 direct, 54 total dependents
+- [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/page_view.h) -- 17 direct, 76 total dependents
+- [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/css_decl.h) -- 12 direct, 68 total dependents
+- [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/freedom_config.h) -- 15 direct, 67 total dependents
+- [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/flex_layout.h) -- 13 direct, 66 total dependents
+- [`include/mse_store.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/mse_store.h) -- 4 direct, 61 total dependents
+- [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/dom.h) -- 25 direct, 60 total dependents
+- [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/box_style.h) -- 12 direct, 58 total dependents
+- [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/css_color.h) -- 15 direct, 58 total dependents
+- [`include/mse_wire.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/mse_wire.h) -- 6 direct, 58 total dependents
+- [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/html_parse.h) -- 28 direct, 57 total dependents
 
 ## Hotspots (complexity + centrality)
 
-- [`gui/bui_window.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/gui/bui_window.h) -- complexity: 0.2, centrality: 1.0, combined: 0.7
-- [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/gui/bui_shared.h) -- complexity: 1.0, centrality: 0.2, combined: 0.5
-- [`src/tab_internal.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/src/tab_internal.h) -- complexity: 0.3, centrality: 0.6, combined: 0.4
-- [`src/page_view_internal.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/src/page_view_internal.h) -- complexity: 0.5, centrality: 0.3, combined: 0.4
-- [`src/css_internal.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/src/css_internal.h) -- complexity: 0.5, centrality: 0.2, combined: 0.3
-- [`include/css.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/css.h) -- complexity: 0.4, centrality: 0.2, combined: 0.3
-- [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/src/freedom.c) -- complexity: 0.1, centrality: 0.3, combined: 0.3
-- [`src/js_dom.c`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/src/js_dom.c) -- complexity: 0.2, centrality: 0.2, combined: 0.2
-- [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/page_view.h) -- complexity: 0.3, centrality: 0.1, combined: 0.2
-- [`src/secure_fetch.c`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/src/secure_fetch.c) -- complexity: 0.2, centrality: 0.1, combined: 0.2
+- [`gui/bui_window.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/gui/bui_window.h) -- complexity: 0.2, centrality: 1.0, combined: 0.7
+- [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/gui/bui_shared.h) -- complexity: 1.0, centrality: 0.2, combined: 0.5
+- [`src/tab_internal.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/tab_internal.h) -- complexity: 0.3, centrality: 0.6, combined: 0.4
+- [`src/page_view_internal.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/page_view_internal.h) -- complexity: 0.5, centrality: 0.3, combined: 0.4
+- [`src/css_internal.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/css_internal.h) -- complexity: 0.5, centrality: 0.2, combined: 0.3
+- [`include/css.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/css.h) -- complexity: 0.4, centrality: 0.2, combined: 0.3
+- [`src/freedom.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/freedom.c) -- complexity: 0.1, centrality: 0.3, combined: 0.3
+- [`src/js_dom.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_dom.c) -- complexity: 0.2, centrality: 0.2, combined: 0.2
+- [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/page_view.h) -- complexity: 0.3, centrality: 0.1, combined: 0.2
+- [`src/secure_fetch.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/secure_fetch.c) -- complexity: 0.2, centrality: 0.1, combined: 0.2
 
 ## Dependency Cycles
 
 Circular dependencies. Refactor to break the cycle.
 
-- [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/js_dom.h) -> [`include/js_location.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/js_location.h) -> [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/js_dom.h)
+- [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/js_dom.h) -> [`include/js_location.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/js_location.h) -> [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/js_dom.h)
 
 ## Layer Violations
 
-- [`include/http_cache.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/http_cache.h) (presentation) -> [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/local_store.h) (data_access): presentation must not import data_access
-- [`src/http_cache.c`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/src/http_cache.c) (presentation) -> [`include/disk_store.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/disk_store.h) (data_access): presentation must not import data_access
-- [`src/render_doc.c`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/src/render_doc.c) (presentation) -> [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/data_url.h) (data_access): presentation must not import data_access
-- [`src/render_policy.c`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/src/render_policy.c) (presentation) -> [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/data_url.h) (data_access): presentation must not import data_access
-- [`tests/test_about_page.c`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/tests/test_about_page.c) (testing) -> [`include/about_page.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/about_page.h) (presentation): testing must not import presentation
-- [`tests/test_box_tree.c`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/tests/test_box_tree.c) (testing) -> [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/page_view.h) (presentation): testing must not import presentation
-- [`tests/test_chrome_layout.c`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/tests/test_chrome_layout.c) (testing) -> [`include/chrome_layout.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/chrome_layout.h) (presentation): testing must not import presentation
-- [`tests/test_css.c`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/tests/test_css.c) (testing) -> [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/flex_layout.h) (presentation): testing must not import presentation
-- [`tests/test_dom_debug.c`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/tests/test_dom_debug.c) (testing) -> [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/flex_layout.h) (presentation): testing must not import presentation
-- [`tests/test_dom_debug.c`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/tests/test_dom_debug.c) (testing) -> [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/page_view.h) (presentation): testing must not import presentation
+- [`include/http_cache.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/http_cache.h) (presentation) -> [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/local_store.h) (data_access): presentation must not import data_access
+- [`src/http_cache.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/http_cache.c) (presentation) -> [`include/disk_store.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/disk_store.h) (data_access): presentation must not import data_access
+- [`src/render_doc.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/render_doc.c) (presentation) -> [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/data_url.h) (data_access): presentation must not import data_access
+- [`src/render_policy.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/render_policy.c) (presentation) -> [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/data_url.h) (data_access): presentation must not import data_access
+- [`tests/test_about_page.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/tests/test_about_page.c) (testing) -> [`include/about_page.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/about_page.h) (presentation): testing must not import presentation
+- [`tests/test_box_tree.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/tests/test_box_tree.c) (testing) -> [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/page_view.h) (presentation): testing must not import presentation
+- [`tests/test_chrome_layout.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/tests/test_chrome_layout.c) (testing) -> [`include/chrome_layout.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/chrome_layout.h) (presentation): testing must not import presentation
+- [`tests/test_css.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/tests/test_css.c) (testing) -> [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/flex_layout.h) (presentation): testing must not import presentation
+- [`tests/test_dom_debug.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/tests/test_dom_debug.c) (testing) -> [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/flex_layout.h) (presentation): testing must not import presentation
+- [`tests/test_dom_debug.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/tests/test_dom_debug.c) (testing) -> [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/page_view.h) (presentation): testing must not import presentation
 
 ## Dataflow Issues (INFERRED, review each lead)
 
-- [`fuzz/fuzz_fb_cmdline.c:7`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/fuzz/fuzz_fb_cmdline.c#L7) `LLVMFuzzerTestOneInput` [UNCHECKED_ALLOC] `cut`: Result of allocator stored in `cut` is never checked against NULL.
-- [`fuzz/fuzz_fb_cmdline.c:7`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/fuzz/fuzz_fb_cmdline.c#L7) `LLVMFuzzerTestOneInput` [UNCHECKED_ALLOC] `t`: Result of allocator stored in `t` is never checked against NULL.
-- [`gui/bui_border.c:98`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/gui/bui_border.c#L98) `paint_box_borders` [DEAD_STORE] `bw`: `bw` assigned at line 98 but never read afterwards.
-- [`gui/bui_border.c:115`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/gui/bui_border.c#L115) `paint_box_borders` [DEAD_STORE] `on`: `on` assigned at line 115 but never read afterwards.
-- [`gui/bui_border.c:164`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/gui/bui_border.c#L164) `cairo_set_dash` [DEAD_STORE] `on`: `on` assigned at line 164 but never read afterwards.
-- [`gui/bui_border.c:199`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/gui/bui_border.c#L199) `convention` [DEAD_STORE] `nr`: `nr` assigned at line 199 but never read afterwards.
-- [`gui/bui_border.c:200`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/gui/bui_border.c#L200) `convention` [DEAD_STORE] `ng`: `ng` assigned at line 200 but never read afterwards.
-- [`gui/bui_border.c:201`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/gui/bui_border.c#L201) `convention` [DEAD_STORE] `nb`: `nb` assigned at line 201 but never read afterwards.
-- [`gui/bui_boxes.c:98`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/gui/bui_boxes.c#L98) `close_top_box` [DEAD_STORE] `capped`: `capped` assigned at line 98 but never read afterwards.
-- [`gui/bui_boxes.c:883`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/gui/bui_boxes.c#L883) `reconcile_boxes_below` [DEAD_STORE] `n`: `n` assigned at line 883 but never read afterwards.
+- [`fuzz/fuzz_fb_cmdline.c:7`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/fuzz/fuzz_fb_cmdline.c#L7) `LLVMFuzzerTestOneInput` [UNCHECKED_ALLOC] `cut`: Result of allocator stored in `cut` is never checked against NULL.
+- [`fuzz/fuzz_fb_cmdline.c:7`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/fuzz/fuzz_fb_cmdline.c#L7) `LLVMFuzzerTestOneInput` [UNCHECKED_ALLOC] `t`: Result of allocator stored in `t` is never checked against NULL.
+- [`gui/bui_border.c:98`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/gui/bui_border.c#L98) `paint_box_borders` [DEAD_STORE] `bw`: `bw` assigned at line 98 but never read afterwards.
+- [`gui/bui_border.c:115`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/gui/bui_border.c#L115) `paint_box_borders` [DEAD_STORE] `on`: `on` assigned at line 115 but never read afterwards.
+- [`gui/bui_border.c:164`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/gui/bui_border.c#L164) `cairo_set_dash` [DEAD_STORE] `on`: `on` assigned at line 164 but never read afterwards.
+- [`gui/bui_border.c:199`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/gui/bui_border.c#L199) `convention` [DEAD_STORE] `nr`: `nr` assigned at line 199 but never read afterwards.
+- [`gui/bui_border.c:200`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/gui/bui_border.c#L200) `convention` [DEAD_STORE] `ng`: `ng` assigned at line 200 but never read afterwards.
+- [`gui/bui_border.c:201`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/gui/bui_border.c#L201) `convention` [DEAD_STORE] `nb`: `nb` assigned at line 201 but never read afterwards.
+- [`gui/bui_boxes.c:98`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/gui/bui_boxes.c#L98) `close_top_box` [DEAD_STORE] `capped`: `capped` assigned at line 98 but never read afterwards.
+- [`gui/bui_boxes.c:883`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/gui/bui_boxes.c#L883) `reconcile_boxes_below` [DEAD_STORE] `n`: `n` assigned at line 883 but never read afterwards.

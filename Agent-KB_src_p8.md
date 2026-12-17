@@ -1,6 +1,51 @@
 # Subsystem: src (page 8 of 14)
 Previous: [KB_src_p7.md](Agent-KB_src_p7)
 
+## src/js_native.c
+- Doc: jn_css_ok: __cssOk(decl): 1 when the cascade keeps `decl` ("prop: value") whole.
+- Layer: utility
+- Language: c
+- Symbols:
+  - `jn_class_id` (function, line 16) `JSClassID jn_class_id(JSRuntime *rt, JSClassID *id)`
+  - `jn_host_eval` (function, line 26) `JSValue jn_host_eval(JSContext *c, const char *src, size_t len, const char *name)`
+  - `jn_css_ok` (function, line 36) `static JSValue jn_css_ok(JSContext *c, JSValueConst this_val, int argc, JSValueConst *argv)`
+  - `jn_seal` (function, line 276) `int jn_seal(js_context *ctx)`
+  - `IMPL` (function, line 144) `* implementations move to IMPL (reached by the receiver's prototype chain), never seen by the page. * A page...`
+  - `JN_SUPPORTS_MAX` (macro, line 14) `#define JN_SUPPORTS_MAX`
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/css.h), [`include/js_idl.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/js_idl.h), [`include/js_native.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/js_native.h), [`src/js_idl_len.inc`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_idl_len.inc), [`src/js_idl_parent.inc`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_idl_parent.inc), [`src/js_native_internal.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_native_internal.h)
+
+## src/js_native_internal.h
+- Doc: js_context: One engine value the host keeps for the lifetime of a context, out of the page's...
+- Layer: utility
+- Language: h
+- Symbols:
+  - `js_context` (struct, line 20)
+  - `js_host_slot` (function, line 21) `JSValue *js_host_slot(struct js_context *ctx);`
+  - `FREEDOM_JS_NATIVE_INTERNAL_H` (macro, line 6) `#define FREEDOM_JS_NATIVE_INTERNAL_H`
+- Imported by: [`src/js_canvas.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_canvas.c), [`src/js_crypto.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_crypto.c), [`src/js_cssom.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_cssom.c), [`src/js_custom_elements.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_custom_elements.c), [`src/js_doc_all.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_doc_all.c), [`src/js_dom.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_dom.c), [`src/js_dom_ext.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_dom_ext.c), [`src/js_embed.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_embed.c), [`src/js_env.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_env.c), [`src/js_event_model.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_event_model.c), [`src/js_event_target.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_event_target.c), [`src/js_events.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_events.c), [`src/js_fetch.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_fetch.c), [`src/js_idl.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_idl.c), [`src/js_inner_text.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_inner_text.c), [`src/js_link.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_link.c), [`src/js_location.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_location.c), [`src/js_media.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_media.c), [`src/js_mse.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_mse.c), [`src/js_native.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_native.c), [`src/js_reflect.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_reflect.c), [`src/js_trusted.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_trusted.c), [`src/js_url.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_url.c), [`src/js_wasm.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_wasm.c), [`src/js_webauthn.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_webauthn.c), [`src/js_webgl.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_webgl.c)
+
+## src/js_policy.c
+- Doc: eq_ci: js_policy — implementation: pure per-host JavaScript policy decision.
+- Layer: business_logic
+- Language: c
+- Symbols:
+  - `eq_ci` (function, line 12) `static int eq_ci(const char *a, const char *b)`
+  - `jsp_enabled` (function, line 22) `bool jsp_enabled(jsp_mode mode, int host_allowlisted)`
+  - `jsp_trusted` (function, line 31) `bool jsp_trusted(bool js_enabled, int host_allowlisted)`
+  - `jsp_present_trusted` (function, line 35) `bool jsp_present_trusted(int host_allowlisted)`
+  - `jsp_mode_from_str` (function, line 39) `jsp_mode jsp_mode_from_str(const char *s)`
+  - `jsp_mode_str` (function, line 51) `const char *jsp_mode_str(jsp_mode mode)`
+- Depends on: [`include/js_policy.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/js_policy.h)
+
+## src/js_reflect.c
+- Layer: utility
+- Language: c
+- Symbols:
+  - `run` (function, line 393) `static int run(js_context *jc, const char *src, size_t len, const char *name)`
+  - `jrf_install` (function, line 403) `int jrf_install(js_context *ctx)`
+  - `jrf_install_navigator` (function, line 407) `int jrf_install_navigator(js_context *ctx)`
+- Depends on: [`include/js_reflect.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/js_reflect.h), [`src/js_native_internal.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_native_internal.h)
+
 ## src/js_sandbox.c
 - Doc: js_mem_state: We enforce the heap cap ourselves (not via JS_SetMemoryLimit, whose check runs...
 - Layer: utility
@@ -85,7 +130,7 @@ Previous: [KB_src_p7.md](Agent-KB_src_p7)
   - `JS_PROFILE_SLOTS` (macro, line 35) `#define JS_PROFILE_SLOTS`
   - `JS_PROFILE_KEY_MAX` (macro, line 36) `#define JS_PROFILE_KEY_MAX`
   - `JS_MODULE_URL_MAX` (macro, line 933) `#define JS_MODULE_URL_MAX`
-- Depends on: [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/js_sandbox.h)
+- Depends on: [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/js_sandbox.h)
 
 ## src/js_trusted.c
 - Doc: ws_payload: } void jt_ws_ops_free(jt_ws_op *ops, size_t n) { if (ops == NULL) return; for...
@@ -113,7 +158,7 @@ Previous: [KB_src_p7.md](Agent-KB_src_p7)
 static const char JT_W...`
   - `jt_enable_worker` (function, line 833) `jd_status jt_enable_worker(js_context *ctx)`
   - `JT_IO_MAX_STR` (macro, line 60) `#define JT_IO_MAX_STR`
-- Depends on: [`include/js_trusted.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/js_trusted.h), [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/web_storage.h), [`src/js_native_internal.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/src/js_native_internal.h)
+- Depends on: [`include/js_trusted.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/js_trusted.h), [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/web_storage.h), [`src/js_native_internal.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_native_internal.h)
 
 ## src/js_url.c
 - Doc: parts: "    toJSON(){ return V(this)[HREF]; }\n" "    static canParse(url,base=undefined){...
@@ -126,7 +171,7 @@ static const char JT_W...`
   - `ju_parse` (function, line 90) `static JSValue ju_parse(JSContext *ctx, JSValueConst self, int argc, JSValueConst *argv)`
   - `ju_set` (function, line 108) `static JSValue ju_set(JSContext *ctx, JSValueConst self, int argc, JSValueConst *argv)`
   - `ju_install` (function, line 129) `int ju_install(js_context *jc)`
-- Depends on: [`include/js_url.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/js_url.h), [`include/url_whatwg.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/url_whatwg.h), [`src/js_native_internal.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/src/js_native_internal.h)
+- Depends on: [`include/js_url.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/js_url.h), [`include/url_whatwg.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/url_whatwg.h), [`src/js_native_internal.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_native_internal.h)
 
 ## src/js_wasm.c
 - Doc: name_js: } } static JSValue to_js(JSContext *ctx, const wasm_val_t *v) { switch (v->kind) { case...
@@ -165,14 +210,14 @@ static const char JT_W...`
   - `n_global_set` (function, line 556) `static JSValue n_global_set(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)`
   - `n_table_len` (function, line 573) `static JSValue n_table_len(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)`
   - `jw_install` (function, line 676) `jd_status jw_install(js_context *ctx)`
-- Depends on: [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/freedom_config.h), [`include/js_wasm.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/js_wasm.h), [`include/wamr_glue.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/wamr_glue.h), [`src/js_native_internal.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/src/js_native_internal.h)
+- Depends on: [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/freedom_config.h), [`include/js_wasm.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/js_wasm.h), [`include/wamr_glue.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/wamr_glue.h), [`src/js_native_internal.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_native_internal.h)
 
 ## src/js_webauthn.c
 - Layer: utility
 - Language: c
 - Symbols:
   - `jwa_install` (function, line 102) `int jwa_install(js_context *jc)`
-- Depends on: [`include/js_webauthn.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/js_webauthn.h), [`src/js_native_internal.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/src/js_native_internal.h)
+- Depends on: [`include/js_webauthn.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/js_webauthn.h), [`src/js_native_internal.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_native_internal.h)
 
 ## src/js_webgl.c
 - Doc: n_create: for (uint32_t i = 0; i < GLW_MAX_CONTEXTS; ++i) free(st->s[i].b); free(st); } static...
@@ -190,7 +235,7 @@ static const char JT_W...`
   - `n_op` (function, line 88) `static JSValue n_op(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)`
   - `n_size` (function, line 130) `static JSValue n_size(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)`
   - `jgl_install` (function, line 479) `jd_status jgl_install(js_context *ctx, jgl_exec_fn exec, void *user)`
-- Depends on: [`include/gl_wire.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/gl_wire.h), [`include/js_webgl.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/js_webgl.h), [`src/js_native_internal.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/src/js_native_internal.h), [`src/js_webgl_consts.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/src/js_webgl_consts.h)
+- Depends on: [`include/gl_wire.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/gl_wire.h), [`include/js_webgl.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/js_webgl.h), [`src/js_native_internal.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_native_internal.h), [`src/js_webgl_consts.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_webgl_consts.h)
 
 ## src/js_webgl_consts.h
 - Doc: WebGL constants (generated once from the GLES 2/3 headers plus the WebGL-only names).
@@ -198,7 +243,7 @@ static const char JT_W...`
 - Language: h
 - Symbols:
   - `FREEDOM_JS_WEBGL_CONSTS_H` (macro, line 3) `#define FREEDOM_JS_WEBGL_CONSTS_H`
-- Imported by: [`src/js_webgl.c`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/src/js_webgl.c)
+- Imported by: [`src/js_webgl.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_webgl.c)
 
 ## src/json_lite.c
 - Doc: parse_string: for (int k = 0; k < 4; ++k) { char c = p->s[p->i + (size_t)k]; v <<= 4; if (c >=...
@@ -207,36 +252,38 @@ static const char JT_W...`
 - Symbols:
   - `jsl_node` (struct, line 9)
   - `jsl_doc` (struct, line 20)
-  - `parser` (struct, line 27)
-  - `wbuf` (struct, line 377)
+  - `parser` (struct, line 28)
+  - `wbuf` (struct, line 390)
   - `type` (type_alias, line 8) `typedef struct jsl_node { jsl_type type;`
-  - `grow` (function, line 34) `static int grow(void **p, size_t *cap, size_t need, size_t elem, size_t max)`
-  - `arena_put` (function, line 47) `static int arena_put(jsl_doc *d, const char *b, size_t len)`
-  - `new_node` (function, line 55) `static int new_node(jsl_doc *d, jsl_type t, int parent)`
-  - `skip_ws` (function, line 72) `static void skip_ws(parser *p)`
-  - `put_utf8` (function, line 90) `static int put_utf8(jsl_doc *d, uint32_t cp)`
-  - `hex4` (function, line 105) `static int hex4(parser *p, uint32_t *out)`
-  - `parse_string` (function, line 122) `static int parse_string(parser *p, size_t *off, size_t *len)`
-  - `parse_number` (function, line 178) `static int parse_number(parser *p, double *out)`
-  - `lit` (function, line 210) `static int lit(parser *p, const char *w)`
-  - `parse_value` (function, line 218) `static int parse_value(parser *p)`
-  - `jsl_parse` (function, line 301) `jsl_doc *jsl_parse(const char *text, size_t len, unsigned flags)`
-  - `at` (function, line 312) `static const jsl_node *at(const jsl_doc *d, int node)`
-  - `jsl_root` (function, line 317) `int jsl_root(const jsl_doc *d)`
-  - `jsl_type_of` (function, line 319) `jsl_type jsl_type_of(const jsl_doc *d, int node)`
-  - `jsl_str` (function, line 324) `const char *jsl_str(const jsl_doc *d, int node, size_t *len)`
-  - `jsl_num` (function, line 331) `double jsl_num(const jsl_doc *d, int node)`
-  - `jsl_len` (function, line 336) `size_t jsl_len(const jsl_doc *d, int node)`
-  - `jsl_at` (function, line 341) `int jsl_at(const jsl_doc *d, int node, size_t i)`
-  - `jsl_key_at` (function, line 349) `const char *jsl_key_at(const jsl_doc *d, int node, size_t i, size_t *len)`
-  - `jsl_get` (function, line 357) `int jsl_get(const jsl_doc *d, int node, const char *key)`
-  - `jsl_get_str` (function, line 369) `const char *jsl_get_str(const jsl_doc *d, int node, const char *key)`
-  - `wput` (function, line 379) `static void wput(wbuf *w, const char *s, size_t len)`
-  - `wstr` (function, line 388) `static void wstr(wbuf *w, const char *s, size_t len)`
-  - `wnum` (function, line 410) `static void wnum(wbuf *w, double v)`
-  - `jsl_write` (function, line 418) `char *jsl_write(const jsl_doc *d, int node, size_t *len)`
-  - `jsl_free` (function, line 459) `void jsl_free(jsl_doc *d)`
-- Depends on: [`include/json_lite.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/json_lite.h)
+  - `grow` (function, line 35) `static int grow(void **p, size_t *cap, size_t need, size_t elem, size_t max)`
+  - `arena_put` (function, line 48) `static int arena_put(jsl_doc *d, const char *b, size_t len)`
+  - `new_node` (function, line 56) `static int new_node(jsl_doc *d, jsl_type t, int parent)`
+  - `skip_ws` (function, line 73) `static void skip_ws(parser *p)`
+  - `put_utf8` (function, line 91) `static int put_utf8(jsl_doc *d, uint32_t cp)`
+  - `hex4` (function, line 106) `static int hex4(parser *p, uint32_t *out)`
+  - `parse_string` (function, line 123) `static int parse_string(parser *p, size_t *off, size_t *len)`
+  - `parse_number` (function, line 179) `static int parse_number(parser *p, double *out)`
+  - `lit` (function, line 211) `static int lit(parser *p, const char *w)`
+  - `parse_value` (function, line 219) `static int parse_value(parser *p)`
+  - `jsl_parse` (function, line 302) `jsl_doc *jsl_parse(const char *text, size_t len, unsigned flags)`
+  - `at` (function, line 314) `static const jsl_node *at(const jsl_doc *d, int node)`
+  - `jsl_root` (function, line 319) `int jsl_root(const jsl_doc *d)`
+  - `jsl_type_of` (function, line 321) `jsl_type jsl_type_of(const jsl_doc *d, int node)`
+  - `jsl_str` (function, line 326) `const char *jsl_str(const jsl_doc *d, int node, size_t *len)`
+  - `jsl_num` (function, line 333) `double jsl_num(const jsl_doc *d, int node)`
+  - `jsl_len` (function, line 338) `size_t jsl_len(const jsl_doc *d, int node)`
+  - `jsl_at` (function, line 343) `int jsl_at(const jsl_doc *d, int node, size_t i)`
+  - `jsl_first` (function, line 351) `int jsl_first(const jsl_doc *d, int node)`
+  - `jsl_next` (function, line 357) `int jsl_next(const jsl_doc *d, int child)`
+  - `jsl_key_at` (function, line 362) `const char *jsl_key_at(const jsl_doc *d, int node, size_t i, size_t *len)`
+  - `jsl_get` (function, line 370) `int jsl_get(const jsl_doc *d, int node, const char *key)`
+  - `jsl_get_str` (function, line 382) `const char *jsl_get_str(const jsl_doc *d, int node, const char *key)`
+  - `wput` (function, line 392) `static void wput(wbuf *w, const char *s, size_t len)`
+  - `wstr` (function, line 401) `static void wstr(wbuf *w, const char *s, size_t len)`
+  - `wnum` (function, line 423) `static void wnum(wbuf *w, double v)`
+  - `jsl_write` (function, line 431) `char *jsl_write(const jsl_doc *d, int node, size_t *len)`
+  - `jsl_free` (function, line 472) `void jsl_free(jsl_doc *d)`
+- Depends on: [`include/json_lite.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/json_lite.h)
 
 ## src/link_nav.c
 - Doc: clean_href: Removes tab/newline/CR anywhere and trims leading/trailing spaces, in place * into out.
@@ -254,7 +301,7 @@ static const char JT_W...`
   - `resolve_file` (function, line 149) `static int resolve_file(const char *base, const char *ref, char *out, size_t outsz)`
   - `ln_resolve` (function, line 172) `ln_status ln_resolve(const char *base, const char *href, ln_result *out)`
   - `ln_block_reason_text` (function, line 241) `const char *ln_block_reason_text(ln_block_reason reason)`
-- Depends on: [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/link_nav.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/url.h)
+- Depends on: [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/link_nav.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/url.h)
 
 ## src/link_preview.c
 - Doc: link_preview -- the status-strip description of a hovered link (spec/link_preview.md).
@@ -268,7 +315,7 @@ static const char JT_W...`
   - `fit` (function, line 64) `static void fit(const char *s, size_t n, size_t hoff, size_t hlen, lp_preview *out)`
   - `frag_free_len` (function, line 100) `static size_t frag_free_len(const char *base)`
   - `lp_describe` (function, line 105) `lp_status lp_describe(const char *base, const char *href, lp_preview *out)`
-- Depends on: [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/link_nav.h), [`include/link_preview.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/link_preview.h)
+- Depends on: [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/link_nav.h), [`include/link_preview.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/link_preview.h)
 
 ## src/link_sheets.c
 - Doc: has_token: struct lks_set { lks_entry e[LKS_MAX]; size_t    n; uint32_t  next_id; }; static char...
@@ -293,7 +340,7 @@ static const char JT_W...`
   - `lks_take_new` (function, line 149) `const lks_entry *lks_take_new(lks_set *s)`
   - `lks_deliver` (function, line 158) `int lks_deliver(lks_set *s, uint32_t id, const char *text, size_t len)`
   - `_GNU_SOURCE` (macro, line 4) `#define _GNU_SOURCE`
-- Depends on: [`include/link_sheets.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/link_sheets.h)
+- Depends on: [`include/link_sheets.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/link_sheets.h)
 
 ## src/local_store.c
 - Layer: data_access
@@ -340,7 +387,7 @@ static const char JT_W...`
   - `OFF_KDF` (macro, line 61) `#define OFF_KDF`
   - `OFF_SALT` (macro, line 62) `#define OFF_SALT`
   - `OFF_NONCE` (macro, line 63) `#define OFF_NONCE`
-- Depends on: [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/local_store.h)
+- Depends on: [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/local_store.h)
 
 ## src/mask_cache.c
 - Doc: One retained mask. tick orders recency (larger = more recent); buf NULL = free slot.
@@ -361,7 +408,7 @@ static const char JT_W...`
   - `mkc_put` (function, line 81) `unsigned char *mkc_put(mkc_cache *c, const mkc_key *k, int stride)`
   - `mkc_bytes` (function, line 111) `size_t mkc_bytes(const mkc_cache *c)`
   - `mkc_count` (function, line 113) `size_t mkc_count(const mkc_cache *c)`
-- Depends on: [`include/mask_cache.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/mask_cache.h)
+- Depends on: [`include/mask_cache.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/mask_cache.h)
 
 ## src/media_convert.c
 - Doc: media_convert -- decoded AVFrame to wire bytes.
@@ -378,7 +425,7 @@ static const char JT_W...`
   - `MCV_ALIGN` (macro, line 11) `#define MCV_ALIGN`
   - `MCV_BGRA_BYTES` (macro, line 12) `#define MCV_BGRA_BYTES`
   - `MCV_S16_MAX` (macro, line 13) `#define MCV_S16_MAX`
-- Depends on: [`include/media_convert.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/media_convert.h)
+- Depends on: [`include/media_convert.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/media_convert.h)
 
 ## src/media_decoder.c
 - Doc: send_error: #include <signal.h> #include <stdint.h> #include <stdio.h> #include <stdlib.h>...
@@ -411,7 +458,7 @@ static const char JT_W...`
   - `dropped` (function, line 388) `* the codec in permanent EOF state: every segment after the first decoded * one was silently dropped ("plays a...`
   - `fd` (function, line 531) `* prevent the Wayland display fd (inherited from the parent) from * surviving the exec. An inherited Wayland fd...`
   - `_POSIX_C_SOURCE` (macro, line 23) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/media_convert.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/media_convert.h), [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/media_decoder.h), [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/os_sandbox.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/util.h)
+- Depends on: [`include/media_convert.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/media_convert.h), [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/media_decoder.h), [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/os_sandbox.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/util.h)
 
 ## src/media_frames.c
 - Layer: utility
@@ -425,7 +472,7 @@ static const char JT_W...`
   - `mf_at` (function, line 40) `int mf_at(const mf_set *s, int64_t t_us)`
   - `mf_write` (function, line 48) `int mf_write(mf_io_fn wr, void *ctx, const mf_set *s)`
   - `mf_read` (function, line 63) `int mf_read(mf_io_fn rd, void *ctx, mf_set *out)`
-- Depends on: [`include/media_frames.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/media_frames.h)
+- Depends on: [`include/media_frames.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/media_frames.h)
 
 ## src/media_frames_run.c
 - Doc: rd_until: #include <string.h> #include <sys/wait.h> #include <time.h> #include <unistd.h>...
@@ -438,30 +485,7 @@ static const char JT_W...`
   - `collect` (function, line 60) `static void collect(int fd, mf_set *out, int64_t deadline)`
   - `mf_decode_media` (function, line 93) `int mf_decode_media(const uint8_t *bytes, size_t len, mf_set *out)`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/media_decoder.h), [`include/media_frames.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/media_frames.h)
-
-## src/media_probe.c
-- Doc: mp4_walk: typedef struct walk { int boxes; mpr_info *out; int have_meta; } walk; static void...
-- Layer: utility
-- Language: c
-- Symbols:
-  - `walk` (struct, line 14)
-  - `mkv` (struct, line 113)
-  - `boxes` (type_alias, line 13) `typedef struct walk { int boxes;`
-  - `scale` (type_alias, line 112) `typedef struct mkv { uint64_t scale;`
-  - `be32` (function, line 9) `static uint32_t be32(const uint8_t *p)`
-  - `be64` (function, line 12) `static uint64_t be64(const uint8_t *p)`
-  - `set_duration` (function, line 16) `static void set_duration(mpr_info *o, double d)`
-  - `set_dims` (function, line 19) `static void set_dims(mpr_info *o, uint32_t w, uint32_t h)`
-  - `mp4_walk` (function, line 28) `static void mp4_walk(walk *wk, const uint8_t *p, size_t n, int depth, uint32_t *tw, uint32_t *th,...`
-  - `is_mp4` (function, line 77) `static int is_mp4(const uint8_t *d, size_t n)`
-  - `vint` (function, line 87) `static size_t vint(const uint8_t *p, size_t n, uint64_t *v, int keep_marker, int *unknown)`
-  - `ebml_uint` (function, line 101) `static uint64_t ebml_uint(const uint8_t *p, size_t n)`
-  - `ebml_float` (function, line 107) `static double ebml_float(const uint8_t *p, size_t n)`
-  - `mkv_walk` (function, line 115) `static void mkv_walk(walk *wk, mkv *m, const uint8_t *p, size_t n, int depth,
-                   ...`
-  - `mpr_probe` (function, line 161) `mpr_status mpr_probe(const uint8_t *data, size_t len, mpr_info *out)`
-- Depends on: [`include/media_probe.h`](https://github.com/grisuno/FreeDom/blob/5b510aa9275c45665d9d23a00f8b212dad4454b8/include/media_probe.h)
+- Depends on: [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/media_decoder.h), [`include/media_frames.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/media_frames.h)
 
 
 Next: [KB_src_p9.md](Agent-KB_src_p9)
