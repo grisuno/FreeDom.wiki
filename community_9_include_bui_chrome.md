@@ -4,7 +4,7 @@
 
 ## Definition
 
-This community groups 24 file(s) rooted at `include` with dominant language c (cohesion 0.63). Central symbols: `AM_GAP_Y`, `AM_MAX_ROWS`, `AM_N`, `AM_PAD`, `AM_PANEL_W`, `AM_ROW_H`, `AM_ROW_MIN_H`, `AM_SEP_H`. Core file: [`gui/bui_chrome.c`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/gui/bui_chrome.c) (71 symbols). Documented purpose: libFuzzer harness for app_menu (spec/app_menu.md): hostile geometry (window sizes,.
+This community groups 24 file(s) rooted at `include` with dominant language c (cohesion 0.63). Central symbols: `AM_GAP_Y`, `AM_MAX_ROWS`, `AM_N`, `AM_PAD`, `AM_PANEL_W`, `AM_ROW_H`, `AM_ROW_MIN_H`, `AM_SEP_H`. Core file: [`gui/bui_chrome.c`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/gui/bui_chrome.c) (71 symbols). Documented purpose: libFuzzer harness for app_menu (spec/app_menu.md): hostile geometry (window sizes,.
 
 ## Files
 
@@ -12,82 +12,82 @@ This community groups 24 file(s) rooted at `include` with dominant language c (c
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`fuzz/fuzz_app_menu.c`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/fuzz/fuzz_app_menu.c) | c | utility | 3 | yes |
-| [`fuzz/fuzz_chrome_layout.c`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/fuzz/fuzz_chrome_layout.c) | c | presentation | 3 | yes |
-| [`fuzz/fuzz_link_preview.c`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/fuzz/fuzz_link_preview.c) | c | utility | 1 | yes |
-| [`fuzz/fuzz_url.c`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/fuzz/fuzz_url.c) | c | utility | 2 | no |
+| [`fuzz/fuzz_app_menu.c`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/fuzz/fuzz_app_menu.c) | c | utility | 3 | yes |
+| [`fuzz/fuzz_chrome_layout.c`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/fuzz/fuzz_chrome_layout.c) | c | presentation | 3 | yes |
+| [`fuzz/fuzz_link_preview.c`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/fuzz/fuzz_link_preview.c) | c | utility | 1 | yes |
+| [`fuzz/fuzz_url.c`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/fuzz/fuzz_url.c) | c | utility | 2 | no |
 
 ### `include` (5 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`include/app_menu.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/app_menu.h) | h | utility | 25 | no |
-| [`include/chrome_layout.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/chrome_layout.h) | h | presentation | 44 | no |
-| [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/link_nav.h) | h | utility | 11 | no |
-| [`include/link_preview.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/link_preview.h) | h | utility | 6 | no |
+| [`include/app_menu.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/app_menu.h) | h | utility | 25 | no |
+| [`include/chrome_layout.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/chrome_layout.h) | h | presentation | 44 | no |
+| [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/link_nav.h) | h | utility | 11 | no |
+| [`include/link_preview.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/link_preview.h) | h | utility | 6 | no |
 
 ### `src` (5 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`src/app_menu.c`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/src/app_menu.c) | c | utility | 10 | no |
-| [`src/chrome_layout.c`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/src/chrome_layout.c) | c | presentation | 22 | yes |
-| [`src/link_nav.c`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/src/link_nav.c) | c | utility | 10 | no |
-| [`src/link_preview.c`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/src/link_preview.c) | c | utility | 7 | yes |
+| [`src/app_menu.c`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/src/app_menu.c) | c | utility | 10 | no |
+| [`src/chrome_layout.c`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/src/chrome_layout.c) | c | presentation | 22 | yes |
+| [`src/link_nav.c`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/src/link_nav.c) | c | utility | 10 | no |
+| [`src/link_preview.c`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/src/link_preview.c) | c | utility | 7 | yes |
 
 ### `tests` (5 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`tests/test_app_menu.c`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/tests/test_app_menu.c) | c | testing | 8 | yes |
-| [`tests/test_chrome_layout.c`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/tests/test_chrome_layout.c) | c | testing | 20 | yes |
-| [`tests/test_link_nav.c`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/tests/test_link_nav.c) | c | testing | 22 | no |
-| [`tests/test_link_preview.c`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/tests/test_link_preview.c) | c | testing | 13 | yes |
+| [`tests/test_app_menu.c`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/tests/test_app_menu.c) | c | testing | 8 | yes |
+| [`tests/test_chrome_layout.c`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/tests/test_chrome_layout.c) | c | testing | 20 | yes |
+| [`tests/test_link_nav.c`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/tests/test_link_nav.c) | c | testing | 22 | no |
+| [`tests/test_link_preview.c`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/tests/test_link_preview.c) | c | testing | 13 | yes |
 
 ### `gui` (4 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`gui/browser_ui_internal.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/gui/browser_ui_internal.h) | h | presentation | 28 | no |
-| [`gui/bui_chrome.c`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/gui/bui_chrome.c) | c | utility | 71 | no |
-| [`gui/bui_menu.c`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/gui/bui_menu.c) | c | utility | 12 | no |
-| [`gui/bui_theme.c`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/gui/bui_theme.c) | c | utility | 6 | no |
+| [`gui/browser_ui_internal.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/gui/browser_ui_internal.h) | h | presentation | 28 | no |
+| [`gui/bui_chrome.c`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/gui/bui_chrome.c) | c | utility | 71 | no |
+| [`gui/bui_menu.c`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/gui/bui_menu.c) | c | utility | 12 | no |
+| [`gui/bui_theme.c`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/gui/bui_theme.c) | c | utility | 6 | no |
 
 *... and 4 more files in this community.*
 
 
 ## Key Symbols
 
-- `take` (function, [`fuzz/fuzz_app_menu.c:13`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/fuzz/fuzz_app_menu.c#L13)) `static double take(const uint8_t **p, size_t *n)`
-- `finite_rect` (function, [`fuzz/fuzz_app_menu.c:19`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/fuzz/fuzz_app_menu.c#L19)) `static void finite_rect(am_rect r)`
-- `LLVMFuzzerTestOneInput` (function, [`fuzz/fuzz_app_menu.c:23`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/fuzz/fuzz_app_menu.c#L23)) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
-- `take_double` (function, [`fuzz/fuzz_chrome_layout.c:15`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/fuzz/fuzz_chrome_layout.c#L15)) `static double take_double(const uint8_t **p, size_t *n)`
-- `check_rect` (function, [`fuzz/fuzz_chrome_layout.c:25`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/fuzz/fuzz_chrome_layout.c#L25)) `static void check_rect(chl_rect r)`
-- `LLVMFuzzerTestOneInput` (function, [`fuzz/fuzz_chrome_layout.c:30`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/fuzz/fuzz_chrome_layout.c#L30)) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
-- `LLVMFuzzerTestOneInput` (function, [`fuzz/fuzz_link_preview.c:11`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/fuzz/fuzz_link_preview.c#L11)) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
-- `check_split` (function, [`fuzz/fuzz_url.c:31`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/fuzz/fuzz_url.c#L31)) `static void check_split(const char *url)`
-- `LLVMFuzzerTestOneInput` (function, [`fuzz/fuzz_url.c:59`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/fuzz/fuzz_url.c#L59)) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
-- `take` (function, [`fuzz/fuzz_video_controls.c:8`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/fuzz/fuzz_video_controls.c#L8)) `static double take(const uint8_t **p, size_t *n)`
-- `LLVMFuzzerTestOneInput` (function, [`fuzz/fuzz_video_controls.c:14`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/fuzz/fuzz_video_controls.c#L14)) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
-- `FREEDOM_BROWSER_UI_INTERNAL_H` (macro, [`gui/browser_ui_internal.h:2`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/gui/browser_ui_internal.h#L2)) `#define FREEDOM_BROWSER_UI_INTERNAL_H`
-- `UI_FONT_SIZE` (macro, [`gui/browser_ui_internal.h:30`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/gui/browser_ui_internal.h#L30)) `#define UI_FONT_SIZE`
-- `UI_TEXT_MARGIN` (macro, [`gui/browser_ui_internal.h:31`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/gui/browser_ui_internal.h#L31)) `#define UI_TEXT_MARGIN`
-- `UI_HEADING_LEVELS` (macro, [`gui/browser_ui_internal.h:32`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/gui/browser_ui_internal.h#L32)) `#define UI_HEADING_LEVELS`
-- `b` (type_alias, [`gui/browser_ui_internal.h:40`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/gui/browser_ui_internal.h#L40)) `typedef struct ui_rgb { double r, g, b;` - -- presentation theme ---  Every font size, spacing and colour the renderer uses, gathered in one pl
-- `ui_rgb` (struct, [`gui/browser_ui_internal.h:41`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/gui/browser_ui_internal.h#L41))
-- `body_font` (type_alias, [`gui/browser_ui_internal.h:42`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/gui/browser_ui_internal.h#L42)) `typedef struct ui_theme { double body_font;`
-- `ui_theme` (struct, [`gui/browser_ui_internal.h:43`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/gui/browser_ui_internal.h#L43))
-- `ui_theme_mode` (enum, [`gui/browser_ui_internal.h:107`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/gui/browser_ui_internal.h#L107)) - ui_rgb url_caret; ui_rgb url_select_bg; ui_rgb accent;          /* focus ring of the URL pill, activ
-- `set_rgb` (function, [`gui/browser_ui_internal.h:120`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/gui/browser_ui_internal.h#L120)) `void set_rgb(cairo_t *cr, ui_rgb c);` - /* Selectable palettes for the options menu. typedef enum ui_theme_mode { UI_THEME_LIGHT = 0, UI_THE
-- `BUI_CHROME_FONT` (macro, [`gui/browser_ui_internal.h:127`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/gui/browser_ui_internal.h#L127)) `#define BUI_CHROME_FONT`
-- `BUI_CHROME_FONT_SIZE` (macro, [`gui/browser_ui_internal.h:128`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/gui/browser_ui_internal.h#L128)) `#define BUI_CHROME_FONT_SIZE`
-- `BUI_URL_FONT_SIZE` (macro, [`gui/browser_ui_internal.h:129`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/gui/browser_ui_internal.h#L129)) `#define BUI_URL_FONT_SIZE`
-- `bui_chrome_view` (struct, [`gui/browser_ui_internal.h:132`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/gui/browser_ui_internal.h#L132)) - ui_theme ui_theme_for(int mode);          /* maps a ui_theme_mode to a palette ui_rgb   rgb_from_pac
-- `bui_find_view` (struct, [`gui/browser_ui_internal.h:151`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/gui/browser_ui_internal.h#L151)) - const char *const *titles;       /* tab_count titles (never NULL entries) const int         *tab_loa
-- `bui_paint_findbar` (function, [`gui/browser_ui_internal.h:164`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/gui/browser_ui_internal.h#L164)) `void bui_paint_findbar(cairo_t *cr, const bui_find_view *v);`
-- `bui_chrome_font` (function, [`gui/browser_ui_internal.h:166`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/gui/browser_ui_internal.h#L166)) `void bui_chrome_font(cairo_t *cr, double size);`
-- `bui_paint_chrome` (function, [`gui/browser_ui_internal.h:168`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/gui/browser_ui_internal.h#L168)) `void bui_paint_chrome(cairo_t *cr, const bui_chrome_view *v);` - const char        *text;        /* query size_t             len, cursor; int                focused;
-- `bui_url_text_x` (function, [`gui/browser_ui_internal.h:171`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/gui/browser_ui_internal.h#L171)) `double bui_url_text_x(const bui_chrome_view *v, cairo_t *cr, double *shift);` - X where URL text starts and the horizontal shift keeping the caret visible: * the single geometry th
+- `take` (function, [`fuzz/fuzz_app_menu.c:13`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/fuzz/fuzz_app_menu.c#L13)) `static double take(const uint8_t **p, size_t *n)`
+- `finite_rect` (function, [`fuzz/fuzz_app_menu.c:19`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/fuzz/fuzz_app_menu.c#L19)) `static void finite_rect(am_rect r)`
+- `LLVMFuzzerTestOneInput` (function, [`fuzz/fuzz_app_menu.c:23`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/fuzz/fuzz_app_menu.c#L23)) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
+- `take_double` (function, [`fuzz/fuzz_chrome_layout.c:15`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/fuzz/fuzz_chrome_layout.c#L15)) `static double take_double(const uint8_t **p, size_t *n)`
+- `check_rect` (function, [`fuzz/fuzz_chrome_layout.c:25`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/fuzz/fuzz_chrome_layout.c#L25)) `static void check_rect(chl_rect r)`
+- `LLVMFuzzerTestOneInput` (function, [`fuzz/fuzz_chrome_layout.c:30`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/fuzz/fuzz_chrome_layout.c#L30)) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
+- `LLVMFuzzerTestOneInput` (function, [`fuzz/fuzz_link_preview.c:11`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/fuzz/fuzz_link_preview.c#L11)) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
+- `check_split` (function, [`fuzz/fuzz_url.c:31`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/fuzz/fuzz_url.c#L31)) `static void check_split(const char *url)`
+- `LLVMFuzzerTestOneInput` (function, [`fuzz/fuzz_url.c:59`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/fuzz/fuzz_url.c#L59)) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
+- `take` (function, [`fuzz/fuzz_video_controls.c:8`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/fuzz/fuzz_video_controls.c#L8)) `static double take(const uint8_t **p, size_t *n)`
+- `LLVMFuzzerTestOneInput` (function, [`fuzz/fuzz_video_controls.c:14`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/fuzz/fuzz_video_controls.c#L14)) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
+- `FREEDOM_BROWSER_UI_INTERNAL_H` (macro, [`gui/browser_ui_internal.h:2`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/gui/browser_ui_internal.h#L2)) `#define FREEDOM_BROWSER_UI_INTERNAL_H`
+- `UI_FONT_SIZE` (macro, [`gui/browser_ui_internal.h:30`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/gui/browser_ui_internal.h#L30)) `#define UI_FONT_SIZE`
+- `UI_TEXT_MARGIN` (macro, [`gui/browser_ui_internal.h:31`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/gui/browser_ui_internal.h#L31)) `#define UI_TEXT_MARGIN`
+- `UI_HEADING_LEVELS` (macro, [`gui/browser_ui_internal.h:32`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/gui/browser_ui_internal.h#L32)) `#define UI_HEADING_LEVELS`
+- `b` (type_alias, [`gui/browser_ui_internal.h:40`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/gui/browser_ui_internal.h#L40)) `typedef struct ui_rgb { double r, g, b;` - -- presentation theme ---  Every font size, spacing and colour the renderer uses, gathered in one pl
+- `ui_rgb` (struct, [`gui/browser_ui_internal.h:41`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/gui/browser_ui_internal.h#L41))
+- `body_font` (type_alias, [`gui/browser_ui_internal.h:42`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/gui/browser_ui_internal.h#L42)) `typedef struct ui_theme { double body_font;`
+- `ui_theme` (struct, [`gui/browser_ui_internal.h:43`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/gui/browser_ui_internal.h#L43))
+- `ui_theme_mode` (enum, [`gui/browser_ui_internal.h:107`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/gui/browser_ui_internal.h#L107)) - ui_rgb url_caret; ui_rgb url_select_bg; ui_rgb accent;          /* focus ring of the URL pill, activ
+- `set_rgb` (function, [`gui/browser_ui_internal.h:120`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/gui/browser_ui_internal.h#L120)) `void set_rgb(cairo_t *cr, ui_rgb c);` - /* Selectable palettes for the options menu. typedef enum ui_theme_mode { UI_THEME_LIGHT = 0, UI_THE
+- `BUI_CHROME_FONT` (macro, [`gui/browser_ui_internal.h:127`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/gui/browser_ui_internal.h#L127)) `#define BUI_CHROME_FONT`
+- `BUI_CHROME_FONT_SIZE` (macro, [`gui/browser_ui_internal.h:128`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/gui/browser_ui_internal.h#L128)) `#define BUI_CHROME_FONT_SIZE`
+- `BUI_URL_FONT_SIZE` (macro, [`gui/browser_ui_internal.h:129`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/gui/browser_ui_internal.h#L129)) `#define BUI_URL_FONT_SIZE`
+- `bui_chrome_view` (struct, [`gui/browser_ui_internal.h:132`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/gui/browser_ui_internal.h#L132)) - ui_theme ui_theme_for(int mode);          /* maps a ui_theme_mode to a palette ui_rgb   rgb_from_pac
+- `bui_find_view` (struct, [`gui/browser_ui_internal.h:151`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/gui/browser_ui_internal.h#L151)) - const char *const *titles;       /* tab_count titles (never NULL entries) const int         *tab_loa
+- `bui_paint_findbar` (function, [`gui/browser_ui_internal.h:164`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/gui/browser_ui_internal.h#L164)) `void bui_paint_findbar(cairo_t *cr, const bui_find_view *v);`
+- `bui_chrome_font` (function, [`gui/browser_ui_internal.h:166`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/gui/browser_ui_internal.h#L166)) `void bui_chrome_font(cairo_t *cr, double size);`
+- `bui_paint_chrome` (function, [`gui/browser_ui_internal.h:168`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/gui/browser_ui_internal.h#L168)) `void bui_paint_chrome(cairo_t *cr, const bui_chrome_view *v);` - const char        *text;        /* query size_t             len, cursor; int                focused;
+- `bui_url_text_x` (function, [`gui/browser_ui_internal.h:171`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/gui/browser_ui_internal.h#L171)) `double bui_url_text_x(const bui_chrome_view *v, cairo_t *cr, double *shift);` - X where URL text starts and the horizontal shift keeping the caret visible: * the single geometry th
 
 ## Internal vs External Edges
 
@@ -103,34 +103,34 @@ This community groups 24 file(s) rooted at `include` with dominant language c (c
 
 ## Risks
 
-- [layer strict] [`tests/test_chrome_layout.c`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/tests/test_chrome_layout.c) (testing) -> [`include/chrome_layout.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/chrome_layout.h) (presentation)
+- [layer strict] [`tests/test_chrome_layout.c`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/tests/test_chrome_layout.c) (testing) -> [`include/chrome_layout.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/chrome_layout.h) (presentation)
 
 ## Open Questions
 
-- Why do 16 file(s) lack file-level docs (e.g. [`fuzz/fuzz_url.c`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/fuzz/fuzz_url.c))? What purpose do they serve?
+- Why do 16 file(s) lack file-level docs (e.g. [`fuzz/fuzz_url.c`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/fuzz/fuzz_url.c))? What purpose do they serve?
 - What would break if the most connected file in include: bui_chrome changed?
 - Should include: bui_chrome be split, given cohesion 0.63?
 
 ## Sources
 
-- [`fuzz/fuzz_app_menu.c`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/fuzz/fuzz_app_menu.c)
-- [`fuzz/fuzz_chrome_layout.c`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/fuzz/fuzz_chrome_layout.c)
-- [`fuzz/fuzz_link_preview.c`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/fuzz/fuzz_link_preview.c)
-- [`fuzz/fuzz_url.c`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/fuzz/fuzz_url.c)
-- [`fuzz/fuzz_video_controls.c`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/fuzz/fuzz_video_controls.c)
-- [`gui/browser_ui_internal.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/gui/browser_ui_internal.h)
-- [`gui/bui_chrome.c`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/gui/bui_chrome.c)
-- [`gui/bui_menu.c`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/gui/bui_menu.c)
-- [`gui/bui_theme.c`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/gui/bui_theme.c)
-- [`include/app_menu.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/app_menu.h)
-- [`include/chrome_layout.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/chrome_layout.h)
-- [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/link_nav.h)
-- [`include/link_preview.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/link_preview.h)
-- [`include/video_controls.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/video_controls.h)
-- [`src/app_menu.c`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/src/app_menu.c)
-- [`src/chrome_layout.c`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/src/chrome_layout.c)
-- [`src/link_nav.c`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/src/link_nav.c)
-- [`src/link_preview.c`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/src/link_preview.c)
-- [`src/video_controls.c`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/src/video_controls.c)
-- [`tests/test_app_menu.c`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/tests/test_app_menu.c)
+- [`fuzz/fuzz_app_menu.c`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/fuzz/fuzz_app_menu.c)
+- [`fuzz/fuzz_chrome_layout.c`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/fuzz/fuzz_chrome_layout.c)
+- [`fuzz/fuzz_link_preview.c`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/fuzz/fuzz_link_preview.c)
+- [`fuzz/fuzz_url.c`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/fuzz/fuzz_url.c)
+- [`fuzz/fuzz_video_controls.c`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/fuzz/fuzz_video_controls.c)
+- [`gui/browser_ui_internal.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/gui/browser_ui_internal.h)
+- [`gui/bui_chrome.c`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/gui/bui_chrome.c)
+- [`gui/bui_menu.c`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/gui/bui_menu.c)
+- [`gui/bui_theme.c`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/gui/bui_theme.c)
+- [`include/app_menu.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/app_menu.h)
+- [`include/chrome_layout.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/chrome_layout.h)
+- [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/link_nav.h)
+- [`include/link_preview.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/link_preview.h)
+- [`include/video_controls.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/video_controls.h)
+- [`src/app_menu.c`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/src/app_menu.c)
+- [`src/chrome_layout.c`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/src/chrome_layout.c)
+- [`src/link_nav.c`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/src/link_nav.c)
+- [`src/link_preview.c`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/src/link_preview.c)
+- [`src/video_controls.c`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/src/video_controls.c)
+- [`tests/test_app_menu.c`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/tests/test_app_menu.c)
 - *... and 4 more*

@@ -97,7 +97,7 @@ Previous: [KB_src_p13.md](Agent-KB_src_p13)
   - `TSH_MAX_RUNS` (macro, line 1024) `#define TSH_MAX_RUNS`
   - `TSH_MEASURE_SLOTS` (macro, line 1097) `#define TSH_MEASURE_SLOTS`
   - `TSH_MEASURE_TEXT_MAX` (macro, line 1098) `#define TSH_MEASURE_TEXT_MAX`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/css.h), [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/text_shape.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/webfont.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/css.h), [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/text_shape.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/webfont.h)
 
 ## src/textfield.c
 - Layer: utility
@@ -118,7 +118,7 @@ Previous: [KB_src_p13.md](Agent-KB_src_p13)
   - `tf_text` (function, line 83) `const char *tf_text(const tf_field *f)`
   - `tf_len` (function, line 87) `size_t tf_len(const tf_field *f)`
   - `tf_cursor` (function, line 91) `size_t tf_cursor(const tf_field *f)`
-- Depends on: [`include/textfield.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/textfield.h)
+- Depends on: [`include/textfield.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/textfield.h)
 
 ## src/tls_impersonate.c
 - Doc: get_bytes: | ((uint32_t)r->p[r->off + 3] << 24); r->off += 4; return v; } static uint64_t...
@@ -146,7 +146,7 @@ Previous: [KB_src_p13.md](Agent-KB_src_p13)
   - `ti_encode_resp` (function, line 177) `size_t ti_encode_resp(const ti_resp *r, uint8_t *out, size_t out_cap)`
   - `ti_decode_resp` (function, line 196) `int ti_decode_resp(const uint8_t *in, size_t len, ti_resp *out)`
   - `ti_resp_free` (function, line 230) `void ti_resp_free(ti_resp *r)`
-- Depends on: [`include/tls_impersonate.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/tls_impersonate.h)
+- Depends on: [`include/tls_impersonate.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/tls_impersonate.h)
 
 ## src/ui_layout.c
 - Layer: presentation
@@ -156,7 +156,7 @@ Previous: [KB_src_p13.md](Agent-KB_src_p13)
   - `ui_wrap_text` (function, line 27) `ui_status ui_wrap_text(const char *text, size_t len, size_t max_cols, ui_layout *out)`
   - `ui_layout_free` (function, line 91) `void ui_layout_free(ui_layout *lay)`
   - `ui_clamp_scroll` (function, line 99) `size_t ui_clamp_scroll(size_t desired, size_t total_lines, size_t viewport_lines)`
-- Depends on: [`include/ui.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/ui.h)
+- Depends on: [`include/ui.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/ui.h)
 
 ## src/url.c
 - Doc: ci_prefix: produced; every assembly is bounded and reports overflow rather than truncate....
@@ -199,7 +199,7 @@ static int looks_like_host(const c...`
   - `url_is_extension` (function, line 718) `int url_is_extension(const char *s)`
   - `url_resolve_extension` (function, line 725) `url_status url_resolve_extension(const char *base, const char *ref, char *out, size_t outsz)`
   - `_POSIX_C_SOURCE` (macro, line 9) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/url.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/url.h)
+- Depends on: [`include/url.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/url.h)
 
 ## src/url_whatwg.c
 - Doc: url_whatwg -- see include/url_whatwg.h and spec/url_whatwg.md.
@@ -230,7 +230,7 @@ static int looks_like_host(const c...`
   - `uw_free` (function, line 292) `void uw_free(uw_url *u)`
   - `LX` (macro, line 11) `#define LX(s)`
   - `MARK_N` (macro, line 43) `#define MARK_N`
-- Depends on: [`include/url.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/url.h), [`include/url_whatwg.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/url_whatwg.h)
+- Depends on: [`include/url.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/url.h), [`include/url_whatwg.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/url_whatwg.h)
 
 ## src/video_controls.c
 - Layer: utility
@@ -248,7 +248,7 @@ static int looks_like_host(const c...`
   - `vcl_segment_start` (function, line 82) `double vcl_segment_start(const hls_playlist *pl, size_t idx)`
   - `vcl_position` (function, line 90) `double vcl_position(double base_s, int64_t pts0_us, int64_t pts_us, double total)`
   - `vcl_format_time` (function, line 99) `size_t vcl_format_time(double seconds, char *buf, size_t cap)`
-- Depends on: [`include/video_controls.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/video_controls.h)
+- Depends on: [`include/video_controls.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/video_controls.h)
 
 ## src/video_pick.c
 - Doc: Only an absolute http(s) URL names a stream the decoder can fetch; anything else a script stored...
@@ -258,7 +258,7 @@ static int looks_like_host(const c...`
   - `vpk_first_video` (function, line 15) `const char *vpk_first_video(const pv_view *v)`
   - `vpk_own_player` (function, line 26) `int vpk_own_player(const pv_view *v)`
   - `vpk_for_frame` (function, line 35) `const char *vpk_for_frame(const pv_view *frame_view, const char *frame_video, const char *top_video)`
-- Depends on: [`include/video_pick.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/video_pick.h)
+- Depends on: [`include/video_pick.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/video_pick.h)
 
 ## src/video_scan.c
 - Doc: vsc_document: Scans a body buffer for `.m3u8` (HLS) or `.mp4` (progressive) video URLs.
@@ -266,7 +266,7 @@ static int looks_like_host(const c...`
 - Language: c
 - Symbols:
   - `vsc_document` (function, line 11) `int vsc_document(const char *body, size_t blen, char *out, size_t outsz)`
-- Depends on: [`include/video_scan.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/video_scan.h)
+- Depends on: [`include/video_scan.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/video_scan.h)
 
 ## src/wamr_glue.c
 - Layer: utility
@@ -287,7 +287,7 @@ static int looks_like_host(const c...`
   - `wg_heap_used` (function, line 109) `size_t wg_heap_used(void)`
   - `configuration` (function, line 3) `* configuration (WAMR_CFLAGS);`
   - `WG_HDR` (macro, line 65) `#define WG_HDR`
-- Depends on: [`include/wamr_glue.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/wamr_glue.h)
+- Depends on: [`include/wamr_glue.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/wamr_glue.h)
 
 ## src/web_storage.c
 - Doc: utf8_ok: Well-formed UTF-8, allowing encoded surrogates (WTF-8): a JS string may hold a lone...
@@ -313,7 +313,7 @@ static int looks_like_host(const c...`
   - `put_u32` (function, line 201) `static void put_u32(char *b, uint32_t v)`
   - `wst_pack` (function, line 206) `int wst_pack(const char *const *keys, const size_t *klens,
              const char *const *vals, ...`
-- Depends on: [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/web_storage.h)
+- Depends on: [`include/web_storage.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/web_storage.h)
 
 ## src/webcaps.c
 - Layer: utility
@@ -324,7 +324,7 @@ static int looks_like_host(const c...`
   - `wc_from_flags` (function, line 46) `wc_caps wc_from_flags(bool js, bool css, bool images)`
   - `wc_render_caps` (function, line 57) `rdp_caps wc_render_caps(wc_caps c)`
   - `wc_tick_quota` (function, line 64) `int wc_tick_quota(const wc_caps *c)`
-- Depends on: [`include/webcaps.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/webcaps.h)
+- Depends on: [`include/webcaps.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/webcaps.h)
 
 ## src/webcrypto.c
 - Doc: webcrypto -- the primitives behind crypto.subtle (spec/webcrypto.md).
@@ -363,7 +363,7 @@ static int looks_like_host(const c...`
   - `wcr_pkcs8_encode` (function, line 363) `int wcr_pkcs8_encode(wcr_curve c, const uint8_t *d, const uint8_t *q, uint8_t *out, size_t cap, s...`
   - `wcr_pkcs8_decode` (function, line 377) `int wcr_pkcs8_decode(const uint8_t *der, size_t n, wcr_curve *c, uint8_t *d, uint8_t *q)`
   - `wcr_prime` (function, line 395) `void wcr_prime(void)`
-- Depends on: [`include/webcrypto.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/webcrypto.h)
+- Depends on: [`include/webcrypto.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/webcrypto.h)
 
 ## src/webext.c
 - Doc: --- small helpers ---
@@ -421,7 +421,7 @@ static int looks_like_host(const c...`
   - `WX_HDR` (macro, line 11) `#define WX_HDR`
   - `WX_ITEM_HDR` (macro, line 12) `#define WX_ITEM_HDR`
   - `SLIT` (macro, line 716) `#define SLIT(s, lit)`
-- Depends on: [`include/json_lite.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/json_lite.h), [`include/webext.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/webext.h)
+- Depends on: [`include/json_lite.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/json_lite.h), [`include/webext.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/webext.h)
 
 ## src/webext_store.c
 - Doc: wxs_src: Where an extension's files come from: its directory, or the ZIP of a .xpi/.crx/.zip *...
@@ -480,7 +480,7 @@ static int looks_like_host(const c...`
   - `_GNU_SOURCE` (macro, line 1) `#define _GNU_SOURCE`
   - `WXS_MAX_RULES_FILE` (macro, line 53) `#define WXS_MAX_RULES_FILE`
   - `WXS_MAX_REDIRECTS` (macro, line 54) `#define WXS_MAX_REDIRECTS`
-- Depends on: [`include/ext_api.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/ext_api.h), [`include/json_lite.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/json_lite.h), [`include/req_meta.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/req_meta.h), [`include/webext.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/webext.h), [`include/webext_store.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/webext_store.h), [`include/zip_read.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/zip_read.h)
+- Depends on: [`include/ext_api.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/ext_api.h), [`include/json_lite.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/json_lite.h), [`include/req_meta.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/req_meta.h), [`include/webext.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/webext.h), [`include/webext_store.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/webext_store.h), [`include/zip_read.h`](https://github.com/grisuno/FreeDom/blob/41b5cc2975a20a2fca3e9bda424340e96519ecc1/include/zip_read.h)
 
 
 Next: [KB_src_p15.md](Agent-KB_src_p15)
