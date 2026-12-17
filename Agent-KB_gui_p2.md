@@ -60,7 +60,7 @@ Previous: [KB_gui.md](Agent-KB_gui)
   - `window` (function, line 714) `* after the first paint and no fetch thread ever reads the window (spec/subreq_async.md). */ g->nctx =...`
   - `ALIVE` (function, line 931) `* keep the worker ALIVE (tab_worker): its handlers, timers and the console REPL run in it. */...`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/b5d479a142d768b8e033836fe24c680c42568cac/gui/bui_shared.h)
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/01dadfd5d51ba247efab9da957f2fd92ceae472e/gui/bui_shared.h)
 
 ## gui/bui_flow.c
 - Doc: ibx_advance: Advances the pen by the inter-word space `adv` before a word.
@@ -97,7 +97,7 @@ Previous: [KB_gui.md](Agent-KB_gui)
   - `time` (function, line 683) `* paint time (an icon button that is a flex item). */ r->x_off = repl_row_shift(doc, b, avail - sw);`
   - `box` (function, line 700) `* declared intrinsic size reserves that box (broken-image parity);`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/b5d479a142d768b8e033836fe24c680c42568cac/gui/bui_shared.h)
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/01dadfd5d51ba247efab9da957f2fd92ceae472e/gui/bui_shared.h)
 
 ## gui/bui_frame.c
 - Doc: geom_add_layout: The rows and boxes of one layout (the page's or an out-of-flow subtree's own)...
@@ -137,7 +137,7 @@ Previous: [KB_gui.md](Agent-KB_gui)
                        ...`
   - `once` (function, line 526) `* box the layout never placed loads at once (fail open);`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/b5d479a142d768b8e033836fe24c680c42568cac/gui/bui_shared.h)
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/01dadfd5d51ba247efab9da957f2fd92ceae472e/gui/bui_shared.h)
 
 ## gui/bui_freebug.c
 - Doc: fbw_split_y: bui_freebug — Freebug, the developer console in its own Wayland window...
@@ -184,7 +184,7 @@ Previous: [KB_gui.md](Agent-KB_gui)
   - `freebug_pointer_axis` (function, line 782) `void freebug_pointer_axis(browser_window *w, wl_fixed_t value)`
   - `sees` (function, line 504) `* what the user already sees (present-trust included). */ wc_caps wc = page_wc(w);`
   - `_GNU_SOURCE` (macro, line 5) `#define _GNU_SOURCE`
-- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/b5d479a142d768b8e033836fe24c680c42568cac/gui/bui_shared.h)
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/01dadfd5d51ba247efab9da957f2fd92ceae472e/gui/bui_shared.h)
 
 ## gui/bui_hit.c
 - Doc: hit_scroll: The scroll the last frame was painted at: w->scroll clamped to the page, exactly as...
@@ -242,7 +242,7 @@ static void scrol...`
   - `box` (function, line 149) `* frame box (an embedded player) whose frame -- else the top document -- carries a video. * *host_out is the frame...`
   - `fragment` (function, line 227) `* fragment (not just linked ones): cursor:pointer commonly styles a non-link * clickable element (a JS-driven...`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/b5d479a142d768b8e033836fe24c680c42568cac/gui/bui_shared.h)
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/01dadfd5d51ba247efab9da957f2fd92ceae472e/gui/bui_shared.h)
 
 ## gui/bui_items.c
 - Doc: run_is_content: Whether a run is real content, as opposed to the empty or whitespace-only...
@@ -318,7 +318,7 @@ static d...`
   - `width` (function, line 629) `* the line: the layout spends its width (reconcile_boxes_below), so the * measure must too, or the label wraps...`
   - `layout` (function, line 902) `* hypothetical size in the real layout (Flexbox 9.2.3). */ if (ibd != NULL && ibd->box_min_w > 0) base =...`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/b5d479a142d768b8e033836fe24c680c42568cac/gui/bui_shared.h)
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/01dadfd5d51ba247efab9da957f2fd92ceae472e/gui/bui_shared.h)
 
 ## gui/bui_keys.c
 - Doc: mime_is_text: bui_keys — clipboard (wl_data_device), keyboard input through xkbcommon and the...
@@ -386,7 +386,7 @@ static d...`
   - `control` (function, line 3) `* bar control (spec/find_text.md). */ #define _GNU_SOURCE #include "bui_shared.h" static void...`
   - `loop` (function, line 189) `* we return to the event loop (without this, the clipboard offer stays queued * and a paste that follows immediately...`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/b5d479a142d768b8e033836fe24c680c42568cac/gui/bui_shared.h)
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/01dadfd5d51ba247efab9da957f2fd92ceae472e/gui/bui_shared.h)
 
 ## gui/bui_layout.h
 - Doc: rc_box: One painted block box (Hito 23b-8 Step C): a border-box rectangle in layout space with...
@@ -475,8 +475,8 @@ static d...`
   - `FBW_COPY_BTN_H` (macro, line 762) `#define FBW_COPY_BTN_H`
   - `TIMING_QUIET_MS` (macro, line 795) `#define TIMING_QUIET_MS`
   - `GUI_EVAL_DEFAULT_AFTER_MS` (macro, line 803) `#define GUI_EVAL_DEFAULT_AFTER_MS`
-- Depends on: [`gui/bui_window.h`](https://github.com/grisuno/FreeDom/blob/b5d479a142d768b8e033836fe24c680c42568cac/gui/bui_window.h)
-- Imported by: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/b5d479a142d768b8e033836fe24c680c42568cac/gui/bui_shared.h)
+- Depends on: [`gui/bui_window.h`](https://github.com/grisuno/FreeDom/blob/01dadfd5d51ba247efab9da957f2fd92ceae472e/gui/bui_window.h)
+- Imported by: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/01dadfd5d51ba247efab9da957f2fd92ceae472e/gui/bui_shared.h)
 
 
 Next: [KB_gui_p3.md](Agent-KB_gui_p3)
