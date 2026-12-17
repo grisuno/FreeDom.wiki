@@ -4,50 +4,50 @@
 
 ## Definition
 
-This community groups 5 file(s) rooted at `src` with dominant language c (cohesion 0.80). Central symbols: `FREEDOM_STYLE_SET_H`, `LLVMFuzzerTestOneInput`, `_POSIX_C_SOURCE`, `annotate_replaced_run`, `append_hidden_controls`, `append_style_text`, `bg_from_inline`, `cell_has_nested_table`. Core file: [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/page_view.c) (110 symbols). Documented purpose: libFuzzer: sts_keep_mask over hostile texts (spec/style_set.md). The input is split on 0x00 into up to 64 texts; the mask must equal a naive quadratic oracle an.
+This community groups 5 file(s) rooted at `src` with dominant language c (cohesion 0.80). Central symbols: `FREEDOM_STYLE_SET_H`, `LLVMFuzzerTestOneInput`, `_POSIX_C_SOURCE`, `annotate_replaced_run`, `append_hidden_controls`, `append_style_text`, `bg_from_inline`, `cell_has_nested_table`. Core file: [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/src/page_view.c) (110 symbols). Documented purpose: libFuzzer: sts_keep_mask over hostile texts (spec/style_set.md). The input is split on 0x00 into up to 64 texts; the mask must equal a naive quadratic oracle an.
 
 ## Files
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`fuzz/fuzz_style_set.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/fuzz/fuzz_style_set.c) | c | utility | 3 | yes |
-| [`include/style_set.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/style_set.h) | h | utility | 2 | yes |
-| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/page_view.c) | c | presentation | 110 | no |
-| [`src/style_set.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/style_set.c) | c | utility | 4 | no |
-| [`tests/test_style_set.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/tests/test_style_set.c) | c | testing | 6 | no |
+| [`fuzz/fuzz_style_set.c`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/fuzz/fuzz_style_set.c) | c | utility | 3 | yes |
+| [`include/style_set.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/style_set.h) | h | utility | 2 | yes |
+| [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/src/page_view.c) | c | presentation | 110 | no |
+| [`src/style_set.c`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/src/style_set.c) | c | utility | 4 | no |
+| [`tests/test_style_set.c`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/tests/test_style_set.c) | c | testing | 6 | no |
 
 ## Key Symbols
 
-- `lower_ascii` (function, [`fuzz/fuzz_style_set.c:12`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/fuzz/fuzz_style_set.c#L12)) `static int lower_ascii(int c)`
-- `oracle_layer` (function, [`fuzz/fuzz_style_set.c:14`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/fuzz/fuzz_style_set.c#L14)) `static int oracle_layer(const char *s, size_t n)`
-- `LLVMFuzzerTestOneInput` (function, [`fuzz/fuzz_style_set.c:25`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/fuzz/fuzz_style_set.c#L25)) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
-- `FREEDOM_STYLE_SET_H` (macro, [`include/style_set.h:2`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/style_set.h#L2)) `#define FREEDOM_STYLE_SET_H`
-- `sts_keep_mask` (function, [`include/style_set.h:13`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/style_set.h#L13)) `size_t sts_keep_mask(const char *const *txt, const size_t *len, size_t n, unsign` - Which of the n <style> texts reach the cascade (spec/style_set.md). keep[i] = 0 when a LATER text is
-- `_POSIX_C_SOURCE` (macro, [`src/page_view.c:7`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/page_view.c#L7)) `#define _POSIX_C_SOURCE`
-- `round_pct` (function, [`src/page_view.c:32`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/page_view.c#L32)) `int round_pct(double pct)` - Rounds a font-size percent to int, clamped to the same window one declaration gets. Clamping BEFORE
-- `cp1252_to_ucs` (function, [`src/page_view.c:51`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/page_view.c#L51)) `static unsigned int cp1252_to_ucs(unsigned char c)` - Unicode scalar for a Windows-1252 byte (only meaningful for c >= 0x80). 0xA0.. 0xFF map identically
-- `utf8_encode` (function, [`src/page_view.c:65`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/page_view.c#L65)) `static size_t utf8_encode(unsigned int cp, char *out)` - Encodes a BMP scalar (<= 0xFFFF, which covers all Windows-1252 targets) as * UTF-8 into out (up to 3
-- `utf8_sanitized_dup` (function, [`src/page_view.c:78`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/page_view.c#L78)) `static char *utf8_sanitized_dup(const char *s)`
-- `positions` (function, [`src/page_view.c:101`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/page_view.c#L101)) `* positions (cp == 0) keep the legacy '?' fallback. */ unsigned int cp = cp1252_`
-- `dup_n` (function, [`src/page_view.c:112`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/page_view.c#L112)) `char *dup_n(const char *s, size_t n)`
-- `run_init_common` (function, [`src/page_view.c:126`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/page_view.c#L126)) `static void run_init_common(pv_run *r)` - Common field initialization shared by all append helpers. Keeps the three constructors DRY and guara
-- `pv_ptrmap_slot` (function, [`src/page_view.c:250`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/page_view.c#L250)) `static size_t pv_ptrmap_slot(const pv_ptrmap *m, const void *k)`
-- `pv_ptrmap_get` (function, [`src/page_view.c:260`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/page_view.c#L260)) `int pv_ptrmap_get(const pv_ptrmap *m, const void *k, int *out)`
-- `pv_ptrmap_put` (function, [`src/page_view.c:268`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/page_view.c#L268)) `void pv_ptrmap_put(pv_ptrmap *m, const void *k, int v)`
-- `pv_ptrmap_free` (function, [`src/page_view.c:290`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/page_view.c#L290)) `void pv_ptrmap_free(pv_ptrmap *m)`
-- `pv_node_map_init` (function, [`src/page_view.c:296`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/page_view.c#L296)) `static int pv_node_map_init(pv_node_map *m)`
-- `pv_node_map_free` (function, [`src/page_view.c:306`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/page_view.c#L306)) `void pv_node_map_free(pv_node_map *m)`
-- `pv_node_map_build` (function, [`src/page_view.c:358`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/page_view.c#L358)) `int pv_node_map_build(pv_node_map *m, const lxb_dom_node_t *root,` - Builds a document-order map of all element nodes under root. Returns 0, or -1 on * allocation failur
-- `pv_new` (function, [`src/page_view.c:369`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/page_view.c#L369)) `pv_view *pv_new(void)`
-- `pv_append` (function, [`src/page_view.c:373`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/page_view.c#L373)) `pv_status pv_append(pv_view *v, pv_kind kind, int heading, int block_break,`
-- `pv_append_image` (function, [`src/page_view.c:408`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/page_view.c#L408)) `pv_status pv_append_image(pv_view *v, int heading, int block_break,`
-- `pv_append_input` (function, [`src/page_view.c:438`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/page_view.c#L438)) `pv_status pv_append_input(pv_view *v, int heading, int block_break,`
-- `pv_append_video` (function, [`src/page_view.c:478`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/page_view.c#L478)) `pv_status pv_append_video(pv_view *v, int heading, int block_break,`
-- `pv_append_svg` (function, [`src/page_view.c:514`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/page_view.c#L514)) `pv_status pv_append_svg(pv_view *v, int heading, int block_break,`
-- `pv_set_emphasis` (function, [`src/page_view.c:543`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/page_view.c#L543)) `void pv_set_emphasis(pv_view *v, int bold, int italic)`
-- `pv_set_indent` (function, [`src/page_view.c:550`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/page_view.c#L550)) `void pv_set_indent(pv_view *v, int indent)`
-- `pv_set_color` (function, [`src/page_view.c:555`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/page_view.c#L555)) `void pv_set_color(pv_view *v, int fg_rgb)`
-- `pv_set_bgcolor` (function, [`src/page_view.c:560`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/page_view.c#L560)) `void pv_set_bgcolor(pv_view *v, int bg_rgb)`
+- `lower_ascii` (function, [`fuzz/fuzz_style_set.c:12`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/fuzz/fuzz_style_set.c#L12)) `static int lower_ascii(int c)`
+- `oracle_layer` (function, [`fuzz/fuzz_style_set.c:14`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/fuzz/fuzz_style_set.c#L14)) `static int oracle_layer(const char *s, size_t n)`
+- `LLVMFuzzerTestOneInput` (function, [`fuzz/fuzz_style_set.c:25`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/fuzz/fuzz_style_set.c#L25)) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
+- `FREEDOM_STYLE_SET_H` (macro, [`include/style_set.h:2`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/style_set.h#L2)) `#define FREEDOM_STYLE_SET_H`
+- `sts_keep_mask` (function, [`include/style_set.h:13`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/style_set.h#L13)) `size_t sts_keep_mask(const char *const *txt, const size_t *len, size_t n, unsign` - Which of the n <style> texts reach the cascade (spec/style_set.md). keep[i] = 0 when a LATER text is
+- `_POSIX_C_SOURCE` (macro, [`src/page_view.c:7`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/src/page_view.c#L7)) `#define _POSIX_C_SOURCE`
+- `round_pct` (function, [`src/page_view.c:32`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/src/page_view.c#L32)) `int round_pct(double pct)` - Rounds a font-size percent to int, clamped to the same window one declaration gets. Clamping BEFORE
+- `cp1252_to_ucs` (function, [`src/page_view.c:51`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/src/page_view.c#L51)) `static unsigned int cp1252_to_ucs(unsigned char c)` - Unicode scalar for a Windows-1252 byte (only meaningful for c >= 0x80). 0xA0.. 0xFF map identically
+- `utf8_encode` (function, [`src/page_view.c:65`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/src/page_view.c#L65)) `static size_t utf8_encode(unsigned int cp, char *out)` - Encodes a BMP scalar (<= 0xFFFF, which covers all Windows-1252 targets) as * UTF-8 into out (up to 3
+- `utf8_sanitized_dup` (function, [`src/page_view.c:78`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/src/page_view.c#L78)) `static char *utf8_sanitized_dup(const char *s)`
+- `positions` (function, [`src/page_view.c:101`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/src/page_view.c#L101)) `* positions (cp == 0) keep the legacy '?' fallback. */ unsigned int cp = cp1252_`
+- `dup_n` (function, [`src/page_view.c:112`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/src/page_view.c#L112)) `char *dup_n(const char *s, size_t n)`
+- `run_init_common` (function, [`src/page_view.c:126`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/src/page_view.c#L126)) `static void run_init_common(pv_run *r)` - Common field initialization shared by all append helpers. Keeps the three constructors DRY and guara
+- `pv_ptrmap_slot` (function, [`src/page_view.c:250`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/src/page_view.c#L250)) `static size_t pv_ptrmap_slot(const pv_ptrmap *m, const void *k)`
+- `pv_ptrmap_get` (function, [`src/page_view.c:260`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/src/page_view.c#L260)) `int pv_ptrmap_get(const pv_ptrmap *m, const void *k, int *out)`
+- `pv_ptrmap_put` (function, [`src/page_view.c:268`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/src/page_view.c#L268)) `void pv_ptrmap_put(pv_ptrmap *m, const void *k, int v)`
+- `pv_ptrmap_free` (function, [`src/page_view.c:290`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/src/page_view.c#L290)) `void pv_ptrmap_free(pv_ptrmap *m)`
+- `pv_node_map_init` (function, [`src/page_view.c:296`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/src/page_view.c#L296)) `static int pv_node_map_init(pv_node_map *m)`
+- `pv_node_map_free` (function, [`src/page_view.c:306`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/src/page_view.c#L306)) `void pv_node_map_free(pv_node_map *m)`
+- `pv_node_map_build` (function, [`src/page_view.c:358`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/src/page_view.c#L358)) `int pv_node_map_build(pv_node_map *m, const lxb_dom_node_t *root,` - Builds a document-order map of all element nodes under root. Returns 0, or -1 on * allocation failur
+- `pv_new` (function, [`src/page_view.c:369`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/src/page_view.c#L369)) `pv_view *pv_new(void)`
+- `pv_append` (function, [`src/page_view.c:373`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/src/page_view.c#L373)) `pv_status pv_append(pv_view *v, pv_kind kind, int heading, int block_break,`
+- `pv_append_image` (function, [`src/page_view.c:408`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/src/page_view.c#L408)) `pv_status pv_append_image(pv_view *v, int heading, int block_break,`
+- `pv_append_input` (function, [`src/page_view.c:438`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/src/page_view.c#L438)) `pv_status pv_append_input(pv_view *v, int heading, int block_break,`
+- `pv_append_video` (function, [`src/page_view.c:478`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/src/page_view.c#L478)) `pv_status pv_append_video(pv_view *v, int heading, int block_break,`
+- `pv_append_svg` (function, [`src/page_view.c:514`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/src/page_view.c#L514)) `pv_status pv_append_svg(pv_view *v, int heading, int block_break,`
+- `pv_set_emphasis` (function, [`src/page_view.c:543`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/src/page_view.c#L543)) `void pv_set_emphasis(pv_view *v, int bold, int italic)`
+- `pv_set_indent` (function, [`src/page_view.c:550`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/src/page_view.c#L550)) `void pv_set_indent(pv_view *v, int indent)`
+- `pv_set_color` (function, [`src/page_view.c:555`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/src/page_view.c#L555)) `void pv_set_color(pv_view *v, int fg_rgb)`
+- `pv_set_bgcolor` (function, [`src/page_view.c:560`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/src/page_view.c#L560)) `void pv_set_bgcolor(pv_view *v, int bg_rgb)`
 
 ## Internal vs External Edges
 
@@ -64,14 +64,14 @@ This community groups 5 file(s) rooted at `src` with dominant language c (cohesi
 
 ## Open Questions
 
-- Why do 3 file(s) lack file-level docs (e.g. [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/page_view.c))? What purpose do they serve?
+- Why do 3 file(s) lack file-level docs (e.g. [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/src/page_view.c))? What purpose do they serve?
 - What would break if the most connected file in src: page_view changed?
 - Should src: page_view be split, given cohesion 0.80?
 
 ## Sources
 
-- [`fuzz/fuzz_style_set.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/fuzz/fuzz_style_set.c)
-- [`include/style_set.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/style_set.h)
-- [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/page_view.c)
-- [`src/style_set.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/style_set.c)
-- [`tests/test_style_set.c`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/tests/test_style_set.c)
+- [`fuzz/fuzz_style_set.c`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/fuzz/fuzz_style_set.c)
+- [`include/style_set.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/style_set.h)
+- [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/src/page_view.c)
+- [`src/style_set.c`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/src/style_set.c)
+- [`tests/test_style_set.c`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/tests/test_style_set.c)

@@ -1,5 +1,70 @@
-# Subsystem: src (page 6 of 14)
+# Subsystem: src (page 6 of 15)
 Previous: [KB_src_p5.md](Agent-KB_src_p5)
+
+## src/gl_wire.c
+- Doc: blob_kind: Argument kinds, one char per argument: i any 32 bits   f float bits   n id 1..MAX   z...
+- Layer: utility
+- Language: c
+- Symbols:
+  - `op_def` (struct, line 16)
+  - `blob_kind` (enum, line 14)
+  - `any_of` (function, line 105) `static int any_of(uint32_t v, const uint32_t *set, size_t n)`
+  - `in_set` (function, line 112) `static int in_set(char k, uint32_t v)`
+  - `arg_ok` (function, line 155) `static glw_status arg_ok(char k, uint32_t v)`
+  - `rd32` (function, line 174) `static uint32_t rd32(const uint8_t *p)`
+  - `wr32` (function, line 177) `static void wr32(uint8_t *p, uint32_t v)`
+  - `glw_image_bytes` (function, line 181) `size_t glw_image_bytes(uint32_t w, uint32_t h, uint32_t format, uint32_t type)`
+  - `glw_uniform_comps` (function, line 206) `uint32_t glw_uniform_comps(uint32_t kind)`
+  - `glw_is_query` (function, line 211) `int glw_is_query(uint16_t op)`
+  - `has_nul` (function, line 213) `static int has_nul(const uint8_t *b, uint32_t n)`
+  - `blob_ok` (function, line 219) `static glw_status blob_ok(const glw_cmd *c)`
+  - `glw_next` (function, line 245) `int glw_next(const uint8_t *buf, size_t len, size_t *pos, glw_cmd *out)`
+  - `glw_read_hdr` (function, line 280) `glw_status glw_read_hdr(const uint8_t *buf, size_t len, glw_hdr *out)`
+  - `glw_write_hdr` (function, line 291) `void glw_write_hdr(uint8_t out[GLW_HDR_BYTES], const glw_hdr *h)`
+  - `glw_check` (function, line 295) `glw_status glw_check(const uint8_t *buf, size_t len, uint32_t *queries)`
+  - `grow` (function, line 311) `static int grow(uint8_t **buf, size_t *cap, size_t need)`
+  - `glw_append` (function, line 322) `glw_status glw_append(uint8_t **buf, size_t *len, size_t *cap, uint16_t op,
+                     ...`
+  - `glw_reply_next` (function, line 343) `int glw_reply_next(const uint8_t *buf, size_t len, size_t *pos, glw_reply *out)`
+  - `glw_reply_append` (function, line 359) `glw_status glw_reply_append(uint8_t **buf, size_t *len, size_t *cap, uint32_t seq, int32_t value,...`
+  - `feedback` (function, line 115) `* transform feedback (out of scope) */ case 'T': return ANY(v, 0x8892, 0x8893, 0x8F36, 0x8F37, 0x8A11);`
+  - `ANY` (macro, line 109) `#define ANY(v, ...)`
+- Depends on: [`include/gl_wire.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/gl_wire.h)
+
+## src/gpu_exec.c
+- Doc: canvas_storage: } eglMakeCurrent(x->dpy, EGL_NO_SURFACE, EGL_NO_SURFACE, EGL_NO_CONTEXT); if...
+- Layer: utility
+- Language: c
+- Symbols:
+  - `ulocation` (struct, line 29)
+  - `gctx` (struct, line 31)
+  - `gpu_exec` (struct, line 44)
+  - `loc` (type_alias, line 28) `typedef struct ulocation { GLint loc;`
+  - `live` (type_alias, line 30) `typedef struct gctx { int live;`
+  - `has_ext` (function, line 49) `static int has_ext(const char *list, const char *name)`
+  - `gpu_exec_open` (function, line 57) `gpu_exec *gpu_exec_open(void)`
+  - `ctx_free` (function, line 76) `static void ctx_free(gpu_exec *x, gctx *c)`
+  - `gpu_exec_close` (function, line 88) `void gpu_exec_close(gpu_exec *x)`
+  - `canvas_storage` (function, line 96) `static int canvas_storage(gctx *c, uint32_t w, uint32_t h)`
+  - `ctx_get` (function, line 123) `static gctx *ctx_get(gpu_exec *x, const glw_hdr *h)`
+  - `raise_err` (function, line 154) `static void raise_err(gctx *c, GLenum e)`
+  - `obj` (function, line 157) `static GLuint obj(gctx *c, int k, uint32_t id)`
+  - `fbits` (function, line 163) `static float fbits(uint32_t v)`
+  - `reply` (function, line 165) `static int reply(uint8_t **r, size_t *n, size_t *cap, uint32_t seq, int32_t v, const void *b, uin...`
+  - `attribs_backed` (function, line 182) `static int attribs_backed(gctx *c)`
+  - `elements_backed` (function, line 193) `static int elements_backed(gctx *c)`
+  - `do_uniform` (function, line 200) `static void do_uniform(gctx *c, const glw_cmd *m)`
+  - `name_of` (function, line 233) `static void name_of(const glw_cmd *m, char out[GLW_MAX_NAME + 1])`
+  - `read_rgba` (function, line 239) `static int read_rgba(gctx *c, GLint x0, GLint y0, uint32_t w, uint32_t h, int canvas, uint8_t **out)`
+  - `present` (function, line 252) `static int present(gctx *c, uint8_t **r, size_t *rn, size_t *rcap, uint32_t seq)`
+  - `fbo_target_bind` (function, line 275) `static GLenum fbo_target_bind(gctx *c, uint32_t target, uint32_t id)`
+  - `take_error` (function, line 286) `static GLenum take_error(gctx *c)`
+  - `gpu_exec_run` (function, line 293) `int gpu_exec_run(gpu_exec *x, const uint8_t *s, size_t len, uint8_t **r, size_t *rn, size_t *rcap)`
+  - `process` (function, line 3) `* the GPU process (or in-process in its test). Page ids are never GL names: each context maps * them through its own...`
+  - `_POSIX_C_SOURCE` (macro, line 15) `#define _POSIX_C_SOURCE`
+  - `CREATE` (macro, line 308) `#define CREATE(KIND, GEN)`
+  - `DELETE` (macro, line 310) `#define DELETE(KIND, DEL)`
+- Depends on: [`include/gl_wire.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/gl_wire.h), [`include/gpu_proc.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/gpu_proc.h)
 
 ## src/gpu_proc.c
 - Doc: confine: Confinement before the driver loads.
@@ -21,7 +86,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
                     ...`
   - `denylist` (function, line 55) `* seccomp denylist (no connect, bind, listen, accept, no non-AF_UNIX socket). */ (void)os_no_dump();`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`include/gl_wire.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/gl_wire.h), [`include/gpu_proc.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/gpu_proc.h), [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/os_sandbox.h)
+- Depends on: [`include/gl_wire.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/gl_wire.h), [`include/gpu_proc.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/gpu_proc.h), [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/os_sandbox.h)
 
 ## src/group_index.c
 - Doc: group_index (gi_) -- spec/group_index.md.
@@ -30,7 +95,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
 - Symbols:
   - `key_ok` (function, line 6) `static int key_ok(int k, size_t nkeys)`
   - `gi_build` (function, line 10) `size_t gi_build(const int *keys, size_t n, size_t nkeys, size_t *offs, size_t *items)`
-- Depends on: [`include/group_index.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/group_index.h)
+- Depends on: [`include/group_index.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/group_index.h)
 
 ## src/hls.c
 - Doc: last_char: Finds the last occurrence of character `c` in `s` (length `n`). * Returns NULL if not...
@@ -61,7 +126,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `HLS_TS_PACKET` (macro, line 277) `#define HLS_TS_PACKET`
   - `HLS_TS_PROBE` (macro, line 278) `#define HLS_TS_PROBE`
   - `HLS_HOST_MAX` (macro, line 305) `#define HLS_HOST_MAX`
-- Depends on: [`include/hls.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/hls.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/request_policy.h)
+- Depends on: [`include/hls.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/hls.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/request_policy.h)
 
 ## src/host_conf.c
 - Doc: read_conf: } char shipped[HCF_PATH_MAX]; if (hcf_shipped_dir(exe, shipped, sizeof shipped) == 0)...
@@ -82,7 +147,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `HCF_DATA_SUBDIR` (macro, line 11) `#define HCF_DATA_SUBDIR`
   - `HCF_REPO_SUBDIR` (macro, line 12) `#define HCF_REPO_SUBDIR`
   - `HCF_SELF_EXE` (macro, line 13) `#define HCF_SELF_EXE`
-- Depends on: [`include/host_conf.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/host_conf.h)
+- Depends on: [`include/host_conf.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/host_conf.h)
 
 ## src/hostblock.c
 - Doc: table_probe: Finds the slot for key (length klen) in t, which must have a free slot.
@@ -108,7 +173,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `hb_count` (function, line 243) `size_t hb_count(const hb_set *s, hb_list list)`
   - `HB_MAX_HOST` (macro, line 19) `#define HB_MAX_HOST`
   - `HB_INIT_CAP` (macro, line 20) `#define HB_INIT_CAP`
-- Depends on: [`include/hostblock.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/hostblock.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/util.h)
+- Depends on: [`include/hostblock.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/hostblock.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/util.h)
 
 ## src/hostedit.c
 - Doc: valid_host: #include "hostedit.h" #include <string.h> static char he_lower(char c) { return (c...
@@ -130,7 +195,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `he_suggest` (function, line 164) `int he_suggest(const char *text, const char *query,
                char results[][HE_MAX_HOST + 1...`
   - `he_cdn_kind` (function, line 173) `he_cdn_kind_t he_cdn_kind(const char *url)`
-- Depends on: [`include/hostedit.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/hostedit.h)
+- Depends on: [`include/hostedit.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/hostedit.h)
 
 ## src/html_parse.c
 - Doc: node_next: }; /* --- helpers --- static char *dup_bytes(const lxb_char_t *src, size_t len) { if...
@@ -170,7 +235,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `hp_line_of` (function, line 510) `size_t hp_line_of(const char *html, size_t hlen, const char *needle, size_t nlen, size_t *from)`
   - `lxb_dom_element_has_attribute` (function, line 251) `&& lxb_dom_element_has_attribute(sel, (const lxb_char_t *)"nomodule", 8);`
   - `_POSIX_C_SOURCE` (macro, line 9) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/dom.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/html_parse.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/util.h)
+- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/dom.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/html_parse.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/util.h)
 
 ## src/http_cache.c
 - Doc: days_from_civil: #define HC_MAGIC      "FHC1\n" #define HC_NAME_HEX   64u #define HC_EVICT_EVERY...
@@ -221,7 +286,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `HC_NAME_HEX` (macro, line 33) `#define HC_NAME_HEX`
   - `HC_EVICT_EVERY` (macro, line 34) `#define HC_EVICT_EVERY`
   - `HC_MAX_AGE_CAP` (macro, line 35) `#define HC_MAX_AGE_CAP`
-- Depends on: [`include/disk_store.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/disk_store.h), [`include/http_cache.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/http_cache.h), [`include/pq_seal.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/pq_seal.h)
+- Depends on: [`include/disk_store.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/disk_store.h), [`include/http_cache.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/http_cache.h), [`include/pq_seal.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/pq_seal.h)
 
 ## src/identity.c
 - Doc: tag_valid: size_t n = strlen(ua); if (n >= IDN_UA_MAX) return -1; int printable = 0; for (size_t...
@@ -251,7 +316,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `idn_apply_query` (function, line 282) `unsigned idn_apply_query(idn_config *c, const char *query)`
   - `_GNU_SOURCE` (macro, line 7) `#define _GNU_SOURCE`
   - `IDN_QUERY_FIELD_MAX` (macro, line 18) `#define IDN_QUERY_FIELD_MAX`
-- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/anti_fp.h), [`include/identity.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/identity.h)
+- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/anti_fp.h), [`include/identity.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/identity.h)
 
 ## src/image_decode.c
 - Doc: jpeg_err_ctx: libjpeg error manager that longjmps instead of calling exit(), so a hostile JPEG *...
@@ -288,7 +353,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `exit` (function, line 6) `* malformed stream fails closed instead of calling exit(). GIF uses an own pure-C * bounded LZW decoder (no giflib)....`
   - `PNG_IHDR_MIN` (macro, line 34) `#define PNG_IHDR_MIN`
   - `GIF_LZW_MAX_CODES` (macro, line 254) `#define GIF_LZW_MAX_CODES`
-- Depends on: [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/image_decode.h)
+- Depends on: [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/image_decode.h)
 
 ## src/image_loader.c
 - Doc: destroy: if (free_ctx != NULL) free_ctx(fetch_ctx); return NULL; }...
@@ -307,7 +372,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `il_request` (function, line 126) `int il_request(il_loader *l, const char *href)`
   - `il_close` (function, line 151) `void il_close(il_loader *l)`
   - `_GNU_SOURCE` (macro, line 4) `#define _GNU_SOURCE`
-- Depends on: [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/data_url.h), [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/freedom_config.h), [`include/image_loader.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/image_loader.h)
+- Depends on: [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/data_url.h), [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/freedom_config.h), [`include/image_loader.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/image_loader.h)
 
 ## src/img_memo.c
 - Layer: utility
@@ -326,7 +391,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `imc_count` (function, line 102) `size_t imc_count(const imc_cache *c)`
   - `imc_bytes` (function, line 103) `size_t imc_bytes(const imc_cache *c)`
   - `_POSIX_C_SOURCE` (macro, line 4) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/img_memo.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/img_memo.h)
+- Depends on: [`include/img_memo.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/img_memo.h)
 
 ## src/import_map.c
 - Doc: str: A JSON string into an owned UTF-8 buffer (escapes decoded; a lone surrogate or a * raw...
@@ -358,7 +423,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `im_free` (function, line 343) `void im_free(im_map *m)`
   - `IM_MAX_DEPTH` (macro, line 16) `#define IM_MAX_DEPTH`
   - `IM_URL_MAX` (macro, line 17) `#define IM_URL_MAX`
-- Depends on: [`include/import_map.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/import_map.h)
+- Depends on: [`include/import_map.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/import_map.h)
 
 ## src/input_queue.c
 - Doc: is_motion: it->submit_node = -1; } void iq_item_free(iq_item *it) { if (it == NULL) return...
@@ -379,7 +444,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `iq_hold` (function, line 118) `void iq_hold(iq_queue *q)`
   - `iq_release` (function, line 122) `int iq_release(iq_queue *q, iq_item *up)`
   - `iq_clear` (function, line 132) `void iq_clear(iq_queue *q)`
-- Depends on: [`include/input_queue.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/input_queue.h)
+- Depends on: [`include/input_queue.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/input_queue.h)
 
 ## src/interp.c
 - Doc: solve_bezier_t: } static double sample_bezier_dx(double t, double cx1, double cx2) { return 3.0...
@@ -411,86 +476,7 @@ Previous: [KB_src_p5.md](Agent-KB_src_p5)
   - `ip_anim_tick` (function, line 236) `int ip_anim_tick(ip_anim *a, double dt_ms)`
   - `ip_anim_current` (function, line 282) `double ip_anim_current(const ip_anim *a)`
   - `ip_anim_done` (function, line 320) `int ip_anim_done(const ip_anim *a)`
-- Depends on: [`include/interp.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/interp.h)
-
-## src/js_canvas.c
-- Doc: canvas_alloc: return cv; } static double arg_num(JSContext *ctx, int argc, JSValueConst *argv...
-- Layer: utility
-- Language: c
-- Symbols:
-  - `jc_state` (struct, line 26)
-  - `jc_canvas` (struct, line 36)
-  - `jc_image` (struct, line 43)
-  - `jc_canvas` (type_alias, line 25) `typedef struct jc_canvas jc_canvas;`
-  - `refs` (type_alias, line 26) `typedef struct jc_state { int refs;`
-  - `state_unref` (function, line 50) `static void state_unref(jc_state *s)`
-  - `unbind` (function, line 54) `static void unbind(jc_canvas *cv)`
-  - `canvas_release` (function, line 61) `static void canvas_release(jc_canvas *cv)`
-  - `state_finalizer` (function, line 71) `static void state_finalizer(JSRuntime *rt, JSValue val)`
-  - `canvas_finalizer` (function, line 75) `static void canvas_finalizer(JSRuntime *rt, JSValue val)`
-  - `image_finalizer` (function, line 84) `static void image_finalizer(JSRuntime *rt, JSValue val)`
-  - `state_of` (function, line 98) `static jc_state *state_of(JSValueConst this_val)`
-  - `canvas_of` (function, line 101) `static jc_canvas *canvas_of(JSValueConst v)`
-  - `arg_num` (function, line 105) `static double arg_num(JSContext *ctx, int argc, JSValueConst *argv, int i)`
-  - `dim_of` (function, line 110) `static uint32_t dim_of(double d)`
-  - `canvas_alloc` (function, line 117) `static void canvas_alloc(jc_canvas *cv, uint32_t w, uint32_t h)`
-  - `n_create` (function, line 135) `static JSValue n_create(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)`
-  - `n_resize` (function, line 152) `static JSValue n_resize(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)`
-  - `n_bind` (function, line 160) `static JSValue n_bind(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)`
-  - `n_op` (function, line 176) `static JSValue n_op(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)`
-  - `n_dims` (function, line 222) `static JSValue n_dims(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)`
-  - `n_get_transform` (function, line 240) `static JSValue n_get_transform(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)`
-  - `n_composite` (function, line 250) `static JSValue n_composite(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)`
-  - `n_norm` (function, line 262) `static JSValue n_norm(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)`
-  - `n_color` (function, line 276) `static JSValue n_color(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)`
-  - `array_len` (function, line 292) `static int array_len(JSContext *ctx, JSValueConst a, uint32_t *n)`
-  - `n_grad` (function, line 300) `static JSValue n_grad(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)`
-  - `n_dash` (function, line 337) `static JSValue n_dash(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)`
-  - `n_draw` (function, line 357) `static JSValue n_draw(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)`
-  - `n_get_data` (function, line 386) `static JSValue n_get_data(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)`
-  - `n_put_data` (function, line 405) `static JSValue n_put_data(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)`
-  - `new_image` (function, line 425) `static JSValue new_image(JSContext *ctx, jc_state *s, img_pixels *px)`
-  - `decode_bytes` (function, line 445) `static JSValue decode_bytes(JSContext *ctx, jc_state *s, const uint8_t *b, size_t n)`
-  - `n_decode` (function, line 454) `static JSValue n_decode(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)`
-  - `n_decode_data` (function, line 463) `static JSValue n_decode_data(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)`
-  - `n_from_rgba` (function, line 479) `static JSValue n_from_rgba(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)`
-  - `n_from_argb` (function, line 501) `static JSValue n_from_argb(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)`
-  - `n_snap` (function, line 516) `static JSValue n_snap(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)`
-  - `jc_install` (function, line 834) `jd_status jc_install(js_context *ctx, int load_images)`
-  - `state_from` (function, line 874) `static jc_state *state_from(js_context *ctx)`
-  - `jc_take_dirty` (function, line 885) `int jc_take_dirty(js_context *ctx)`
-  - `jc_canvas_pixels` (function, line 893) `const uint8_t *jc_canvas_pixels(js_context *ctx, int32_t node, uint32_t *w, uint32_t *h)`
-  - `_GNU_SOURCE` (macro, line 5) `#define _GNU_SOURCE`
-- Depends on: [`include/canvas2d.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/canvas2d.h), [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/data_url.h), [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/freedom_config.h), [`include/image_decode.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/image_decode.h), [`include/js_canvas.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/js_canvas.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/js_sandbox.h), [`include/svg_raster.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/svg_raster.h), [`src/js_native_internal.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_native_internal.h)
-
-## src/js_crypto.c
-- Doc: js_crypto -- crypto.subtle over the webcrypto primitives (spec/webcrypto.md).
-- Layer: utility
-- Language: c
-- Symbols:
-  - `ab` (function, line 20) `static const uint8_t *ab(JSContext *ctx, JSValueConst v, size_t *n)`
-  - `to_int` (function, line 31) `static int to_int(JSContext *ctx, JSValueConst v, int lo, int hi, int *out)`
-  - `buf` (function, line 39) `static JSValue buf(JSContext *ctx, const uint8_t *p, size_t n)`
-  - `n_random` (function, line 43) `static JSValue n_random(JSContext *ctx, JSValueConst t, int argc, JSValueConst *argv)`
-  - `n_ec_gen` (function, line 53) `static JSValue n_ec_gen(JSContext *ctx, JSValueConst t, int argc, JSValueConst *argv)`
-  - `n_ec_check` (function, line 67) `static JSValue n_ec_check(JSContext *ctx, JSValueConst t, int argc, JSValueConst *argv)`
-  - `n_ecdh` (function, line 80) `static JSValue n_ecdh(JSContext *ctx, JSValueConst t, int argc, JSValueConst *argv)`
-  - `n_ecdsa_sign` (function, line 96) `static JSValue n_ecdsa_sign(JSContext *ctx, JSValueConst t, int argc, JSValueConst *argv)`
-  - `n_ecdsa_verify` (function, line 111) `static JSValue n_ecdsa_verify(JSContext *ctx, JSValueConst t, int argc, JSValueConst *argv)`
-  - `n_hmac` (function, line 123) `static JSValue n_hmac(JSContext *ctx, JSValueConst t, int argc, JSValueConst *argv)`
-  - `scratch` (function, line 135) `static uint8_t *scratch(JSContext *ctx, size_t n, size_t slack)`
-  - `n_gcm` (function, line 141) `static JSValue n_gcm(JSContext *ctx, JSValueConst t, int argc, JSValueConst *argv)`
-  - `n_cbc` (function, line 159) `static JSValue n_cbc(JSContext *ctx, JSValueConst t, int argc, JSValueConst *argv)`
-  - `n_ctr` (function, line 175) `static JSValue n_ctr(JSContext *ctx, JSValueConst t, int argc, JSValueConst *argv)`
-  - `n_hkdf` (function, line 191) `static JSValue n_hkdf(JSContext *ctx, JSValueConst t, int argc, JSValueConst *argv)`
-  - `n_pbkdf2` (function, line 207) `static JSValue n_pbkdf2(JSContext *ctx, JSValueConst t, int argc, JSValueConst *argv)`
-  - `n_spki_enc` (function, line 224) `static JSValue n_spki_enc(JSContext *ctx, JSValueConst t, int argc, JSValueConst *argv)`
-  - `n_spki_dec` (function, line 237) `static JSValue n_spki_dec(JSContext *ctx, JSValueConst t, int argc, JSValueConst *argv)`
-  - `n_pkcs8_enc` (function, line 251) `static JSValue n_pkcs8_enc(JSContext *ctx, JSValueConst t, int argc, JSValueConst *argv)`
-  - `n_pkcs8_dec` (function, line 267) `static JSValue n_pkcs8_dec(JSContext *ctx, JSValueConst t, int argc, JSValueConst *argv)`
-  - `jcr_install` (function, line 437) `int jcr_install(JSContext *ctx, JSValueConst crypto, JSValueConst digest_fn)`
-  - `JCR_MAX_DATA` (macro, line 17) `#define JCR_MAX_DATA`
-- Depends on: [`include/js_crypto.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/js_crypto.h), [`include/webcrypto.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/webcrypto.h), [`src/js_native_internal.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/src/js_native_internal.h)
+- Depends on: [`include/interp.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/interp.h)
 
 
 Next: [KB_src_p7.md](Agent-KB_src_p7)

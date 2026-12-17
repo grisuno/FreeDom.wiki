@@ -1,4 +1,4 @@
-# Subsystem: src (page 5 of 14)
+# Subsystem: src (page 5 of 15)
 Previous: [KB_src_p4.md](Agent-KB_src_p4)
 
 ## src/dom_debug.c
@@ -30,7 +30,7 @@ Previous: [KB_src_p4.md](Agent-KB_src_p4)
   - `dd_block_line` (function, line 323) `static void dd_block_line(dd_cursor *c, size_t i, const rd_block *b)`
   - `dd_format` (function, line 400) `size_t dd_format(const rd_doc *doc, char *out, size_t cap)`
   - `dd_format_css` (function, line 432) `size_t dd_format_css(const rd_doc *doc, char *out, size_t cap)`
-- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/css.h), [`include/dom_debug.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/dom_debug.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/flex_layout.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/page_view.h)
+- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/css.h), [`include/dom_debug.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/dom_debug.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/flex_layout.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/page_view.h)
 
 ## src/download.c
 - Doc: lc: download — pure helpers for "save this resource to disk".
@@ -50,7 +50,7 @@ Previous: [KB_src_p4.md](Agent-KB_src_p4)
                        c...`
   - `dl_build_path` (function, line 195) `dl_status dl_build_path(const char *dir, const char *name, char *out, size_t outsz)`
   - `dl_check_size` (function, line 213) `dl_status dl_check_size(size_t len)`
-- Depends on: [`include/download.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/download.h), [`include/pdf_export.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/pdf_export.h)
+- Depends on: [`include/download.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/download.h), [`include/pdf_export.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/pdf_export.h)
 
 ## src/exact_key.c
 - Layer: utility
@@ -62,7 +62,56 @@ Previous: [KB_src_p4.md](Agent-KB_src_p4)
   - `ek_equal` (function, line 36) `int ek_equal(const ek_key *a, const ek_key *b)`
   - `ek_swap` (function, line 41) `void ek_swap(ek_key *a, ek_key *b)`
   - `ek_free` (function, line 48) `void ek_free(ek_key *k)`
-- Depends on: [`include/exact_key.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/exact_key.h)
+- Depends on: [`include/exact_key.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/exact_key.h)
+
+## src/ext_host.c
+- Doc: emit_locked: size_t          n; xh_out          out[XH_MAX_OUTBOX]; size_t          nout; }...
+- Layer: utility
+- Language: c
+- Symbols:
+  - `xh_msg` (struct, line 21)
+  - `xh_host` (struct, line 23)
+  - `xh_group` (struct, line 37)
+  - `now_ms` (function, line 50) `static uint64_t now_ms(void)`
+  - `emit_locked` (function, line 57) `static void emit_locked(xh_group *g, uint16_t ext, const char *data, size_t len)`
+  - `collect` (function, line 75) `static int collect(xh_host *h, tab_page *p)`
+  - `host_main` (function, line 86) `static void *host_main(void *arg)`
+  - `xh_group_start` (function, line 166) `xh_group *xh_group_start(const wxs_store *s)`
+  - `xh_group_fd` (function, line 195) `int xh_group_fd(const xh_group *g)`
+  - `host_of` (function, line 197) `static xh_host *host_of(const xh_group *g, uint16_t ext)`
+  - `xh_group_has` (function, line 203) `int xh_group_has(const xh_group *g, uint16_t ext)`
+  - `xh_group_post` (function, line 212) `int xh_group_post(xh_group *g, uint16_t ext, const char *data, size_t len)`
+  - `xh_group_take` (function, line 227) `size_t xh_group_take(xh_group *g, xh_out *out, size_t cap)`
+  - `xh_group_free` (function, line 242) `void xh_group_free(xh_group *g)`
+  - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
+- Depends on: [`include/ext_host.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/ext_host.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/tab.h), [`include/webext.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/webext.h)
+
+## src/ext_msg.c
+- Doc: json_str: char *p = (char *)malloc(need); if (p == NULL) return 0; int h = snprintf(p, 32...
+- Layer: utility
+- Language: c
+- Symbols:
+  - `kind_ok` (function, line 11) `static int kind_ok(char k)`
+  - `xm_parse` (function, line 13) `int xm_parse(const char *d, size_t len, xm_parsed *out)`
+  - `xm_format` (function, line 36) `size_t xm_format(char kind, uint64_t n, const char *json, size_t jl, char *out, size_t cap)`
+  - `xm_init` (function, line 47) `void xm_init(xm_router *x)`
+  - `xm_open` (function, line 51) `uint64_t xm_open(xm_router *x, xm_dir dir, uint32_t from_uid, uint32_t to_uid, uint64_t local,
+  ...`
+  - `xm_close` (function, line 72) `int xm_close(xm_router *x, uint64_t id, uint32_t replier_uid, uint16_t ext, xm_req *out)`
+  - `drop_where` (function, line 85) `static size_t drop_where(xm_router *x, int bg, uint32_t uid, uint16_t ext, xm_req *out, size_t cap)`
+  - `xm_gone` (function, line 100) `size_t xm_gone(xm_router *x, uint32_t uid, xm_req *out, size_t cap)`
+  - `xm_bg_gone` (function, line 105) `size_t xm_bg_gone(xm_router *x, uint16_t ext, xm_req *out, size_t cap)`
+  - `xm_live` (function, line 109) `size_t xm_live(const xm_router *x)`
+  - `deliver` (function, line 118) `static int deliver(xm_delivery *o, int to_bg, uint32_t uid, uint16_t ext, char kind, uint64_t n,
+...`
+  - `json_str` (function, line 137) `static size_t json_str(const char *s, char *out, size_t cap)`
+  - `xm_from_window` (function, line 157) `int xm_from_window(xm_router *x, const xm_sender *s, uint16_t ext, const char *d, size_t len,
+   ...`
+  - `xm_from_bg` (function, line 184) `int xm_from_bg(xm_router *x, uint16_t ext, const char *d, size_t len, xm_delivery *out)`
+  - `xm_notice` (function, line 210) `int xm_notice(const xm_req *q, xm_delivery *out)`
+  - `xm_delivery_free` (function, line 215) `void xm_delivery_free(xm_delivery *d)`
+  - `XM_URL_JSON` (macro, line 155) `#define XM_URL_JSON`
+- Depends on: [`include/ext_msg.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/ext_msg.h)
 
 ## src/fb_cmdline.c
 - Layer: utility
@@ -82,7 +131,7 @@ Previous: [KB_src_p4.md](Agent-KB_src_p4)
   - `fbc_filter_passes` (function, line 159) `int fbc_filter_passes(int filter, int level)`
   - `fbc_filter_next` (function, line 168) `int fbc_filter_next(int filter)`
   - `fbc_filter_label` (function, line 173) `const char *fbc_filter_label(int filter)`
-- Depends on: [`include/fb_cmdline.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/fb_cmdline.h), [`include/fb_panes.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/fb_panes.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/freebug.h)
+- Depends on: [`include/fb_cmdline.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/fb_cmdline.h), [`include/fb_panes.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/fb_panes.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/freebug.h)
 
 ## src/fb_panes.c
 - Layer: utility
@@ -98,7 +147,7 @@ Previous: [KB_src_p4.md](Agent-KB_src_p4)
   - `fbp_is_pane` (function, line 155) `int fbp_is_pane(int tab)`
   - `fbp_js_quote` (function, line 157) `size_t fbp_js_quote(const char *s, size_t n, char *out, size_t cap)`
   - `fbp_expr` (function, line 186) `size_t fbp_expr(int tab, const char *sel, size_t n, char *out, size_t cap)`
-- Depends on: [`include/fb_panes.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/fb_panes.h)
+- Depends on: [`include/fb_panes.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/fb_panes.h)
 
 ## src/find_text.c
 - Doc: find_text (ft_) -- find in page over the rendered text. spec/find_text.md.
@@ -120,7 +169,7 @@ Previous: [KB_src_p4.md](Agent-KB_src_p4)
                 f...`
   - `ft_step` (function, line 180) `long ft_step(long cur, size_t n, int dir)`
   - `FT_INVALID` (macro, line 4) `#define FT_INVALID`
-- Depends on: [`include/find_text.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/find_text.h)
+- Depends on: [`include/find_text.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/find_text.h)
 
 ## src/flex_layout.c
 - Doc: nn: model (9.7): grow distributes positive free space by grow factor and shrink distributes...
@@ -186,7 +235,7 @@ Previous: [KB_src_p4.md](Agent-KB_src_p4)
         ...`
   - `FX_MAX_ITEMS` (function, line 5) `* bounded by FX_MAX_ITEMS (no VLAs). The flex algorithm follows the CSS single-line * model (9.7): grow distributes...`
   - `FX_EPS` (macro, line 17) `#define FX_EPS`
-- Depends on: [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/flex_layout.h)
+- Depends on: [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/flex_layout.h)
 
 ## src/fmp4.c
 - Doc: span: } if (is(&b, "tkhd")) tkhd(t, &b, w, h); else if (is(&b, "mdhd")) mdhd(t, &b); else if...
@@ -226,7 +275,7 @@ Previous: [KB_src_p4.md](Agent-KB_src_p4)
   - `TFHD_BASE_OFFSET` (macro, line 15) `#define TFHD_BASE_OFFSET`
   - `TFHD_DESC_INDEX` (macro, line 16) `#define TFHD_DESC_INDEX`
   - `TFHD_DURATION` (macro, line 17) `#define TFHD_DURATION`
-- Depends on: [`include/fmp4.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/fmp4.h)
+- Depends on: [`include/fmp4.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/fmp4.h)
 
 ## src/form.c
 - Doc: put_char: No I/O, no global state.
@@ -244,7 +293,7 @@ Previous: [KB_src_p4.md](Agent-KB_src_p4)
                         ...`
   - `fm_build` (function, line 120) `fm_status fm_build(const char *base, const char *action, fm_method method,
                    con...`
-- Depends on: [`include/form.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/form.h)
+- Depends on: [`include/form.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/form.h)
 
 ## src/frame_broker.c
 - Layer: utility
@@ -263,7 +312,7 @@ Previous: [KB_src_p4.md](Agent-KB_src_p4)
   - `fbk_target_admits` (function, line 112) `int fbk_target_admits(const char *target, const char *snd, const char *recv)`
   - `fbk_route` (function, line 122) `fbk_verdict fbk_route(const fbk_table *t, int from, fbk_rel rel, int child,
                      ...`
-- Depends on: [`include/frame_broker.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/frame_broker.h)
+- Depends on: [`include/frame_broker.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/frame_broker.h)
 
 ## src/frame_clock.c
 - Layer: utility
@@ -273,7 +322,7 @@ Previous: [KB_src_p4.md](Agent-KB_src_p4)
   - `fc_needs_tick` (function, line 21) `int fc_needs_tick(const fc_clock *c)`
   - `fc_interval_ms` (function, line 26) `int fc_interval_ms(const fc_clock *c)`
   - `FC_DEFAULT_INTERVAL_MS` (macro, line 8) `#define FC_DEFAULT_INTERVAL_MS`
-- Depends on: [`include/frame_clock.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/frame_clock.h)
+- Depends on: [`include/frame_clock.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/frame_clock.h)
 
 ## src/frame_host.c
 - Doc: fh_job: One frame load: fetch + confined worker + its first load.
@@ -336,7 +385,7 @@ Previous: [KB_src_p4.md](Agent-KB_src_p4)
   - `deliver_to` (function, line 301) `static void deliver_to(fh_host *h, int dest, const char *msg, size_t ml);`
   - `_POSIX_C_SOURCE` (macro, line 1) `#define _POSIX_C_SOURCE`
   - `FH_SERIAL_BASE` (macro, line 88) `#define FH_SERIAL_BASE`
-- Depends on: [`include/frame_broker.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/frame_broker.h), [`include/frame_host.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/frame_host.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/freebug.h), [`include/req_meta.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/req_meta.h), [`include/video_scan.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/video_scan.h), [`include/webext_store.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/webext_store.h)
+- Depends on: [`include/frame_broker.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/frame_broker.h), [`include/frame_host.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/frame_host.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/freebug.h), [`include/req_meta.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/req_meta.h), [`include/video_scan.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/video_scan.h), [`include/webext_store.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/webext_store.h)
 
 ## src/freebug.c
 - Layer: utility
@@ -352,7 +401,7 @@ Previous: [KB_src_p4.md](Agent-KB_src_p4)
   - `fb_buffer_at` (function, line 105) `const fb_entry *fb_buffer_at(const fb_buffer *b, size_t i)`
   - `fb_level_name` (function, line 110) `const char *fb_level_name(int level)`
   - `whole` (function, line 5) `* FB_MAX_TOTAL_BYTES is dropped whole (overflow flag raised, prior entries kept);`
-- Depends on: [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/freebug.h)
+- Depends on: [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/freebug.h)
 
 ## src/freedom.c
 - Doc: hl_frames: Frames of a trusted page, headless: the same frame_host the window drives, so the...
@@ -417,72 +466,7 @@ Previous: [KB_src_p4.md](Agent-KB_src_p4)
   - `HL_FONT_MAX_SHEETS` (macro, line 663) `#define HL_FONT_MAX_SHEETS`
   - `HL_FONT_MAX_BYTES` (macro, line 664) `#define HL_FONT_MAX_BYTES`
   - `HL_JS_NAV_MAX` (macro, line 1057) `#define HL_JS_NAV_MAX`
-- Depends on: [`include/dom_debug.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/dom_debug.h), [`include/fb_panes.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/fb_panes.h), [`include/frame_host.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/frame_host.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/freebug.h), [`include/gpu_proc.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/gpu_proc.h), [`include/hls.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/hls.h), [`include/host_conf.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/host_conf.h), [`include/hostblock.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/hostblock.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/html_parse.h), [`include/identity.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/identity.h), [`include/js_policy.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/js_policy.h), [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/link_nav.h), [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/media_decoder.h), [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/net_realm.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/page_view.h), [`include/perf_trace.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/perf_trace.h), [`include/prefetch.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/prefetch.h), [`include/render_doc.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/render_doc.h), [`include/render_policy.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/render_policy.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/request_policy.h), [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/secure_fetch.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/tab.h), [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/text_shape.h), [`include/tls_impersonate.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/tls_impersonate.h), [`include/ui.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/ui.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/url.h), [`include/webcaps.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/webcaps.h), [`include/webext_store.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/webext_store.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/webfont.h), [`include/webfont_load.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/webfont_load.h), [`include/wl_display.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/wl_display.h)
-
-## src/gl_wire.c
-- Doc: blob_kind: Argument kinds, one char per argument: i any 32 bits   f float bits   n id 1..MAX   z...
-- Layer: utility
-- Language: c
-- Symbols:
-  - `op_def` (struct, line 16)
-  - `blob_kind` (enum, line 14)
-  - `any_of` (function, line 105) `static int any_of(uint32_t v, const uint32_t *set, size_t n)`
-  - `in_set` (function, line 112) `static int in_set(char k, uint32_t v)`
-  - `arg_ok` (function, line 155) `static glw_status arg_ok(char k, uint32_t v)`
-  - `rd32` (function, line 174) `static uint32_t rd32(const uint8_t *p)`
-  - `wr32` (function, line 177) `static void wr32(uint8_t *p, uint32_t v)`
-  - `glw_image_bytes` (function, line 181) `size_t glw_image_bytes(uint32_t w, uint32_t h, uint32_t format, uint32_t type)`
-  - `glw_uniform_comps` (function, line 206) `uint32_t glw_uniform_comps(uint32_t kind)`
-  - `glw_is_query` (function, line 211) `int glw_is_query(uint16_t op)`
-  - `has_nul` (function, line 213) `static int has_nul(const uint8_t *b, uint32_t n)`
-  - `blob_ok` (function, line 219) `static glw_status blob_ok(const glw_cmd *c)`
-  - `glw_next` (function, line 245) `int glw_next(const uint8_t *buf, size_t len, size_t *pos, glw_cmd *out)`
-  - `glw_read_hdr` (function, line 280) `glw_status glw_read_hdr(const uint8_t *buf, size_t len, glw_hdr *out)`
-  - `glw_write_hdr` (function, line 291) `void glw_write_hdr(uint8_t out[GLW_HDR_BYTES], const glw_hdr *h)`
-  - `glw_check` (function, line 295) `glw_status glw_check(const uint8_t *buf, size_t len, uint32_t *queries)`
-  - `grow` (function, line 311) `static int grow(uint8_t **buf, size_t *cap, size_t need)`
-  - `glw_append` (function, line 322) `glw_status glw_append(uint8_t **buf, size_t *len, size_t *cap, uint16_t op,
-                     ...`
-  - `glw_reply_next` (function, line 343) `int glw_reply_next(const uint8_t *buf, size_t len, size_t *pos, glw_reply *out)`
-  - `glw_reply_append` (function, line 359) `glw_status glw_reply_append(uint8_t **buf, size_t *len, size_t *cap, uint32_t seq, int32_t value,...`
-  - `feedback` (function, line 115) `* transform feedback (out of scope) */ case 'T': return ANY(v, 0x8892, 0x8893, 0x8F36, 0x8F37, 0x8A11);`
-  - `ANY` (macro, line 109) `#define ANY(v, ...)`
-- Depends on: [`include/gl_wire.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/gl_wire.h)
-
-## src/gpu_exec.c
-- Doc: canvas_storage: } eglMakeCurrent(x->dpy, EGL_NO_SURFACE, EGL_NO_SURFACE, EGL_NO_CONTEXT); if...
-- Layer: utility
-- Language: c
-- Symbols:
-  - `ulocation` (struct, line 29)
-  - `gctx` (struct, line 31)
-  - `gpu_exec` (struct, line 44)
-  - `loc` (type_alias, line 28) `typedef struct ulocation { GLint loc;`
-  - `live` (type_alias, line 30) `typedef struct gctx { int live;`
-  - `has_ext` (function, line 49) `static int has_ext(const char *list, const char *name)`
-  - `gpu_exec_open` (function, line 57) `gpu_exec *gpu_exec_open(void)`
-  - `ctx_free` (function, line 76) `static void ctx_free(gpu_exec *x, gctx *c)`
-  - `gpu_exec_close` (function, line 88) `void gpu_exec_close(gpu_exec *x)`
-  - `canvas_storage` (function, line 96) `static int canvas_storage(gctx *c, uint32_t w, uint32_t h)`
-  - `ctx_get` (function, line 123) `static gctx *ctx_get(gpu_exec *x, const glw_hdr *h)`
-  - `raise_err` (function, line 154) `static void raise_err(gctx *c, GLenum e)`
-  - `obj` (function, line 157) `static GLuint obj(gctx *c, int k, uint32_t id)`
-  - `fbits` (function, line 163) `static float fbits(uint32_t v)`
-  - `reply` (function, line 165) `static int reply(uint8_t **r, size_t *n, size_t *cap, uint32_t seq, int32_t v, const void *b, uin...`
-  - `attribs_backed` (function, line 182) `static int attribs_backed(gctx *c)`
-  - `elements_backed` (function, line 193) `static int elements_backed(gctx *c)`
-  - `do_uniform` (function, line 200) `static void do_uniform(gctx *c, const glw_cmd *m)`
-  - `name_of` (function, line 233) `static void name_of(const glw_cmd *m, char out[GLW_MAX_NAME + 1])`
-  - `read_rgba` (function, line 239) `static int read_rgba(gctx *c, GLint x0, GLint y0, uint32_t w, uint32_t h, int canvas, uint8_t **out)`
-  - `present` (function, line 252) `static int present(gctx *c, uint8_t **r, size_t *rn, size_t *rcap, uint32_t seq)`
-  - `fbo_target_bind` (function, line 275) `static GLenum fbo_target_bind(gctx *c, uint32_t target, uint32_t id)`
-  - `take_error` (function, line 286) `static GLenum take_error(gctx *c)`
-  - `gpu_exec_run` (function, line 293) `int gpu_exec_run(gpu_exec *x, const uint8_t *s, size_t len, uint8_t **r, size_t *rn, size_t *rcap)`
-  - `process` (function, line 3) `* the GPU process (or in-process in its test). Page ids are never GL names: each context maps * them through its own...`
-  - `_POSIX_C_SOURCE` (macro, line 15) `#define _POSIX_C_SOURCE`
-  - `CREATE` (macro, line 308) `#define CREATE(KIND, GEN)`
-  - `DELETE` (macro, line 310) `#define DELETE(KIND, DEL)`
-- Depends on: [`include/gl_wire.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/gl_wire.h), [`include/gpu_proc.h`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/include/gpu_proc.h)
+- Depends on: [`include/dom_debug.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/dom_debug.h), [`include/fb_panes.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/fb_panes.h), [`include/frame_host.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/frame_host.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/freebug.h), [`include/gpu_proc.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/gpu_proc.h), [`include/hls.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/hls.h), [`include/host_conf.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/host_conf.h), [`include/hostblock.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/hostblock.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/html_parse.h), [`include/identity.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/identity.h), [`include/js_policy.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/js_policy.h), [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/link_nav.h), [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/media_decoder.h), [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/net_realm.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/page_view.h), [`include/perf_trace.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/perf_trace.h), [`include/prefetch.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/prefetch.h), [`include/render_doc.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/render_doc.h), [`include/render_policy.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/render_policy.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/request_policy.h), [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/secure_fetch.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/tab.h), [`include/text_shape.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/text_shape.h), [`include/tls_impersonate.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/tls_impersonate.h), [`include/ui.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/ui.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/url.h), [`include/webcaps.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/webcaps.h), [`include/webext_store.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/webext_store.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/webfont.h), [`include/webfont_load.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/webfont_load.h), [`include/wl_display.h`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/include/wl_display.h)
 
 
 Next: [KB_src_p6.md](Agent-KB_src_p6)

@@ -98,7 +98,7 @@
   - `one_page` (function, line 48) `def one_page(binary, page, env, prof, tmp, notches, hover)`
   - `main` (function, line 95) `def main()`
   - `procs_display` (function, line 149) `def procs_display(procs)`
-- Depends on: [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/tools/guitime.py)
+- Depends on: [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/tools/guitime.py)
 
 ## tools/guishot.py
 - Doc: guishot -- a picture of the REAL Freedom window for the README.
@@ -107,7 +107,7 @@
 - Symbols:
   - `xdo` (function, line 42) `def xdo(env)`
   - `main` (function, line 47) `def main()`
-- Depends on: [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/tools/guitime.py)
+- Depends on: [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/tools/guitime.py)
 
 ## tools/guistall.py
 - Doc: guistall -- how long the REAL Freedom window stops answering while the user interacts....
@@ -119,7 +119,7 @@
   - `one_page` (function, line 66) `def one_page(a, url, env, tmp)`
   - `main` (function, line 95) `def main()`
   - `xdo` (function, line 50) `def xdo()`
-- Depends on: [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/tools/guitime.py)
+- Depends on: [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/tools/guitime.py)
 
 ## tools/guitime.py
 - Doc: guitime -- how long the REAL Freedom window takes from "navigate" to "painted and idle".
@@ -129,7 +129,7 @@
   - `start_display` (function, line 34) `def start_display(workdir)`
   - `one_run` (function, line 67) `def one_run(binary, page, env, hosts_dir, tmp)`
   - `main` (function, line 96) `def main()`
-- Imported by: [`tools/guiscroll.py`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/tools/guiscroll.py), [`tools/guishot.py`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/tools/guishot.py), [`tools/guistall.py`](https://github.com/grisuno/FreeDom/blob/f12b48c176da57a29f16218a6e4198e258048450/tools/guistall.py)
+- Imported by: [`tools/guiscroll.py`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/tools/guiscroll.py), [`tools/guishot.py`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/tools/guishot.py), [`tools/guistall.py`](https://github.com/grisuno/FreeDom/blob/d1ef0d2788ec377f0ac89a7ad880aa4628c0f512/tools/guistall.py)
 
 ## tools/idl_dump.js
 - Layer: utility
