@@ -7,7 +7,7 @@
 
 - [community_0_src_tab_internal](community_0_src_tab_internal)
 - [community_10_src_tab_parent](community_10_src_tab_parent)
-- [community_11_src_dnr](community_11_src_dnr)
+- [community_11_src_ext_api](community_11_src_ext_api)
 - [community_12_src_text_shape](community_12_src_text_shape)
 - [community_13_src_prefetch](community_13_src_prefetch)
 - [community_14_src_svg_render](community_14_src_svg_render)
