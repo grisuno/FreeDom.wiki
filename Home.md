@@ -18,13 +18,13 @@ Open work clusters around documentation (28% file coverage), 0 security findings
 | Metric | Value |
 |--------|-------|
 | Files | 684 |
-| Symbols | 13181 |
+| Symbols | 13185 |
 | Resolved imports | 1187 |
 | Languages | c, h, inc, js, py, sh |
 | Communities | 23 |
 | Doc coverage | 28% (193/684 files) |
 | Security findings | 0 |
-| Estimated read cost | ~372523 tokens (chars/4, offline so $0) |
+| Estimated read cost | ~372584 tokens (chars/4, offline so $0) |
 | Large files (>256KB, maybe generated) | 4: `test_css.c`, `test_js_dom.c`, `test_page_view.c`, `test_tab.c` |
 
 ## Reading Order
@@ -68,11 +68,11 @@ readmenator query "<question>" --target freedom-0.0.3
 
 | File | Score |
 |------|-------|
-| [`gui/bui_window.h`](https://github.com/grisuno/FreeDom/blob/01dadfd5d51ba247efab9da957f2fd92ceae472e/gui/bui_window.h) | 183.6 |
-| [`src/tab_internal.h`](https://github.com/grisuno/FreeDom/blob/01dadfd5d51ba247efab9da957f2fd92ceae472e/src/tab_internal.h) | 113.1 |
-| [`include/css.h`](https://github.com/grisuno/FreeDom/blob/01dadfd5d51ba247efab9da957f2fd92ceae472e/include/css.h) | 109.2 |
-| [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/01dadfd5d51ba247efab9da957f2fd92ceae472e/gui/bui_shared.h) | 102.3 |
-| [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/01dadfd5d51ba247efab9da957f2fd92ceae472e/include/js_sandbox.h) | 79.8 |
+| [`gui/bui_window.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/gui/bui_window.h) | 183.6 |
+| [`src/tab_internal.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/src/tab_internal.h) | 113.1 |
+| [`include/css.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/css.h) | 109.2 |
+| [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/gui/bui_shared.h) | 102.3 |
+| [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/fb094812e162a97aef330e61b4b9416cb00726d3/include/js_sandbox.h) | 79.8 |
 
 ## Strongest Connections
 
