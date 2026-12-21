@@ -116,7 +116,7 @@ static void sf_guard_init(fetch_ctx *ctx, cons...`
   - `SF_GUARD_HOST_MAX` (macro, line 532) `#define SF_GUARD_HOST_MAX`
   - `SF_RCACHE_SLOTS` (macro, line 1366) `#define SF_RCACHE_SLOTS`
   - `SF_RCACHE_TTL_S` (macro, line 1367) `#define SF_RCACHE_TTL_S`
-- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/anti_fp.h), [`include/net_guard.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/net_guard.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/request_policy.h), [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/secure_fetch.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/url.h), [`include/wire_tls.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/wire_tls.h), [`include/xfer_loop.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/xfer_loop.h)
+- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/anti_fp.h), [`include/net_guard.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/net_guard.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/request_policy.h), [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/secure_fetch.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/url.h), [`include/wire_tls.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/wire_tls.h), [`include/xfer_loop.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/xfer_loop.h)
 
 ## src/sel_syntax.c
 - Doc: sel_syntax (sx_) -- is a selectors string well formed?
@@ -143,7 +143,7 @@ static void sf_guard_init(fetch_ctx *ctx, cons...`
   - `list` (function, line 227) `static size_t list(sx_in *in, size_t p, bool nested, bool relative)`
   - `sx_valid` (function, line 237) `int sx_valid(const char *s, size_t n)`
   - `FAIL` (macro, line 9) `#define FAIL`
-- Depends on: [`include/sel_syntax.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/sel_syntax.h)
+- Depends on: [`include/sel_syntax.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/sel_syntax.h)
 
 ## src/settings_page.c
 - Doc: flow: match(b, text); b->y += h; } static void shortcut(builder *b, const char *keys, const char...
@@ -177,18 +177,18 @@ static void sf_guard_init(fetch_ctx *ctx, cons...`
   - `button` (function, line 247) `static stp_item *button(builder *b, flow *f, stp_act act, int arg, const char *label)`
   - `field` (function, line 252) `static void field(builder *b, stp_field id, const char *label, const char *placeholder)`
   - `cat_general` (function, line 263) `static void cat_general(builder *b)`
-  - `cat_sites` (function, line 289) `static void cat_sites(builder *b)`
-  - `cat_privacy` (function, line 339) `static void cat_privacy(builder *b)`
-  - `cat_network` (function, line 368) `static void cat_network(builder *b)`
-  - `cat_identity` (function, line 382) `static void cat_identity(builder *b)`
-  - `cat_extensions` (function, line 405) `static void cat_extensions(builder *b)`
-  - `cat_about` (function, line 425) `static void cat_about(builder *b)`
-  - `build_cat` (function, line 450) `static void build_cat(builder *b, stp_cat c)`
-  - `sane` (function, line 464) `static double sane(double v)`
-  - `stp_build` (function, line 466) `void stp_build(const stp_state *s, double w, double scroll, stp_measure m, void *ctx, stp_layout ...`
-  - `stp_hit` (function, line 513) `const stp_item *stp_hit(const stp_layout *l, double x, double y)`
-  - `stp_step` (function, line 524) `int stp_step(const stp_layout *l, int from, int dir)`
-  - `stp_find` (function, line 535) `int stp_find(const stp_layout *l, stp_act act, int arg)`
+  - `cat_sites` (function, line 298) `static void cat_sites(builder *b)`
+  - `cat_privacy` (function, line 348) `static void cat_privacy(builder *b)`
+  - `cat_network` (function, line 377) `static void cat_network(builder *b)`
+  - `cat_identity` (function, line 391) `static void cat_identity(builder *b)`
+  - `cat_extensions` (function, line 414) `static void cat_extensions(builder *b)`
+  - `cat_about` (function, line 434) `static void cat_about(builder *b)`
+  - `build_cat` (function, line 459) `static void build_cat(builder *b, stp_cat c)`
+  - `sane` (function, line 473) `static double sane(double v)`
+  - `stp_build` (function, line 475) `void stp_build(const stp_state *s, double w, double scroll, stp_measure m, void *ctx, stp_layout ...`
+  - `stp_hit` (function, line 522) `const stp_item *stp_hit(const stp_layout *l, double x, double y)`
+  - `stp_step` (function, line 533) `int stp_step(const stp_layout *l, int from, int dir)`
+  - `stp_find` (function, line 544) `int stp_find(const stp_layout *l, stp_act act, int arg)`
   - `PAD_PAGE` (macro, line 14) `#define PAD_PAGE`
   - `PAD_CARD` (macro, line 15) `#define PAD_CARD`
   - `PAD_CARD_Y` (macro, line 16) `#define PAD_CARD_Y`
@@ -204,7 +204,7 @@ static void sf_guard_init(fetch_ctx *ctx, cons...`
   - `NAV_PAD` (macro, line 26) `#define NAV_PAD`
   - `SEARCH_TOP` (macro, line 27) `#define SEARCH_TOP`
   - `MAX_SIZE` (macro, line 28) `#define MAX_SIZE`
-- Depends on: [`include/settings_page.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/settings_page.h), [`include/utf8_step.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/utf8_step.h)
+- Depends on: [`include/settings_page.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/settings_page.h), [`include/utf8_step.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/utf8_step.h)
 
 ## src/sha2.c
 - Doc: pad_tail: Pads the tail of a message into at most two blocks of `bs` bytes with a...
@@ -227,7 +227,7 @@ static void sf_guard_init(fetch_ctx *ctx, cons...`
   - `ROR32` (macro, line 8) `#define ROR32(x, n)`
   - `ROL32` (macro, line 9) `#define ROL32(x, n)`
   - `ROR64` (macro, line 10) `#define ROR64(x, n)`
-- Depends on: [`include/sha2.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/sha2.h)
+- Depends on: [`include/sha2.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/sha2.h)
 
 ## src/sheet_cache.c
 - Doc: sheet_cache -- see include/sheet_cache.h and spec/sheet_cache.md.
@@ -251,7 +251,7 @@ static void sf_guard_init(fetch_ctx *ctx, cons...`
   - `shc_key_matches` (function, line 123) `static int shc_key_matches(const shc_sheet *s, const shc_key *k)`
   - `shc_key_store` (function, line 145) `static int shc_key_store(shc_sheet *s, const shc_key *k)`
   - `shc_acquire` (function, line 169) `shc_sheet *shc_acquire(shc_cache *cache, const shc_key *key)`
-- Depends on: [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_select.h), [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/freedom_config.h), [`include/sheet_cache.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/sheet_cache.h)
+- Depends on: [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_select.h), [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/freedom_config.h), [`include/sheet_cache.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/sheet_cache.h)
 
 ## src/smooth_scroll.c
 - Doc: smooth_scroll (sms_) -- spec/smooth_scroll.md.
@@ -264,7 +264,7 @@ static void sf_guard_init(fetch_ctx *ctx, cons...`
   - `sms_sample` (function, line 35) `double sms_sample(sms_state *s, double now_ms)`
   - `sms_goal` (function, line 59) `double sms_goal(const sms_state *s)`
   - `sms_active` (function, line 64) `int sms_active(const sms_state *s)`
-- Depends on: [`include/smooth_scroll.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/smooth_scroll.h)
+- Depends on: [`include/smooth_scroll.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/smooth_scroll.h)
 
 ## src/style_set.c
 - Doc: has_layer: #include <stdlib.h> #include <string.h> static uint64_t fnv1a(const char *s, size_t...
@@ -275,7 +275,7 @@ static void sf_guard_init(fetch_ctx *ctx, cons...`
   - `lower_ascii` (function, line 13) `static int lower_ascii(int c)`
   - `has_layer` (function, line 18) `static int has_layer(const char *s, size_t n)`
   - `sts_keep_mask` (function, line 30) `size_t sts_keep_mask(const char *const *txt, const size_t *len, size_t n, unsigned char *keep)`
-- Depends on: [`include/style_set.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/style_set.h)
+- Depends on: [`include/style_set.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/style_set.h)
 
 ## src/subreq_batch.c
 - Doc: subreq_batch -- see include/subreq_batch.h and spec/subreq_async.md.
@@ -302,7 +302,7 @@ static void sf_guard_init(fetch_ctx *ctx, cons...`
   - `sqb_abandon` (function, line 230) `void sqb_abandon(sqb *b)`
   - `sqb_free` (function, line 253) `void sqb_free(sqb *b)`
   - `_GNU_SOURCE` (macro, line 2) `#define _GNU_SOURCE`
-- Depends on: [`include/subreq_batch.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/subreq_batch.h)
+- Depends on: [`include/subreq_batch.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/subreq_batch.h)
 
 ## src/svg_paint.c
 - Doc: svg_paint — Cairo back end for the shapes svg_render extracted.
@@ -323,7 +323,7 @@ static void sf_guard_init(fetch_ctx *ctx, cons...`
   - `svp_draw_image` (function, line 214) `static void svp_draw_image(cairo_t *cr, const sv_shape *sh, svp_image_fn image, void *ctx)`
   - `svp_draw_images` (function, line 229) `void svp_draw_images(cairo_t *cr, const sv_image *img, double x, double y, double w, double h,
   ...`
-- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_color.h), [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/freedom_config.h), [`include/svg_paint.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/svg_paint.h)
+- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_color.h), [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/freedom_config.h), [`include/svg_paint.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/svg_paint.h)
 
 ## src/svg_raster.c
 - Doc: svg_raster -- SVG served as an image, rasterized inside the confined worker. spec/svg_raster.md.
@@ -337,7 +337,7 @@ static void sf_guard_init(fetch_ctx *ctx, cons...`
   - `sr_image_drop` (function, line 61) `static void sr_image_drop(sr_images *c)`
   - `sr_image` (function, line 67) `static cairo_surface_t *sr_image(void *vctx, const sv_shape *sh)`
   - `sr_rasterize` (function, line 93) `img_status sr_rasterize(const uint8_t *bytes, size_t len, img_pixels *out)`
-- Depends on: [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/data_url.h), [`include/svg_paint.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/svg_paint.h), [`include/svg_raster.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/svg_raster.h), [`include/svg_render.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/svg_render.h)
+- Depends on: [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/data_url.h), [`include/svg_paint.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/svg_paint.h), [`include/svg_raster.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/svg_raster.h), [`include/svg_render.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/svg_render.h)
 
 ## src/svg_render.c
 - Doc: svg_render — inline <svg> markup -> a bounded list of geometric shapes.
@@ -426,7 +426,7 @@ static void sf_guard_init(fetch_ctx *ctx, cons...`
   - `stack` (function, line 1286) `* be able to drive the C stack (spec 2, SV_MAX_DEPTH);`
   - `SV_MAX_ATTRS` (macro, line 100) `#define SV_MAX_ATTRS`
   - `SV_MAX_RULES` (macro, line 356) `#define SV_MAX_RULES`
-- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_color.h), [`include/svg_render.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/svg_render.h)
+- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_color.h), [`include/svg_render.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/svg_render.h)
 
 
 Next: [KB_src_p14.md](Agent-KB_src_p14)

@@ -128,7 +128,7 @@ int interp_border_spacing(...`
   - `parse_block` (function, line 1496) `void parse_block(css_sheet *sh, const char *s, size_t start, size_t end,
                         ...`
   - `csel_substr` (function, line 1274) `return known && csel_substr(val, "var(", 1);`
-- Depends on: [`src/css_internal.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/src/css_internal.h)
+- Depends on: [`src/css_internal.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/src/css_internal.h)
 
 ## src/css_atrule.c
 - Doc: keyword_at: Scratch size for one declaration or selector handed to the caller.
@@ -149,7 +149,7 @@ int interp_border_spacing(...`
   - `css_defang_origin` (function, line 172) `size_t css_defang_origin(char *s, size_t n)`
   - `car_effective_spec` (function, line 183) `int car_effective_spec(int spec, int layer, int important)`
   - `CAR_TEXT_MAX` (macro, line 14) `#define CAR_TEXT_MAX`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css.h), [`include/css_atrule.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_atrule.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_select.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css.h), [`include/css_atrule.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_atrule.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_select.h)
 
 ## src/css_box.c
 - Doc: calc_val: bare0: the token was a unitless 0.
@@ -219,7 +219,7 @@ int interp_border_spacing(...`
   - `AUTO_VALUE` (macro, line 1327) `#define AUTO_VALUE`
   - `AUTO_RESET` (macro, line 1328) `#define AUTO_RESET`
   - `AUTO_RESET_NONE` (macro, line 1332) `#define AUTO_RESET_NONE`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css.h), [`include/css_box.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_box.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_color.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_decl.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_length.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_select.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_values.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css.h), [`include/css_box.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_box.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_color.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_decl.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_length.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_select.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_values.h)
 
 ## src/css_cascade.c
 - Doc: cq_container_box: The element's nearest query container's content box for container query units...
@@ -255,7 +255,7 @@ void css_resolve_anim_keyframes(css_style *...`
   - `css_sheet_uses_counters` (function, line 629) `int css_sheet_uses_counters(const css_sheet *sheet)`
   - `css_sheet_state_hit` (function, line 637) `int css_sheet_state_hit(const css_sheet *sheet, unsigned bits, const css_element *el)`
   - `css_resolve_anim_keyframes` (function, line 14) `void css_resolve_anim_keyframes(css_style *s, const css_sheet *sheet);`
-- Depends on: [`src/css_internal.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/src/css_internal.h)
+- Depends on: [`src/css_internal.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/src/css_internal.h)
 
 ## src/css_chain.c
 - Doc: cch_node: One element's selector inputs (tag/id/classes) plus its css_element view, with *...
@@ -307,7 +307,7 @@ static const css_element *build_chain(lxb_dom_ele...`
   - `CCH_MAX_ATTRS` (macro, line 23) `#define CCH_MAX_ATTRS`
   - `CCH_ATTR_BUF` (macro, line 24) `#define CCH_ATTR_BUF`
   - `CCH_ATTR_SPILL_MAX` (macro, line 25) `#define CCH_ATTR_SPILL_MAX`
-- Depends on: [`include/css_chain.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_chain.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_select.h), [`include/flat_tree.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/flat_tree.h)
+- Depends on: [`include/css_chain.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_chain.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_select.h), [`include/flat_tree.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/flat_tree.h)
 
 ## src/css_color.c
 - Doc: normalize: Trims surrounding ASCII spaces and lowercases into out (CC_TOKEN_MAX bytes). *...
@@ -351,7 +351,7 @@ static const css_element *build_chain(lxb_dom_ele...`
   - `CC_HSL_SCALE` (macro, line 32) `#define CC_HSL_SCALE`
   - `CC_CALC_DEPTH` (macro, line 221) `#define CC_CALC_DEPTH`
   - `CC_PI` (macro, line 577) `#define CC_PI`
-- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_color.h)
+- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_color.h)
 
 ## src/css_computed.c
 - Doc: put_lp: if (alpha_pct == 0) return putf(out, cap, "rgba(%d, %d, %d, 0)", r, g, b); if (alpha_pct...
@@ -413,7 +413,7 @@ static const css_element *build_chain(lxb_dom_ele...`
   - `LEN_FIELD` (macro, line 274) `#define LEN_FIELD(NAME, FIELD, UNSET)`
   - `LP_FIELD` (macro, line 298) `#define LP_FIELD(NAME, FIELD, SLOT, UNSET)`
   - `CCM_NPROPS` (macro, line 379) `#define CCM_NPROPS`
-- Depends on: [`include/css_computed.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_computed.h)
+- Depends on: [`include/css_computed.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_computed.h)
 
 ## src/css_counter.c
 - Doc: valid_name: A <custom-ident> usable as a counter name: identifier syntax, not a CSS-wide *...
@@ -456,7 +456,7 @@ static const css_element *build_chain(lxb_dom_ele...`
   - `CNT_FIELD_SEP` (macro, line 14) `#define CNT_FIELD_SEP`
   - `CNT_VALUE_LIMIT` (macro, line 15) `#define CNT_VALUE_LIMIT`
   - `CNT_STR_MAX` (macro, line 16) `#define CNT_STR_MAX`
-- Depends on: [`include/css_counter.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_counter.h)
+- Depends on: [`include/css_counter.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_counter.h)
 
 ## src/css_dispatch.c
 - Doc: is_inert_prop: Properties that are valid CSS but change nothing in a static, non-interactive...
@@ -484,7 +484,7 @@ static int expand_scroll_box...`
   - `slots` (function, line 324) `* expand to several slots (border / box-shadow / outline / flex). */ if (strcmp(prop, "top") == 0) return...`
   - `sentinel` (function, line 464) `* cascade carries as the currentColor sentinel (in `color` the two are the * same thing);`
   - `here` (function, line 683) `* servers have no form here (fail closed). */ int o = csel_ci_eq(val, "none") ? CSS_SVG_PAINT_NONE : interp_color(val);`
-- Depends on: [`src/css_internal.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/src/css_internal.h)
+- Depends on: [`src/css_internal.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/src/css_internal.h)
 
 
 Next: [KB_src_p3.md](Agent-KB_src_p3)

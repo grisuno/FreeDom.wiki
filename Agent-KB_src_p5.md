@@ -2,7 +2,7 @@
 Previous: [KB_src_p4.md](Agent-KB_src_p4)
 
 ## src/dom.c
-- Doc: to_lower_buf: #include <stdint.h> #include <stdlib.h> #include <string.h> #include...
+- Doc: top_slot: Shadow content mirrored under a host (flat_tree.h) is another tree: a host's text and...
 - Layer: utility
 - Language: c
 - Symbols:
@@ -11,8 +11,9 @@ Previous: [KB_src_p4.md](Agent-KB_src_p4)
   - `pm_entry` (struct, line 155)
   - `ptrmap` (struct, line 161)
   - `dom_index` (struct, line 221)
-  - `ih_block` (struct, line 934)
-  - `ih_acc` (struct, line 939)
+  - `ih_block` (struct, line 1050)
+  - `ih_acc` (struct, line 1055)
+  - `top_slot` (struct, line 757)
   - `to_lower_buf` (function, line 34) `static int to_lower_buf(const char *s, size_t n, char *out, size_t outcap)`
   - `ptr_hash` (function, line 46) `static size_t ptr_hash(const void *p)`
   - `sm_entry_append` (function, line 71) `static int sm_entry_append(sm_entry *e, dom_node_id id)`
@@ -37,76 +38,91 @@ Previous: [KB_src_p4.md](Agent-KB_src_p4)
   - `node_in_document` (function, line 381) `static int node_in_document(const lxb_dom_node_t *node)`
   - `dom_get_element_by_id` (function, line 387) `dom_node_id dom_get_element_by_id(const dom_index *idx, const char *id)`
   - `dom_is_connected` (function, line 393) `int dom_is_connected(const dom_index *idx, dom_node_id node)`
-  - `dom_get_connected_by_id` (function, line 397) `dom_node_id dom_get_connected_by_id(const dom_index *idx, const char *id)`
-  - `copy_ids` (function, line 420) `static size_t copy_ids(const sm_entry *e, dom_node_id *out, size_t cap)`
-  - `dom_live_by_tag` (function, line 427) `size_t dom_live_by_tag(const dom_index *idx, const char *tag, dom_node_id *out, size_t cap)`
-  - `dom_get_by_tag` (function, line 445) `size_t dom_get_by_tag(const dom_index *idx, const char *tag,
+  - `dom_get_connected_by_id` (function, line 399) `dom_node_id dom_get_connected_by_id(const dom_index *idx, const char *id)`
+  - `dom_get_tree_by_id` (function, line 403) `dom_node_id dom_get_tree_by_id(const dom_index *idx, const char *id)`
+  - `connected_by_id` (function, line 407) `static dom_node_id connected_by_id(const dom_index *idx, const char *id, int tree_only)`
+  - `copy_ids` (function, line 431) `static size_t copy_ids(const sm_entry *e, dom_node_id *out, size_t cap)`
+  - `dom_live_by_tag` (function, line 438) `size_t dom_live_by_tag(const dom_index *idx, const char *tag, dom_node_id *out, size_t cap)`
+  - `dom_get_by_tag` (function, line 456) `size_t dom_get_by_tag(const dom_index *idx, const char *tag,
                       dom_node_id *o...`
-  - `dom_get_by_class` (function, line 454) `size_t dom_get_by_class(const dom_index *idx, const char *cls,
+  - `dom_get_by_class` (function, line 465) `size_t dom_get_by_class(const dom_index *idx, const char *cls,
                         dom_node_i...`
-  - `id_of` (function, line 467) `static dom_node_id id_of(const dom_index *idx, const lxb_dom_node_t *node)`
-  - `parse_selector_list` (function, line 477) `static size_t parse_selector_list(const char *sel, css_sel *out, size_t cap)`
-  - `node_matches_any` (function, line 519) `static int node_matches_any(const lxb_dom_node_t *cn, const css_sel *sels, size_t nsel,
+  - `id_of` (function, line 478) `static dom_node_id id_of(const dom_index *idx, const lxb_dom_node_t *node)`
+  - `parse_selector_list` (function, line 488) `static size_t parse_selector_list(const char *sel, css_sel *out, size_t cap)`
+  - `node_matches_any` (function, line 530) `static int node_matches_any(const lxb_dom_node_t *cn, const css_sel *sels, size_t nsel,
          ...`
-  - `count` (function, line 528) `* count (may exceed cap), and returns DOM_NODE_NONE. */
-static dom_node_id qs_walk(const dom_inde...`
-  - `dom_query_selector` (function, line 558) `dom_node_id dom_query_selector(const dom_index *idx, dom_node_id root,
-                          ...`
-  - `dom_query_selector_all` (function, line 567) `size_t dom_query_selector_all(const dom_index *idx, dom_node_id root,
-                           ...`
-  - `dom_matches` (function, line 578) `int dom_matches(const dom_index *idx, dom_node_id node, const char *selector)`
-  - `dom_closest` (function, line 587) `dom_node_id dom_closest(const dom_index *idx, dom_node_id node,
-                        const cha...`
-  - `dom_document_position` (function, line 603) `size_t dom_document_position(const dom_index *idx, dom_node_id node)`
-  - `dom_precedes` (function, line 608) `int dom_precedes(const dom_index *idx, dom_node_id a, dom_node_id b)`
-  - `dom_node_at` (function, line 613) `dom_node_id dom_node_at(const dom_index *idx, size_t position)`
-  - `dom_parent` (function, line 618) `dom_node_id dom_parent(const dom_index *idx, dom_node_id node)`
-  - `dom_first_child` (function, line 628) `dom_node_id dom_first_child(const dom_index *idx, dom_node_id node)`
-  - `dom_next_sibling` (function, line 636) `dom_node_id dom_next_sibling(const dom_index *idx, dom_node_id node)`
-  - `dom_tag_name` (function, line 644) `const char *dom_tag_name(const dom_index *idx, dom_node_id node, size_t *len)`
-  - `dom_get_attribute` (function, line 655) `const char *dom_get_attribute(const dom_index *idx, dom_node_id node,
-                           ...`
-  - `dom_attribute_names` (function, line 677) `size_t dom_attribute_names(const dom_index *idx, dom_node_id node,
+  - `count` (function, line 539) `* count (may exceed cap), and returns DOM_NODE_NONE. */
+/* node_next, without entering a shadow r...`
+  - `qs_walk` (function, line 559) `static dom_node_id qs_walk(const dom_index *idx, dom_node_id root,
                            con...`
-  - `dom_text_content` (function, line 695) `const char *dom_text_content(dom_index *idx, dom_node_id node, size_t *len)`
-  - `dom_document_title` (function, line 721) `const char *dom_document_title(const dom_index *idx, size_t *len)`
-  - `dom_set_text_content` (function, line 734) `dom_status dom_set_text_content(dom_index *idx, dom_node_id node,
-                               ...`
-  - `dom_set_document_title` (function, line 769) `dom_status dom_set_document_title(dom_index *idx, const char *text, size_t len)`
-  - `idx_push` (function, line 781) `static dom_status idx_push(dom_index *idx, lxb_dom_node_t *node, dom_node_id *out_id)`
-  - `dom_create_element` (function, line 799) `dom_status dom_create_element(dom_index *idx, const char *tag, dom_node_id *out_id)`
-  - `dom_append_child` (function, line 819) `dom_status dom_append_child(dom_index *idx, dom_node_id parent, dom_node_id child)`
-  - `dom_remove_child` (function, line 834) `dom_status dom_remove_child(dom_index *idx, dom_node_id parent, dom_node_id child)`
-  - `dom_set_attribute` (function, line 843) `dom_status dom_set_attribute(dom_index *idx, dom_node_id node,
-                             const...`
-  - `dom_remove_attribute` (function, line 873) `dom_status dom_remove_attribute(dom_index *idx, dom_node_id node, const char *name)`
-  - `index_subtree` (function, line 883) `static dom_status index_subtree(dom_index *idx, lxb_dom_node_t *sub)`
-  - `dom_set_inner_html` (function, line 893) `dom_status dom_set_inner_html(dom_index *idx, dom_node_id node,
-                              con...`
-  - `ih_append` (function, line 947) `static lxb_status_t ih_append(const lxb_char_t *data, size_t len, void *ctx)`
-  - `ih_free` (function, line 974) `static void ih_free(ih_acc *a)`
-  - `dom_get_inner_html` (function, line 1001) `dom_status dom_get_inner_html(const dom_index *idx, dom_node_id node,
+  - `dom_query_selector` (function, line 590) `dom_node_id dom_query_selector(const dom_index *idx, dom_node_id root,
+                          ...`
+  - `dom_tree_query_selector` (function, line 599) `dom_node_id dom_tree_query_selector(const dom_index *idx, dom_node_id root, const char *selector)`
+  - `dom_tree_query_selector_all` (function, line 607) `size_t dom_tree_query_selector_all(const dom_index *idx, dom_node_id root,
+                      ...`
+  - `dom_in_shadow_tree` (function, line 618) `int dom_in_shadow_tree(const dom_index *idx, dom_node_id node)`
+  - `dom_query_selector_all` (function, line 625) `size_t dom_query_selector_all(const dom_index *idx, dom_node_id root,
                            ...`
-  - `dom_insert_before` (function, line 1031) `dom_status dom_insert_before(dom_index *idx, dom_node_id parent, dom_node_id child,
+  - `dom_matches` (function, line 636) `int dom_matches(const dom_index *idx, dom_node_id node, const char *selector)`
+  - `dom_closest` (function, line 645) `dom_node_id dom_closest(const dom_index *idx, dom_node_id node,
+                        const cha...`
+  - `dom_document_position` (function, line 661) `size_t dom_document_position(const dom_index *idx, dom_node_id node)`
+  - `dom_precedes` (function, line 666) `int dom_precedes(const dom_index *idx, dom_node_id a, dom_node_id b)`
+  - `dom_node_at` (function, line 671) `dom_node_id dom_node_at(const dom_index *idx, size_t position)`
+  - `dom_parent` (function, line 676) `dom_node_id dom_parent(const dom_index *idx, dom_node_id node)`
+  - `dom_first_child` (function, line 686) `dom_node_id dom_first_child(const dom_index *idx, dom_node_id node)`
+  - `dom_next_sibling` (function, line 694) `dom_node_id dom_next_sibling(const dom_index *idx, dom_node_id node)`
+  - `dom_tag_name` (function, line 702) `const char *dom_tag_name(const dom_index *idx, dom_node_id node, size_t *len)`
+  - `dom_get_attribute` (function, line 713) `const char *dom_get_attribute(const dom_index *idx, dom_node_id node,
+                           ...`
+  - `dom_attribute_names` (function, line 735) `size_t dom_attribute_names(const dom_index *idx, dom_node_id node,
+                           con...`
+  - `tops_take` (function, line 759) `static int tops_take(lxb_dom_node_t *root, top_slot **out, size_t *count)`
+  - `tops_restore` (function, line 787) `static void tops_restore(top_slot *t, size_t count)`
+  - `dom_tree_text_content` (function, line 795) `const char *dom_tree_text_content(dom_index *idx, dom_node_id node, size_t *len)`
+  - `dom_text_content` (function, line 808) `const char *dom_text_content(dom_index *idx, dom_node_id node, size_t *len)`
+  - `dom_document_title` (function, line 834) `const char *dom_document_title(const dom_index *idx, size_t *len)`
+  - `dom_set_text_content` (function, line 847) `dom_status dom_set_text_content(dom_index *idx, dom_node_id node,
+                               ...`
+  - `dom_set_document_title` (function, line 885) `dom_status dom_set_document_title(dom_index *idx, const char *text, size_t len)`
+  - `idx_push` (function, line 897) `static dom_status idx_push(dom_index *idx, lxb_dom_node_t *node, dom_node_id *out_id)`
+  - `dom_create_element` (function, line 915) `dom_status dom_create_element(dom_index *idx, const char *tag, dom_node_id *out_id)`
+  - `dom_append_child` (function, line 935) `dom_status dom_append_child(dom_index *idx, dom_node_id parent, dom_node_id child)`
+  - `dom_remove_child` (function, line 950) `dom_status dom_remove_child(dom_index *idx, dom_node_id parent, dom_node_id child)`
+  - `dom_set_attribute` (function, line 959) `dom_status dom_set_attribute(dom_index *idx, dom_node_id node,
+                             const...`
+  - `dom_remove_attribute` (function, line 989) `dom_status dom_remove_attribute(dom_index *idx, dom_node_id node, const char *name)`
+  - `index_subtree` (function, line 999) `static dom_status index_subtree(dom_index *idx, lxb_dom_node_t *sub)`
+  - `dom_set_inner_html` (function, line 1009) `dom_status dom_set_inner_html(dom_index *idx, dom_node_id node,
+                              con...`
+  - `ih_append` (function, line 1063) `static lxb_status_t ih_append(const lxb_char_t *data, size_t len, void *ctx)`
+  - `ih_free` (function, line 1090) `static void ih_free(ih_acc *a)`
+  - `dom_get_inner_html` (function, line 1117) `dom_status dom_get_inner_html(const dom_index *idx, dom_node_id node,
+                           ...`
+  - `dom_insert_before` (function, line 1151) `dom_status dom_insert_before(dom_index *idx, dom_node_id parent, dom_node_id child,
              ...`
-  - `dom_clone_node` (function, line 1049) `dom_status dom_clone_node(dom_index *idx, dom_node_id node, int deep, dom_node_id *out_id)`
-  - `dom_move_children` (function, line 1069) `dom_status dom_move_children(dom_index *idx, dom_node_id src, dom_node_id parent,
+  - `dom_clone_node` (function, line 1169) `dom_status dom_clone_node(dom_index *idx, dom_node_id node, int deep, dom_node_id *out_id)`
+  - `dom_move_children` (function, line 1189) `dom_status dom_move_children(dom_index *idx, dom_node_id src, dom_node_id parent,
                ...`
-  - `char_kind` (function, line 1103) `static int char_kind(const lxb_dom_node_t *n)`
-  - `handle_of` (function, line 1114) `static dom_node_id handle_of(dom_index *idx, lxb_dom_node_t *n)`
-  - `dom_node_kind` (function, line 1122) `int dom_node_kind(const dom_index *idx, dom_node_id node)`
-  - `dom_child_node` (function, line 1126) `dom_node_id dom_child_node(dom_index *idx, dom_node_id node, int last)`
-  - `dom_sibling_node` (function, line 1133) `dom_node_id dom_sibling_node(dom_index *idx, dom_node_id node, int prev)`
-  - `dom_create_char_node` (function, line 1140) `dom_status dom_create_char_node(dom_index *idx, int kind, const char *text, size_t len,
+  - `char_kind` (function, line 1223) `static int char_kind(const lxb_dom_node_t *n)`
+  - `handle_of` (function, line 1234) `static dom_node_id handle_of(dom_index *idx, lxb_dom_node_t *n)`
+  - `dom_node_kind` (function, line 1242) `int dom_node_kind(const dom_index *idx, dom_node_id node)`
+  - `dom_child_node` (function, line 1246) `dom_node_id dom_child_node(dom_index *idx, dom_node_id node, int last)`
+  - `dom_sibling_node` (function, line 1253) `dom_node_id dom_sibling_node(dom_index *idx, dom_node_id node, int prev)`
+  - `same_tree` (function, line 1263) `static int same_tree(const lxb_dom_node_t *a, const lxb_dom_node_t *b)`
+  - `tree_step` (function, line 1268) `static lxb_dom_node_t *tree_step(lxb_dom_node_t *c, int back, int elements)`
+  - `dom_tree_child_node` (function, line 1275) `dom_node_id dom_tree_child_node(dom_index *idx, dom_node_id node, int last, int elements)`
+  - `dom_tree_sibling_node` (function, line 1281) `dom_node_id dom_tree_sibling_node(dom_index *idx, dom_node_id node, int prev, int elements)`
+  - `dom_create_char_node` (function, line 1294) `dom_status dom_create_char_node(dom_index *idx, int kind, const char *text, size_t len,
          ...`
-  - `dom_handle_of_native` (function, line 1154) `dom_node_id dom_handle_of_native(dom_index *idx, const void *native)`
-  - `dom_native_node` (function, line 1160) `const void *dom_native_node(const dom_index *idx, dom_node_id node)`
-  - `dom_take_template_content` (function, line 1164) `dom_status dom_take_template_content(dom_index *idx, dom_node_id tmpl, dom_node_id holder)`
-  - `dom_set_custom_defined` (function, line 1182) `dom_status dom_set_custom_defined(dom_index *idx, dom_node_id node)`
+  - `dom_handle_of_native` (function, line 1308) `dom_node_id dom_handle_of_native(dom_index *idx, const void *native)`
+  - `dom_native_node` (function, line 1314) `const void *dom_native_node(const dom_index *idx, dom_node_id node)`
+  - `dom_take_template_content` (function, line 1318) `dom_status dom_take_template_content(dom_index *idx, dom_node_id tmpl, dom_node_id holder)`
+  - `dom_set_custom_defined` (function, line 1336) `dom_status dom_set_custom_defined(dom_index *idx, dom_node_id node)`
   - `_POSIX_C_SOURCE` (macro, line 11) `#define _POSIX_C_SOURCE`
-  - `DOM_QS_MAX_SELECTORS` (macro, line 464) `#define DOM_QS_MAX_SELECTORS`
-  - `IH_BLOCK_SIZE` (macro, line 932) `#define IH_BLOCK_SIZE`
-- Depends on: [`include/css_chain.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_chain.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_select.h), [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/dom.h), [`include/flat_tree.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/flat_tree.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/html_parse.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/util.h)
+  - `DOM_QS_MAX_SELECTORS` (macro, line 475) `#define DOM_QS_MAX_SELECTORS`
+  - `IH_BLOCK_SIZE` (macro, line 1048) `#define IH_BLOCK_SIZE`
+- Depends on: [`include/css_chain.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_chain.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_select.h), [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/dom.h), [`include/flat_tree.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/flat_tree.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/html_parse.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/util.h)
 
 ## src/dom_debug.c
 - Doc: dd_cursor: Bounded write cursor: `pos` bytes are committed to `out` (always leaving room for the...
@@ -137,7 +153,7 @@ static dom_node_id qs_walk(const dom_inde...`
   - `dd_block_line` (function, line 323) `static void dd_block_line(dd_cursor *c, size_t i, const rd_block *b)`
   - `dd_format` (function, line 400) `size_t dd_format(const rd_doc *doc, char *out, size_t cap)`
   - `dd_format_css` (function, line 432) `size_t dd_format_css(const rd_doc *doc, char *out, size_t cap)`
-- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css.h), [`include/dom_debug.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/dom_debug.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/flex_layout.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/page_view.h)
+- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css.h), [`include/dom_debug.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/dom_debug.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/flex_layout.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/page_view.h)
 
 ## src/download.c
 - Doc: lc: download — pure helpers for "save this resource to disk".
@@ -157,7 +173,7 @@ static dom_node_id qs_walk(const dom_inde...`
                        c...`
   - `dl_build_path` (function, line 195) `dl_status dl_build_path(const char *dir, const char *name, char *out, size_t outsz)`
   - `dl_check_size` (function, line 213) `dl_status dl_check_size(size_t len)`
-- Depends on: [`include/download.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/download.h), [`include/pdf_export.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/pdf_export.h)
+- Depends on: [`include/download.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/download.h), [`include/pdf_export.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/pdf_export.h)
 
 ## src/exact_key.c
 - Layer: utility
@@ -169,7 +185,7 @@ static dom_node_id qs_walk(const dom_inde...`
   - `ek_equal` (function, line 36) `int ek_equal(const ek_key *a, const ek_key *b)`
   - `ek_swap` (function, line 41) `void ek_swap(ek_key *a, ek_key *b)`
   - `ek_free` (function, line 48) `void ek_free(ek_key *k)`
-- Depends on: [`include/exact_key.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/exact_key.h)
+- Depends on: [`include/exact_key.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/exact_key.h)
 
 ## src/ext_api.c
 - Doc: sl_from: char **g = (char **)realloc(l->v, (l->n + 1) * sizeof *g); if (g == NULL) return -1...
@@ -254,7 +270,7 @@ static dom_node_id qs_walk(const dom_inde...`
   - `xa_storage_dump` (function, line 1170) `uint8_t *xa_storage_dump(const xa_state *s, uint16_t ext, size_t *len)`
   - `xa_storage_restore` (function, line 1193) `int xa_storage_restore(xa_state *s, uint16_t ext, const uint8_t *img, size_t len)`
   - `XA_IMG_MAGIC` (macro, line 1159) `#define XA_IMG_MAGIC`
-- Depends on: [`include/dnr_regex.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/dnr_regex.h), [`include/ext_api.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/ext_api.h), [`include/json_lite.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/json_lite.h), [`include/webext.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/webext.h)
+- Depends on: [`include/dnr_regex.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/dnr_regex.h), [`include/ext_api.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/ext_api.h), [`include/json_lite.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/json_lite.h), [`include/webext.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/webext.h)
 
 ## src/ext_host.c
 - Doc: emit_locked: int             efd; xh_host        *h[WX_MAX_EXTS]; size_t          n; xh_out...
@@ -275,7 +291,7 @@ static dom_node_id qs_walk(const dom_inde...`
   - `xh_group_take` (function, line 287) `size_t xh_group_take(xh_group *g, xh_out *out, size_t cap)`
   - `xh_group_free` (function, line 302) `void xh_group_free(xh_group *g)`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`include/ext_host.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/ext_host.h), [`include/js_ext.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/js_ext.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/tab.h), [`include/webext.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/webext.h), [`include/webext_store.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/webext_store.h)
+- Depends on: [`include/ext_host.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/ext_host.h), [`include/js_ext.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/js_ext.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/tab.h), [`include/webext.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/webext.h), [`include/webext_store.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/webext_store.h)
 
 ## src/ext_msg.c
 - Doc: tab_prefix: } static xm_port *port_of_bg(xm_router *x, uint16_t ext, uint64_t key) { for (size_t...
@@ -308,7 +324,7 @@ static dom_node_id qs_walk(const dom_inde...`
   - `xm_notice` (function, line 297) `int xm_notice(const xm_req *q, xm_delivery *out)`
   - `xm_delivery_free` (function, line 306) `void xm_delivery_free(xm_delivery *d)`
   - `XM_URL_JSON` (macro, line 196) `#define XM_URL_JSON`
-- Depends on: [`include/ext_msg.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/ext_msg.h)
+- Depends on: [`include/ext_msg.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/ext_msg.h)
 
 ## src/ext_persist.c
 - Layer: utility
@@ -321,7 +337,7 @@ static dom_node_id qs_walk(const dom_inde...`
   - `xp_save` (function, line 59) `xp_status xp_save(const char *profile_dir, const uint8_t key[LS_KEY_LEN], const char *ext_id,
    ...`
   - `xp_free` (function, line 66) `void xp_free(uint8_t *buf, size_t len)`
-- Depends on: [`include/disk_store.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/disk_store.h), [`include/ext_persist.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/ext_persist.h)
+- Depends on: [`include/disk_store.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/disk_store.h), [`include/ext_persist.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/ext_persist.h)
 
 ## src/fb_cmdline.c
 - Layer: utility
@@ -341,7 +357,7 @@ static dom_node_id qs_walk(const dom_inde...`
   - `fbc_filter_passes` (function, line 159) `int fbc_filter_passes(int filter, int level)`
   - `fbc_filter_next` (function, line 168) `int fbc_filter_next(int filter)`
   - `fbc_filter_label` (function, line 173) `const char *fbc_filter_label(int filter)`
-- Depends on: [`include/fb_cmdline.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/fb_cmdline.h), [`include/fb_panes.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/fb_panes.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/freebug.h)
+- Depends on: [`include/fb_cmdline.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/fb_cmdline.h), [`include/fb_panes.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/fb_panes.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/freebug.h)
 
 ## src/fb_panes.c
 - Layer: utility
@@ -357,7 +373,7 @@ static dom_node_id qs_walk(const dom_inde...`
   - `fbp_is_pane` (function, line 155) `int fbp_is_pane(int tab)`
   - `fbp_js_quote` (function, line 157) `size_t fbp_js_quote(const char *s, size_t n, char *out, size_t cap)`
   - `fbp_expr` (function, line 186) `size_t fbp_expr(int tab, const char *sel, size_t n, char *out, size_t cap)`
-- Depends on: [`include/fb_panes.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/fb_panes.h)
+- Depends on: [`include/fb_panes.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/fb_panes.h)
 
 ## src/find_text.c
 - Doc: find_text (ft_) -- find in page over the rendered text. spec/find_text.md.
@@ -379,7 +395,7 @@ static dom_node_id qs_walk(const dom_inde...`
                 f...`
   - `ft_step` (function, line 180) `long ft_step(long cur, size_t n, int dir)`
   - `FT_INVALID` (macro, line 4) `#define FT_INVALID`
-- Depends on: [`include/find_text.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/find_text.h)
+- Depends on: [`include/find_text.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/find_text.h)
 
 ## src/flat_tree.c
 - Doc: move_node: return (n == NULL || n == root) ?
@@ -398,7 +414,7 @@ static dom_node_id qs_walk(const dom_inde...`
   - `project_host` (function, line 84) `static int project_host(ft_moves *r, lxb_dom_node_t *host)`
   - `ft_project` (function, line 109) `ft_moves *ft_project(lxb_dom_node_t *root)`
   - `ft_restore` (function, line 124) `void ft_restore(ft_moves *r)`
-- Depends on: [`include/flat_tree.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/flat_tree.h)
+- Depends on: [`include/flat_tree.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/flat_tree.h)
 
 ## src/flex_layout.c
 - Doc: nn: model (9.7): grow distributes positive free space by grow factor and shrink distributes...
@@ -466,7 +482,7 @@ static dom_node_id qs_walk(const dom_inde...`
               ...`
   - `FX_MAX_ITEMS` (function, line 5) `* bounded by FX_MAX_ITEMS (no VLAs). The flex algorithm follows the CSS single-line * model (9.7): grow distributes...`
   - `FX_EPS` (macro, line 17) `#define FX_EPS`
-- Depends on: [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/flex_layout.h)
+- Depends on: [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/flex_layout.h)
 
 
 Next: [KB_src_p6.md](Agent-KB_src_p6)

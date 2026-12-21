@@ -48,7 +48,7 @@ Previous: [KB_src_p3.md](Agent-KB_src_p3)
   - `CMQ_DPI_PER_DPPX` (macro, line 23) `#define CMQ_DPI_PER_DPPX`
   - `CMQ_CM_PER_IN` (macro, line 24) `#define CMQ_CM_PER_IN`
   - `MQ_EPS` (macro, line 205) `#define MQ_EPS`
-- Depends on: [`include/css_box.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_box.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_length.h), [`include/css_mq.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_mq.h)
+- Depends on: [`include/css_box.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_box.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_length.h), [`include/css_mq.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_mq.h)
 
 ## src/css_nest.c
 - Doc: cn_item: One item of a block body: a declaration [a,b) (open == 0) or a nested block with *...
@@ -83,7 +83,7 @@ Previous: [KB_src_p3.md](Agent-KB_src_p3)
   - `cn_flatten` (function, line 377) `cn_status cn_flatten(const char *css, size_t len, char **out, size_t *out_len)`
   - `cn_has_nesting` (function, line 419) `int cn_has_nesting(const char *css, size_t len)`
   - `CN_STACK_MAX` (macro, line 11) `#define CN_STACK_MAX`
-- Depends on: [`include/css_nest.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_nest.h)
+- Depends on: [`include/css_nest.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_nest.h)
 
 ## src/css_rebase.c
 - Doc: rem_ident_ch: True for a character that continues a CSS identifier, so a `rem` glued to one is *...
@@ -123,7 +123,7 @@ Previous: [KB_src_p3.md](Agent-KB_src_p3)
   - `computed_font_size` (function, line 1019) `double computed_font_size(const css_style *o, const css_element *el)`
   - `page_view` (function, line 504) `* the generated text reaches page_view (which materialises it as a synthetic * run);`
   - `INH_LEN` (macro, line 472) `#define INH_LEN(bit, field, slot)`
-- Depends on: [`src/css_internal.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/src/css_internal.h)
+- Depends on: [`src/css_internal.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/src/css_internal.h)
 
 ## src/css_select.c
 - Doc: csel_hex_val: CSS Syntax 4.3.7 escape consumption (moved from css.c; shared by quoted content...
@@ -203,7 +203,7 @@ Previous: [KB_src_p3.md](Agent-KB_src_p3)
   - `seven` (function, line 671) `* pay for the other seven (a css_sel is ~12.8 KiB). */ memset(sel, 0, offsetof(css_sel, parts));`
   - `pseudo_matches` (function, line 878) `static int pseudo_matches(const css_pseudo_match *pm, const css_element *el, const css_sel *sel, const char...`
   - `HAS_MAX_DEPTH` (macro, line 1008) `#define HAS_MAX_DEPTH`
-- Depends on: [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_select.h)
+- Depends on: [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_select.h)
 
 ## src/css_text.c
 - Doc: --- text-presentation extensions (Hito 23b-6) ---
@@ -227,7 +227,7 @@ Previous: [KB_src_p3.md](Agent-KB_src_p3)
   - `ct_interp_liststyle` (function, line 309) `int ct_interp_liststyle(const char *v)`
   - `ct_emit_spacing` (function, line 343) `int ct_emit_spacing(css_decl *dst, int cap, int slot, const char *val)`
   - `ct_expand_shadow` (function, line 358) `int ct_expand_shadow(const char *val, css_decl *dst, int cap)`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css.h), [`include/css_box.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_box.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_color.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_decl.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_length.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_select.h), [`include/css_text.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_text.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_values.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css.h), [`include/css_box.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_box.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_color.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_decl.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_length.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_select.h), [`include/css_text.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_text.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_values.h)
 
 ## src/css_values.c
 - Doc: light_dark_arg: light-dark(<light>, <dark>) (CSS Color 5 section 6) at v: copies the LIGHT...
@@ -252,7 +252,7 @@ Previous: [KB_src_p3.md](Agent-KB_src_p3)
   - `cv_text_color` (function, line 436) `int cv_text_color(const char *v)`
   - `cv_filter_scale` (function, line 445) `double cv_filter_scale(int pct)`
   - `CV_LD_MAX` (macro, line 18) `#define CV_LD_MAX`
-- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_color.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_decl.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_length.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_select.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_values.h)
+- Depends on: [`include/css.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_color.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_decl.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_length.h), [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_select.h), [`include/css_values.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_values.h)
 
 ## src/css_vars.c
 - Doc: find_slot: Index into t->slot where name lives, or the empty slot where it would go. * Requires...
@@ -278,7 +278,7 @@ Previous: [KB_src_p3.md](Agent-KB_src_p3)
                   ...`
   - `cvr_resolve` (function, line 303) `int cvr_resolve(const char *val, char *out, size_t outcap, const cvr_scope *sc)`
   - `cvr_lookup` (function, line 312) `const char *cvr_lookup(const cvr_scope *sc, const char *name, size_t nlen)`
-- Depends on: [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_select.h), [`include/css_vars.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_vars.h)
+- Depends on: [`include/css_select.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_select.h), [`include/css_vars.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_vars.h)
 
 ## src/data_url.c
 - Doc: b64_val: 0-63 for a base64 alphabet character, -1 otherwise.
@@ -296,7 +296,7 @@ Previous: [KB_src_p3.md](Agent-KB_src_p3)
   - `ascii_ws` (function, line 124) `static int ascii_ws(char c)`
   - `ends_ci` (function, line 129) `static int ends_ci(const char *s, size_t n, const char *suf)`
   - `du_decode` (function, line 140) `du_status du_decode(const char *url, char *mime, size_t mime_cap, uint8_t **out, size_t *out_len)`
-- Depends on: [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/data_url.h)
+- Depends on: [`include/data_url.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/data_url.h)
 
 ## src/disk_store.c
 - Doc: fsync_dir: Best-effort fsync of the directory holding path, for crash durability of the * rename.
@@ -311,7 +311,7 @@ Previous: [KB_src_p3.md](Agent-KB_src_p3)
                   uint8_t **ou...`
   - `ds_free` (function, line 136) `void ds_free(uint8_t *buf, size_t len)`
   - `_POSIX_C_SOURCE` (macro, line 11) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/disk_store.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/disk_store.h), [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/local_store.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/util.h)
+- Depends on: [`include/disk_store.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/disk_store.h), [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/local_store.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/util.h)
 
 ## src/dnr.c
 - Doc: Within one priority: allow = allowAllRequests > block > upgradeScheme > redirect.
@@ -376,7 +376,7 @@ Previous: [KB_src_p3.md](Agent-KB_src_p3)
   - `DNR_MAX_REGEX_RULES` (macro, line 12) `#define DNR_MAX_REGEX_RULES`
   - `DNR_HOST_MAX` (macro, line 13) `#define DNR_HOST_MAX`
   - `DNR_RULES_FILE` (macro, line 14) `#define DNR_RULES_FILE`
-- Depends on: [`include/dnr.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/dnr.h), [`include/dnr_regex.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/dnr_regex.h), [`include/json_lite.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/json_lite.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/request_policy.h)
+- Depends on: [`include/dnr.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/dnr.h), [`include/dnr_regex.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/dnr_regex.h), [`include/json_lite.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/json_lite.h), [`include/request_policy.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/request_policy.h)
 
 ## src/dnr_regex.c
 - Doc: perl_class: return (int)r->nn++; } static int new_class(parser *ps) { drx *r = ps->r; if (r->nc...
@@ -433,7 +433,7 @@ Previous: [KB_src_p3.md](Agent-KB_src_p3)
   - `REP_INF` (macro, line 18) `#define REP_INF`
   - `DRX_LITS` (macro, line 19) `#define DRX_LITS`
   - `DRX_STACK_PROG` (macro, line 493) `#define DRX_STACK_PROG`
-- Depends on: [`include/dnr_regex.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/dnr_regex.h)
+- Depends on: [`include/dnr_regex.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/dnr_regex.h)
 
 ## src/doc_title.c
 - Doc: doc_title -- the <title> of a received document that has not been laid out yet.
@@ -452,7 +452,7 @@ Previous: [KB_src_p3.md](Agent-KB_src_p3)
   - `DT_REPLACEMENT` (macro, line 8) `#define DT_REPLACEMENT`
   - `DT_MAX_CP` (macro, line 9) `#define DT_MAX_CP`
   - `DT_REF_DIGITS` (macro, line 10) `#define DT_REF_DIGITS`
-- Depends on: [`include/doc_title.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/doc_title.h)
+- Depends on: [`include/doc_title.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/doc_title.h)
 
 
 Next: [KB_src_p5.md](Agent-KB_src_p5)

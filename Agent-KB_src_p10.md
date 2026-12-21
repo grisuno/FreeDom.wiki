@@ -22,7 +22,7 @@ Previous: [KB_src_p9.md](Agent-KB_src_p9)
   - `mkv_walk` (function, line 115) `static void mkv_walk(walk *wk, mkv *m, const uint8_t *p, size_t n, int depth,
                    ...`
   - `mpr_probe` (function, line 161) `mpr_status mpr_probe(const uint8_t *data, size_t len, mpr_info *out)`
-- Depends on: [`include/media_probe.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/media_probe.h)
+- Depends on: [`include/media_probe.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/media_probe.h)
 
 ## src/mse_player.c
 - Doc: data_end: Where playback from pos must stop for lack of data: the nearest end of a buffered range.
@@ -80,7 +80,7 @@ Previous: [KB_src_p9.md](Agent-KB_src_p9)
   - `MAX_PCM` (macro, line 28) `#define MAX_PCM`
   - `MAX_PIC_BYTES` (macro, line 29) `#define MAX_PIC_BYTES`
   - `GET` (macro, line 296) `#define GET(v)`
-- Depends on: [`include/audio_sink.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/audio_sink.h), [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/media_decoder.h), [`include/mse_player.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/mse_player.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/util.h)
+- Depends on: [`include/audio_sink.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/audio_sink.h), [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/media_decoder.h), [`include/mse_player.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/mse_player.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/util.h)
 
 ## src/mse_store.c
 - Doc: free_init_slot: if (s == NULL) return; for (uint32_t i = 0; i < s->ninit; ++i)...
@@ -99,7 +99,7 @@ Previous: [KB_src_p9.md](Agent-KB_src_p9)
   - `mst_remove` (function, line 98) `void mst_remove(mst_store *s, int64_t a_us, int64_t b_us)`
   - `mst_find` (function, line 105) `long mst_find(const mst_store *s, int64_t t_us)`
   - `mst_ranges` (function, line 114) `size_t mst_ranges(const mst_store *s, mst_range *out, size_t max)`
-- Depends on: [`include/mse_store.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/mse_store.h)
+- Depends on: [`include/mse_store.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/mse_store.h)
 
 ## src/mse_wire.c
 - Layer: utility
@@ -115,7 +115,7 @@ Previous: [KB_src_p9.md](Agent-KB_src_p9)
   - `mw_write_rep` (function, line 66) `int mw_write_rep(mw_io w, void *ctx, const mw_rep *p)`
   - `mw_read_rep` (function, line 73) `int mw_read_rep(mw_io r, void *ctx, mw_rep *p)`
   - `MOVE` (macro, line 29) `#define MOVE(io, ctx, f)`
-- Depends on: [`include/mse_wire.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/mse_wire.h)
+- Depends on: [`include/mse_wire.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/mse_wire.h)
 
 ## src/msg_port.c
 - Layer: utility
@@ -129,7 +129,7 @@ Previous: [KB_src_p9.md](Agent-KB_src_p9)
   - `mp_close` (function, line 47) `void mp_close(mp_table *t, uint32_t from, uint64_t gid, int side)`
   - `mp_gone` (function, line 53) `void mp_gone(mp_table *t, uint32_t uid)`
   - `mp_parse` (function, line 60) `int mp_parse(const char *s, size_t n, mp_ref *out, size_t cap)`
-- Depends on: [`include/msg_port.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/msg_port.h)
+- Depends on: [`include/msg_port.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/msg_port.h)
 
 ## src/nav_token.c
 - Doc: nav_token -- per-tab navigation identity shared with fetch threads. spec/nav_token.md
@@ -147,7 +147,7 @@ Previous: [KB_src_p9.md](Agent-KB_src_p9)
   - `nt_id` (function, line 56) `uint64_t nt_id(const nt_token *t)`
   - `nt_route` (function, line 58) `nt_route_kind nt_route(const nt_token *job, const nt_token *active, nt_token *const *parked,
     ...`
-- Depends on: [`include/nav_token.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/nav_token.h)
+- Depends on: [`include/nav_token.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/nav_token.h)
 
 ## src/net_guard.c
 - Doc: net_guard -- see include/net_guard.h and spec/net_guard.md.
@@ -168,7 +168,7 @@ Previous: [KB_src_p9.md](Agent-KB_src_p9)
   - `NG_V4_LEN` (macro, line 8) `#define NG_V4_LEN`
   - `NG_V6_LEN` (macro, line 9) `#define NG_V6_LEN`
   - `NG_TEXT_MAX` (macro, line 10) `#define NG_TEXT_MAX`
-- Depends on: [`include/net_guard.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/net_guard.h)
+- Depends on: [`include/net_guard.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/net_guard.h)
 
 ## src/net_realm.c
 - Doc: ends_with_realm: True if the lowercased host (length n) ends with ".suffix" AND has at least one...
@@ -185,7 +185,7 @@ Previous: [KB_src_p9.md](Agent-KB_src_p9)
   - `nr_realm_name` (function, line 94) `const char *nr_realm_name(nr_realm r)`
   - `nr_route_name` (function, line 103) `const char *nr_route_name(nr_route r)`
   - `NR_MAX_HOST` (macro, line 15) `#define NR_MAX_HOST`
-- Depends on: [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/net_realm.h)
+- Depends on: [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/net_realm.h)
 
 ## src/os_sandbox.c
 - Doc: os_prot_allowed: W^X mirror: mmap/mprotect keep their membership but lose any request that asks...
@@ -244,7 +244,7 @@ int os_namespac...`
   - `OS_SECCOMP_ARCH` (macro, line 186) `#  define OS_SECCOMP_ARCH`
   - `OS_HELPER_DENIED_N` (macro, line 289) `#define OS_HELPER_DENIED_N`
   - `LL_FS_BASE` (macro, line 369) `#define LL_FS_BASE`
-- Depends on: [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/os_sandbox.h)
+- Depends on: [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/os_sandbox.h)
 
 ## src/page_load.c
 - Doc: css_sink: c[n] = '\0'; return c; } void pgl_css_free(pgl_css *c) { if (c == NULL) return; for...
@@ -268,7 +268,7 @@ int os_namespac...`
   - `PGL_CSS_MAX_SHEETS` (macro, line 17) `#define PGL_CSS_MAX_SHEETS`
   - `PGL_CSS_MAX_BYTES` (macro, line 18) `#define PGL_CSS_MAX_BYTES`
   - `PGL_FONTS_MAX` (macro, line 19) `#define PGL_FONTS_MAX`
-- Depends on: [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/link_nav.h), [`include/page_load.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/page_load.h), [`include/prefetch.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/prefetch.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/url.h), [`include/webfont_load.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/webfont_load.h)
+- Depends on: [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/link_nav.h), [`include/page_load.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/page_load.h), [`include/prefetch.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/prefetch.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/url.h), [`include/webfont_load.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/webfont_load.h)
 
 ## src/page_view.c
 - Doc: round_font: Rounds a font-size share (CSS_FONT_ONE units) to int, clamped to the same window one...
@@ -372,62 +372,63 @@ int os_namespac...`
                         ...`
   - `cell_is_rich` (function, line 1240) `static int cell_is_rich(const lxb_dom_node_t *cell)`
   - `cell_kind` (function, line 1264) `static unsigned cell_kind(pv_flow_reg *fr, const lxb_dom_node_t *cell)`
-  - `cell_is_grid_item` (function, line 1273) `int cell_is_grid_item(const lxb_dom_node_t *cell, const lxb_dom_node_t *base,
+  - `cell_is_walked` (function, line 1275) `int cell_is_walked(const lxb_dom_node_t *cell, pv_flow_reg *fr)`
+  - `cell_is_grid_item` (function, line 1279) `int cell_is_grid_item(const lxb_dom_node_t *cell, const lxb_dom_node_t *base,
                    ...`
-  - `in_collected_cell` (function, line 1283) `int in_collected_cell(const lxb_dom_node_t *n, const lxb_dom_node_t *base,
+  - `in_collected_cell` (function, line 1289) `int in_collected_cell(const lxb_dom_node_t *n, const lxb_dom_node_t *base,
                       ...`
-  - `table_columns` (function, line 1299) `int table_columns(const lxb_dom_node_t *table, const pv_flow_reg *fr)`
-  - `table_columns_scan` (function, line 1308) `static int table_columns_scan(const lxb_dom_node_t *table, const pv_flow_reg *fr)`
-  - `style_single_text` (function, line 1334) `static const char *style_single_text(const lxb_dom_node_t *n, size_t *len)`
-  - `append_style_text` (function, line 1348) `static int append_style_text(const lxb_dom_node_t *n, char **buf, size_t *len, size_t *cap)`
-  - `style_media` (function, line 1371) `static const char *style_media(const lxb_dom_node_t *n, size_t *len)`
-  - `append_style_sheet` (function, line 1379) `static int append_style_sheet(const lxb_dom_node_t *n, char **buf, size_t *len, size_t *cap)`
-  - `collect_style_text` (function, line 1418) `static char *collect_style_text(lxb_dom_node_t *root, size_t *outlen)`
-  - `in_hidden_subtree` (function, line 1470) `int in_hidden_subtree(const lxb_dom_node_t *n, const lxb_dom_node_t *base,
+  - `table_columns` (function, line 1305) `int table_columns(const lxb_dom_node_t *table, const pv_flow_reg *fr)`
+  - `table_columns_scan` (function, line 1314) `static int table_columns_scan(const lxb_dom_node_t *table, const pv_flow_reg *fr)`
+  - `style_single_text` (function, line 1340) `static const char *style_single_text(const lxb_dom_node_t *n, size_t *len)`
+  - `append_style_text` (function, line 1354) `static int append_style_text(const lxb_dom_node_t *n, char **buf, size_t *len, size_t *cap)`
+  - `style_media` (function, line 1377) `static const char *style_media(const lxb_dom_node_t *n, size_t *len)`
+  - `append_style_sheet` (function, line 1385) `static int append_style_sheet(const lxb_dom_node_t *n, char **buf, size_t *len, size_t *cap)`
+  - `collect_style_text` (function, line 1424) `static char *collect_style_text(lxb_dom_node_t *root, size_t *outlen)`
+  - `in_hidden_subtree` (function, line 1476) `int in_hidden_subtree(const lxb_dom_node_t *n, const lxb_dom_node_t *base,
                       ...`
-  - `in_boilerplate_subtree` (function, line 1501) `int in_boilerplate_subtree(const lxb_dom_node_t *n, const lxb_dom_node_t *base)`
-  - `in_closed_details_subtree` (function, line 1516) `int in_closed_details_subtree(const lxb_dom_node_t *n, const lxb_dom_node_t *base)`
-  - `pv_build` (function, line 1536) `pv_status pv_build(const hp_document *doc, pv_view **out)`
-  - `pv_build_ex` (function, line 1540) `pv_status pv_build_ex(const hp_document *doc, int js_enabled, pv_view **out)`
-  - `pv_build_full` (function, line 1544) `pv_status pv_build_full(const hp_document *doc, int js_enabled, int reader,
+  - `in_boilerplate_subtree` (function, line 1507) `int in_boilerplate_subtree(const lxb_dom_node_t *n, const lxb_dom_node_t *base)`
+  - `in_closed_details_subtree` (function, line 1522) `int in_closed_details_subtree(const lxb_dom_node_t *n, const lxb_dom_node_t *base)`
+  - `pv_build` (function, line 1542) `pv_status pv_build(const hp_document *doc, pv_view **out)`
+  - `pv_build_ex` (function, line 1546) `pv_status pv_build_ex(const hp_document *doc, int js_enabled, pv_view **out)`
+  - `pv_build_full` (function, line 1550) `pv_status pv_build_full(const hp_document *doc, int js_enabled, int reader,
                      ...`
-  - `annotate_replaced_run` (function, line 1566) `void annotate_replaced_run(pv_view *v, pv_container_reg *reg,
+  - `annotate_replaced_run` (function, line 1572) `void annotate_replaced_run(pv_view *v, pv_container_reg *reg,
                                   p...`
-  - `pv_root_insets` (function, line 1651) `void pv_root_insets(const css_style *body, int out[4])`
-  - `adopted_tail` (function, line 1663) `static const char *adopted_tail(const char *ext, size_t len, size_t *head_len, size_t *tail_len)`
-  - `append_after` (function, line 1678) `static void append_after(char **text, size_t *len, const char *tail, size_t tl)`
-  - `collect_page_css` (function, line 1690) `char *collect_page_css(lxb_dom_node_t *root, const char *extern_css,
+  - `pv_root_insets` (function, line 1657) `void pv_root_insets(const css_style *body, int out[4])`
+  - `adopted_tail` (function, line 1669) `static const char *adopted_tail(const char *ext, size_t len, size_t *head_len, size_t *tail_len)`
+  - `append_after` (function, line 1684) `static void append_after(char **text, size_t *len, const char *tail, size_t tl)`
+  - `collect_page_css` (function, line 1696) `char *collect_page_css(lxb_dom_node_t *root, const char *extern_css,
                             ...`
-  - `pv_cnt_attr` (function, line 1723) `static const char *pv_cnt_attr(void *ctx, const char *name)`
-  - `pv_cnt_resolve_field` (function, line 1736) `static void pv_cnt_resolve_field(const cnt_state *st, lxb_dom_element_t *el, char *field)`
-  - `pv_cnt_enter` (function, line 1747) `static int pv_cnt_enter(cnt_state *st, lxb_dom_node_t *n, int depth, const css_sheet *sheet,
+  - `pv_cnt_attr` (function, line 1729) `static const char *pv_cnt_attr(void *ctx, const char *name)`
+  - `pv_cnt_resolve_field` (function, line 1742) `static void pv_cnt_resolve_field(const cnt_state *st, lxb_dom_element_t *el, char *field)`
+  - `pv_cnt_enter` (function, line 1753) `static int pv_cnt_enter(cnt_state *st, lxb_dom_node_t *n, int depth, const css_sheet *sheet,
     ...`
-  - `pv_cnt_exit` (function, line 1773) `static void pv_cnt_exit(cnt_state *st, lxb_dom_node_t *n, int depth, const css_sheet *sheet,
+  - `pv_cnt_exit` (function, line 1779) `static void pv_cnt_exit(cnt_state *st, lxb_dom_node_t *n, int depth, const css_sheet *sheet,
     ...`
-  - `pv_counters_pass` (function, line 1786) `void pv_counters_pass(lxb_dom_node_t *root, const css_sheet *sheet, pv_style_cache *cache)`
-  - `pv_build_styled` (function, line 1810) `pv_status pv_build_styled(const hp_document *doc, int js_enabled, int reader,
+  - `pv_counters_pass` (function, line 1792) `void pv_counters_pass(lxb_dom_node_t *root, const css_sheet *sheet, pv_style_cache *cache)`
+  - `pv_build_styled` (function, line 1816) `pv_status pv_build_styled(const hp_document *doc, int js_enabled, int reader,
                    ...`
-  - `bg_from_inline` (function, line 1820) `int bg_from_inline(const lxb_dom_node_t *p, const lxb_dom_node_t *block,
+  - `bg_from_inline` (function, line 1826) `int bg_from_inline(const lxb_dom_node_t *p, const lxb_dom_node_t *block,
                         ...`
-  - `pv_build_cached` (function, line 1831) `pv_status pv_build_cached(const hp_document *doc, int js_enabled, int reader,
+  - `pv_build_cached` (function, line 1837) `pv_status pv_build_cached(const hp_document *doc, int js_enabled, int reader,
                    ...`
-  - `pv_build_cq` (function, line 1838) `pv_status pv_build_cq(const hp_document *doc, int js_enabled, int reader,
+  - `pv_build_cq` (function, line 1844) `pv_status pv_build_cq(const hp_document *doc, int js_enabled, int reader,
                       i...`
-  - `append_hidden_controls` (function, line 1848) `int append_hidden_controls(pv_view *v, const lxb_dom_node_t *base, const css_sheet *sheet,
+  - `append_hidden_controls` (function, line 1854) `int append_hidden_controls(pv_view *v, const lxb_dom_node_t *base, const css_sheet *sheet,
       ...`
-  - `pv_css_drops` (function, line 1878) `pv_status pv_css_drops(const hp_document *doc, int prefers_dark,
+  - `pv_css_drops` (function, line 1884) `pv_status pv_css_drops(const hp_document *doc, int prefers_dark,
                        const cha...`
-  - `pv_computed_new` (function, line 1908) `pv_computed *pv_computed_new(const hp_document *doc, int prefers_dark, const char *extern_css,
+  - `pv_computed_new` (function, line 1914) `pv_computed *pv_computed_new(const hp_document *doc, int prefers_dark, const char *extern_css,
   ...`
-  - `pv_computed_new_cached` (function, line 1913) `pv_computed *pv_computed_new_cached(const hp_document *doc, int prefers_dark,
+  - `pv_computed_new_cached` (function, line 1919) `pv_computed *pv_computed_new_cached(const hp_document *doc, int prefers_dark,
                    ...`
-  - `inherit_text` (function, line 1928) `static void inherit_text(css_style *st, const css_style *up)`
-  - `pv_computed_get` (function, line 1941) `int pv_computed_get(pv_computed *pc, const void *native_el, css_style *st,
+  - `inherit_text` (function, line 1934) `static void inherit_text(css_style *st, const css_style *up)`
+  - `pv_computed_get` (function, line 1947) `int pv_computed_get(pv_computed *pc, const void *native_el, css_style *st,
                     do...`
-  - `pv_computed_free` (function, line 1974) `void pv_computed_free(pv_computed *pc)`
+  - `pv_computed_free` (function, line 1980) `void pv_computed_free(pv_computed *pc)`
   - `positions` (function, line 103) `* positions (cp == 0) keep the legacy '?' fallback. */ unsigned int cp = cp1252_to_ucs(c);`
   - `_POSIX_C_SOURCE` (macro, line 7) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/css_import.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_import.h), [`include/style_set.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/style_set.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/webfont.h), [`src/page_view_internal.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/src/page_view_internal.h)
+- Depends on: [`include/css_import.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_import.h), [`include/style_set.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/style_set.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/webfont.h), [`src/page_view_internal.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/src/page_view_internal.h)
 
 
 Next: [KB_src_p11.md](Agent-KB_src_p11)

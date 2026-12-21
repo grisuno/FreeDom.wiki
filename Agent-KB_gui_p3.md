@@ -92,8 +92,8 @@ Previous: [KB_gui_p2.md](Agent-KB_gui_p2)
   - `FBW_COPY_BTN_H` (macro, line 793) `#define FBW_COPY_BTN_H`
   - `TIMING_QUIET_MS` (macro, line 826) `#define TIMING_QUIET_MS`
   - `GUI_EVAL_DEFAULT_AFTER_MS` (macro, line 834) `#define GUI_EVAL_DEFAULT_AFTER_MS`
-- Depends on: [`gui/bui_window.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/gui/bui_window.h)
-- Imported by: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/gui/bui_shared.h)
+- Depends on: [`gui/bui_window.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/gui/bui_window.h)
+- Imported by: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/gui/bui_shared.h)
 
 ## gui/bui_load.c
 - Doc: build_file_origin: Builds a "file:///<canonical absolute path>" origin from a local path (or...
@@ -179,7 +179,7 @@ Previous: [KB_gui_p2.md](Agent-KB_gui_p2)
   - `proceed` (function, line 1234) `* may proceed (cfg and pr->allowlisted are then set);`
   - `hb_is_allowlisted` (function, line 1291) `have_host && hb_is_allowlisted(w->js_hosts, host), w->impersonate_optin);`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/gui/bui_shared.h)
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/gui/bui_shared.h)
 
 ## gui/bui_mask_img.c
 - Doc: bui_mask_img -- paints a mask-image: url() layer into a mask surface.
@@ -188,7 +188,7 @@ Previous: [KB_gui_p2.md](Agent-KB_gui_p2)
 - Symbols:
   - `bui_paint_mask_image` (function, line 17) `int bui_paint_mask_image(cairo_t *c, cairo_surface_t *img, int nat_w, int nat_h,
                 ...`
-- Depends on: [`gui/browser_ui_internal.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/gui/browser_ui_internal.h), [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css.h)
+- Depends on: [`gui/browser_ui_internal.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/gui/browser_ui_internal.h), [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css.h)
 
 ## gui/bui_media.c
 - Doc: v_read: EINTR/EAGAIN-safe pipe read — loops until all bytes arrive or hard error.
@@ -220,7 +220,7 @@ Previous: [KB_gui_p2.md](Agent-KB_gui_p2)
   - `hb_is_allowlisted` (function, line 236) `have_host && hb_is_allowlisted(w->js_hosts, host), w != NULL && w->impersonate_optin);`
   - `blocking` (function, line 374) `* are blocking (POLLIN guaranteed data is available). */ int flags = fcntl(out_fd, F_GETFL, 0);`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/gui/bui_shared.h)
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/gui/bui_shared.h)
 
 ## gui/bui_menu.c
 - Layer: utility
@@ -238,7 +238,7 @@ Previous: [KB_gui_p2.md](Agent-KB_gui_p2)
   - `BUI_MENU_SHADOW_A` (macro, line 17) `#define BUI_MENU_SHADOW_A`
   - `BUI_MENU_DIM` (macro, line 18) `#define BUI_MENU_DIM`
   - `BUI_MENU_GLYPH` (macro, line 19) `#define BUI_MENU_GLYPH`
-- Depends on: [`gui/browser_ui_internal.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/gui/browser_ui_internal.h)
+- Depends on: [`gui/browser_ui_internal.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/gui/browser_ui_internal.h)
 
 ## gui/bui_minsize.c
 - Doc: Min-content sizes of flex items and the automatic minimum they give (CSS Sizing 3 section 5...
@@ -256,7 +256,7 @@ Previous: [KB_gui_p2.md](Agent-KB_gui_p2)
       ...`
   - `flex_item_min_main` (function, line 128) `double flex_item_min_main(cairo_t *cr, const browser_window *w,
                                  ...`
-- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/gui/bui_shared.h)
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/gui/bui_shared.h)
 
 ## gui/bui_mse.c
 - Doc: mse_for_tab: The player hub of a document about to load; the tab holds its own reference.
@@ -280,7 +280,7 @@ Previous: [KB_gui_p2.md](Agent-KB_gui_p2)
   - `_GNU_SOURCE` (macro, line 5) `#define _GNU_SOURCE`
   - `MSE_PAINT_SHARE` (macro, line 11) `#define MSE_PAINT_SHARE`
   - `MSE_MIN_GAP_MS` (macro, line 12) `#define MSE_MIN_GAP_MS`
-- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/gui/bui_shared.h)
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/gui/bui_shared.h)
 
 ## gui/bui_nav.c
 - Doc: do_load_as: Resolves a clicked link's raw href against the current page location through the...
@@ -340,7 +340,7 @@ void do_submit_post(browser_window *...`
   - `more` (function, line 647) `* more (a reply, a close);`
   - `vcl_layout` (function, line 925) `&& vcl_layout(w->video_rect.x, w->video_rect.y, w->video_rect.w, w->video_rect.h, &g);`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/gui/bui_shared.h)
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/gui/bui_shared.h)
 
 ## gui/bui_oof.c
 - Doc: box_path_of: Box path root..block_id via the box-def parent_id chain (root first), written into...
@@ -381,7 +381,7 @@ int runs_share_float(const rd_doc *doc, si...`
   - `standalone` (function, line 1126) `* must not be treated as standalone (which would flush that line and give * the element a row of its own -- R7). */...`
   - `line` (function, line 1180) `* line (a dash at the top, a stray box after the last word). */ atom_first = (abd != NULL && ((abd->display ==...`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/gui/bui_shared.h)
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/gui/bui_shared.h)
 
 ## gui/bui_paint.c
 - Doc: row_align_offset: Horizontal shift a row's text gets from author text-align (center/right): the...
@@ -442,7 +442,7 @@ static void bui_paint_conic(cairo_t *cr, double x, dou...`
   - `exactly` (function, line 754) `* the resolved size exactly (like the SVG path above): routing through * paint_image_row would re-resolve a % width...`
   - `bg` (function, line 976) `* its own DISTINCT bg (an inline span highlight) still paints. */ int own_bid = row_owner_block_id(L, r);`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/gui/bui_shared.h)
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/gui/bui_shared.h)
 
 ## gui/bui_popup.c
 - Doc: action_ext: gui_net_ctx      net;      /* package-only fetcher context: top = the popup's own...
@@ -468,7 +468,7 @@ static void bui_paint_conic(cairo_t *cr, double x, dou...`
   - `ext_panel_press` (function, line 216) `int ext_panel_press(browser_window *w, double px, double py)`
   - `ext_panel_paint` (function, line 239) `void ext_panel_paint(cairo_t *cr, browser_window *w)`
   - `_GNU_SOURCE` (macro, line 7) `#define _GNU_SOURCE`
-- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/gui/bui_shared.h)
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/gui/bui_shared.h)
 
 ## gui/bui_replaced.c
 - Doc: repl_ascent: The part of an inline picture h px tall (margin box) above the baseline: all of it...
@@ -489,7 +489,7 @@ static void bui_paint_conic(cairo_t *cr, double x, dou...`
   - `paint_svg_box` (function, line 170) `void paint_svg_box(cairo_t *cr, browser_window *w, const rd_block *blk,
                          ...`
   - `_GNU_SOURCE` (macro, line 8) `#define _GNU_SOURCE`
-- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/gui/bui_shared.h)
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/gui/bui_shared.h)
 
 
 Next: [KB_gui_p4.md](Agent-KB_gui_p4)

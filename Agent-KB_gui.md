@@ -60,7 +60,7 @@ Pages: [KB_gui.md](Agent-KB_gui), [KB_gui_p2.md](Agent-KB_gui_p2), [KB_gui_p3.md
   - `moves` (function, line 1086) `* client that stops reading its socket while the pointer moves (spec/wl_guard.md). */ if...`
   - `flow` (function, line 1439) `* flow (counting them starved aplay). A video frame read while * overdue overwrites the held slot (standard player...`
   - `_GNU_SOURCE` (macro, line 10) `#define _GNU_SOURCE`
-- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/gui/bui_shared.h), [`include/dom_debug.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/dom_debug.h)
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/gui/bui_shared.h), [`include/dom_debug.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/dom_debug.h)
 
 ## gui/browser_ui_internal.h
 - Doc: bui_chrome_view: ui_theme ui_theme_for(int mode);          /* maps a ui_theme_mode to a palette...
@@ -95,8 +95,8 @@ Pages: [KB_gui.md](Agent-KB_gui), [KB_gui_p2.md](Agent-KB_gui_p2), [KB_gui_p3.md
   - `BUI_CHROME_FONT` (macro, line 127) `#define BUI_CHROME_FONT`
   - `BUI_CHROME_FONT_SIZE` (macro, line 128) `#define BUI_CHROME_FONT_SIZE`
   - `BUI_URL_FONT_SIZE` (macro, line 129) `#define BUI_URL_FONT_SIZE`
-- Depends on: [`include/app_menu.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/app_menu.h), [`include/chrome_layout.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/chrome_layout.h), [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/freedom_config.h), [`include/link_preview.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/link_preview.h), [`include/video_controls.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/video_controls.h)
-- Imported by: [`gui/bui_chrome.c`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/gui/bui_chrome.c), [`gui/bui_mask_img.c`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/gui/bui_mask_img.c), [`gui/bui_menu.c`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/gui/bui_menu.c), [`gui/bui_theme.c`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/gui/bui_theme.c), [`gui/bui_window.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/gui/bui_window.h)
+- Depends on: [`include/app_menu.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/app_menu.h), [`include/chrome_layout.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/chrome_layout.h), [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/freedom_config.h), [`include/link_preview.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/link_preview.h), [`include/video_controls.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/video_controls.h)
+- Imported by: [`gui/bui_chrome.c`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/gui/bui_chrome.c), [`gui/bui_mask_img.c`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/gui/bui_mask_img.c), [`gui/bui_menu.c`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/gui/bui_menu.c), [`gui/bui_theme.c`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/gui/bui_theme.c), [`gui/bui_window.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/gui/bui_window.h)
 
 ## gui/bui_bfc.c
 - Doc: reroot_run: One run of the view: the founder's float is gone (it is the root), and a run whose...
@@ -127,7 +127,7 @@ Pages: [KB_gui.md](Agent-KB_gui), [KB_gui_p2.md](Agent-KB_gui_p2), [KB_gui_p3.md
           ...`
   - `place_line_atom` (function, line 444) `void place_line_atom(rc_layout *L, const rc_ibox *ib, double x, double baseline_y, int host_row)`
   - `_GNU_SOURCE` (macro, line 7) `#define _GNU_SOURCE`
-- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/gui/bui_shared.h)
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/gui/bui_shared.h)
 
 ## gui/bui_border.c
 - Doc: bui_border -- the four borders of a box (CSS Backgrounds 3 section 5).
@@ -144,7 +144,7 @@ Pages: [KB_gui.md](Agent-KB_gui), [KB_gui_p2.md](Agent-KB_gui_p2), [KB_gui_p3.md
   - `cairo_set_dash` (function, line 135) `cairo_set_dash(cr, (double[])`
   - `cairo_set_dash` (function, line 181) `cairo_set_dash(cr, (double[])`
   - `cairo_set_dash` (function, line 184) `cairo_set_dash(cr, (double[])`
-- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/gui/bui_shared.h)
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/gui/bui_shared.h)
 
 ## gui/bui_boxes.c
 - Doc: rc_box_context: Content rect (left, width) the current run/box is laid out in: the innermost...
@@ -196,7 +196,7 @@ int deepest_open_on_path(const rc_state...`
   - `treatment` (function, line 1032) `* block treatment (shrink-wrapped and placed by text-align), which is what a * standalone centred call-to-action...`
   - `it` (function, line 1125) `* sized atom with text reaches it when the flow leaves it (leave_inline_box). */ s->pen_x += ib->pad_l + (ib_empty ?...`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/gui/bui_shared.h)
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/gui/bui_shared.h)
 
 ## gui/bui_chrome.c
 - Doc: tab_path: void bui_round_rect(cairo_t *cr, double x, double y, double w, double h, double r) {...
@@ -280,7 +280,7 @@ int deepest_open_on_path(const rc_state...`
   - `BUI_LS_RADIUS` (macro, line 988) `#define BUI_LS_RADIUS`
   - `BUI_LS_MAX_FRAC` (macro, line 989) `#define BUI_LS_MAX_FRAC`
   - `BUI_LS_FONT` (macro, line 990) `#define BUI_LS_FONT`
-- Depends on: [`gui/browser_ui_internal.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/gui/browser_ui_internal.h)
+- Depends on: [`gui/browser_ui_internal.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/gui/browser_ui_internal.h)
 
 ## gui/bui_clamp.c
 - Doc: bui_clamp -- line-clamp (CSS Overflow 4 "line-clamp"): a block keeps its first N line boxes
@@ -292,7 +292,7 @@ int deepest_open_on_path(const rc_state...`
 #in...`
   - `clamp_lines` (function, line 55) `void clamp_lines(rc_layout *L, rc_state *s, size_t row0, size_t box0, int lines, double right)`
   - `drop_rows_past` (function, line 80) `void drop_rows_past(rc_layout *L, size_t row0, size_t box0, double bottom)`
-- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/gui/bui_shared.h)
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/gui/bui_shared.h)
 
 ## gui/bui_container.c
 - Doc: block_is_oof: True iff the block lives inside an out-of-flow (absolute/fixed) subtree: Stage 2...
@@ -321,7 +321,7 @@ int deepest_open_on_path(const rc_state...`
   - `box` (function, line 1260) `* the declared value as the border box (which this path used to do, * despite the comment above claiming the two...`
   - `items` (function, line 1291) `* items (Flexbox 4.2);`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/gui/bui_shared.h)
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/gui/bui_shared.h)
 
 ## gui/bui_control.c
 - Doc: bui_control -- native form controls: their font, sizes and painting.
@@ -354,7 +354,7 @@ int deepest_open_on_path(const rc_state...`
   - `set_rgb` (function, line 347) `else set_rgb(cr, (b->fg_rgb >= 0) ? rgb_from_packed(b->fg_rgb) : (ui_rgb)`
   - `rd_build` (function, line 661) `* rd_build (-1 = auto/off -> theme caret). */ if (b->caret_color >= 0 && !w->force_theme) set_rgb(cr...`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/gui/bui_shared.h)
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/gui/bui_shared.h)
 
 ## gui/bui_defer.c
 - Doc: block_in_table_caption: True when a block sits inside a `display: table-caption` box.
@@ -378,7 +378,7 @@ int deepest_open_on_path(const rc_state...`
   - `width` (function, line 422) `* box width (an inline-block icon `width:12px` inside the float) is * not the float's. */ double t =...`
   - `x` (function, line 474) `* reported x is already the BORDER x (the §7c.2 rule);`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/gui/bui_shared.h)
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/gui/bui_shared.h)
 
 ## gui/bui_docflow.c
 - Doc: defer_root_of: An in-flow positioned subtree that follows an out-of-flow box in the tree paints...
@@ -405,7 +405,7 @@ static void oof_s...`
   - `margin` (function, line 245) `* own left margin (the margin box starts at the anchor point), a right- * anchored one ends at it. Same for the...`
   - `one` (function, line 415) `* the padding of the boxes between the text and this one (a padded * `<a display:flex>` entry is as wide as its...`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/gui/bui_shared.h)
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/gui/bui_shared.h)
 
 ## gui/bui_events.c
 - Doc: ensure_download_dir: Builds ~/Downloads/freedom into out and creates both levels (best effort...
@@ -453,7 +453,7 @@ static void oof_s...`
   - `it` (function, line 241) `* the new one can replace it (spec/page_load.md). */ if (!load_launch(w, j)) show_loaded(w, j, NULL);`
   - `resizes` (function, line 831) `* when the window resizes (a no-op for the other modes). */ if (w->reader) apply_theme(w);`
   - `_GNU_SOURCE` (macro, line 6) `#define _GNU_SOURCE`
-- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/gui/bui_shared.h)
+- Depends on: [`gui/bui_shared.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/gui/bui_shared.h)
 
 
 Next: [KB_gui_p2.md](Agent-KB_gui_p2)

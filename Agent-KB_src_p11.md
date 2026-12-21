@@ -134,58 +134,61 @@ Previous: [KB_src_p10.md](Agent-KB_src_p10)
   - `apply_css_replaced_size` (function, line 651) `void apply_css_replaced_size(lxb_dom_element_t *el, const css_sheet *sheet, pv_style_cache *cache, int *iw, int *ih);`
   - `css_replaced_h_fixed` (function, line 653) `int css_replaced_h_fixed(lxb_dom_element_t *el, const css_sheet *sheet, pv_style_cache *cache);`
   - `nearest_ancestor_content_width` (function, line 655) `int nearest_ancestor_content_width(const lxb_dom_node_t *n, const lxb_dom_node_t *base, const css_sheet *sheet...`
-  - `css_to_fx_justify` (function, line 659) `int css_to_fx_justify(css_justify j);`
-  - `mono_generic_size` (function, line 660) `void mono_generic_size(const pv_text_ext *ext, int *font_scale);`
-  - `flex_column_flows_as_block` (function, line 661) `int flex_column_flows_as_block(const lxb_dom_node_t *el, const css_style *cs, const css_sheet *sheet, pv_style_cache...`
-  - `col_free_share` (function, line 663) `int col_free_share(const lxb_dom_node_t *el, const css_style *cs, const css_sheet *sheet, pv_style_cache *cache, int...`
-  - `is_layout_container` (function, line 665) `int is_layout_container(const lxb_dom_node_t *el, const css_style *cs, const css_sheet *sheet, pv_style_cache *cache);`
-  - `css_inline_boxdeco` (function, line 667) `int css_inline_boxdeco(const css_style *cs);`
-  - `li_is_list_item` (function, line 668) `int li_is_list_item(const lxb_dom_node_t *li, const css_sheet *sheet, pv_style_cache *cache);`
-  - `pv_deep_text_oof_before` (function, line 670) `int pv_deep_text_oof_before(lxb_dom_node_t *n, const css_sheet *sheet, pv_style_cache *cache);`
-  - `pv_element_has_before` (function, line 672) `int pv_element_has_before(lxb_dom_node_t *n, const css_sheet *sheet, pv_style_cache *cache);`
-  - `cap` (function, line 675) `* depth cap (the caller then keeps n's own run). */ int has_flow_content(const lxb_dom_node_t *n, const...`
-  - `subtree_has_own_text` (function, line 678) `int subtree_has_own_text(const lxb_dom_node_t *n, const lxb_dom_node_t *base, const css_sheet *sheet, pv_style_cache...`
-  - `media_has_source` (function, line 681) `int media_has_source(const lxb_dom_node_t *n);`
-  - `element_is_content_leaf` (function, line 682) `int element_is_content_leaf(const lxb_dom_node_t *n, const css_sheet *sheet, pv_style_cache *cache);`
-  - `resolve_context` (function, line 684) `void resolve_context(const lxb_dom_node_t *n, const lxb_dom_node_t *base, const css_sheet *sheet, const char **href...`
-  - `out` (function, line 697) `* attributes and display:none descendants left out (src/pv_svg_markup.c). NULL past * SV_MAX_INPUT /...`
-  - `collapse_ws` (function, line 702) `char *collapse_ws(const char *s, size_t n);`
-  - `pv_frame_marked` (function, line 703) `int pv_frame_marked(const lxb_dom_node_t *n);`
-  - `parse_dim` (function, line 704) `int parse_dim(const lxb_char_t *s, size_t len);`
-  - `srcset_best_url` (function, line 705) `void srcset_best_url(const lxb_char_t *srcset, size_t len, int slot_width, const char **out, size_t *out_len);`
-  - `srcset_slot_width` (function, line 708) `int srcset_slot_width(const lxb_char_t *sizes, size_t slen, int viewport_w);`
-  - `srcset_first_url` (function, line 710) `void srcset_first_url(const lxb_char_t *srcset, size_t len, const char **out, size_t *out_len);`
-  - `find_body` (function, line 712) `lxb_dom_node_t *find_body(lxb_dom_node_t *root);`
-  - `root_style_dup` (function, line 714) `char *root_style_dup(const pv_root_els *roots);`
-  - `root_els_match` (function, line 715) `int root_els_match(void *ctx, const css_sel *sel);`
-  - `collect_root_scope` (function, line 716) `char *collect_root_scope(lxb_dom_node_t *root);`
-  - `acquire_page_sheet` (function, line 717) `shc_sheet *acquire_page_sheet(lxb_dom_node_t *root, const char *extern_css, size_t extern_len, int prefers_dark, int...`
-  - `forms_free` (function, line 720) `void forms_free(form_table *ft);`
-  - `attr_dup` (function, line 721) `char *attr_dup(lxb_dom_element_t *el, const char *name, size_t namelen);`
-  - `forms_add` (function, line 722) `int forms_add(form_table *ft, const lxb_dom_node_t *node);`
-  - `form_for` (function, line 723) `int form_for(const form_table *ft, const lxb_dom_node_t *n, const lxb_dom_node_t *base);`
-  - `collect_text` (function, line 725) `char *collect_text(const lxb_dom_node_t *el);`
-  - `control_chars` (function, line 727) `int control_chars(lxb_dom_element_t *el, const char *name);`
-  - `describe_control` (function, line 728) `int describe_control(lxb_dom_element_t *el, lxb_tag_id_t tag, const lxb_dom_node_t *node, pv_input_type *out_type...`
-  - `list_marker` (function, line 732) `void list_marker(int ordered, const lxb_dom_node_t *li, int list_style, char *out, size_t cap);`
-  - `nearest_table` (function, line 735) `const lxb_dom_node_t *nearest_table(const lxb_dom_node_t *n, const lxb_dom_node_t *base, const pv_flow_reg *fr);`
-  - `nearest_row` (function, line 737) `const lxb_dom_node_t *nearest_row(const lxb_dom_node_t *n, const lxb_dom_node_t *base, const pv_flow_reg *fr);`
-  - `parent_is_table_internal` (function, line 739) `int parent_is_table_internal(const lxb_dom_node_t *n, const pv_flow_reg *fr);`
-  - `cell_has_nested_table` (function, line 740) `int cell_has_nested_table(const lxb_dom_node_t *cell, const pv_flow_reg *fr);`
-  - `cell_span_attr` (function, line 741) `int cell_span_attr(const lxb_dom_node_t *cell, const char *name, size_t name_len, long max);`
-  - `table_cell_pos` (function, line 743) `int table_cell_pos(pv_flow_reg *fr, const lxb_dom_node_t *table, const lxb_dom_node_t *cell, int *row, int *col);`
-  - `cell_is_grid_item` (function, line 745) `int cell_is_grid_item(const lxb_dom_node_t *cell, const lxb_dom_node_t *base, pv_flow_reg *fr);`
-  - `in_collected_cell` (function, line 747) `int in_collected_cell(const lxb_dom_node_t *n, const lxb_dom_node_t *base, pv_flow_reg *fr);`
-  - `table_columns` (function, line 749) `int table_columns(const lxb_dom_node_t *table, const pv_flow_reg *fr);`
-  - `in_hidden_subtree` (function, line 750) `int in_hidden_subtree(const lxb_dom_node_t *n, const lxb_dom_node_t *base, const css_sheet *sheet, pv_style_cache...`
-  - `in_boilerplate_subtree` (function, line 753) `int in_boilerplate_subtree(const lxb_dom_node_t *n, const lxb_dom_node_t *base);`
-  - `in_closed_details_subtree` (function, line 754) `int in_closed_details_subtree(const lxb_dom_node_t *n, const lxb_dom_node_t *base);`
-  - `annotate_replaced_run` (function, line 755) `void annotate_replaced_run(pv_view *v, pv_container_reg *reg, pv_item_track *items, pv_cont_info *cont, const...`
-  - `pv_root_insets` (function, line 760) `void pv_root_insets(const css_style *body, int out[4]);`
-  - `collect_page_css` (function, line 761) `char *collect_page_css(lxb_dom_node_t *root, const char *extern_css, size_t extern_len, size_t *outlen);`
-  - `pv_counters_pass` (function, line 763) `void pv_counters_pass(lxb_dom_node_t *root, const css_sheet *sheet, pv_style_cache *cache);`
-  - `bg_from_inline` (function, line 764) `int bg_from_inline(const lxb_dom_node_t *p, const lxb_dom_node_t *block, const css_sheet *sheet, pv_style_cache *cache);`
-  - `append_hidden_controls` (function, line 766) `int append_hidden_controls(pv_view *v, const lxb_dom_node_t *base, const css_sheet *sheet, pv_style_cache *cache...`
+  - `nearest_ancestor_definite_height` (function, line 660) `int nearest_ancestor_definite_height(const lxb_dom_node_t *n, const lxb_dom_node_t *base, const css_sheet *sheet...`
+  - `parse_pct_attr` (function, line 663) `int parse_pct_attr(const lxb_char_t *s, size_t len);`
+  - `css_to_fx_justify` (function, line 664) `int css_to_fx_justify(css_justify j);`
+  - `mono_generic_size` (function, line 665) `void mono_generic_size(const pv_text_ext *ext, int *font_scale);`
+  - `flex_column_flows_as_block` (function, line 666) `int flex_column_flows_as_block(const lxb_dom_node_t *el, const css_style *cs, const css_sheet *sheet, pv_style_cache...`
+  - `col_free_share` (function, line 668) `int col_free_share(const lxb_dom_node_t *el, const css_style *cs, const css_sheet *sheet, pv_style_cache *cache, int...`
+  - `is_layout_container` (function, line 670) `int is_layout_container(const lxb_dom_node_t *el, const css_style *cs, const css_sheet *sheet, pv_style_cache *cache);`
+  - `css_inline_boxdeco` (function, line 672) `int css_inline_boxdeco(const css_style *cs);`
+  - `li_is_list_item` (function, line 673) `int li_is_list_item(const lxb_dom_node_t *li, const css_sheet *sheet, pv_style_cache *cache);`
+  - `pv_deep_text_oof_before` (function, line 675) `int pv_deep_text_oof_before(lxb_dom_node_t *n, const css_sheet *sheet, pv_style_cache *cache);`
+  - `pv_element_has_before` (function, line 677) `int pv_element_has_before(lxb_dom_node_t *n, const css_sheet *sheet, pv_style_cache *cache);`
+  - `cap` (function, line 680) `* depth cap (the caller then keeps n's own run). */ int has_flow_content(const lxb_dom_node_t *n, const...`
+  - `subtree_has_own_text` (function, line 683) `int subtree_has_own_text(const lxb_dom_node_t *n, const lxb_dom_node_t *base, const css_sheet *sheet, pv_style_cache...`
+  - `media_has_source` (function, line 686) `int media_has_source(const lxb_dom_node_t *n);`
+  - `element_is_content_leaf` (function, line 687) `int element_is_content_leaf(const lxb_dom_node_t *n, const css_sheet *sheet, pv_style_cache *cache);`
+  - `resolve_context` (function, line 689) `void resolve_context(const lxb_dom_node_t *n, const lxb_dom_node_t *base, const css_sheet *sheet, const char **href...`
+  - `out` (function, line 702) `* attributes and display:none descendants left out (src/pv_svg_markup.c). NULL past * SV_MAX_INPUT /...`
+  - `collapse_ws` (function, line 707) `char *collapse_ws(const char *s, size_t n);`
+  - `pv_frame_marked` (function, line 708) `int pv_frame_marked(const lxb_dom_node_t *n);`
+  - `parse_dim` (function, line 709) `int parse_dim(const lxb_char_t *s, size_t len);`
+  - `srcset_best_url` (function, line 710) `void srcset_best_url(const lxb_char_t *srcset, size_t len, int slot_width, const char **out, size_t *out_len);`
+  - `srcset_slot_width` (function, line 713) `int srcset_slot_width(const lxb_char_t *sizes, size_t slen, int viewport_w);`
+  - `srcset_first_url` (function, line 715) `void srcset_first_url(const lxb_char_t *srcset, size_t len, const char **out, size_t *out_len);`
+  - `find_body` (function, line 717) `lxb_dom_node_t *find_body(lxb_dom_node_t *root);`
+  - `root_style_dup` (function, line 719) `char *root_style_dup(const pv_root_els *roots);`
+  - `root_els_match` (function, line 720) `int root_els_match(void *ctx, const css_sel *sel);`
+  - `collect_root_scope` (function, line 721) `char *collect_root_scope(lxb_dom_node_t *root);`
+  - `acquire_page_sheet` (function, line 722) `shc_sheet *acquire_page_sheet(lxb_dom_node_t *root, const char *extern_css, size_t extern_len, int prefers_dark, int...`
+  - `forms_free` (function, line 725) `void forms_free(form_table *ft);`
+  - `attr_dup` (function, line 726) `char *attr_dup(lxb_dom_element_t *el, const char *name, size_t namelen);`
+  - `forms_add` (function, line 727) `int forms_add(form_table *ft, const lxb_dom_node_t *node);`
+  - `form_for` (function, line 728) `int form_for(const form_table *ft, const lxb_dom_node_t *n, const lxb_dom_node_t *base);`
+  - `collect_text` (function, line 730) `char *collect_text(const lxb_dom_node_t *el);`
+  - `control_chars` (function, line 732) `int control_chars(lxb_dom_element_t *el, const char *name);`
+  - `describe_control` (function, line 733) `int describe_control(lxb_dom_element_t *el, lxb_tag_id_t tag, const lxb_dom_node_t *node, pv_input_type *out_type...`
+  - `list_marker` (function, line 737) `void list_marker(int ordered, const lxb_dom_node_t *li, int list_style, char *out, size_t cap);`
+  - `nearest_table` (function, line 740) `const lxb_dom_node_t *nearest_table(const lxb_dom_node_t *n, const lxb_dom_node_t *base, const pv_flow_reg *fr);`
+  - `nearest_row` (function, line 742) `const lxb_dom_node_t *nearest_row(const lxb_dom_node_t *n, const lxb_dom_node_t *base, const pv_flow_reg *fr);`
+  - `parent_is_table_internal` (function, line 744) `int parent_is_table_internal(const lxb_dom_node_t *n, const pv_flow_reg *fr);`
+  - `cell_has_nested_table` (function, line 745) `int cell_has_nested_table(const lxb_dom_node_t *cell, const pv_flow_reg *fr);`
+  - `cell_span_attr` (function, line 746) `int cell_span_attr(const lxb_dom_node_t *cell, const char *name, size_t name_len, long max);`
+  - `table_cell_pos` (function, line 748) `int table_cell_pos(pv_flow_reg *fr, const lxb_dom_node_t *table, const lxb_dom_node_t *cell, int *row, int *col);`
+  - `cell_is_walked` (function, line 750) `int cell_is_walked(const lxb_dom_node_t *cell, pv_flow_reg *fr);`
+  - `cell_is_grid_item` (function, line 751) `int cell_is_grid_item(const lxb_dom_node_t *cell, const lxb_dom_node_t *base, pv_flow_reg *fr);`
+  - `in_collected_cell` (function, line 753) `int in_collected_cell(const lxb_dom_node_t *n, const lxb_dom_node_t *base, pv_flow_reg *fr);`
+  - `table_columns` (function, line 755) `int table_columns(const lxb_dom_node_t *table, const pv_flow_reg *fr);`
+  - `in_hidden_subtree` (function, line 756) `int in_hidden_subtree(const lxb_dom_node_t *n, const lxb_dom_node_t *base, const css_sheet *sheet, pv_style_cache...`
+  - `in_boilerplate_subtree` (function, line 759) `int in_boilerplate_subtree(const lxb_dom_node_t *n, const lxb_dom_node_t *base);`
+  - `in_closed_details_subtree` (function, line 760) `int in_closed_details_subtree(const lxb_dom_node_t *n, const lxb_dom_node_t *base);`
+  - `annotate_replaced_run` (function, line 761) `void annotate_replaced_run(pv_view *v, pv_container_reg *reg, pv_item_track *items, pv_cont_info *cont, const...`
+  - `pv_root_insets` (function, line 766) `void pv_root_insets(const css_style *body, int out[4]);`
+  - `collect_page_css` (function, line 767) `char *collect_page_css(lxb_dom_node_t *root, const char *extern_css, size_t extern_len, size_t *outlen);`
+  - `pv_counters_pass` (function, line 769) `void pv_counters_pass(lxb_dom_node_t *root, const css_sheet *sheet, pv_style_cache *cache);`
+  - `bg_from_inline` (function, line 770) `int bg_from_inline(const lxb_dom_node_t *p, const lxb_dom_node_t *block, const css_sheet *sheet, pv_style_cache *cache);`
+  - `append_hidden_controls` (function, line 772) `int append_hidden_controls(pv_view *v, const lxb_dom_node_t *base, const css_sheet *sheet, pv_style_cache *cache...`
   - `FREEDOM_PAGE_VIEW_INTERNAL_H` (macro, line 7) `#define FREEDOM_PAGE_VIEW_INTERNAL_H`
   - `PV_MAX_DIM` (macro, line 55) `#define PV_MAX_DIM`
   - `PV_FONT_REL_MIN` (macro, line 60) `#define PV_FONT_REL_MIN`
@@ -209,9 +212,9 @@ Previous: [KB_src_p10.md](Agent-KB_src_p10)
   - `PV_UA_BUTTON_EDGE` (macro, line 626) `#define PV_UA_BUTTON_EDGE`
   - `PV_UA_BUTTON_RADIUS` (macro, line 627) `#define PV_UA_BUTTON_RADIUS`
   - `PV_UA_FIELD_RADIUS` (macro, line 628) `#define PV_UA_FIELD_RADIUS`
-  - `PV_SVG_MARKUP_DEPTH` (macro, line 699) `#define PV_SVG_MARKUP_DEPTH`
-- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/box_style.h), [`include/box_tree.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/box_tree.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css.h), [`include/css_chain.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_chain.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_color.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_decl.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_length.h), [`include/css_vars.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_vars.h), [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/dom.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/flex_layout.h), [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/freedom_config.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/html_parse.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/page_view.h), [`include/pres_hints.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/pres_hints.h), [`include/sheet_cache.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/sheet_cache.h), [`include/svg_render.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/svg_render.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/util.h)
-- Imported by: [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/src/page_view.c), [`src/pv_container.c`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/src/pv_container.c), [`src/pv_inline.c`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/src/pv_inline.c), [`src/pv_live.c`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/src/pv_live.c), [`src/pv_media.c`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/src/pv_media.c), [`src/pv_style.c`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/src/pv_style.c), [`src/pv_svg_markup.c`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/src/pv_svg_markup.c), [`tests/test_page_view.c`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/tests/test_page_view.c)
+  - `PV_SVG_MARKUP_DEPTH` (macro, line 704) `#define PV_SVG_MARKUP_DEPTH`
+- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/box_style.h), [`include/box_tree.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/box_tree.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css.h), [`include/css_chain.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_chain.h), [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_color.h), [`include/css_decl.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_decl.h), [`include/css_length.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_length.h), [`include/css_vars.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_vars.h), [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/dom.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/flex_layout.h), [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/freedom_config.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/html_parse.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/page_view.h), [`include/pres_hints.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/pres_hints.h), [`include/sheet_cache.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/sheet_cache.h), [`include/svg_render.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/svg_render.h), [`include/util.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/util.h)
+- Imported by: [`src/page_view.c`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/src/page_view.c), [`src/pv_container.c`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/src/pv_container.c), [`src/pv_inline.c`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/src/pv_inline.c), [`src/pv_live.c`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/src/pv_live.c), [`src/pv_media.c`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/src/pv_media.c), [`src/pv_style.c`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/src/pv_style.c), [`src/pv_svg_markup.c`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/src/pv_svg_markup.c), [`tests/test_page_view.c`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/tests/test_page_view.c)
 
 ## src/pdf_export.c
 - Layer: utility
@@ -223,7 +226,7 @@ Previous: [KB_src_p10.md](Agent-KB_src_p10)
   - `pe_build_path` (function, line 91) `pe_status pe_build_path(const char *dir, const char *title, char *out, size_t outsz)`
   - `pe_paginate` (function, line 95) `size_t pe_paginate(const double *tops, const double *heights, size_t n,
                    double...`
-- Depends on: [`include/pdf_export.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/pdf_export.h)
+- Depends on: [`include/pdf_export.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/pdf_export.h)
 
 ## src/perf_trace.c
 - Layer: utility
@@ -241,7 +244,7 @@ Previous: [KB_src_p10.md](Agent-KB_src_p10)
   - `pt_stage_name` (function, line 89) `const char *pt_stage_name(pt_stage stage)`
   - `pt_format` (function, line 109) `size_t pt_format(const pt_trace *t, char *buf, size_t cap)`
   - `PT_LINE_CAP` (macro, line 107) `#define PT_LINE_CAP`
-- Depends on: [`include/perf_trace.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/perf_trace.h)
+- Depends on: [`include/perf_trace.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/perf_trace.h)
 
 ## src/popup_link.c
 - Layer: utility
@@ -255,7 +258,7 @@ Previous: [KB_src_p10.md](Agent-KB_src_p10)
   - `pl_popup_of` (function, line 50) `uint32_t pl_popup_of(const pl_table *t, uint32_t opener_uid, int token)`
   - `pl_route` (function, line 55) `int pl_route(const pl_table *t, uint32_t from_uid, int id, uint32_t *dest_uid, char *rel, size_t ...`
   - `pl_gone` (function, line 65) `size_t pl_gone(pl_table *t, uint32_t uid, pl_note *out, size_t cap)`
-- Depends on: [`include/popup_link.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/popup_link.h)
+- Depends on: [`include/popup_link.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/popup_link.h)
 
 ## src/pq_seal.c
 - Doc: derive_key: pqs_status pqs_import(const uint8_t *der, size_t len, pqs_keys **out) { if (der ==...
@@ -276,7 +279,7 @@ Previous: [KB_src_p10.md](Agent-KB_src_p10)
   - `pqs_open` (function, line 147) `pqs_status pqs_open(const pqs_keys *k, const uint8_t wrap[LS_KEY_LEN],
                     const ...`
   - `PQS_SS_LEN` (macro, line 17) `#define PQS_SS_LEN`
-- Depends on: [`include/pq_seal.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/pq_seal.h)
+- Depends on: [`include/pq_seal.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/pq_seal.h)
 
 ## src/prefetch.c
 - Doc: ci_starts: static int is_ws(char c) { return c == ' ' || c == '\t' || c == '\n' || c == '\r' ||...
@@ -319,43 +322,43 @@ Previous: [KB_src_p10.md](Agent-KB_src_p10)
                     const ch...`
   - `_POSIX_C_SOURCE` (macro, line 12) `#define _POSIX_C_SOURCE`
   - `PF_MAX_URL` (macro, line 25) `#define PF_MAX_URL`
-- Depends on: [`include/import_map.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/import_map.h), [`include/prefetch.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/prefetch.h), [`include/req_meta.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/req_meta.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/url.h)
+- Depends on: [`include/import_map.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/import_map.h), [`include/prefetch.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/prefetch.h), [`include/req_meta.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/req_meta.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/url.h)
 
 ## src/prefs.c
 - Doc: url_valid: A representable URL: 1..PREFS_MAX_URL-1 bytes, no control bytes, no DEL. * Space is...
 - Layer: utility
 - Language: c
 - Symbols:
-  - `sbuf` (struct, line 387)
-  - `url_valid` (function, line 26) `static int url_valid(const char *url)`
-  - `title_clean` (function, line 39) `static char *title_clean(const char *src)`
-  - `prefs_init` (function, line 66) `void prefs_init(prefs_state *p)`
-  - `prefs_free` (function, line 76) `void prefs_free(prefs_state *p)`
-  - `bookmark_push` (function, line 93) `static prefs_status bookmark_push(prefs_state *p, const char *url, const char *title)`
-  - `history_push_back` (function, line 111) `static prefs_status history_push_back(prefs_state *p, const char *url)`
-  - `prefs_bookmark_index` (function, line 127) `int prefs_bookmark_index(const prefs_state *p, const char *url)`
-  - `prefs_bookmark_toggle` (function, line 134) `prefs_status prefs_bookmark_toggle(prefs_state *p, const char *url,
+  - `sbuf` (struct, line 391)
+  - `url_valid` (function, line 27) `static int url_valid(const char *url)`
+  - `title_clean` (function, line 40) `static char *title_clean(const char *src)`
+  - `prefs_init` (function, line 67) `void prefs_init(prefs_state *p)`
+  - `prefs_free` (function, line 77) `void prefs_free(prefs_state *p)`
+  - `bookmark_push` (function, line 94) `static prefs_status bookmark_push(prefs_state *p, const char *url, const char *title)`
+  - `history_push_back` (function, line 112) `static prefs_status history_push_back(prefs_state *p, const char *url)`
+  - `prefs_bookmark_index` (function, line 128) `int prefs_bookmark_index(const prefs_state *p, const char *url)`
+  - `prefs_bookmark_toggle` (function, line 135) `prefs_status prefs_bookmark_toggle(prefs_state *p, const char *url,
                              ...`
-  - `prefs_history_add` (function, line 154) `prefs_status prefs_history_add(prefs_state *p, const char *url)`
-  - `prefs_format` (function, line 185) `prefs_status prefs_format(const prefs_state *p, char **out, size_t *out_len)`
-  - `apply_kv` (function, line 235) `static void apply_kv(prefs_state *out, const char *key, long val)`
-  - `prefs_parse` (function, line 254) `prefs_status prefs_parse(const char *text, size_t len, prefs_state *out)`
-  - `ci_eq` (function, line 320) `static int ci_eq(char a, char b)`
-  - `ci_starts` (function, line 326) `static int ci_starts(const char *s, const char *q)`
-  - `ci_contains` (function, line 334) `static int ci_contains(const char *s, const char *q)`
-  - `url_prefix_match` (function, line 343) `static int url_prefix_match(const char *url, const char *q)`
-  - `sugg_push` (function, line 355) `static void sugg_push(char *out, size_t row_len, int max_rows, int *n,
+  - `prefs_history_add` (function, line 155) `prefs_status prefs_history_add(prefs_state *p, const char *url)`
+  - `prefs_format` (function, line 186) `prefs_status prefs_format(const prefs_state *p, char **out, size_t *out_len)`
+  - `apply_kv` (function, line 238) `static void apply_kv(prefs_state *out, const char *key, long val)`
+  - `prefs_parse` (function, line 258) `prefs_status prefs_parse(const char *text, size_t len, prefs_state *out)`
+  - `ci_eq` (function, line 324) `static int ci_eq(char a, char b)`
+  - `ci_starts` (function, line 330) `static int ci_starts(const char *s, const char *q)`
+  - `ci_contains` (function, line 338) `static int ci_contains(const char *s, const char *q)`
+  - `url_prefix_match` (function, line 347) `static int url_prefix_match(const char *url, const char *q)`
+  - `sugg_push` (function, line 359) `static void sugg_push(char *out, size_t row_len, int max_rows, int *n,
                       cons...`
-  - `prefs_suggest` (function, line 364) `int prefs_suggest(const prefs_state *p, const char *query,
+  - `prefs_suggest` (function, line 368) `int prefs_suggest(const prefs_state *p, const char *query,
                   char *out, size_t ro...`
-  - `sb_put` (function, line 389) `static void sb_put(sbuf *b, const char *s, size_t n)`
-  - `sb_str` (function, line 404) `static void sb_str(sbuf *b, const char *s)`
-  - `sb_esc` (function, line 407) `static void sb_esc(sbuf *b, const char *s)`
-  - `sb_link_item` (function, line 420) `static void sb_link_item(sbuf *b, const char *url, const char *label)`
-  - `prefs_bookmarks_page` (function, line 428) `prefs_status prefs_bookmarks_page(const prefs_state *p, char **out, size_t *out_len)`
+  - `sb_put` (function, line 393) `static void sb_put(sbuf *b, const char *s, size_t n)`
+  - `sb_str` (function, line 408) `static void sb_str(sbuf *b, const char *s)`
+  - `sb_esc` (function, line 411) `static void sb_esc(sbuf *b, const char *s)`
+  - `sb_link_item` (function, line 424) `static void sb_link_item(sbuf *b, const char *url, const char *label)`
+  - `prefs_bookmarks_page` (function, line 432) `prefs_status prefs_bookmarks_page(const prefs_state *p, char **out, size_t *out_len)`
   - `_POSIX_C_SOURCE` (macro, line 11) `#define _POSIX_C_SOURCE`
-  - `PREFS_MAGIC` (macro, line 20) `#define PREFS_MAGIC`
-- Depends on: [`include/prefs.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/prefs.h), [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/zoom.h)
+  - `PREFS_MAGIC` (macro, line 21) `#define PREFS_MAGIC`
+- Depends on: [`include/prefs.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/prefs.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/url.h), [`include/zoom.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/zoom.h)
 
 ## src/pres_hints.c
 - Doc: pres_hints (ph_) -- see include/pres_hints.h and spec/pres_hints.md.
@@ -376,7 +379,7 @@ Previous: [KB_src_p10.md](Agent-KB_src_p10)
   - `ph_table_cellpadding` (function, line 197) `int ph_table_cellpadding(ph_attr_fn get, void *ctx)`
   - `ph_cell_padding` (function, line 205) `void ph_cell_padding(int cellpad, css_style *cs)`
   - `PH_PER_MILLE_MAX` (macro, line 8) `#define PH_PER_MILLE_MAX`
-- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/css_color.h), [`include/pres_hints.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/pres_hints.h)
+- Depends on: [`include/css_color.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/css_color.h), [`include/pres_hints.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/pres_hints.h)
 
 ## src/profile.c
 - Doc: keyfile_create: #include <unistd.h> #include <openssl/crypto.h> #include <openssl/rand.h>...
@@ -394,7 +397,7 @@ Previous: [KB_src_p10.md](Agent-KB_src_p10)
   - `profile_close` (function, line 149) `void profile_close(profile_ctx *ctx)`
   - `_POSIX_C_SOURCE` (macro, line 11) `#define _POSIX_C_SOURCE`
   - `PROFILE_KEYFILE_LEN` (macro, line 27) `#define PROFILE_KEYFILE_LEN`
-- Depends on: [`include/disk_store.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/disk_store.h), [`include/profile.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/profile.h)
+- Depends on: [`include/disk_store.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/disk_store.h), [`include/profile.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/profile.h)
 
 ## src/pv_canvas.c
 - Layer: utility
@@ -406,7 +409,7 @@ Previous: [KB_src_p10.md](Agent-KB_src_p10)
   - `pv_canvas_at` (function, line 45) `const pv_canvas *pv_canvas_at(const pv_view *v, size_t i)`
   - `pv_canvas_clear` (function, line 49) `void pv_canvas_clear(pv_view *v)`
   - `pv_canvas_src_node` (function, line 58) `int32_t pv_canvas_src_node(const char *src)`
-- Depends on: [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/freedom_config.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/include/page_view.h)
+- Depends on: [`include/freedom_config.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/freedom_config.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/include/page_view.h)
 
 ## src/pv_container.c
 - Doc: node_next: pv_container — author flex/grid containers as structure: the builder helpers, the...
@@ -472,7 +475,7 @@ Previous: [KB_src_p10.md](Agent-KB_src_p10)
   - `here` (function, line 1009) `* always 0 here (the engine sizes boxes by their content). An intrinsic * keyword on the block axis (CSS Sizing 3...`
   - `glyphs` (function, line 1060) `* glyphs (the runs carry it as their fill source);`
   - `_POSIX_C_SOURCE` (macro, line 6) `#define _POSIX_C_SOURCE`
-- Depends on: [`src/page_view_internal.h`](https://github.com/grisuno/FreeDom/blob/f29c9152722946b01bd61de1125422f8763f839b/src/page_view_internal.h)
+- Depends on: [`src/page_view_internal.h`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/src/page_view_internal.h)
 
 
 Next: [KB_src_p12.md](Agent-KB_src_p12)
