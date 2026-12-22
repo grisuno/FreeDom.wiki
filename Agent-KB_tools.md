@@ -19,6 +19,11 @@
   - `cstr` (function, line 25) `def cstr(s)`
   - `main` (function, line 29) `def main()`
 
+## tools/emoji_table.js
+- Doc: Prints src/emoji_pres.inc: the ranges with the Unicode property Emoji_Presentation (make...
+- Layer: utility
+- Language: js
+
 ## tools/fbench.py
 - Doc: fbench -- turn the PNG pairs `make parity` leaves behind into something you can act on.
 - Layer: utility
@@ -35,6 +40,14 @@
   - `publish_timing` (function, line 171) `def publish_timing(rows)`
   - `timing` (function, line 193) `def timing(names, runs, readme)`
   - `main` (function, line 227) `def main()`
+
+## tools/ffbreaks.py
+- Doc: ffbreaks -- where Firefox may break a line, as a fixture for tests/test_line_break.c.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `samples` (function, line 55) `def samples()`
+  - `main` (function, line 68) `def main()`
 
 ## tools/ffgeom.py
 - Doc: ffgeom -- Firefox geometry as TEXT, no image reading.
@@ -98,7 +111,7 @@
   - `one_page` (function, line 48) `def one_page(binary, page, env, prof, tmp, notches, hover)`
   - `main` (function, line 95) `def main()`
   - `procs_display` (function, line 149) `def procs_display(procs)`
-- Depends on: [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/tools/guitime.py)
+- Depends on: [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/tools/guitime.py)
 
 ## tools/guishot.py
 - Doc: guishot -- a picture of the REAL Freedom window for the README.
@@ -106,8 +119,10 @@
 - Language: py
 - Symbols:
   - `xdo` (function, line 47) `def xdo(env)`
-  - `main` (function, line 52) `def main()`
-- Depends on: [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/tools/guitime.py)
+  - `drag` (function, line 52) `def drag(xenv, spec)`
+  - `act` (function, line 64) `def act(xenv, spec)`
+  - `main` (function, line 89) `def main()`
+- Depends on: [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/tools/guitime.py)
 
 ## tools/guistall.py
 - Doc: guistall -- how long the REAL Freedom window stops answering while the user interacts....
@@ -119,7 +134,7 @@
   - `one_page` (function, line 66) `def one_page(a, url, env, tmp)`
   - `main` (function, line 95) `def main()`
   - `xdo` (function, line 50) `def xdo()`
-- Depends on: [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/tools/guitime.py)
+- Depends on: [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/tools/guitime.py)
 
 ## tools/guitime.py
 - Doc: guitime -- how long the REAL Freedom window takes from "navigate" to "painted and idle".
@@ -129,7 +144,7 @@
   - `start_display` (function, line 34) `def start_display(workdir)`
   - `one_run` (function, line 67) `def one_run(binary, page, env, hosts_dir, tmp)`
   - `main` (function, line 96) `def main()`
-- Imported by: [`tools/guiscroll.py`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/tools/guiscroll.py), [`tools/guishot.py`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/tools/guishot.py), [`tools/guistall.py`](https://github.com/grisuno/FreeDom/blob/810f50161ececfc956887d850ee149f2657b526d/tools/guistall.py)
+- Imported by: [`tools/guiscroll.py`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/tools/guiscroll.py), [`tools/guishot.py`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/tools/guishot.py), [`tools/guistall.py`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/tools/guistall.py)
 
 ## tools/idl_dump.js
 - Layer: utility
