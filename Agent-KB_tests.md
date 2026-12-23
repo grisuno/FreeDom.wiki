@@ -8,7 +8,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `always_cancel` (function, line 16) `static int always_cancel(void *ctx)`
   - `main` (function, line 28) `int main(void)`
   - `CHECK` (macro, line 18) `#define CHECK(cond, msg)`
-- Depends on: [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/secure_fetch.h)
+- Depends on: [`include/secure_fetch.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/secure_fetch.h)
 
 ## tests/test_about_page.c
 - Doc: Suite for about_page (spec/about_page.md).
@@ -20,7 +20,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `test_query_and_fragment` (function, line 35) `static void test_query_and_fragment(void **state)`
   - `test_canonical` (function, line 52) `static void test_canonical(void **state)`
   - `main` (function, line 61) `int main(void)`
-- Depends on: [`include/about_page.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/about_page.h)
+- Depends on: [`include/about_page.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/about_page.h)
 
 ## tests/test_anchor.c
 - Doc: — CMocka suite for the anchor module (spec/anchor.md).
@@ -43,7 +43,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `test_target_top` (function, line 186) `static void test_target_top(void **state)`
   - `test_scroll_for` (function, line 212) `static void test_scroll_for(void **state)`
   - `main` (function, line 222) `int main(void)`
-- Depends on: [`include/anchor.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/anchor.h), [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/dom.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/html_parse.h), [`include/js_geom.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/js_geom.h)
+- Depends on: [`include/anchor.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/anchor.h), [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/dom.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/html_parse.h), [`include/js_geom.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/js_geom.h)
 
 ## tests/test_anti_fp.c
 - Doc: test_origin_key_unlinks_readback: The property that actually matters: the same canvas buffer...
@@ -65,7 +65,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `test_origin_key_empty_namespace` (function, line 171) `static void test_origin_key_empty_namespace(void **state)`
   - `test_origin_key_unlinks_readback` (function, line 183) `static void test_origin_key_unlinks_readback(void **state)`
   - `main` (function, line 197) `int main(void)`
-- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/anti_fp.h)
+- Depends on: [`include/anti_fp.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/anti_fp.h)
 
 ## tests/test_app_menu.c
 - Doc: Suite for app_menu (spec/app_menu.md).
@@ -80,7 +80,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `test_short_window_compresses_inside_panel` (function, line 90) `static void test_short_window_compresses_inside_panel(void **state)`
   - `test_keyboard_step_skips_separators` (function, line 105) `static void test_keyboard_step_skips_separators(void **state)`
   - `main` (function, line 122) `int main(void)`
-- Depends on: [`include/app_menu.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/app_menu.h)
+- Depends on: [`include/app_menu.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/app_menu.h)
 
 ## tests/test_block_flow.c
 - Doc: test_two_positive_collapse_to_max: Two positive margins collapse to the LARGER, never to their...
@@ -95,7 +95,19 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `test_collapse_n_edges` (function, line 84) `static void test_collapse_n_edges(void **state)`
   - `test_margins_adjoin` (function, line 95) `static void test_margins_adjoin(void **state)`
   - `main` (function, line 105) `int main(void)`
-- Depends on: [`include/block_flow.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/block_flow.h)
+- Depends on: [`include/block_flow.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/block_flow.h)
+
+## tests/test_blur_cache.c
+- Doc: blur_cache (spec/blur_cache.md).
+- Layer: testing
+- Language: c
+- Symbols:
+  - `fill` (function, line 13) `static void fill(unsigned char *p, int seed)`
+  - `test_hit_equals_fresh` (function, line 19) `static void test_hit_equals_fresh(void **state)`
+  - `test_budget` (function, line 42) `static void test_budget(void **state)`
+  - `test_refusals` (function, line 64) `static void test_refusals(void **state)`
+  - `main` (function, line 83) `int main(void)`
+- Depends on: [`include/blur_cache.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/blur_cache.h)
 
 ## tests/test_border_collapse.c
 - Doc: spec/border_collapse.md.
@@ -111,7 +123,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `test_other_styles_stay_whole` (function, line 69) `static void test_other_styles_stay_whole(void **st)`
   - `test_refuses` (function, line 78) `static void test_refuses(void **st)`
   - `main` (function, line 89) `int main(void)`
-- Depends on: [`include/border_collapse.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/border_collapse.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/css.h)
+- Depends on: [`include/border_collapse.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/border_collapse.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/css.h)
 
 ## tests/test_box_blur.c
 - Doc: ref_line: put_px(argb, W * 4, 30, 20, 255); int r[4]; assert_int_equal(bb_ink_rect(argb, W, H, W...
@@ -133,7 +145,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `rng_next` (function, line 159) `static unsigned rng_next(unsigned *s)`
   - `test_blur_matches_reference_byte_for_byte` (function, line 161) `static void test_blur_matches_reference_byte_for_byte(void **state)`
   - `main` (function, line 181) `int main(void)`
-- Depends on: [`include/box_blur.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/box_blur.h)
+- Depends on: [`include/box_blur.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/box_blur.h)
 
 ## tests/test_box_hit.c
 - Doc: test_descendant_beats_smaller_ancestor: A child that overflows a narrower parent is still the...
@@ -146,7 +158,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `test_degenerate_skipped` (function, line 50) `static void test_degenerate_skipped(void **state)`
   - `test_descendant_beats_smaller_ancestor` (function, line 68) `static void test_descendant_beats_smaller_ancestor(void **state)`
   - `main` (function, line 84) `int main(void)`
-- Depends on: [`include/box_hit.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/box_hit.h)
+- Depends on: [`include/box_hit.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/box_hit.h)
 
 ## tests/test_box_style.c
 - Doc: dbl_eq: #include <setjmp.h> #include <stdarg.h> #include <stddef.h> #include <stdint.h> #include...
@@ -204,7 +216,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `test_rel_shift` (function, line 719) `static void test_rel_shift(void **state)`
   - `main` (function, line 732) `int main(void)`
   - `width` (function, line 559) `* a negative width (CSS Values 4 section 10.1: out-of-range calc() results are * clamped at used-value time). */...`
-- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/box_style.h)
+- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/box_style.h)
 
 ## tests/test_box_tree.c
 - Doc: test_flex_auto_margin_pushes_item: Flexbox 8.1: an item's auto margin takes the free space...
@@ -258,45 +270,46 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `test_abspos_unplaced_without_anchor_falls_to_viewport` (function, line 802) `static void test_abspos_unplaced_without_anchor_falls_to_viewport(void **state)`
   - `test_box_hidden_self` (function, line 822) `static void test_box_hidden_self(void **state)`
   - `test_box_hidden_ancestor` (function, line 834) `static void test_box_hidden_ancestor(void **state)`
-  - `test_box_hidden_fail_closed` (function, line 847) `static void test_box_hidden_fail_closed(void **state)`
-  - `pin_box` (function, line 882) `static pv_box_def pin_box(int parent, int position)`
-  - `test_fixed_pinned_self_and_subtree` (function, line 892) `static void test_fixed_pinned_self_and_subtree(void **state)`
-  - `test_fixed_pinned_absolute_is_not` (function, line 903) `static void test_fixed_pinned_absolute_is_not(void **state)`
-  - `test_fixed_pinned_captured_by_transform_or_filter` (function, line 913) `static void test_fixed_pinned_captured_by_transform_or_filter(void **state)`
-  - `test_fixed_pinned_fails_open` (function, line 938) `static void test_fixed_pinned_fails_open(void **state)`
-  - `test_oof_anchor_none_on_static_chain` (function, line 950) `static void test_oof_anchor_none_on_static_chain(void **state)`
-  - `test_oof_anchor_self` (function, line 960) `static void test_oof_anchor_self(void **state)`
-  - `test_oof_anchor_via_ancestor` (function, line 967) `static void test_oof_anchor_via_ancestor(void **state)`
-  - `test_oof_nested_absolute_anchor_vs_root` (function, line 980) `static void test_oof_nested_absolute_anchor_vs_root(void **state)`
-  - `test_oof_relative_does_not_anchor` (function, line 995) `static void test_oof_relative_does_not_anchor(void **state)`
-  - `test_oof_fail_open` (function, line 1009) `static void test_oof_fail_open(void **state)`
-  - `test_oof_avail_stretch_and_shrink` (function, line 1031) `static void test_oof_avail_stretch_and_shrink(void **state)`
-  - `test_grid_row_tracks_definite_height` (function, line 1052) `static void test_grid_row_tracks_definite_height(void **state)`
-  - `test_grid_align_content` (function, line 1092) `static void test_grid_align_content(void **state)`
-  - `test_containing_block_is_padding_box` (function, line 1107) `static void test_containing_block_is_padding_box(void **state)`
-  - `test_grid_spanning_item_fits_tracked_rows` (function, line 1122) `static void test_grid_spanning_item_fits_tracked_rows(void **state)`
-  - `test_flex_single_line_definite_height` (function, line 1146) `static void test_flex_single_line_definite_height(void **state)`
-  - `test_flex_align_content` (function, line 1172) `static void test_flex_align_content(void **state)`
-  - `test_grid_justify_self` (function, line 1201) `static void test_grid_justify_self(void **state)`
-  - `test_grid_row_span_alignment` (function, line 1227) `static void test_grid_row_span_alignment(void **state)`
-  - `test_grid_item_own_size` (function, line 1242) `static void test_grid_item_own_size(void **state)`
-  - `dbox` (function, line 1274) `static pv_box_def dbox(int parent, int position, int z)`
-  - `test_child_of_negative_context_follows_it` (function, line 1334) `static void test_child_of_negative_context_follows_it(void **state)`
-  - `test_relative_context_does_not_capture` (function, line 1353) `static void test_relative_context_does_not_capture(void **state)`
-  - `test_defer_relative_after_abs` (function, line 1371) `static void test_defer_relative_after_abs(void **state)`
-  - `test_defer_sticky_alone` (function, line 1389) `static void test_defer_sticky_alone(void **state)`
-  - `test_defer_relative_before_abs_is_not_deferred` (function, line 1401) `static void test_defer_relative_before_abs_is_not_deferred(void **state)`
-  - `test_defer_respects_z_order` (function, line 1413) `static void test_defer_respects_z_order(void **state)`
-  - `test_defer_outermost_root_and_negative_z` (function, line 1428) `static void test_defer_outermost_root_and_negative_z(void **state)`
-  - `test_defer_nested_higher_z_keeps_own_turn` (function, line 1452) `static void test_defer_nested_higher_z_keeps_own_turn(void **state)`
-  - `test_defer_uses_tree_order_not_index` (function, line 1474) `static void test_defer_uses_tree_order_not_index(void **state)`
-  - `test_defer_fails_open` (function, line 1490) `static void test_defer_fails_open(void **state)`
-  - `naive_order` (function, line 1505) `static void naive_order(const pv_box_def *b, size_t n, size_t i, char *seen, size_t *rank, size_t...`
-  - `test_tree_order_matches_recursive_walk` (function, line 1512) `static void test_tree_order_matches_recursive_walk(void **state)`
-  - `main` (function, line 1537) `int main(void)`
+  - `test_box_hidden_fail_closed` (function, line 850) `static void test_box_hidden_fail_closed(void **state)`
+  - `pin_box` (function, line 885) `static pv_box_def pin_box(int parent, int position)`
+  - `test_fixed_pinned_self_and_subtree` (function, line 895) `static void test_fixed_pinned_self_and_subtree(void **state)`
+  - `test_fixed_pinned_absolute_is_not` (function, line 906) `static void test_fixed_pinned_absolute_is_not(void **state)`
+  - `test_fixed_pinned_captured_by_transform_or_filter` (function, line 916) `static void test_fixed_pinned_captured_by_transform_or_filter(void **state)`
+  - `test_fixed_pinned_fails_open` (function, line 941) `static void test_fixed_pinned_fails_open(void **state)`
+  - `test_oof_anchor_none_on_static_chain` (function, line 953) `static void test_oof_anchor_none_on_static_chain(void **state)`
+  - `test_oof_anchor_self` (function, line 963) `static void test_oof_anchor_self(void **state)`
+  - `test_oof_anchor_via_ancestor` (function, line 970) `static void test_oof_anchor_via_ancestor(void **state)`
+  - `test_oof_nested_absolute_anchor_vs_root` (function, line 983) `static void test_oof_nested_absolute_anchor_vs_root(void **state)`
+  - `test_oof_relative_does_not_anchor` (function, line 998) `static void test_oof_relative_does_not_anchor(void **state)`
+  - `test_oof_fail_open` (function, line 1012) `static void test_oof_fail_open(void **state)`
+  - `test_oof_avail_stretch_and_shrink` (function, line 1034) `static void test_oof_avail_stretch_and_shrink(void **state)`
+  - `test_grid_row_tracks_definite_height` (function, line 1055) `static void test_grid_row_tracks_definite_height(void **state)`
+  - `test_grid_align_content` (function, line 1095) `static void test_grid_align_content(void **state)`
+  - `test_containing_block_is_padding_box` (function, line 1110) `static void test_containing_block_is_padding_box(void **state)`
+  - `test_grid_spanning_item_fits_tracked_rows` (function, line 1125) `static void test_grid_spanning_item_fits_tracked_rows(void **state)`
+  - `test_flex_single_line_definite_height` (function, line 1149) `static void test_flex_single_line_definite_height(void **state)`
+  - `test_flex_align_content` (function, line 1175) `static void test_flex_align_content(void **state)`
+  - `test_grid_justify_self` (function, line 1204) `static void test_grid_justify_self(void **state)`
+  - `test_grid_row_span_alignment` (function, line 1230) `static void test_grid_row_span_alignment(void **state)`
+  - `test_grid_item_own_size` (function, line 1245) `static void test_grid_item_own_size(void **state)`
+  - `dbox` (function, line 1277) `static pv_box_def dbox(int parent, int position, int z)`
+  - `test_child_of_negative_context_follows_it` (function, line 1337) `static void test_child_of_negative_context_follows_it(void **state)`
+  - `test_relative_context_does_not_capture` (function, line 1356) `static void test_relative_context_does_not_capture(void **state)`
+  - `test_defer_relative_after_abs` (function, line 1374) `static void test_defer_relative_after_abs(void **state)`
+  - `test_defer_faded` (function, line 1392) `static void test_defer_faded(void **state)`
+  - `test_defer_sticky_alone` (function, line 1411) `static void test_defer_sticky_alone(void **state)`
+  - `test_defer_relative_before_abs_is_not_deferred` (function, line 1423) `static void test_defer_relative_before_abs_is_not_deferred(void **state)`
+  - `test_defer_respects_z_order` (function, line 1435) `static void test_defer_respects_z_order(void **state)`
+  - `test_defer_outermost_root_and_negative_z` (function, line 1450) `static void test_defer_outermost_root_and_negative_z(void **state)`
+  - `test_defer_nested_higher_z_keeps_own_turn` (function, line 1474) `static void test_defer_nested_higher_z_keeps_own_turn(void **state)`
+  - `test_defer_uses_tree_order_not_index` (function, line 1496) `static void test_defer_uses_tree_order_not_index(void **state)`
+  - `test_defer_fails_open` (function, line 1512) `static void test_defer_fails_open(void **state)`
+  - `naive_order` (function, line 1527) `static void naive_order(const pv_box_def *b, size_t n, size_t i, char *seen, size_t *rank, size_t...`
+  - `test_tree_order_matches_recursive_walk` (function, line 1534) `static void test_tree_order_matches_recursive_walk(void **state)`
+  - `main` (function, line 1559) `int main(void)`
   - `card` (function, line 797) `* containing block climbs the unplaced card(1) → placed ancestor(0, x=100). */ assert_true(dbl_eq(out[2].x, 100));`
   - `UNSET4` (macro, line 658) `#define UNSET4`
-- Depends on: [`include/box_tree.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/box_tree.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/css.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/page_view.h)
+- Depends on: [`include/box_tree.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/box_tree.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/css.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/page_view.h)
 
 ## tests/test_browser.c
 - Doc: nav: #include <stdarg.h> #include <stddef.h> #include <stdint.h> #include <stdlib.h> #include...
@@ -333,7 +346,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `main` (function, line 635) `int main(void)`
   - `entry` (function, line 542) `* returns to the COMMITTED entry (c), with its whole history intact. */ assert_int_equal(browser_back(&bs), BROWSER_OK);`
   - `_POSIX_C_SOURCE` (macro, line 8) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/browser.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/browser.h)
+- Depends on: [`include/browser.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/browser.h)
 
 ## tests/test_cached_fetch.c
 - Layer: testing
@@ -353,7 +366,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `main` (function, line 173) `int main(void)`
   - `_GNU_SOURCE` (macro, line 1) `#define _GNU_SOURCE`
   - `NOW` (macro, line 12) `#define NOW`
-- Depends on: [`include/cached_fetch.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/cached_fetch.h)
+- Depends on: [`include/cached_fetch.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/cached_fetch.h)
 
 ## tests/test_canvas2d.c
 - Doc: test_dash_work_is_bounded: A dash pattern with tiny segments over a huge path must not explode...
@@ -381,7 +394,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `test_path_work_is_bounded` (function, line 311) `static void test_path_work_is_bounded(void **state)`
   - `main` (function, line 402) `int main(void)`
   - `_GNU_SOURCE` (macro, line 4) `#define _GNU_SOURCE`
-- Depends on: [`include/canvas2d.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/canvas2d.h)
+- Depends on: [`include/canvas2d.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/canvas2d.h)
 
 ## tests/test_chrome_layout.c
 - Doc: Suite for chrome_layout (spec/chrome_layout.md).
@@ -408,8 +421,9 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `test_tab_for_digit` (function, line 329) `static void test_tab_for_digit(void **state)`
   - `test_move_index` (function, line 342) `static void test_move_index(void **state)`
   - `test_action_buttons` (function, line 360) `static void test_action_buttons(void **state)`
-  - `main` (function, line 387) `int main(void)`
-- Depends on: [`include/chrome_layout.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/chrome_layout.h)
+  - `test_offer_chip` (function, line 389) `static void test_offer_chip(void **state)`
+  - `main` (function, line 406) `int main(void)`
+- Depends on: [`include/chrome_layout.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/chrome_layout.h)
 
 ## tests/test_compositor.c
 - Doc: test_sort_matches_zindex_only_ordering: The positioned subset the painter already orders by...
@@ -440,7 +454,24 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `test_span_visible` (function, line 252) `static void test_span_visible(void **state)`
   - `test_sort_large_matches_insertion` (function, line 267) `static void test_sort_large_matches_insertion(void **state)`
   - `main` (function, line 297) `int main(void)`
-- Depends on: [`include/compositor.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/compositor.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/css.h)
+- Depends on: [`include/compositor.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/compositor.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/css.h)
+
+## tests/test_cookie.c
+- Layer: testing
+- Language: c
+- Symbols:
+  - `line_of` (function, line 13) `static const char *line_of(const char *set, const char *host, const char *path)`
+  - `test_script_writes` (function, line 20) `static void test_script_writes(void **state)`
+  - `test_script_refusals` (function, line 32) `static void test_script_refusals(void **state)`
+  - `test_long_values` (function, line 46) `static void test_long_values(void **state)`
+  - `test_dates` (function, line 60) `static void test_dates(void **state)`
+  - `test_matching` (function, line 75) `static void test_matching(void **state)`
+  - `test_http_only_is_not_a_scripts` (function, line 94) `static void test_http_only_is_not_a_scripts(void **state)`
+  - `test_document` (function, line 104) `static void test_document(void **state)`
+  - `main` (function, line 119) `int main(void)`
+  - `NOW` (macro, line 11) `#define NOW`
+  - `D` (macro, line 62) `#define D(s)`
+- Depends on: [`include/cookie.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/cookie.h)
 
 
 Next: [KB_tests_p2.md](Agent-KB_tests_p2)

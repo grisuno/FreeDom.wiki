@@ -33,30 +33,31 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `test_construction_invalid_args` (function, line 332) `static void test_construction_invalid_args(void **state)`
   - `test_get_inner_html` (function, line 340) `static void test_get_inner_html(void **state)`
   - `test_attr_selector_behind_a_long_attribute` (function, line 395) `static void test_attr_selector_behind_a_long_attribute(void **state)`
-  - `test_query_selector_scope` (function, line 477) `static void test_query_selector_scope(void **state)`
-  - `test_query_selector_type_class_id` (function, line 501) `static void test_query_selector_type_class_id(void **state)`
-  - `test_query_selector_all_counts` (function, line 515) `static void test_query_selector_all_counts(void **state)`
-  - `test_query_selector_combinators` (function, line 526) `static void test_query_selector_combinators(void **state)`
-  - `rule` (function, line 543) `* silently drops the whole rule (fail closed), so the title read black-on-teal
+  - `test_query_selector_long_list` (function, line 478) `static void test_query_selector_long_list(void **state)`
+  - `test_query_selector_scope` (function, line 497) `static void test_query_selector_scope(void **state)`
+  - `test_query_selector_type_class_id` (function, line 521) `static void test_query_selector_type_class_id(void **state)`
+  - `test_query_selector_all_counts` (function, line 535) `static void test_query_selector_all_counts(void **state)`
+  - `test_query_selector_combinators` (function, line 546) `static void test_query_selector_combinators(void **state)`
+  - `rule` (function, line 563) `* silently drops the whole rule (fail closed), so the title read black-on-teal
  * instead of the ...`
-  - `test_query_selector_nth_and_structural` (function, line 573) `static void test_query_selector_nth_and_structural(void **state)`
-  - `test_query_selector_scope_is_descendants_only` (function, line 586) `static void test_query_selector_scope_is_descendants_only(void **state)`
-  - `test_matches_and_closest` (function, line 598) `static void test_matches_and_closest(void **state)`
-  - `test_query_selector_fail_closed` (function, line 611) `static void test_query_selector_fail_closed(void **state)`
-  - `test_insert_before` (function, line 631) `static void test_insert_before(void **state)`
-  - `test_clone_node` (function, line 663) `static void test_clone_node(void **state)`
-  - `test_take_template_content` (function, line 748) `static void test_take_template_content(void **state)`
-  - `test_move_children` (function, line 778) `static void test_move_children(void **state)`
-  - `test_mutation_count` (function, line 821) `static void test_mutation_count(void **state)`
-  - `test_char_nodes` (function, line 853) `static void test_char_nodes(void **state)`
-  - `test_qs_subject_prefilter_is_exact` (function, line 902) `static void test_qs_subject_prefilter_is_exact(void **state)`
-  - `test_get_element_by_id_ignores_detached_nodes` (function, line 928) `static void test_get_element_by_id_ignores_detached_nodes(void **state)`
-  - `test_has_pseudo_class` (function, line 962) `static void test_has_pseudo_class(void **state)`
-  - `main` (function, line 1016) `int main(void)`
+  - `test_query_selector_nth_and_structural` (function, line 593) `static void test_query_selector_nth_and_structural(void **state)`
+  - `test_query_selector_scope_is_descendants_only` (function, line 606) `static void test_query_selector_scope_is_descendants_only(void **state)`
+  - `test_matches_and_closest` (function, line 618) `static void test_matches_and_closest(void **state)`
+  - `test_query_selector_fail_closed` (function, line 631) `static void test_query_selector_fail_closed(void **state)`
+  - `test_insert_before` (function, line 651) `static void test_insert_before(void **state)`
+  - `test_clone_node` (function, line 683) `static void test_clone_node(void **state)`
+  - `test_take_template_content` (function, line 768) `static void test_take_template_content(void **state)`
+  - `test_move_children` (function, line 798) `static void test_move_children(void **state)`
+  - `test_mutation_count` (function, line 841) `static void test_mutation_count(void **state)`
+  - `test_char_nodes` (function, line 873) `static void test_char_nodes(void **state)`
+  - `test_qs_subject_prefilter_is_exact` (function, line 922) `static void test_qs_subject_prefilter_is_exact(void **state)`
+  - `test_get_element_by_id_ignores_detached_nodes` (function, line 948) `static void test_get_element_by_id_ignores_detached_nodes(void **state)`
+  - `test_has_pseudo_class` (function, line 982) `static void test_has_pseudo_class(void **state)`
+  - `main` (function, line 1036) `int main(void)`
   - `_POSIX_C_SOURCE` (macro, line 1) `#define _POSIX_C_SOURCE`
   - `DOC` (macro, line 60) `#define DOC(state)`
   - `IDX` (macro, line 61) `#define IDX(state)`
-- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/dom.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/html_parse.h)
+- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/dom.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/html_parse.h)
 
 ## tests/test_dom_debug.c
 - Doc: build: #include "dom_debug.h" #include "page_view.h" #include "render_doc.h" #include...
@@ -74,7 +75,7 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `test_truncation_no_overflow` (function, line 217) `static void test_truncation_no_overflow(void **state)`
   - `test_control_bytes_kept_on_one_line` (function, line 245) `static void test_control_bytes_kept_on_one_line(void **state)`
   - `main` (function, line 269) `int main(void)`
-- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/css.h), [`include/dom_debug.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/dom_debug.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/flex_layout.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/page_view.h), [`include/render_doc.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/render_doc.h), [`include/render_policy.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/render_policy.h)
+- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/css.h), [`include/dom_debug.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/dom_debug.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/flex_layout.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/page_view.h), [`include/render_doc.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/render_doc.h), [`include/render_policy.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/render_policy.h)
 
 ## tests/test_download.c
 - Doc: test_text_documents: assert_int_equal(dl_should_download(NULL, NULL), 0);          /* missing...
@@ -108,7 +109,7 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `test_build_path_null_args` (function, line 267) `static void test_build_path_null_args(void **state)`
   - `test_check_size` (function, line 278) `static void test_check_size(void **state)`
   - `main` (function, line 285) `int main(void)`
-- Depends on: [`include/download.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/download.h)
+- Depends on: [`include/download.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/download.h)
 
 ## tests/test_exact_key.c
 - Layer: testing
@@ -120,7 +121,7 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `test_bad_never_equal` (function, line 67) `static void test_bad_never_equal(void **state)`
   - `test_swap_and_null_safety` (function, line 94) `static void test_swap_and_null_safety(void **state)`
   - `main` (function, line 123) `int main(void)`
-- Depends on: [`include/exact_key.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/exact_key.h)
+- Depends on: [`include/exact_key.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/exact_key.h)
 
 ## tests/test_ext_action.c
 - Doc: Suite for ext_action (spec/ext_action.md).
@@ -142,35 +143,36 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `DOES` (macro, line 37) `#define DOES(what, args)`
   - `NO` (macro, line 38) `#define NO(what, args)`
   - `MANIFEST` (macro, line 42) `#define MANIFEST`
-- Depends on: [`include/ext_action.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/ext_action.h)
+- Depends on: [`include/ext_action.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/ext_action.h)
 
 ## tests/test_ext_api.c
-- Doc: call: #include <string.h> #include <cmocka.h> #include "ext_api.h" static const char MANIFEST[]...
+- Doc: call: #include <cmocka.h> #include "ext_api.h" #include "webext.h" static const char MANIFEST[]...
 - Layer: testing
 - Language: c
 - Symbols:
-  - `call` (function, line 24) `static const char *call(xa_state *s, const char *c)`
-  - `fresh` (function, line 33) `static xa_state *fresh(void)`
-  - `test_storage` (function, line 41) `static void test_storage(void **state)`
-  - `test_permissions_and_rulesets` (function, line 75) `static void test_permissions_and_rulesets(void **state)`
-  - `test_registered_content_scripts` (function, line 145) `static void test_registered_content_scripts(void **state)`
-  - `test_wire` (function, line 180) `static void test_wire(void **state)`
-  - `test_inject` (function, line 222) `static void test_inject(void **state)`
-  - `test_inject_permission` (function, line 303) `static void test_inject_permission(void **state)`
-  - `changes` (function, line 341) `static const char *changes(xa_state *s, const char *c, int *bg_only)`
-  - `test_storage_changes` (function, line 351) `static void test_storage_changes(void **state)`
-  - `test_active_tab` (function, line 398) `static void test_active_tab(void **state)`
-  - `test_tab_actions` (function, line 427) `static void test_tab_actions(void **state)`
-  - `test_tabs` (function, line 472) `static void test_tabs(void **state)`
-  - `events` (function, line 524) `static const char *events(xa_state *s, uint16_t ext)`
-  - `test_tab_events` (function, line 545) `static void test_tab_events(void **state)`
-  - `test_storage_persist` (function, line 623) `static void test_storage_persist(void **state)`
-  - `test_started_once_per_version` (function, line 668) `static void test_started_once_per_version(void **state)`
-  - `badge` (function, line 696) `static const char *badge(const xa_state *s, uint32_t tab)`
-  - `test_action` (function, line 703) `static void test_action(void **state)`
-  - `main` (function, line 736) `int main(void)`
-  - `STARTS` (macro, line 543) `#define STARTS(got, want)`
-- Depends on: [`include/ext_api.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/ext_api.h)
+  - `call` (function, line 25) `static const char *call(xa_state *s, const char *c)`
+  - `fresh` (function, line 34) `static xa_state *fresh(void)`
+  - `test_storage` (function, line 42) `static void test_storage(void **state)`
+  - `test_permissions_and_rulesets` (function, line 76) `static void test_permissions_and_rulesets(void **state)`
+  - `test_registered_content_scripts` (function, line 146) `static void test_registered_content_scripts(void **state)`
+  - `test_script_namespaces_and_worlds` (function, line 182) `static void test_script_namespaces_and_worlds(void **state)`
+  - `test_wire` (function, line 213) `static void test_wire(void **state)`
+  - `test_inject` (function, line 255) `static void test_inject(void **state)`
+  - `test_inject_permission` (function, line 336) `static void test_inject_permission(void **state)`
+  - `changes` (function, line 374) `static const char *changes(xa_state *s, const char *c, int *bg_only)`
+  - `test_storage_changes` (function, line 384) `static void test_storage_changes(void **state)`
+  - `test_active_tab` (function, line 431) `static void test_active_tab(void **state)`
+  - `test_tab_actions` (function, line 460) `static void test_tab_actions(void **state)`
+  - `test_tabs` (function, line 525) `static void test_tabs(void **state)`
+  - `events` (function, line 577) `static const char *events(xa_state *s, uint16_t ext)`
+  - `test_tab_events` (function, line 598) `static void test_tab_events(void **state)`
+  - `test_storage_persist` (function, line 676) `static void test_storage_persist(void **state)`
+  - `test_started_once_per_version` (function, line 721) `static void test_started_once_per_version(void **state)`
+  - `badge` (function, line 749) `static const char *badge(const xa_state *s, uint32_t tab)`
+  - `test_action` (function, line 756) `static void test_action(void **state)`
+  - `main` (function, line 789) `int main(void)`
+  - `STARTS` (macro, line 596) `#define STARTS(got, want)`
+- Depends on: [`include/ext_api.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/ext_api.h), [`include/webext.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/webext.h)
 
 ## tests/test_ext_host.c
 - Doc: test_blocking_background_page: static wr_verdict ask(xh_group *g, const char *url, char *to...
@@ -183,21 +185,28 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `ask` (function, line 42) `static wr_verdict ask(xh_group *g, const char *url, char *to, size_t cap, uint16_t *ext)`
   - `ask_thread` (function, line 48) `static void *ask_thread(void *a)`
   - `test_blocking_background_page` (function, line 56) `static void test_blocking_background_page(void **state)`
-  - `test_header_events` (function, line 108) `static void test_header_events(void **state)`
-  - `wfile` (function, line 122) `wfile(d, "bg.js", "browser.webRequest.onBeforeSendHeaders.addListener(function(q)`
-  - `gate_thread` (function, line 145) `static void *gate_thread(void *a)`
-  - `test_gate_releases_waiters` (function, line 154) `static void test_gate_releases_waiters(void **state)`
-  - `wfile` (function, line 159) `wfile(d, "bg.js", "browser.webRequest.onBeforeRequest.addListener(function(q)`
-  - `test_storage_structured_clone` (function, line 184) `static void test_storage_structured_clone(void **state)`
-  - `wfile` (function, line 189) `wfile(d, "bg.js",
+  - `test_background_scripts_are_separate` (function, line 109) `static void test_background_scripts_are_separate(void **state)`
+  - `wfile` (function, line 115) `wfile(d, "b.js", "function sloppy()`
+  - `wfile` (function, line 116) `wfile(d, "c.js", "browser.webRequest.onBeforeRequest.addListener(function()`
+  - `test_header_events` (function, line 128) `static void test_header_events(void **state)`
+  - `wfile` (function, line 142) `wfile(d, "bg.js", "browser.webRequest.onBeforeSendHeaders.addListener(function(q)`
+  - `filtered` (function, line 166) `static char *filtered(xh_group *g, const char *url, const char *body, unsigned wait)`
+  - `got` (function, line 178) `static void got(xh_group *g, const char *url, const char *body, const char *want)`
+  - `test_filter_body` (function, line 186) `static void test_filter_body(void **state)`
+  - `wfile` (function, line 200) `wfile(d, "bg.js", "browser.webRequest.onBeforeRequest.addListener(function(q)`
+  - `gate_thread` (function, line 235) `static void *gate_thread(void *a)`
+  - `test_gate_releases_waiters` (function, line 244) `static void test_gate_releases_waiters(void **state)`
+  - `wfile` (function, line 249) `wfile(d, "bg.js", "browser.webRequest.onBeforeRequest.addListener(function(q)`
+  - `test_storage_structured_clone` (function, line 274) `static void test_storage_structured_clone(void **state)`
+  - `wfile` (function, line 279) `wfile(d, "bg.js",
           "(async function()`
-  - `test_background_hears_tabs` (function, line 233) `static void test_background_hears_tabs(void **state)`
-  - `wfile` (function, line 243) `wfile(sub, "index.js",
+  - `test_background_hears_tabs` (function, line 323) `static void test_background_hears_tabs(void **state)`
+  - `wfile` (function, line 333) `wfile(sub, "index.js",
           "browser.runtime.onInstalled.addListener(function(d)`
-  - `main` (function, line 301) `int main(int argc, char **argv)`
+  - `main` (function, line 391) `int main(int argc, char **argv)`
   - `_GNU_SOURCE` (macro, line 1) `#define _GNU_SOURCE`
   - `BLOCK` (macro, line 40) `#define BLOCK`
-- Depends on: [`include/ext_api.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/ext_api.h), [`include/ext_host.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/ext_host.h), [`include/req_meta.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/req_meta.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/tab.h)
+- Depends on: [`include/ext_api.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/ext_api.h), [`include/ext_host.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/ext_host.h), [`include/req_meta.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/req_meta.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/tab.h)
 
 ## tests/test_ext_inject.c
 - Doc: test_invalid_json_is_an_error: assert_int_equal(ans(t, id, 7, 3, "1null", &d), -1);    /*...
@@ -210,9 +219,10 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `test_gone` (function, line 58) `static void test_gone(void **state)`
   - `test_bounds_and_parse` (function, line 85) `static void test_bounds_and_parse(void **state)`
   - `main` (function, line 104) `int main(void)`
-- Depends on: [`include/ext_inject.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/ext_inject.h)
+- Depends on: [`include/ext_inject.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/ext_inject.h)
 
 ## tests/test_ext_install.c
+- Doc: test_content_script_sites_are_asked_for: size_t n = (size_t)snprintf(m, sizeof m...
 - Layer: testing
 - Language: c
 - Symbols:
@@ -230,9 +240,9 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `test_hostile_id_cannot_choose_a_path` (function, line 126) `static void test_hostile_id_cannot_choose_a_path(void **state)`
   - `test_control_characters_stripped_from_name` (function, line 140) `static void test_control_characters_stripped_from_name(void **state)`
   - `test_long_permissions_truncate` (function, line 149) `static void test_long_permissions_truncate(void **state)`
-  - `test_offer` (function, line 165) `static void test_offer(void **state)`
-  - `main` (function, line 176) `int main(void)`
-- Depends on: [`include/ext_install.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/ext_install.h)
+  - `test_content_script_sites_are_asked_for` (function, line 166) `static void test_content_script_sites_are_asked_for(void **state)`
+  - `main` (function, line 188) `int main(void)`
+- Depends on: [`include/ext_install.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/ext_install.h)
 
 ## tests/test_ext_menu.c
 - Doc: Suite for ext_menu (spec/ext_menu.md).
@@ -262,7 +272,7 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `OK` (macro, line 22) `#define OK(op, json)`
   - `NO` (macro, line 23) `#define NO(op, json)`
   - `PAGE` (macro, line 42) `#define PAGE`
-- Depends on: [`include/ext_menu.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/ext_menu.h)
+- Depends on: [`include/ext_menu.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/ext_menu.h)
 
 ## tests/test_ext_msg.c
 - Doc: win: /* a tab that owes an answer goes away: the bg hears "x" assert_int_equal(xm_from_bg(&x, 2...
@@ -277,7 +287,7 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `test_bg_ports` (function, line 160) `static void test_bg_ports(void **state)`
   - `test_ports` (function, line 233) `static void test_ports(void **state)`
   - `main` (function, line 323) `int main(void)`
-- Depends on: [`include/ext_msg.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/ext_msg.h)
+- Depends on: [`include/ext_msg.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/ext_msg.h)
 
 ## tests/test_ext_persist.c
 - Doc: only_file: static int setup(void **state) { (void)state; strcpy(g_dir...
@@ -291,7 +301,30 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `test_tampered` (function, line 94) `static void test_tampered(void **state)`
   - `main` (function, line 115) `int main(void)`
   - `_GNU_SOURCE` (macro, line 4) `#define _GNU_SOURCE`
-- Depends on: [`include/ext_persist.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/ext_persist.h)
+- Depends on: [`include/ext_persist.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/ext_persist.h)
+
+## tests/test_ext_prompt.c
+- Doc: Suite for ext_prompt and addon_api (spec/ext_prompt.md).
+- Layer: testing
+- Language: c
+- Symbols:
+  - `px` (function, line 12) `static double px(void *ctx, const char *s, size_t n, xpr_font f)`
+  - `has` (function, line 19) `static int has(const char *t)`
+  - `bullets` (function, line 25) `static int bullets(void)`
+  - `inside` (function, line 31) `static void inside(void)`
+  - `ask` (function, line 41) `static xpr_in ask(const char *perms)`
+  - `test_ask_says_what_firefox_says` (function, line 45) `static void test_ask_says_what_firefox_says(void **s)`
+  - `test_hosts` (function, line 67) `static void test_hosts(void **s)`
+  - `test_nothing_is_hidden` (function, line 84) `static void test_nothing_is_hidden(void **s)`
+  - `test_hostile_name` (function, line 111) `static void test_hostile_name(void **s)`
+  - `test_other_stages` (function, line 129) `static void test_other_stages(void **s)`
+  - `test_api_origin` (function, line 152) `static void test_api_origin(void **s)`
+  - `parse` (function, line 161) `static int parse(const char *t, aap_req *r)`
+  - `test_api_requests` (function, line 163) `static void test_api_requests(void **s)`
+  - `main` (function, line 188) `int main(void)`
+  - `HEX32` (macro, line 165) `#define HEX32`
+  - `U` (macro, line 166) `#define U`
+- Depends on: [`include/addon_api.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/addon_api.h), [`include/ext_prompt.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/ext_prompt.h)
 
 ## tests/test_fb_cmdline.c
 - Layer: testing
@@ -304,7 +337,7 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `test_pick_common_prefix_and_list` (function, line 79) `static void test_pick_common_prefix_and_list(void **state)`
   - `test_filter` (function, line 98) `static void test_filter(void **state)`
   - `main` (function, line 117) `int main(void)`
-- Depends on: [`include/fb_cmdline.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/fb_cmdline.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/freebug.h)
+- Depends on: [`include/fb_cmdline.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/fb_cmdline.h), [`include/freebug.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/freebug.h)
 
 ## tests/test_fb_panes.c
 - Doc: test_net_pane_shows_timing_and_headers: assert_int_equal(fbp_expr(FBP_CONSOLE, "", 0, out...
@@ -322,7 +355,7 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `test_dom_and_storage_tabs` (function, line 127) `static void test_dom_and_storage_tabs(void **state)`
   - `test_expr_selector_cannot_escape_the_literal` (function, line 144) `static void test_expr_selector_cannot_escape_the_literal(void **state)`
   - `main` (function, line 167) `int main(void)`
-- Depends on: [`include/fb_panes.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/fb_panes.h)
+- Depends on: [`include/fb_panes.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/fb_panes.h)
 
 ## tests/test_find_text.c
 - Doc: Suite for find_text (spec/find_text.md).
@@ -342,7 +375,7 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `test_step` (function, line 120) `static void test_step(void **state)`
   - `test_rejects_bad_input` (function, line 130) `static void test_rejects_bad_input(void **state)`
   - `main` (function, line 144) `int main(void)`
-- Depends on: [`include/find_text.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/find_text.h)
+- Depends on: [`include/find_text.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/find_text.h)
 
 ## tests/test_flex_layout.c
 - Doc: test_grid_column_count_for_column_flow: Given `grid-auto-flow: column` with no explicit rows...
@@ -430,63 +463,7 @@ static void test_floa...`
   - `test_flex_bounds_do_not_shift_the_share` (function, line 1293) `static void test_flex_bounds_do_not_shift_the_share(void **state)`
   - `main` (function, line 1350) `int main(void)`
   - `to` (function, line 296) `* jumps to (1,0);`
-- Depends on: [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/flex_layout.h)
-
-## tests/test_flow_details.c
-- Doc: The geometry the shipped binary gives to small pages, each value measured in Firefox (`make geom`):
-- Layer: testing
-- Language: c
-- Symbols:
-  - `flow_case` (struct, line 16)
-  - `check` (function, line 18) `static void check(const flow_case *c, size_t n)`
-  - `test_generated_boxes_are_items` (function, line 40) `static void test_generated_boxes_are_items(void **state)`
-  - `test_boxes_of_no_height` (function, line 54) `static void test_boxes_of_no_height(void **state)`
-  - `test_sheet_defaults` (function, line 64) `static void test_sheet_defaults(void **state)`
-  - `test_calc_values` (function, line 79) `static void test_calc_values(void **state)`
-  - `test_grid_columns` (function, line 91) `static void test_grid_columns(void **state)`
-  - `test_line_height_in_em_is_inherited_as_a_length` (function, line 110) `static void test_line_height_in_em_is_inherited_as_a_length(void **state)`
-  - `test_inline_boxes` (function, line 121) `static void test_inline_boxes(void **state)`
-  - `test_buttons_and_paragraphs` (function, line 135) `static void test_buttons_and_paragraphs(void **state)`
-  - `test_sticky_rests_in_the_flow` (function, line 150) `static void test_sticky_rests_in_the_flow(void **state)`
-  - `test_contexts_beside_a_float` (function, line 162) `static void test_contexts_beside_a_float(void **state)`
-  - `test_floated_elements` (function, line 183) `static void test_floated_elements(void **state)`
-  - `test_captions` (function, line 194) `static void test_captions(void **state)`
-  - `test_language_and_alignment` (function, line 207) `static void test_language_and_alignment(void **state)`
-  - `test_empty_blocks_and_ceilings` (function, line 224) `static void test_empty_blocks_and_ceilings(void **state)`
-  - `test_table_columns_and_rows` (function, line 250) `static void test_table_columns_and_rows(void **state)`
-  - `main` (function, line 274) `int main(void)`
-  - `PAGE_FILE` (macro, line 13) `#define PAGE_FILE`
-  - `OUT_FILE` (macro, line 14) `#define OUT_FILE`
-  - `FLOATED` (macro, line 160) `#define FLOATED`
-  - `EMPTY_` (macro, line 226) `#define EMPTY_`
-  - `ECSS_` (macro, line 227) `#define ECSS_`
-  - `TCSS_` (macro, line 252) `#define TCSS_`
-
-## tests/test_form.c
-- Layer: testing
-- Language: c
-- Symbols:
-  - `test_encode_basic` (function, line 24) `static void test_encode_basic(void **state)`
-  - `test_encode_space_and_reserved` (function, line 34) `static void test_encode_space_and_reserved(void **state)`
-  - `test_encode_unreserved_kept` (function, line 43) `static void test_encode_unreserved_kept(void **state)`
-  - `test_encode_empty_and_nameless` (function, line 51) `static void test_encode_empty_and_nameless(void **state)`
-  - `test_encode_overflow_fails_closed` (function, line 59) `static void test_encode_overflow_fails_closed(void **state)`
-  - `test_encode_null_args` (function, line 67) `static void test_encode_null_args(void **state)`
-  - `test_get_relative_action_on_https_base` (function, line 78) `static void test_get_relative_action_on_https_base(void **state)`
-  - `test_get_absolute_https_action_ignores_base` (function, line 89) `static void test_get_absolute_https_action_ignores_base(void **state)`
-  - `test_get_empty_action_submits_to_base` (function, line 100) `static void test_get_empty_action_submits_to_base(void **state)`
-  - `test_get_replaces_existing_query` (function, line 109) `static void test_get_replaces_existing_query(void **state)`
-  - `test_get_action_cleaned_of_whitespace` (function, line 119) `static void test_get_action_cleaned_of_whitespace(void **state)`
-  - `test_post_builds_body` (function, line 130) `static void test_post_builds_body(void **state)`
-  - `test_block_http_downgrade` (function, line 145) `static void test_block_http_downgrade(void **state)`
-  - `test_block_foreign_scheme` (function, line 155) `static void test_block_foreign_scheme(void **state)`
-  - `test_block_relative_action_on_local_base` (function, line 164) `static void test_block_relative_action_on_local_base(void **state)`
-  - `test_block_too_many_fields` (function, line 173) `static void test_block_too_many_fields(void **state)`
-  - `test_block_null_field_name` (function, line 183) `static void test_block_null_field_name(void **state)`
-  - `test_build_null_args` (function, line 192) `static void test_build_null_args(void **state)`
-  - `test_get_no_fields_still_navigates` (function, line 199) `static void test_get_no_fields_still_navigates(void **state)`
-  - `main` (function, line 207) `int main(void)`
-- Depends on: [`include/form.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/form.h)
+- Depends on: [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/flex_layout.h)
 
 
 Next: [KB_tests_p5.md](Agent-KB_tests_p5)

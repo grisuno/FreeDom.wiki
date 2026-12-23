@@ -61,7 +61,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `main` (function, line 463) `int main(void)`
   - `EXPECT` (macro, line 61) `#define EXPECT(f, src, expected)`
   - `NATIVE` (macro, line 70) `#define NATIVE(n)`
-- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/dom.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/html_parse.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/js_dom.h), [`include/js_env.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/js_env.h), [`include/js_native.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/js_native.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/js_sandbox.h)
+- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/dom.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/html_parse.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/js_dom.h), [`include/js_env.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/js_env.h), [`include/js_native.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/js_native.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/js_sandbox.h)
 
 ## tests/test_js_policy.c
 - Doc: test_trusted_requires_both_signals: Hito 28: a host is TRUSTED (full author CSS + images, on top...
@@ -73,7 +73,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_mode_str_roundtrip` (function, line 53) `static void test_mode_str_roundtrip(void **state)`
   - `test_trusted_requires_both_signals` (function, line 68) `static void test_trusted_requires_both_signals(void **state)`
   - `main` (function, line 89) `int main(void)`
-- Depends on: [`include/js_policy.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/js_policy.h)
+- Depends on: [`include/js_policy.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/js_policy.h)
 
 ## tests/test_js_reflect.c
 - Doc: test_js_reflect -- spec/js_reflect.md: each row is one page expression and the answer Firefox...
@@ -96,12 +96,12 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_dialog` (function, line 252) `static void test_dialog(void **state)`
   - `test_forms` (function, line 260) `static void test_forms(void **state)`
   - `test_sheet_internals_fragments` (function, line 272) `static void test_sheet_internals_fragments(void **state)`
-  - `test_document` (function, line 294) `static void test_document(void **state)`
-  - `test_url_classes` (function, line 309) `static void test_url_classes(void **state)`
-  - `test_navigator` (function, line 327) `static void test_navigator(void **state)`
-  - `main` (function, line 338) `int main(void)`
+  - `test_document` (function, line 301) `static void test_document(void **state)`
+  - `test_url_classes` (function, line 316) `static void test_url_classes(void **state)`
+  - `test_navigator` (function, line 334) `static void test_navigator(void **state)`
+  - `main` (function, line 345) `int main(void)`
   - `CHECK` (macro, line 187) `#define CHECK(rows)`
-- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/dom.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/html_parse.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/js_dom.h), [`include/js_native.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/js_native.h), [`include/js_reflect.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/js_reflect.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/js_sandbox.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/url.h)
+- Depends on: [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/dom.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/html_parse.h), [`include/js_dom.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/js_dom.h), [`include/js_native.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/js_native.h), [`include/js_reflect.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/js_reflect.h), [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/js_sandbox.h), [`include/url.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/url.h)
 
 ## tests/test_js_sandbox.c
 - Doc: test_limits_default_heap_holds_real_bundles: A real site bundle (YouTube: ~1.2 MB of minified...
@@ -158,7 +158,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_realms_isolate_and_clone` (function, line 711) `static void test_realms_isolate_and_clone(void **state)`
   - `test_realm_shares_time_budget` (function, line 742) `static void test_realm_shares_time_budget(void **state)`
   - `main` (function, line 756) `int main(void)`
-- Depends on: [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/js_sandbox.h)
+- Depends on: [`include/js_sandbox.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/js_sandbox.h)
 
 ## tests/test_js_wasm.c
 - Doc: test_standalone_memory: new WebAssembly.Memory(descriptor) (JS API 5.2): a standalone memory...
@@ -182,7 +182,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `WASM_MEM` (macro, line 24) `#define WASM_MEM`
   - `WASM_SPIN` (macro, line 28) `#define WASM_SPIN`
   - `WASM_BIG` (macro, line 30) `#define WASM_BIG`
-- Depends on: [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/tab.h)
+- Depends on: [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/tab.h)
 
 ## tests/test_json_lite.c
 - Doc: test_large_and_iteration: } static void test_null_safety(void **state) { (void)state...
@@ -197,7 +197,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_null_safety` (function, line 94) `static void test_null_safety(void **state)`
   - `test_large_and_iteration` (function, line 106) `static void test_large_and_iteration(void **state)`
   - `main` (function, line 125) `int main(void)`
-- Depends on: [`include/json_lite.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/json_lite.h)
+- Depends on: [`include/json_lite.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/json_lite.h)
 
 ## tests/test_line_break.c
 - Doc: soft wrap opportunities against what Firefox does (spec/line_break.md).
@@ -213,7 +213,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_last_and_soft_hyphen` (function, line 94) `static void test_last_and_soft_hyphen(void **st)`
   - `test_malformed_utf8_ends` (function, line 102) `static void test_malformed_utf8_ends(void **st)`
   - `main` (function, line 117) `int main(void)`
-- Depends on: [`include/line_break.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/line_break.h)
+- Depends on: [`include/line_break.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/line_break.h)
 
 ## tests/test_link_nav.c
 - Doc: test_resolve_long_bundle_target: Modern bundle URLs exceed the old 4096 target cap (google's xjs...
@@ -242,7 +242,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_block_reason_text` (function, line 234) `static void test_block_reason_text(void **state)`
   - `test_fragment_capture` (function, line 244) `static void test_fragment_capture(void **state)`
   - `main` (function, line 273) `int main(void)`
-- Depends on: [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/link_nav.h)
+- Depends on: [`include/link_nav.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/link_nav.h)
 
 ## tests/test_link_preview.c
 - Doc: Suite for link_preview (spec/link_preview.md).
@@ -262,7 +262,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_long_path_keeps_host` (function, line 106) `static void test_long_path_keeps_host(void **state)`
   - `test_long_blocked_bounded` (function, line 124) `static void test_long_blocked_bounded(void **state)`
   - `main` (function, line 139) `int main(void)`
-- Depends on: [`include/link_preview.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/link_preview.h)
+- Depends on: [`include/link_preview.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/link_preview.h)
 
 ## tests/test_link_sheets.c
 - Doc: test_link_sheets -- spec/link_sheets.md.
@@ -274,7 +274,20 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_kinds_failures_bounds` (function, line 72) `static void test_kinds_failures_bounds(void **state)`
   - `test_source_and_replace` (function, line 103) `static void test_source_and_replace(void **state)`
   - `main` (function, line 125) `int main(void)`
-- Depends on: [`include/link_sheets.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/link_sheets.h)
+- Depends on: [`include/link_sheets.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/link_sheets.h)
+
+## tests/test_load_status.c
+- Doc: Suite for load_status (spec/load_status.md).
+- Layer: testing
+- Language: c
+- Symbols:
+  - `test_never_goes_back` (function, line 11) `static void test_never_goes_back(void **s)`
+  - `test_each_navigation_starts_over` (function, line 27) `static void test_each_navigation_starts_over(void **s)`
+  - `test_end_fills_and_fades` (function, line 34) `static void test_end_fills_and_fades(void **s)`
+  - `test_unknown_or_false_totals` (function, line 49) `static void test_unknown_or_false_totals(void **s)`
+  - `test_text` (function, line 59) `static void test_text(void **s)`
+  - `main` (function, line 82) `int main(void)`
+- Depends on: [`include/load_status.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/load_status.h)
 
 ## tests/test_local_store.c
 - Layer: testing
@@ -298,7 +311,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_null_and_limits` (function, line 181) `static void test_null_and_limits(void **s)`
   - `main` (function, line 193) `int main(void)`
   - `local_store` (function, line 2) `* TDD suite for local_store (Hito 5 - Zero Knowledge: encrypted local state). * * RED state until src/local_store.c...`
-- Depends on: [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/local_store.h)
+- Depends on: [`include/local_store.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/local_store.h)
 
 ## tests/test_mask_cache.c
 - Layer: testing
@@ -314,7 +327,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_replace_keeps_one_entry` (function, line 119) `static void test_replace_keeps_one_entry(void **state)`
   - `test_clear_and_null_safety` (function, line 133) `static void test_clear_and_null_safety(void **state)`
   - `main` (function, line 158) `int main(void)`
-- Depends on: [`include/mask_cache.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/mask_cache.h)
+- Depends on: [`include/mask_cache.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/mask_cache.h)
 
 ## tests/test_media_convert.c
 - Doc: test_media_convert -- spec/media_convert.md.
@@ -333,7 +346,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_audio_hostile_samples` (function, line 118) `static void test_audio_hostile_samples(void **state)`
   - `main` (function, line 136) `int main(void)`
   - `CANARY` (macro, line 13) `#define CANARY`
-- Depends on: [`include/media_convert.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/media_convert.h)
+- Depends on: [`include/media_convert.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/media_convert.h)
 
 ## tests/test_media_decoder.c
 - Doc: test_pacer_paces_by_pts_delta: #include "media_decoder.h" /* First frame anchors the epoch and...
@@ -346,7 +359,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_pacer_hostile_pts_bounded` (function, line 69) `static void test_pacer_hostile_pts_bounded(void **state)`
   - `test_pacer_null_safe` (function, line 84) `static void test_pacer_null_safe(void **state)`
   - `main` (function, line 89) `int main(void)`
-- Depends on: [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/media_decoder.h)
+- Depends on: [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/media_decoder.h)
 
 ## tests/test_media_frames.c
 - Doc: test_media_frames -- spec/media_frames.md.
@@ -367,7 +380,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_confined_decoder_decodes_ts` (function, line 180) `static void test_confined_decoder_decodes_ts(void **state)`
   - `main` (function, line 230) `int main(int argc, char **argv)`
   - `_DEFAULT_SOURCE` (macro, line 2) `#define _DEFAULT_SOURCE`
-- Depends on: [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/media_decoder.h), [`include/media_frames.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/media_frames.h), [`tests/tiny_mp4.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/tests/tiny_mp4.h), [`tests/tiny_ts.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/tests/tiny_ts.h)
+- Depends on: [`include/media_decoder.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/media_decoder.h), [`include/media_frames.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/media_frames.h), [`tests/tiny_mp4.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tests/tiny_mp4.h), [`tests/tiny_ts.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tests/tiny_ts.h)
 
 ## tests/test_media_probe.c
 - Doc: make_mp4: #include <cmocka.h> #include "media_probe.h" static size_t put32(uint8_t *p, uint32_t...
@@ -383,7 +396,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_webm` (function, line 103) `static void test_webm(void **state)`
   - `test_not_media` (function, line 143) `static void test_not_media(void **state)`
   - `main` (function, line 152) `int main(void)`
-- Depends on: [`include/media_probe.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/media_probe.h)
+- Depends on: [`include/media_probe.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/media_probe.h)
 
 ## tests/test_mse.c
 - Doc: spec/mse.md: the three pure modules of Media Source Extensions -- container cutter (fmp4)...
@@ -409,7 +422,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_wire_round_trip` (function, line 153) `static void test_wire_round_trip(void **state)`
   - `test_wire_refuses_out_of_bounds` (function, line 177) `static void test_wire_refuses_out_of_bounds(void **state)`
   - `main` (function, line 189) `int main(void)`
-- Depends on: [`include/fmp4.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/fmp4.h), [`include/mse_store.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/mse_store.h), [`include/mse_wire.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/mse_wire.h)
+- Depends on: [`include/fmp4.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/fmp4.h), [`include/mse_store.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/mse_store.h), [`include/mse_wire.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/mse_wire.h)
 
 ## tests/test_msg_port.c
 - Doc: test_msg_port -- CMocka suite for the pure cross-window MessagePort registry (spec/msg_port.md).
@@ -422,7 +435,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_close_and_gone` (function, line 59) `static void test_close_and_gone(void **state)`
   - `test_parse` (function, line 75) `static void test_parse(void **state)`
   - `main` (function, line 94) `int main(void)`
-- Depends on: [`include/msg_port.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/msg_port.h)
+- Depends on: [`include/msg_port.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/msg_port.h)
 
 ## tests/test_nav_token.c
 - Doc: Suite for nav_token (spec/nav_token.md).
@@ -432,11 +445,12 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_new_defaults` (function, line 11) `static void test_new_defaults(void **state)`
   - `test_null_fails_closed` (function, line 28) `static void test_null_fails_closed(void **state)`
   - `test_shared_reference` (function, line 39) `static void test_shared_reference(void **state)`
-  - `test_route` (function, line 52) `static void test_route(void **state)`
-  - `hammer` (function, line 75) `static void *hammer(void *arg)`
-  - `test_concurrent_refcount` (function, line 87) `static void test_concurrent_refcount(void **state)`
-  - `main` (function, line 98) `int main(void)`
-- Depends on: [`include/nav_token.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/nav_token.h)
+  - `test_progress` (function, line 52) `static void test_progress(void **state)`
+  - `test_route` (function, line 70) `static void test_route(void **state)`
+  - `hammer` (function, line 93) `static void *hammer(void *arg)`
+  - `test_concurrent_refcount` (function, line 105) `static void test_concurrent_refcount(void **state)`
+  - `main` (function, line 116) `int main(void)`
+- Depends on: [`include/nav_token.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/nav_token.h)
 
 ## tests/test_net_guard.c
 - Doc: Suite for net_guard (spec/net_guard.md).
@@ -453,7 +467,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_host_is_ip` (function, line 112) `static void test_host_is_ip(void **state)`
   - `test_decide` (function, line 124) `static void test_decide(void **state)`
   - `main` (function, line 150) `int main(void)`
-- Depends on: [`include/net_guard.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/net_guard.h)
+- Depends on: [`include/net_guard.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/net_guard.h)
 
 ## tests/test_net_realm.c
 - Doc: test_classify_host_lookalikes: static void test_classify_host_i2p(void **state) { (void)state...
@@ -473,7 +487,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_realm_allows_http` (function, line 118) `static void test_realm_allows_http(void **state)`
   - `test_names` (function, line 126) `static void test_names(void **state)`
   - `main` (function, line 140) `int main(void)`
-- Depends on: [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/f530add4e95fa7babab3783158168e1ae1217e1d/include/net_realm.h)
+- Depends on: [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/net_realm.h)
 
 
 Next: [KB_tests_p9.md](Agent-KB_tests_p9)
