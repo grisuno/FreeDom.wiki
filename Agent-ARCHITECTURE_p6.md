@@ -1,0 +1,248 @@
+# Architecture (page 6 of 6)
+Previous: [ARCHITECTURE_p5.md](Agent-ARCHITECTURE_p5)
+
+## External Imports (continued)
+- [`src/sha2.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/sha2.c) -> string.h
+- [`src/sheet_cache.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/sheet_cache.c) -> stdint.h, stdlib.h, string.h
+- [`src/smooth_scroll.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/smooth_scroll.c) -> math.h, stddef.h
+- [`src/style_set.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/style_set.c) -> stdint.h, stdlib.h, string.h
+- [`src/subreq_batch.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/subreq_batch.c) -> pthread.h, semaphore.h, stdlib.h, string.h, time.h
+- [`src/svg_paint.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/svg_paint.c) -> math.h, string.h
+- [`src/svg_raster.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/svg_raster.c) -> cairo.h, math.h, stdlib.h, string.h
+- [`src/svg_render.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/svg_render.c) -> math.h, stddef.h, string.h
+- [`src/tab_child_point.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/tab_child_point.c) -> stdlib.h, string.h
+- [`src/tab_internal.h`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/tab_internal.h) -> errno.h, fcntl.h, linux/close_range.h, math.h, poll.h, pthread.h, signal.h, stdint.h, stdio.h, stdlib.h, string.h, sys/eventfd.h, sys/random.h, sys/wait.h, time.h, unistd.h
+- [`src/table_layout.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/table_layout.c) -> math.h
+- [`src/text_codec.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/text_codec.c) -> stdlib.h, string.h
+- [`src/text_select.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/text_select.c) -> string.h
+- [`src/text_shape.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/text_shape.c) -> cairo/cairo-ft.h, fontconfig/fontconfig.h, ft2build.h, harfbuzz/hb.h, hb-ft.h, hb-ot.h, stdint.h, stdio.h, stdlib.h, string.h
+- [`src/textfield.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/textfield.c) -> stdlib.h, string.h
+- [`src/tls_impersonate.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/tls_impersonate.c) -> stdlib.h, string.h
+- [`src/ui_layout.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/ui_layout.c) -> stdlib.h
+- [`src/url.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/url.c) -> stdlib.h, string.h, strings.h
+- [`src/url_whatwg.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/url_whatwg.c) -> stdint.h, stdlib.h, string.h
+- [`src/video_controls.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/video_controls.c) -> math.h, stdio.h, string.h
+- [`src/video_pick.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/video_pick.c) -> stddef.h, strings.h
+- [`src/video_scan.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/video_scan.c) -> string.h
+- [`src/wamr_glue.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/wamr_glue.c) -> platform_api_vmcore.h, stdlib.h, string.h, wasm_c_api.h, wasm_c_api_internal.h, wasm_export.h
+- [`src/web_request.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/web_request.c) -> stdio.h, stdlib.h, string.h
+- [`src/web_storage.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/web_storage.c) -> stdint.h, stdlib.h, string.h
+- [`src/web_store.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/web_store.c) -> openssl/evp.h, openssl/x509.h, stdio.h, string.h
+- [`src/webcaps.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/webcaps.c) -> stddef.h
+- [`src/webcrypto.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/webcrypto.c) -> openssl/bn.h, openssl/core_names.h, openssl/crypto.h, openssl/ec.h, openssl/evp.h, openssl/kdf.h, openssl/param_build.h, openssl/rand.h, openssl/x509.h, string.h
+- [`src/webcrypto_rsa.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/webcrypto_rsa.c) -> openssl/bn.h, openssl/core_names.h, openssl/crypto.h, openssl/evp.h, openssl/param_build.h, openssl/rsa.h, openssl/x509.h, string.h
+- [`src/webext.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/webext.c) -> stdio.h, stdlib.h, string.h
+- [`src/webext_store.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/webext_store.c) -> dirent.h, errno.h, fcntl.h, pthread.h, stdio.h, stdlib.h, string.h, sys/stat.h, unistd.h
+- [`src/webfont.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/webfont.c) -> stdint.h, stdlib.h, string.h
+- [`src/webfont_load.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/webfont_load.c) -> stdlib.h, string.h
+- [`src/wire_h2.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/wire_h2.c) -> dlfcn.h, nghttp2/nghttp2.h, stdlib.h
+- [`src/wire_identity.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/wire_identity.c) -> string.h
+- [`src/wire_tls.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/wire_tls.c) -> openssl/crypto.h, openssl/rand.h, openssl/ssl.h, string.h
+- [`src/wl_display.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/wl_display.c) -> dirent.h, stdlib.h, string.h
+- [`src/wl_guard.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/wl_guard.c) -> poll.h, pthread.h, stdatomic.h, stdlib.h, unistd.h, wayland-client.h
+- [`src/ws_hub.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/ws_hub.c) -> curl/curl.h, errno.h, fcntl.h, pthread.h, stdint.h, stdlib.h, string.h, sys/socket.h, unistd.h
+- [`src/xfer_loop.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/xfer_loop.c) -> pthread.h, signal.h, stddef.h
+- [`src/zip_read.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/zip_read.c) -> stdlib.h, string.h, zlib.h
+- [`tests/itest_secure_fetch.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/itest_secure_fetch.c) -> stdio.h, string.h
+- [`tests/test_about_page.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_about_page.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, string.h
+- [`tests/test_anchor.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_anchor.c) -> cmocka.h, math.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h
+- [`tests/test_anti_fp.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_anti_fp.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h
+- [`tests/test_app_menu.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_app_menu.c) -> cmocka.h, math.h, setjmp.h, stdarg.h, stddef.h, string.h
+- [`tests/test_block_flow.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_block_flow.c) -> cmocka.h, math.h, setjmp.h, stdarg.h, stddef.h, stdint.h
+- [`tests/test_blur_cache.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_blur_cache.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdlib.h, string.h
+- [`tests/test_border_collapse.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_border_collapse.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h
+- [`tests/test_box_blur.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_box_blur.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdlib.h, string.h
+- [`tests/test_box_hit.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_box_hit.c) -> cmocka.h, math.h, setjmp.h, stdarg.h, stddef.h, stdint.h
+- [`tests/test_box_style.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_box_style.c) -> cmocka.h, math.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h
+- [`tests/test_box_tree.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_box_tree.c) -> cmocka.h, math.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdlib.h, string.h
+- [`tests/test_browser.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_browser.c) -> cmocka.h, math.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h
+- [`tests/test_cached_fetch.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_cached_fetch.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdio.h, stdlib.h, string.h
+- [`tests/test_canvas2d.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_canvas2d.c) -> cmocka.h, math.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdlib.h, string.h, unistd.h
+- [`tests/test_canvas_text.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_canvas_text.c) -> cmocka.h, math.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdlib.h, string.h
+- [`tests/test_chrome_layout.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_chrome_layout.c) -> cmocka.h, math.h, setjmp.h, stdarg.h, stddef.h, string.h
+- [`tests/test_compositor.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_compositor.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdlib.h
+- [`tests/test_cookie.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_cookie.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdlib.h, string.h
+- [`tests/test_css.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_css.c) -> cmocka.h, math.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h
+- [`tests/test_css_atrule.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_css_atrule.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h
+- [`tests/test_css_box.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_css_box.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h
+- [`tests/test_css_color.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_css_color.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h
+- [`tests/test_css_computed.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_css_computed.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h
+- [`tests/test_css_counter.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_css_counter.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, string.h
+- [`tests/test_css_drops.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_css_drops.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdio.h, stdlib.h, string.h
+- [`tests/test_css_gradient.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_css_gradient.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h
+- [`tests/test_css_import.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_css_import.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, string.h
+- [`tests/test_css_index.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_css_index.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h
+- [`tests/test_css_length.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_css_length.c) -> cmocka.h, math.h, setjmp.h, stdarg.h, stddef.h, stdint.h
+- [`tests/test_css_mask.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_css_mask.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, string.h
+- [`tests/test_css_motion.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_css_motion.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdlib.h, string.h
+- [`tests/test_css_mq.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_css_mq.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h
+- [`tests/test_css_nest.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_css_nest.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdlib.h, string.h
+- [`tests/test_css_text.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_css_text.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h
+- [`tests/test_css_values.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_css_values.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h
+- [`tests/test_css_vars.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_css_vars.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h
+- [`tests/test_data_refs.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_data_refs.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h
+- [`tests/test_data_url.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_data_url.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdlib.h, string.h
+- [`tests/test_disk_store.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_disk_store.c) -> cmocka.h, dirent.h, fcntl.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h, sys/stat.h, unistd.h
+- [`tests/test_dnr.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_dnr.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h
+- [`tests/test_dnr_regex.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_dnr_regex.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h, time.h
+- [`tests/test_doc_title.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_doc_title.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h
+- [`tests/test_dom.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_dom.c) -> cmocka.h, malloc.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h, time.h, unistd.h
+- [`tests/test_dom_debug.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_dom_debug.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdlib.h, string.h
+- [`tests/test_download.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_download.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h
+- [`tests/test_exact_key.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_exact_key.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdlib.h, string.h
+- [`tests/test_ext_action.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_ext_action.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdio.h, stdlib.h, string.h
+- [`tests/test_ext_api.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_ext_api.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h
+- [`tests/test_ext_host.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_ext_host.c) -> cmocka.h, poll.h, pthread.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h, sys/stat.h, time.h, unistd.h
+- [`tests/test_ext_inject.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_ext_inject.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdlib.h, string.h
+- [`tests/test_ext_install.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_ext_install.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h, zlib.h
+- [`tests/test_ext_menu.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_ext_menu.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdlib.h, string.h
+- [`tests/test_ext_msg.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_ext_msg.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h
+- [`tests/test_ext_persist.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_ext_persist.c) -> cmocka.h, dirent.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h, sys/stat.h
+- [`tests/test_ext_prompt.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_ext_prompt.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdio.h, string.h
+- [`tests/test_fb_cmdline.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_fb_cmdline.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdio.h, string.h
+- [`tests/test_fb_panes.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_fb_panes.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, string.h
+- [`tests/test_file_grant.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_file_grant.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h, sys/stat.h, unistd.h
+- [`tests/test_file_picker.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_file_picker.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdlib.h, string.h
+- [`tests/test_find_text.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_find_text.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, string.h
+- [`tests/test_flex_layout.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_flex_layout.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, string.h
+- [`tests/test_flow_details.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_flow_details.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdio.h, stdlib.h, string.h, unistd.h
+- [`tests/test_form.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_form.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdlib.h, string.h
+- [`tests/test_frame_broker.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_frame_broker.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h
+- [`tests/test_frame_clock.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_frame_clock.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h
+- [`tests/test_frame_host.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_frame_host.c) -> cmocka.h, setjmp.h, stdarg.h, stdatomic.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h, time.h
+- [`tests/test_freebug.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_freebug.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdlib.h, string.h
+- [`tests/test_freedom.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_freedom.c) -> cmocka.h, dirent.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h, sys/wait.h, unistd.h
+- [`tests/test_gl_wire.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_gl_wire.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdlib.h, string.h
+- [`tests/test_gpu_proc.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_gpu_proc.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdlib.h, string.h
+- [`tests/test_grid_tracks.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_grid_tracks.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h
+- [`tests/test_group_index.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_group_index.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h
+- [`tests/test_hit_stack.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_hit_stack.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h
+- [`tests/test_hls.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_hls.c) -> cmocka.h, setjmp.h, stddef.h, stdlib.h, string.h
+- [`tests/test_host_conf.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_host_conf.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h, sys/stat.h, unistd.h
+- [`tests/test_hostblock.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_hostblock.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h
+- [`tests/test_hostedit.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_hostedit.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h
+- [`tests/test_html_parse.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_html_parse.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h
+- [`tests/test_http_cache.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_http_cache.c) -> cmocka.h, dirent.h, setjmp.h, stdarg.h, stddef.h, stdio.h, stdlib.h, string.h, sys/stat.h, unistd.h
+- [`tests/test_identity.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_identity.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h
+- [`tests/test_image_decode.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_image_decode.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h
+- [`tests/test_img_memo.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_img_memo.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdlib.h, string.h
+- [`tests/test_import_map.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_import_map.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, string.h
+- [`tests/test_inner_scroll.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_inner_scroll.c) -> cmocka.h, math.h, setjmp.h, stdarg.h, stddef.h
+- [`tests/test_input_queue.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_input_queue.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdlib.h, string.h
+- [`tests/test_js_adopt.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_js_adopt.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h
+- [`tests/test_js_blob.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_js_blob.c) -> cmocka.h, fcntl.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h, unistd.h
+- [`tests/test_js_dom.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_js_dom.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h
+- [`tests/test_js_env.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_js_env.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h
+- [`tests/test_js_event_target.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_js_event_target.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h
+- [`tests/test_js_geom.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_js_geom.c) -> cmocka.h, math.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdlib.h, string.h
+- [`tests/test_js_intl.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_js_intl.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h
+- [`tests/test_js_native.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_js_native.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h
+- [`tests/test_js_policy.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_js_policy.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h
+- [`tests/test_js_reflect.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_js_reflect.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h
+- [`tests/test_js_sandbox.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_js_sandbox.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h
+- [`tests/test_js_wasm.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_js_wasm.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdlib.h, string.h
+- [`tests/test_js_web.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_js_web.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdlib.h, string.h, unistd.h
+- [`tests/test_json_lite.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_json_lite.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdlib.h, string.h
+- [`tests/test_line_break.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_line_break.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h
+- [`tests/test_link_nav.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_link_nav.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h
+- [`tests/test_link_preview.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_link_preview.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdlib.h, string.h
+- [`tests/test_link_sheets.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_link_sheets.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h
+- [`tests/test_load_status.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_load_status.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h
+- [`tests/test_local_store.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_local_store.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdlib.h, string.h
+- [`tests/test_mask_cache.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_mask_cache.c) -> cmocka.h, math.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h
+- [`tests/test_media_convert.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_media_convert.c) -> cmocka.h, math.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdlib.h, string.h
+- [`tests/test_media_decoder.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_media_decoder.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h
+- [`tests/test_media_frames.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_media_frames.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h, sys/wait.h, unistd.h
+- [`tests/test_media_probe.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_media_probe.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h
+- [`tests/test_motion.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_motion.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h
+- [`tests/test_mse.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_mse.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdlib.h, string.h
+- [`tests/test_msg_port.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_msg_port.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h
+- [`tests/test_nav_token.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_nav_token.c) -> cmocka.h, pthread.h, setjmp.h, stdarg.h, stddef.h, stdint.h
+- [`tests/test_net_guard.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_net_guard.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, string.h
+- [`tests/test_net_realm.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_net_realm.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h
+- [`tests/test_os_sandbox.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_os_sandbox.c) -> cmocka.h, errno.h, fcntl.h, linux/audit.h, sched.h, setjmp.h, signal.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h, sys/mman.h, sys/prctl.h, sys/resource.h, sys/socket.h, sys/stat.h, sys/syscall.h, sys/wait.h, unistd.h
+- [`tests/test_page_load.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_page_load.c) -> cmocka.h, poll.h, setjmp.h, signal.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h, time.h, unistd.h
+- [`tests/test_page_menu.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_page_menu.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, string.h
+- [`tests/test_page_view.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_page_view.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h
+- [`tests/test_pdf_export.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_pdf_export.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h
+- [`tests/test_perf_trace.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_perf_trace.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h
+- [`tests/test_popup_link.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_popup_link.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h
+- [`tests/test_pq_seal.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_pq_seal.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, string.h
+- [`tests/test_prefetch.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_prefetch.c) -> cmocka.h, pthread.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h
+- [`tests/test_prefs.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_prefs.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h
+- [`tests/test_pres_hints.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_pres_hints.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h
+- [`tests/test_profile.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_profile.c) -> cmocka.h, dirent.h, fcntl.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h, sys/stat.h, unistd.h
+- [`tests/test_render_doc.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_render_doc.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdlib.h, string.h
+- [`tests/test_render_policy.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_render_policy.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h
+- [`tests/test_renderer.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_renderer.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdlib.h, string.h
+- [`tests/test_req_meta.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_req_meta.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h
+- [`tests/test_request_flow.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_request_flow.c) -> arpa/inet.h, cmocka.h, openssl/evp.h, openssl/ssl.h, openssl/x509.h, pthread.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h, strings.h, sys/socket.h, unistd.h
+- [`tests/test_request_policy.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_request_policy.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, string.h
+- [`tests/test_scroll_req.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_scroll_req.c) -> cmocka.h, math.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h
+- [`tests/test_secure_fetch.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_secure_fetch.c) -> arpa/inet.h, cmocka.h, netinet/in.h, openssl/evp.h, openssl/ssl.h, openssl/x509.h, poll.h, pthread.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h, sys/socket.h, unistd.h
+- [`tests/test_sel_syntax.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_sel_syntax.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h
+- [`tests/test_select_menu.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_select_menu.c) -> cmocka.h, math.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdlib.h, string.h
+- [`tests/test_settings_page.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_settings_page.c) -> cmocka.h, math.h, setjmp.h, stdarg.h, stddef.h, stdio.h, string.h
+- [`tests/test_sha2.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_sha2.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h
+- [`tests/test_sheet_cache.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_sheet_cache.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h
+- [`tests/test_shm_slots.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_shm_slots.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h
+- [`tests/test_site_panel.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_site_panel.c) -> cmocka.h, math.h, setjmp.h, site_panel.h, stdarg.h, stddef.h, string.h
+- [`tests/test_smooth_scroll.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_smooth_scroll.c) -> cmocka.h, math.h, setjmp.h, stdarg.h, stddef.h, stdint.h
+- [`tests/test_style_set.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_style_set.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdlib.h, string.h
+- [`tests/test_subreq_batch.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_subreq_batch.c) -> cmocka.h, pthread.h, setjmp.h, stdarg.h, stddef.h, stdio.h, stdlib.h, string.h, time.h, unistd.h
+- [`tests/test_svg_raster.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_svg_raster.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, string.h
+- [`tests/test_svg_render.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_svg_render.c) -> cmocka.h, math.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h
+- [`tests/test_tab.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_tab.c) -> cmocka.h, poll.h, pthread.h, setjmp.h, signal.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h, sys/types.h, sys/wait.h, time.h, unistd.h
+- [`tests/test_table_layout.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_table_layout.c) -> cmocka.h, math.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h
+- [`tests/test_text_case.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_text_case.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, string.h
+- [`tests/test_text_codec.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_text_codec.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdlib.h, string.h
+- [`tests/test_text_select.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_text_select.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdlib.h, string.h
+- [`tests/test_text_shape.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_text_shape.c) -> cmocka.h, fontconfig/fontconfig.h, math.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h
+- [`tests/test_textfield.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_textfield.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdlib.h, string.h
+- [`tests/test_tls_impersonate.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_tls_impersonate.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdlib.h, string.h
+- [`tests/test_ui.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_ui.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h
+- [`tests/test_url.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_url.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdlib.h, string.h
+- [`tests/test_url_whatwg.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_url_whatwg.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h
+- [`tests/test_video_controls.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_video_controls.c) -> cmocka.h, math.h, setjmp.h, stdarg.h, stddef.h, string.h
+- [`tests/test_video_pick.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_video_pick.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, string.h
+- [`tests/test_web_request.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_web_request.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h
+- [`tests/test_web_storage.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_web_storage.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h
+- [`tests/test_web_store.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_web_store.c) -> cmocka.h, openssl/evp.h, openssl/x509.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdlib.h, string.h
+- [`tests/test_webcaps.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_webcaps.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h
+- [`tests/test_webcrypto.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_webcrypto.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdlib.h, string.h
+- [`tests/test_webext.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_webext.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h, sys/stat.h, unistd.h, zlib.h
+- [`tests/test_webfont.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_webfont.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h
+- [`tests/test_webfont_load.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_webfont_load.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h
+- [`tests/test_wire_identity.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_wire_identity.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h
+- [`tests/test_wl_display.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_wl_display.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h
+- [`tests/test_wl_guard.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_wl_guard.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, sys/socket.h, time.h, unistd.h, wayland-client.h
+- [`tests/test_ws_hub.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_ws_hub.c) -> cmocka.h, poll.h, setjmp.h, stdarg.h, stddef.h, stdint.h, string.h, time.h
+- [`tests/test_xfer_loop.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_xfer_loop.c) -> arpa/inet.h, cmocka.h, netinet/in.h, pthread.h, setjmp.h, stdarg.h, stdatomic.h, stddef.h, stdint.h, stdio.h, stdlib.h, string.h, sys/socket.h, unistd.h
+- [`tests/test_zip_read.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_zip_read.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h, stdlib.h, string.h, zlib.h
+- [`tests/test_zoom.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_zoom.c) -> cmocka.h, setjmp.h, stdarg.h, stddef.h, stdint.h
+- [`tools/csplit.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/csplit.py) -> json, re, sys
+- [`tools/css_props.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/css_props.py) -> re, sys
+- [`tools/fbench.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/fbench.py) -> PIL, numpy, os, re, subprocess, sys
+- [`tools/ffbreaks.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/ffbreaks.py) -> itertools, os, selenium, selenium.webdriver.firefox.options, selenium.webdriver.firefox.service, shutil, sys, unicodedata
+- [`tools/ffgeom.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/ffgeom.py) -> re, struct, subprocess, sys, zlib
+- [`tools/fflive.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/fflive.py) -> argparse, json, os, re, selenium, selenium.webdriver.firefox.options, selenium.webdriver.firefox.service, shutil, sys, tempfile, time
+- [`tools/ffq.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/ffq.py) -> os, selenium, selenium.webdriver.firefox.options, selenium.webdriver.firefox.service, shutil, sys
+- [`tools/ffshot.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/ffshot.py) -> os, selenium, selenium.webdriver.firefox.options, selenium.webdriver.firefox.service, shutil, sys
+- [`tools/fftime.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/fftime.py) -> os, selenium, selenium.webdriver.firefox.options, selenium.webdriver.firefox.service, shutil, statistics, sys, time
+- [`tools/gconsole.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/gconsole.py) -> argparse, os, re, subprocess, sys, tempfile
+- [`tools/gen_psl.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/gen_psl.c) -> stdio.h, stdlib.h, string.h
+- [`tools/gen_shims.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/gen_shims.c) -> stdio.h, string.h
+- [`tools/guiscroll.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/guiscroll.py) -> os, shutil, statistics, subprocess, sys, tempfile, time
+- [`tools/guishot.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/guishot.py) -> argparse, os, shutil, subprocess, sys, tempfile, time
+- [`tools/guistall.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/guistall.py) -> argparse, os, shutil, statistics, subprocess, sys, tempfile, time
+- [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/guitime.py) -> json, os, shutil, statistics, subprocess, sys, tempfile, time
+- [`tools/idl_lengths.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/idl_lengths.py) -> sys
+- [`tools/idl_parents.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/idl_parents.py) -> re, sys
+- [`tools/mutate.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/mutate.py) -> os, re, shutil, subprocess, sys
+- [`tools/pngdiff.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/pngdiff.c) -> math.h, png.h, stdint.h, stdio.h, stdlib.h, string.h
+- [`tools/pngprof.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/pngprof.py) -> struct, sys, zlib
+- [`tools/prune.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/prune.py) -> lxml, sys
+- [`tools/snapshot.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/snapshot.py) -> datetime, re, sys, urllib.parse, urllib.request
+- [`tools/snapshot_age.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/snapshot_age.py) -> datetime, os, re, sys
+- [`tools/wirecheck.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/wirecheck.py) -> re, sys
+

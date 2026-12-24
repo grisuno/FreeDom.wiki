@@ -1,88 +1,93 @@
 # orphans
 
-*Community 23 | 28 files | cohesion 0.00*
+*Community 23 | 43 files | cohesion 0.00*
 
 ## Definition
 
-This community groups 28 file(s) rooted at `tools` with dominant language py (cohesion 0.00). Central symbols: `D4_`, `E4_`, `ECSS_`, `EMPTY_`, `FLOATED`, `LLVMFuzzerTestOneInput`, `OUT_FILE`, `PAGE_FILE`. Core file: [`tests/test_flow_details.c`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tests/test_flow_details.c) (29 symbols). Documented purpose: Author: Gris Iscomeback Email: grisun0[at]proton[dot]me Creation Date: 06/18/2026 License: GPL v3  Description: MCP server to monitor AFL++ fuzzing sessions and.
+This community groups 43 file(s) rooted at `tools` with dominant language py (cohesion 0.00). Central symbols: `#again`, `#fail`, `#feed`, `#get`, `#match`, `#open`, `#over`, `#own`. Core file: [`src/shims/svg_dom.js`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/svg_dom.js) (94 symbols). Documented purpose: Author: Gris Iscomeback Email: grisun0[at]proton[dot]me Creation Date: 06/18/2026 License: GPL v3  Description: MCP server to monitor AFL++ fuzzing sessions and.
 
 ## Files
 
-### `tools` (19 files)
+### `tools` (23 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`tools/csplit.py`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tools/csplit.py) | py | utility | 5 | yes |
-| [`tools/css_props.py`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tools/css_props.py) | py | utility | 2 | yes |
-| [`tools/emoji_table.js`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tools/emoji_table.js) | js | utility | 0 | yes |
-| [`tools/fbench.py`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tools/fbench.py) | py | utility | 11 | yes |
-| [`tools/ffbreaks.py`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tools/ffbreaks.py) | py | utility | 2 | yes |
-| [`tools/ffgeom.py`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tools/ffgeom.py) | py | utility | 12 | yes |
-| [`tools/ffq.py`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tools/ffq.py) | py | utility | 1 | yes |
-| [`tools/ffshot.py`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tools/ffshot.py) | py | utility | 1 | yes |
-| [`tools/fftime.py`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tools/fftime.py) | py | utility | 1 | yes |
-| [`tools/gen_psl.c`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tools/gen_psl.c) | c | utility | 8 | no |
-| [`tools/idl_dump.js`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tools/idl_dump.js) | js | utility | 1 | no |
+| [`tools/csplit.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/csplit.py) | py | utility | 5 | yes |
+| [`tools/css_props.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/css_props.py) | py | utility | 2 | yes |
+| [`tools/emoji_table.js`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/emoji_table.js) | js | utility | 0 | yes |
+| [`tools/fbench.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/fbench.py) | py | utility | 11 | yes |
+| [`tools/ffbreaks.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/ffbreaks.py) | py | utility | 2 | yes |
+| [`tools/ffgeom.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/ffgeom.py) | py | utility | 12 | yes |
+
+### `src/shims` (11 files)
+
+| File | Language | Layer | Symbols | Doc |
+|------|----------|-------|---------|-----|
+| [`src/shims/event_source.js`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/event_source.js) | js | infrastructure | 7 | yes |
+| [`src/shims/kit.js`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/kit.js) | js | utility | 11 | yes |
+| [`src/shims/motion.js`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/motion.js) | js | utility | 1 | yes |
+| [`src/shims/perf.js`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/perf.js) | js | utility | 40 | yes |
+| [`src/shims/streams.js`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/streams.js) | js | utility | 3 | yes |
+| [`src/shims/svg_dom.js`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/svg_dom.js) | js | utility | 94 | yes |
 
 ### `.` (6 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`app.py`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/app.py) | py | utility | 3 | yes |
-| [`docker-entrypoint.sh`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/docker-entrypoint.sh) | sh | utility | 0 | no |
-| [`docker_run.sh`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/docker_run.sh) | sh | utility | 0 | yes |
-| [`fuzz.sh`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/fuzz.sh) | sh | utility | 0 | yes |
-| [`install.sh`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/install.sh) | sh | utility | 0 | yes |
-| [`run_freedom.sh`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/run_freedom.sh) | sh | utility | 0 | yes |
+| [`app.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/app.py) | py | utility | 3 | yes |
+| [`docker-entrypoint.sh`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/docker-entrypoint.sh) | sh | utility | 0 | no |
+| [`docker_run.sh`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/docker_run.sh) | sh | utility | 0 | yes |
+| [`fuzz.sh`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/fuzz.sh) | sh | utility | 0 | yes |
+| [`install.sh`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/install.sh) | sh | utility | 0 | yes |
 
 ### `tests` (2 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`tests/test_flow_details.c`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tests/test_flow_details.c) | c | testing | 29 | yes |
-| [`tests/test_site_panel.c`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tests/test_site_panel.c) | c | testing | 13 | yes |
+| [`tests/test_flow_details.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_flow_details.c) | c | testing | 29 | yes |
+| [`tests/test_site_panel.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_site_panel.c) | c | testing | 13 | yes |
 
 ### `fuzz` (1 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`fuzz/fuzz_site_panel.c`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/fuzz/fuzz_site_panel.c) | c | utility | 4 | yes |
+| [`fuzz/fuzz_site_panel.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/fuzz/fuzz_site_panel.c) | c | utility | 4 | yes |
 
-*... and 8 more files in this community.*
+*... and 23 more files in this community.*
 
 
 ## Key Symbols
 
-- `read_fuzz_stats` (function, [`app.py:30`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/app.py#L30)) `def read_fuzz_stats()` - Reads the current status of the active AFL++ fuzzing session.
-- `list_unique_crashes` (function, [`app.py:39`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/app.py#L39)) `def list_unique_crashes()` - Lists all unique crash files generated by the fuzzer that broke the browser.
-- `run_freedom_headless` (function, [`app.py:47`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/app.py#L47)) `def run_freedom_headless(payload_path)` - Executes the FreeDom browser in headless mode against a specific file input or mutated seed.
-- `take_double` (function, [`fuzz/fuzz_site_panel.c:14`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/fuzz/fuzz_site_panel.c#L14)) `static double take_double(const uint8_t **p, size_t *n)`
-- `check_text` (function, [`fuzz/fuzz_site_panel.c:20`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/fuzz/fuzz_site_panel.c#L20)) `static void check_text(const char *s, size_t cap)`
-- `check_rect` (function, [`fuzz/fuzz_site_panel.c:28`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/fuzz/fuzz_site_panel.c#L28)) `static void check_rect(chl_rect r)`
-- `LLVMFuzzerTestOneInput` (function, [`fuzz/fuzz_site_panel.c:33`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/fuzz/fuzz_site_panel.c#L33)) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
-- `PAGE_FILE` (macro, [`tests/test_flow_details.c:13`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tests/test_flow_details.c#L13)) `#define PAGE_FILE`
-- `OUT_FILE` (macro, [`tests/test_flow_details.c:14`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tests/test_flow_details.c#L14)) `#define OUT_FILE`
-- `flow_case` (struct, [`tests/test_flow_details.c:16`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tests/test_flow_details.c#L16))
-- `check` (function, [`tests/test_flow_details.c:18`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tests/test_flow_details.c#L18)) `static void check(const flow_case *c, size_t n)`
-- `test_generated_boxes_are_items` (function, [`tests/test_flow_details.c:40`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tests/test_flow_details.c#L40)) `static void test_generated_boxes_are_items(void **state)`
-- `test_boxes_of_no_height` (function, [`tests/test_flow_details.c:54`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tests/test_flow_details.c#L54)) `static void test_boxes_of_no_height(void **state)`
-- `test_sheet_defaults` (function, [`tests/test_flow_details.c:64`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tests/test_flow_details.c#L64)) `static void test_sheet_defaults(void **state)`
-- `test_calc_values` (function, [`tests/test_flow_details.c:79`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tests/test_flow_details.c#L79)) `static void test_calc_values(void **state)`
-- `test_grid_columns` (function, [`tests/test_flow_details.c:91`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tests/test_flow_details.c#L91)) `static void test_grid_columns(void **state)`
-- `test_line_height_in_em_is_inherited_as_a_length` (function, [`tests/test_flow_details.c:110`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tests/test_flow_details.c#L110)) `static void test_line_height_in_em_is_inherited_as_a_length(void **state)`
-- `test_inline_boxes` (function, [`tests/test_flow_details.c:121`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tests/test_flow_details.c#L121)) `static void test_inline_boxes(void **state)`
-- `test_buttons_and_paragraphs` (function, [`tests/test_flow_details.c:135`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tests/test_flow_details.c#L135)) `static void test_buttons_and_paragraphs(void **state)`
-- `test_sticky_rests_in_the_flow` (function, [`tests/test_flow_details.c:150`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tests/test_flow_details.c#L150)) `static void test_sticky_rests_in_the_flow(void **state)`
-- `FLOATED` (macro, [`tests/test_flow_details.c:160`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tests/test_flow_details.c#L160)) `#define FLOATED`
-- `test_contexts_beside_a_float` (function, [`tests/test_flow_details.c:162`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tests/test_flow_details.c#L162)) `static void test_contexts_beside_a_float(void **state)`
-- `test_an_item_holds_its_floats` (function, [`tests/test_flow_details.c:183`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tests/test_flow_details.c#L183)) `static void test_an_item_holds_its_floats(void **state)`
-- `test_floated_elements` (function, [`tests/test_flow_details.c:193`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tests/test_flow_details.c#L193)) `static void test_floated_elements(void **state)`
-- `test_captions` (function, [`tests/test_flow_details.c:204`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tests/test_flow_details.c#L204)) `static void test_captions(void **state)`
-- `test_language_and_alignment` (function, [`tests/test_flow_details.c:217`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tests/test_flow_details.c#L217)) `static void test_language_and_alignment(void **state)`
-- `test_empty_blocks_and_ceilings` (function, [`tests/test_flow_details.c:234`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tests/test_flow_details.c#L234)) `static void test_empty_blocks_and_ceilings(void **state)`
-- `EMPTY_` (macro, [`tests/test_flow_details.c:236`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tests/test_flow_details.c#L236)) `#define EMPTY_`
-- `ECSS_` (macro, [`tests/test_flow_details.c:237`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tests/test_flow_details.c#L237)) `#define ECSS_`
-- `test_table_columns_and_rows` (function, [`tests/test_flow_details.c:260`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tests/test_flow_details.c#L260)) `static void test_table_columns_and_rows(void **state)`
+- `read_fuzz_stats` (function, [`app.py:30`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/app.py#L30)) `def read_fuzz_stats()` - Reads the current status of the active AFL++ fuzzing session.
+- `list_unique_crashes` (function, [`app.py:39`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/app.py#L39)) `def list_unique_crashes()` - Lists all unique crash files generated by the fuzzer that broke the browser.
+- `run_freedom_headless` (function, [`app.py:47`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/app.py#L47)) `def run_freedom_headless(payload_path)` - Executes the FreeDom browser in headless mode against a specific file input or mutated seed.
+- `take_double` (function, [`fuzz/fuzz_site_panel.c:14`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/fuzz/fuzz_site_panel.c#L14)) `static double take_double(const uint8_t **p, size_t *n)`
+- `check_text` (function, [`fuzz/fuzz_site_panel.c:20`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/fuzz/fuzz_site_panel.c#L20)) `static void check_text(const char *s, size_t cap)`
+- `check_rect` (function, [`fuzz/fuzz_site_panel.c:28`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/fuzz/fuzz_site_panel.c#L28)) `static void check_rect(chl_rect r)`
+- `LLVMFuzzerTestOneInput` (function, [`fuzz/fuzz_site_panel.c:33`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/fuzz/fuzz_site_panel.c#L33)) `int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)`
+- `EventSource` (class, [`src/shims/event_source.js:7`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/event_source.js#L7))
+- `constructor` (method, [`src/shims/event_source.js:8`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/event_source.js#L8))
+- `url` (method, [`src/shims/event_source.js:9`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/event_source.js#L9))
+- `#fail` (method, [`src/shims/event_source.js:10`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/event_source.js#L10))
+- `#again` (method, [`src/shims/event_source.js:11`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/event_source.js#L11)) - fail() { V.get(this).state = 2; this.dispatchEvent(new g.Event('error')); }
+- `#open` (method, [`src/shims/event_source.js:12`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/event_source.js#L12)) - fail() { V.get(this).state = 2; this.dispatchEvent(new g.Event('error')); } again() { const s = V.ge
+- `#feed` (method, [`src/shims/event_source.js:18`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/event_source.js#L18))
+- `mix` (function, [`src/shims/kit.js:7`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/kit.js#L7))
+- `guard` (method, [`src/shims/kit.js:19`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/kit.js#L19))
+- `err` (method, [`src/shims/kit.js:20`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/kit.js#L20))
+- `expose` (method, [`src/shims/kit.js:22`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/kit.js#L22)) - if (!target) return; for (const k of Reflect.ownKeys(members)) { const d = gopd(members, k); d.enume
+- `fill` (method, [`src/shims/kit.js:37`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/kit.js#L37)) - name = name \|\| C.name; for (const o of [C.prototype, C]) { for (const k of Object.getOwnPropertyName
+- `constants` (method, [`src/shims/kit.js:42`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/kit.js#L42))
+- `handlers` (method, [`src/shims/kit.js:46`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/kit.js#L46)) - def(g, name, { value: C, writable: true, configurable: true, enumerable: false }); return C; }, mix,
+- `mix` (method, [`src/shims/kit.js:49`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/kit.js#L49))
+- `proto` (method, [`src/shims/kit.js:63`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/kit.js#L63))
+- `later` (method, [`src/shims/kit.js:64`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/kit.js#L64))
+- `lc` (method, [`src/shims/kit.js:65`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/kit.js#L65))
+- `nameOf` (function, [`src/shims/motion.js:12`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/motion.js#L12))
+- `perf` (function, [`src/shims/perf.js:6`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/perf.js#L6))
+- `now` (function, [`src/shims/perf.js:7`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/perf.js#L7))
+- `PerformanceEntry` (class, [`src/shims/perf.js:8`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/perf.js#L8))
+- `constructor` (method, [`src/shims/perf.js:9`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/perf.js#L9))
 
 ## Internal vs External Edges
 
@@ -95,35 +100,35 @@ This community groups 28 file(s) rooted at `tools` with dominant language py (co
 
 ## Risks
 
-- [taint high] [`app.py`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/app.py) -> [`app.py`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/app.py) via `subprocess` (0 hops)
+- [taint high] [`app.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/app.py) -> [`app.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/app.py) via `subprocess` (0 hops)
 
 ## Open Questions
 
-- Why do 4 file(s) lack file-level docs (e.g. [`docker-entrypoint.sh`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/docker-entrypoint.sh))? What purpose do they serve?
-- Is the dangerous import `subprocess` in [`app.py`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/app.py) still required, or can it be isolated?
+- Why do 5 file(s) lack file-level docs (e.g. [`docker-entrypoint.sh`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/docker-entrypoint.sh))? What purpose do they serve?
+- Is the dangerous import `subprocess` in [`app.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/app.py) still required, or can it be isolated?
 - What would break if the most connected file in orphans changed?
 - Should orphans be split, given cohesion 0.00?
 
 ## Sources
 
-- [`app.py`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/app.py)
-- [`docker-entrypoint.sh`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/docker-entrypoint.sh)
-- [`docker_run.sh`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/docker_run.sh)
-- [`fuzz.sh`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/fuzz.sh)
-- [`fuzz/fuzz_site_panel.c`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/fuzz/fuzz_site_panel.c)
-- [`install.sh`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/install.sh)
-- [`run_freedom.sh`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/run_freedom.sh)
-- [`tests/test_flow_details.c`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tests/test_flow_details.c)
-- [`tests/test_site_panel.c`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tests/test_site_panel.c)
-- [`tools/csplit.py`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tools/csplit.py)
-- [`tools/css_props.py`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tools/css_props.py)
-- [`tools/emoji_table.js`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tools/emoji_table.js)
-- [`tools/fbench.py`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tools/fbench.py)
-- [`tools/ffbreaks.py`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tools/ffbreaks.py)
-- [`tools/ffgeom.py`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tools/ffgeom.py)
-- [`tools/ffq.py`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tools/ffq.py)
-- [`tools/ffshot.py`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tools/ffshot.py)
-- [`tools/fftime.py`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tools/fftime.py)
-- [`tools/gen_psl.c`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tools/gen_psl.c)
-- [`tools/idl_dump.js`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tools/idl_dump.js)
-- *... and 8 more*
+- [`app.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/app.py)
+- [`docker-entrypoint.sh`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/docker-entrypoint.sh)
+- [`docker_run.sh`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/docker_run.sh)
+- [`fuzz.sh`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/fuzz.sh)
+- [`fuzz/fuzz_site_panel.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/fuzz/fuzz_site_panel.c)
+- [`install.sh`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/install.sh)
+- [`run_freedom.sh`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/run_freedom.sh)
+- [`src/shims/event_source.js`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/event_source.js)
+- [`src/shims/kit.js`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/kit.js)
+- [`src/shims/motion.js`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/motion.js)
+- [`src/shims/perf.js`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/perf.js)
+- [`src/shims/streams.js`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/streams.js)
+- [`src/shims/svg_dom.js`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/svg_dom.js)
+- [`src/shims/top_layer.js`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/top_layer.js)
+- [`src/shims/tracks.js`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/tracks.js)
+- [`src/shims/url_pattern.js`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/url_pattern.js)
+- [`src/shims/waapi.js`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/waapi.js)
+- [`src/shims/xpath.js`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/shims/xpath.js)
+- [`tests/test_flow_details.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_flow_details.c)
+- [`tests/test_site_panel.c`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tests/test_site_panel.c)
+- *... and 23 more*

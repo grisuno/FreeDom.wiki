@@ -1,5 +1,57 @@
-# Subsystem: tests (page 9 of 12)
+# Subsystem: tests (page 9 of 13)
 Previous: [KB_tests_p8.md](Agent-KB_tests_p8)
+
+## tests/test_nav_token.c
+- Doc: Suite for nav_token (spec/nav_token.md).
+- Layer: testing
+- Language: c
+- Symbols:
+  - `test_new_defaults` (function, line 11) `static void test_new_defaults(void **state)`
+  - `test_null_fails_closed` (function, line 28) `static void test_null_fails_closed(void **state)`
+  - `test_shared_reference` (function, line 39) `static void test_shared_reference(void **state)`
+  - `test_progress` (function, line 52) `static void test_progress(void **state)`
+  - `test_route` (function, line 70) `static void test_route(void **state)`
+  - `hammer` (function, line 93) `static void *hammer(void *arg)`
+  - `test_concurrent_refcount` (function, line 105) `static void test_concurrent_refcount(void **state)`
+  - `main` (function, line 116) `int main(void)`
+- Depends on: [`include/nav_token.h`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/include/nav_token.h)
+
+## tests/test_net_guard.c
+- Doc: Suite for net_guard (spec/net_guard.md).
+- Layer: testing
+- Language: c
+- Symbols:
+  - `expect_private` (function, line 10) `static void expect_private(const char *const *ips, size_t n, int want)`
+  - `test_ipv4_private_and_special_ranges` (function, line 16) `static void test_ipv4_private_and_special_ranges(void **state)`
+  - `test_ipv4_public_edges` (function, line 29) `static void test_ipv4_public_edges(void **state)`
+  - `test_ipv6_private_and_special_ranges` (function, line 41) `static void test_ipv6_private_and_special_ranges(void **state)`
+  - `test_ipv4_embedded_in_ipv6_is_unwrapped` (function, line 56) `static void test_ipv4_embedded_in_ipv6_is_unwrapped(void **state)`
+  - `test_unclassifiable_fails_closed` (function, line 71) `static void test_unclassifiable_fails_closed(void **state)`
+  - `test_host_is_local` (function, line 93) `static void test_host_is_local(void **state)`
+  - `test_host_is_ip` (function, line 112) `static void test_host_is_ip(void **state)`
+  - `test_decide` (function, line 124) `static void test_decide(void **state)`
+  - `main` (function, line 150) `int main(void)`
+- Depends on: [`include/net_guard.h`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/include/net_guard.h)
+
+## tests/test_net_realm.c
+- Doc: test_classify_host_lookalikes: static void test_classify_host_i2p(void **state) { (void)state...
+- Layer: testing
+- Language: c
+- Symbols:
+  - `test_classify_host_onion` (function, line 22) `static void test_classify_host_onion(void **state)`
+  - `test_classify_host_i2p` (function, line 30) `static void test_classify_host_i2p(void **state)`
+  - `test_classify_host_clearnet` (function, line 37) `static void test_classify_host_clearnet(void **state)`
+  - `test_classify_host_lookalikes` (function, line 44) `static void test_classify_host_lookalikes(void **state)`
+  - `test_classify_host_edges` (function, line 54) `static void test_classify_host_edges(void **state)`
+  - `test_classify_url` (function, line 67) `static void test_classify_url(void **state)`
+  - `test_route_onion` (function, line 79) `static void test_route_onion(void **state)`
+  - `test_route_i2p` (function, line 88) `static void test_route_i2p(void **state)`
+  - `test_route_clearnet` (function, line 96) `static void test_route_clearnet(void **state)`
+  - `test_route_null_blocked` (function, line 110) `static void test_route_null_blocked(void **state)`
+  - `test_realm_allows_http` (function, line 118) `static void test_realm_allows_http(void **state)`
+  - `test_names` (function, line 126) `static void test_names(void **state)`
+  - `main` (function, line 140) `int main(void)`
+- Depends on: [`include/net_realm.h`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/include/net_realm.h)
 
 ## tests/test_os_sandbox.c
 - Doc: test_policy_denies_io_uring: io_uring is a seccomp-bypass primitive (its IORING_OP_* operations...
@@ -31,7 +83,7 @@ Previous: [KB_tests_p8.md](Agent-KB_tests_p8)
   - `_GNU_SOURCE` (macro, line 14) `#define _GNU_SOURCE`
   - `__has_feature` (macro, line 274) `#define __has_feature(x)`
   - `FREEDOM_TEST_ASAN` (macro, line 277) `#define FREEDOM_TEST_ASAN`
-- Depends on: [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/os_sandbox.h)
+- Depends on: [`include/os_sandbox.h`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/include/os_sandbox.h)
 
 ## tests/test_page_load.c
 - Doc: test_page_load -- page_load, image_loader and the tab's non-waiting calls (spec/page_load.md)
@@ -58,7 +110,7 @@ Previous: [KB_tests_p8.md](Agent-KB_tests_p8)
   - `main` (function, line 269) `int main(int argc, char **argv)`
   - `_GNU_SOURCE` (macro, line 2) `#define _GNU_SOURCE`
   - `PNG1` (macro, line 21) `#define PNG1`
-- Depends on: [`include/image_loader.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/image_loader.h), [`include/page_load.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/page_load.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/tab.h)
+- Depends on: [`include/image_loader.h`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/include/image_loader.h), [`include/page_load.h`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/include/page_load.h), [`include/tab.h`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/include/tab.h)
 
 ## tests/test_page_menu.c
 - Doc: Suite for page_menu (spec/page_menu.md).
@@ -70,7 +122,7 @@ Previous: [KB_tests_p8.md](Agent-KB_tests_p8)
   - `test_extensions` (function, line 48) `static void test_extensions(void **state)`
   - `test_geometry` (function, line 66) `static void test_geometry(void **state)`
   - `main` (function, line 83) `int main(void)`
-- Depends on: [`include/page_menu.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/page_menu.h)
+- Depends on: [`include/page_menu.h`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/include/page_menu.h)
 
 ## tests/test_page_view.c
 - Doc: ids_probe: spec/page_view.md "Los ids de la vista son handles del DOM vivo": with a resolver the...
@@ -383,7 +435,7 @@ static void t...`
   - `applies` (function, line 6737) `* <style>: an extern rule applies (presentation and display:none alike);`
   - `CSS_FONT_PCT` (macro, line 33) `#define CSS_FONT_PCT`
   - `BOX` (macro, line 7581) `#define BOX(t)`
-- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/css.h), [`include/css_chain.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/css_chain.h), [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/dom.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/flex_layout.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/html_parse.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/page_view.h), [`include/select_menu.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/select_menu.h), [`include/sheet_cache.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/sheet_cache.h), [`include/svg_render.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/svg_render.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/webfont.h), [`src/page_view_internal.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/src/page_view_internal.h)
+- Depends on: [`include/box_style.h`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/include/box_style.h), [`include/css.h`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/include/css.h), [`include/css_chain.h`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/include/css_chain.h), [`include/dom.h`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/include/dom.h), [`include/flex_layout.h`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/include/flex_layout.h), [`include/html_parse.h`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/include/html_parse.h), [`include/page_view.h`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/include/page_view.h), [`include/select_menu.h`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/include/select_menu.h), [`include/sheet_cache.h`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/include/sheet_cache.h), [`include/svg_render.h`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/include/svg_render.h), [`include/webfont.h`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/include/webfont.h), [`src/page_view_internal.h`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/src/page_view_internal.h)
 
 ## tests/test_pdf_export.c
 - Layer: testing
@@ -420,7 +472,7 @@ static void t...`
   - `test_paginate_preserves_gaps` (function, line 264) `static void test_paginate_preserves_gaps(void **state)`
   - `test_paginate_invalid_args` (function, line 276) `static void test_paginate_invalid_args(void **state)`
   - `main` (function, line 290) `int main(void)`
-- Depends on: [`include/pdf_export.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/pdf_export.h)
+- Depends on: [`include/pdf_export.h`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/include/pdf_export.h)
 
 ## tests/test_perf_trace.c
 - Layer: testing
@@ -438,36 +490,7 @@ static void t...`
   - `test_format_null_or_zero_cap` (function, line 152) `static void test_format_null_or_zero_cap(void **state)`
   - `test_null_safe` (function, line 163) `static void test_null_safe(void **state)`
   - `main` (function, line 174) `int main(void)`
-- Depends on: [`include/perf_trace.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/perf_trace.h)
-
-## tests/test_popup_link.c
-- Doc: test_popup_link -- CMocka suite for the pure opener/popup registry (spec/popup_link.md).
-- Layer: testing
-- Language: c
-- Symbols:
-  - `test_route_both_ways` (function, line 13) `static void test_route_both_ways(void **state)`
-  - `test_unlinked_routes_fail` (function, line 33) `static void test_unlinked_routes_fail(void **state)`
-  - `test_link_rejects` (function, line 49) `static void test_link_rejects(void **state)`
-  - `test_gone_notifies_both_sides` (function, line 67) `static void test_gone_notifies_both_sides(void **state)`
-  - `test_gone_cap_still_removes` (function, line 91) `static void test_gone_cap_still_removes(void **state)`
-  - `test_target_admits_shared_rule` (function, line 102) `static void test_target_admits_shared_rule(void **state)`
-  - `main` (function, line 121) `int main(void)`
-  - `matter` (function, line 110) `* query do not matter (reCAPTCHA sends "https://www.google.com:443") */...`
-- Depends on: [`include/frame_broker.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/frame_broker.h), [`include/popup_link.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/popup_link.h)
-
-## tests/test_pq_seal.c
-- Doc: test_requires_both_secrets_and_detects_tamper: static void test_each_seal_is_fresh(void **state)...
-- Layer: testing
-- Language: c
-- Symbols:
-  - `test_seal_open_roundtrip` (function, line 12) `static void test_seal_open_roundtrip(void **state)`
-  - `test_each_seal_is_fresh` (function, line 31) `static void test_each_seal_is_fresh(void **state)`
-  - `test_requires_both_secrets_and_detects_tamper` (function, line 44) `static void test_requires_both_secrets_and_detects_tamper(void **state)`
-  - `test_format_errors` (function, line 65) `static void test_format_errors(void **state)`
-  - `test_export_import_keeps_decapsulation` (function, line 77) `static void test_export_import_keeps_decapsulation(void **state)`
-  - `main` (function, line 95) `int main(void)`
-  - `_GNU_SOURCE` (macro, line 1) `#define _GNU_SOURCE`
-- Depends on: [`include/pq_seal.h`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/include/pq_seal.h)
+- Depends on: [`include/perf_trace.h`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/include/perf_trace.h)
 
 
 Next: [KB_tests_p10.md](Agent-KB_tests_p10)

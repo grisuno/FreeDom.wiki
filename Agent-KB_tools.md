@@ -67,6 +67,13 @@
   - `bit` (function, line 206) `def bit(grid_row, cell, origin)`
   - `word` (function, line 209) `def word(grid_row, origin)`
 
+## tools/fflive.py
+- Doc: fflive -- a live page in Firefox at the size of Freedom's window, to compare against it.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `main` (function, line 23) `def main()`
+
 ## tools/ffq.py
 - Doc: ffq -- ask Firefox what it computed, as TEXT.
 - Layer: utility
@@ -88,6 +95,16 @@
 - Symbols:
   - `main` (function, line 38) `def main()`
 
+## tools/gconsole.py
+- Doc: gconsole -- what a live page's console says in Freedom's window and not in Firefox.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `key` (function, line 22) `def key(line)`
+  - `freedom` (function, line 28) `def freedom(url, wait, shot, tmp, binary)`
+  - `firefox` (function, line 43) `def firefox(url, wait)`
+  - `main` (function, line 49) `def main()`
+
 ## tools/gen_psl.c
 - Doc: sort_unique: v->cap = v->cap ? v->cap * 2 : 1024; v->items = (char **)realloc(v->items, v->cap *...
 - Layer: utility
@@ -102,6 +119,12 @@
   - `main` (function, line 67) `int main(int argc, char **argv)`
   - `_POSIX_C_SOURCE` (macro, line 15) `#define _POSIX_C_SOURCE`
 
+## tools/gen_shims.c
+- Layer: utility
+- Language: c
+- Symbols:
+  - `main` (function, line 10) `int main(int argc, char **argv)`
+
 ## tools/guiscroll.py
 - Doc: guiscroll -- what one frame costs in the REAL Freedom window while the user scrolls.  guitime...
 - Layer: utility
@@ -111,7 +134,7 @@
   - `one_page` (function, line 48) `def one_page(binary, page, env, prof, tmp, notches, hover)`
   - `main` (function, line 95) `def main()`
   - `procs_display` (function, line 149) `def procs_display(procs)`
-- Depends on: [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tools/guitime.py)
+- Depends on: [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/guitime.py)
 
 ## tools/guishot.py
 - Doc: guishot -- a picture of the REAL Freedom window for the README.
@@ -122,7 +145,7 @@
   - `drag` (function, line 52) `def drag(xenv, spec)`
   - `act` (function, line 64) `def act(xenv, spec)`
   - `main` (function, line 89) `def main()`
-- Depends on: [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tools/guitime.py)
+- Depends on: [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/guitime.py)
 
 ## tools/guistall.py
 - Doc: guistall -- how long the REAL Freedom window stops answering while the user interacts....
@@ -134,7 +157,7 @@
   - `one_page` (function, line 66) `def one_page(a, url, env, tmp)`
   - `main` (function, line 95) `def main()`
   - `xdo` (function, line 50) `def xdo()`
-- Depends on: [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tools/guitime.py)
+- Depends on: [`tools/guitime.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/guitime.py)
 
 ## tools/guitime.py
 - Doc: guitime -- how long the REAL Freedom window takes from "navigate" to "painted and idle".
@@ -144,7 +167,7 @@
   - `start_display` (function, line 34) `def start_display(workdir)`
   - `one_run` (function, line 67) `def one_run(binary, page, env, hosts_dir, tmp)`
   - `main` (function, line 96) `def main()`
-- Imported by: [`tools/guiscroll.py`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tools/guiscroll.py), [`tools/guishot.py`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tools/guishot.py), [`tools/guistall.py`](https://github.com/grisuno/FreeDom/blob/74476654583a4aae31b1d0bb8c55c8bf454c6b66/tools/guistall.py)
+- Imported by: [`tools/guiscroll.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/guiscroll.py), [`tools/guishot.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/guishot.py), [`tools/guistall.py`](https://github.com/grisuno/FreeDom/blob/71f241d1da0e26a411aabb6975072f983a9c53d5/tools/guistall.py)
 
 ## tools/idl_dump.js
 - Layer: utility
@@ -235,3 +258,10 @@
 - Language: py
 - Symbols:
   - `main` (function, line 16) `def main()`
+
+## tools/wirecheck.py
+- Doc: Every int the worker writes for a box must be read once, at an index inside the array....
+- Layer: utility
+- Language: py
+- Symbols:
+  - `main` (function, line 14) `def main()`
